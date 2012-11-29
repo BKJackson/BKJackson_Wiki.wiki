@@ -9,7 +9,7 @@ Specifically, this covers how to scrape a data table on a webpage.<br>
 "I’m in the process of buying a used car. Since I enjoy making these decisions as complicated as possible, I’ve written some R code to scrape relevant websites for informative data. I’ve written this up as a blog entry because I think it’s a decent example of how one might use the XML package and Firebug to quickly and easily bring data from websites into R."<br>
 **Functions used:** readHTMLTable, lapply, do.call, ggplot<br>
 **Packages used:** XML, GGplot2<br>
-**Data source:** Kelley Blue Book, ttp://www.kbb.com/honda/accord/2005-honda-accord/dx-sedan-4d/?condition=excellent&id=846&<br>
+**Data source:** Kelley Blue Book, http://www.kbb.com/honda/accord/2005-honda-accord/dx-sedan-4d/?condition=excellent&id=846&<br>
 **Other Tools:** Firebug for inspecting the HTML<br>
 
 [How to Access and Process XML-data with R](http://giventhedata.blogspot.ch/2012/06/r-and-web-for-beginners-part-ii-xml-in.html)<br>
