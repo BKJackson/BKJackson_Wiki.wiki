@@ -1,5 +1,5 @@
 ### Help from Within R
-* Access R Documentation, type:<br>
+Access R Documentation, type:<br>
 > help.start()<br>
 
 ### Useful Links<br>
