@@ -1,2 +1,3 @@
 ### Useful Links<br>
+[CRAN R-Project Task Views](http://cran.r-project.org/web/views/)<br>
 [Making a Package in R for Mac OS X Users](http://personality-project.org/r/makingpackages.html)
