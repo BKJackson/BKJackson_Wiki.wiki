@@ -3,119 +3,119 @@
 
 <table summary="CRAN Task Views">
   <tr valign="top">
-    <td><a href="Bayesian.html">Bayesian</a></td>
+    <td><a href="http://cran.r-project.org/web/views/Bayesian.html">Bayesian</a></td>
     <td>Bayesian Inference</td>
   </tr>
   <tr valign="top">
-    <td><a href="ChemPhys.html">ChemPhys</a></td>
+    <td><a href="http://cran.r-project.org/web/views/ChemPhys.html">ChemPhys</a></td>
     <td>Chemometrics and Computational Physics</td>
   </tr>
   <tr valign="top">
-    <td><a href="ClinicalTrials.html">ClinicalTrials</a></td>
+    <td><a href="http://cran.r-project.org/web/views/ClinicalTrials.html">ClinicalTrials</a></td>
     <td>Clinical Trial Design, Monitoring, and Analysis</td>
   </tr>
   <tr valign="top">
-    <td><a href="Cluster.html">Cluster</a></td>
+    <td><a href="http://cran.r-project.org/web/views/Cluster.html">Cluster</a></td>
     <td>Cluster Analysis &amp; Finite Mixture Models</td>
   </tr>
   <tr valign="top">
-    <td><a href="DifferentialEquations.html">DifferentialEquations</a></td>
+    <td><a href="http://cran.r-project.org/web/views/DifferentialEquations.html">DifferentialEquations</a></td>
     <td>Differential Equations</td>
   </tr>
   <tr valign="top">
-    <td><a href="Distributions.html">Distributions</a></td>
+    <td><a href="http://cran.r-project.org/web/views/Distributions.html">Distributions</a></td>
     <td>Probability Distributions</td>
   </tr>
   <tr valign="top">
-    <td><a href="Econometrics.html">Econometrics</a></td>
+    <td><a href="http://cran.r-project.org/web/views/Econometrics.html">Econometrics</a></td>
     <td>Computational Econometrics</td>
   </tr>
   <tr valign="top">
-    <td><a href="Environmetrics.html">Environmetrics</a></td>
+    <td><a href="http://cran.r-project.org/web/views/Environmetrics.html">Environmetrics</a></td>
     <td>Analysis of Ecological and Environmental Data</td>
   </tr>
   <tr valign="top">
-    <td><a href="ExperimentalDesign.html">ExperimentalDesign</a></td>
+    <td><a href="http://cran.r-project.org/web/views/ExperimentalDesign.html">ExperimentalDesign</a></td>
     <td>Design of Experiments (DoE) &amp; Analysis of Experimental Data</td>
   </tr>
   <tr valign="top">
-    <td><a href="Finance.html">Finance</a></td>
+    <td><a href="http://cran.r-project.org/web/views/Finance.html">Finance</a></td>
     <td>Empirical Finance</td>
   </tr>
   <tr valign="top">
-    <td><a href="Genetics.html">Genetics</a></td>
+    <td><a href="http://cran.r-project.org/web/views/Genetics.html">Genetics</a></td>
     <td>Statistical Genetics</td>
   </tr>
   <tr valign="top">
-    <td><a href="Graphics.html">Graphics</a></td>
+    <td><a href="http://cran.r-project.org/web/views/Graphics.html">Graphics</a></td>
     <td>Graphic Displays &amp; Dynamic Graphics &amp; Graphic Devices &amp; Visualization</td>
   </tr>
   <tr valign="top">
-    <td><a href="HighPerformanceComputing.html">HighPerformanceComputing</a></td>
+    <td><a href="http://cran.r-project.org/web/views/HighPerformanceComputing.html">HighPerformanceComputing</a></td>
     <td>High-Performance and Parallel Computing with R</td>
   </tr>
   <tr valign="top">
-    <td><a href="MachineLearning.html">MachineLearning</a></td>
+    <td><a href="http://cran.r-project.org/web/views/MachineLearning.html">MachineLearning</a></td>
     <td>Machine Learning &amp; Statistical Learning</td>
   </tr>
   <tr valign="top">
-    <td><a href="MedicalImaging.html">MedicalImaging</a></td>
+    <td><a href="http://cran.r-project.org/web/views/MedicalImaging.html">MedicalImaging</a></td>
     <td>Medical Image Analysis</td>
   </tr>
   <tr valign="top">
-    <td><a href="Multivariate.html">Multivariate</a></td>
+    <td><a href="http://cran.r-project.org/web/views/Multivariate.html">Multivariate</a></td>
     <td>Multivariate Statistics</td>
   </tr>
   <tr valign="top">
-    <td><a href="NaturalLanguageProcessing.html">NaturalLanguageProcessing</a></td>
+    <td><a href="http://cran.r-project.org/web/views/NaturalLanguageProcessing.html">NaturalLanguageProcessing</a></td>
     <td>Natural Language Processing</td>
   </tr>
   <tr valign="top">
-    <td><a href="OfficialStatistics.html">OfficialStatistics</a></td>
+    <td><a href="http://cran.r-project.org/web/views/OfficialStatistics.html">OfficialStatistics</a></td>
     <td>Official Statistics &amp; Survey Methodology</td>
   </tr>
   <tr valign="top">
-    <td><a href="Optimization.html">Optimization</a></td>
+    <td><a href="http://cran.r-project.org/web/views/Optimization.html">Optimization</a></td>
     <td>Optimization and Mathematical Programming</td>
   </tr>
   <tr valign="top">
-    <td><a href="Pharmacokinetics.html">Pharmacokinetics</a></td>
+    <td><a href="http://cran.r-project.org/web/views/Pharmacokinetics.html">Pharmacokinetics</a></td>
     <td>Analysis of Pharmacokinetic Data</td>
   </tr>
   <tr valign="top">
-    <td><a href="Phylogenetics.html">Phylogenetics</a></td>
+    <td><a href="http://cran.r-project.org/web/views/Phylogenetics.html">Phylogenetics</a></td>
     <td>Phylogenetics, Especially Comparative Methods</td>
   </tr>
   <tr valign="top">
-    <td><a href="Psychometrics.html">Psychometrics</a></td>
+    <td><a href="http://cran.r-project.org/web/views/Psychometrics.html">Psychometrics</a></td>
     <td>Psychometric Models and Methods</td>
   </tr>
   <tr valign="top">
-    <td><a href="ReproducibleResearch.html">ReproducibleResearch</a></td>
+    <td><a href="http://cran.r-project.org/web/views/ReproducibleResearch.html">ReproducibleResearch</a></td>
     <td>Reproducible Research</td>
   </tr>
   <tr valign="top">
-    <td><a href="Robust.html">Robust</a></td>
+    <td><a href="http://cran.r-project.org/web/views/Robust.html">Robust</a></td>
     <td>Robust Statistical Methods</td>
   </tr>
   <tr valign="top">
-    <td><a href="SocialSciences.html">SocialSciences</a></td>
+    <td><a href="http://cran.r-project.org/web/views/SocialSciences.html">SocialSciences</a></td>
     <td>Statistics for the Social Sciences</td>
   </tr>
   <tr valign="top">
-    <td><a href="Spatial.html">Spatial</a></td>
+    <td><a href="http://cran.r-project.org/web/views/Spatial.html">Spatial</a></td>
     <td>Analysis of Spatial Data</td>
   </tr>
   <tr valign="top">
-    <td><a href="Survival.html">Survival</a></td>
+    <td><a href="http://cran.r-project.org/web/views/Survival.html">Survival</a></td>
     <td>Survival Analysis</td>
   </tr>
   <tr valign="top">
-    <td><a href="TimeSeries.html">TimeSeries</a></td>
+    <td><a href="http://cran.r-project.org/web/views/TimeSeries.html">TimeSeries</a></td>
     <td>Time Series Analysis</td>
   </tr>
   <tr valign="top">
-    <td><a href="gR.html">gR</a></td>
+    <td><a href="http://cran.r-project.org/web/views/gR.html">gR</a></td>
     <td>gRaphical Models in R</td>
   </tr>
 </table>
