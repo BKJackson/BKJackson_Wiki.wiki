@@ -1,6 +1,7 @@
 ### Help from Within R
 Access R Documentation, type:<br>
 > help.start()<br>
+
 Getting Help with a Function:<br>
 > help(function_name)<br>
 > ?(function_name) # Shortcut for help()<br>
