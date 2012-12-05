@@ -1,1 +1,1 @@
-[Using R for Psychological Research](http://personality-project.org/r/r.guide.html)
+* [Using R for Psychological Research](http://personality-project.org/r/r.guide.html)
