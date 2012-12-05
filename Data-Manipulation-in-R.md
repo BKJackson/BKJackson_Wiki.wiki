@@ -1,0 +1,1 @@
+* [Data.table rocks! Data manipulation the fast way in R](http://www.r-bloggers.com/data-table-rocks-data-manipulation-the-fast-way-in-r/)
