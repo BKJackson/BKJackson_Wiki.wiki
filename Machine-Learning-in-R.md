@@ -1,0 +1,1 @@
+* [Shane's Notes on Elements of Statistical Learning (Using R)](http://www.statalgo.com/2011/01/29/esl-the-elements-of-statistical-learning/)
