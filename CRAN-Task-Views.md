@@ -1,4 +1,3 @@
-<h1>CRAN Task Views</h1>
 *Copied from http://cran.r-project.org/web/views/ for convenience.
 
 <table summary="CRAN Task Views">
