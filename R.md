@@ -20,7 +20,6 @@
 
 ### R for the Web
 [Web Scraping with R](http://www.r-bloggers.com/r-and-the-web-for-beginners-part-iii-scraping-mps-expenses-in-detail-from-the-web/) Specifically, this covers how to scrape a data table on a webpage.<br>
-[How to buy a used car with R](http://www.r-bloggers.com/how-to-buy-a-used-car-with-r-part-1/)<br>
-"I’m in the process of buying a used car. Since I enjoy making these decisions as complicated as possible, I’ve written some R code to scrape relevant websites for informative data. I’ve written this up as a blog entry because I think it’s a decent example of how one might use the XML package and Firebug to quickly and easily bring data from websites into R."<br>
+[How to buy a used car with R](http://www.r-bloggers.com/how-to-buy-a-used-car-with-r-part-1/) "I’m in the process of buying a used car. Since I enjoy making these decisions as complicated as possible, I’ve written some R code to scrape relevant websites for informative data. I’ve written this up as a blog entry because I think it’s a decent example of how one might use the XML package and Firebug to quickly and easily bring data from websites into R."<br>
 [How to Access and Process XML-data with R](http://giventhedata.blogspot.ch/2012/06/r-and-web-for-beginners-part-ii-xml-in.html)<br>
 
