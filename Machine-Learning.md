@@ -4,7 +4,7 @@
 
 #### University Courses
 **Andrew Ng's Machine Learning Course - Various Materials**  
-[A student's notes for Andrew Ng's Stanford machine learning course](http://www.holehouse.org/mlclass/)
+[Notes for Andrew Ng's Stanford machine learning course](http://www.holehouse.org/mlclass/), Alex Holehouse
 
 [CS 598: Algorithms for Big Data](https://courses.engr.illinois.edu/cs598csc/fa2014/), taught by Chandra Chekuri at UIUC, Fall 2014
 
