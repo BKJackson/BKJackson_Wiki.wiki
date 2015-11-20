@@ -13,5 +13,5 @@ Specifically, this covers how to scrape a data table on a webpage.<br>
 
 [How to Access and Process XML-data with R](http://giventhedata.blogspot.ch/2012/06/r-and-web-for-beginners-part-ii-xml-in.html)<br>
   * Functions: xmlTreeParse, xmlRoot, xmlSApply<br>
-  *Packages: XML<br>
-  *Data source: http://www.w3schools.com/xml/plant_catalog.xml<br>
+  * Packages: XML<br>
+  * Data source: http://www.w3schools.com/xml/plant_catalog.xml<br>
