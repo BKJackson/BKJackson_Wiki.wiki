@@ -1,4 +1,3 @@
-### Handy Links<br>
 [Web Scraping with R](http://www.r-bloggers.com/r-and-the-web-for-beginners-part-iii-scraping-mps-expenses-in-detail-from-the-web/)<br>
 Specifically, this covers how to scrape a data table on a webpage.<br>
 **Functions used:** htmlParse, readHTMLTable, bwplot<br>
