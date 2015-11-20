@@ -2,5 +2,9 @@
 [Foundations of Data Science (Draft, May 2015)](http://www.cs.cornell.edu/jeh/bookMay2015.pdf), by Blum, Hopcroft, and Kannan
   * Check [here](http://www.cs.cornell.edu/jeh/) for more recent drafts.
 
-#### Andrew Ng's Machine Learning Course - Various Materials
+#### University Courses
+**Andrew Ng's Machine Learning Course - Various Materials**
 [A student's notes for Andrew Ng's Stanford machine learning course](http://www.holehouse.org/mlclass/)
+
+[CS 598: Algorithms for Big Data](https://courses.engr.illinois.edu/cs598csc/fa2014/), taught by Chandra Chekuri at UIUC, Fall 2014
+
