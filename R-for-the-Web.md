@@ -1,8 +1,8 @@
 [Web Scraping with R](http://www.r-bloggers.com/r-and-the-web-for-beginners-part-iii-scraping-mps-expenses-in-detail-from-the-web/)<br>
 Specifically, this covers how to scrape a data table on a webpage.<br>
-..*Functions used: htmlParse, readHTMLTable, bwplot<br>
-..*Packages used: XML, RCurl, scrapeR, lattice<br>
-..*Data source: BBC News, http://news.bbc.co.uk/2/hi/uk_politics/8044207.stm<br>
+..* Functions: htmlParse, readHTMLTable, bwplot<br>
+..* Packages: XML, RCurl, scrapeR, lattice<br>
+..* Data source: BBC News, http://news.bbc.co.uk/2/hi/uk_politics/8044207.stm<br>
 
 [How to buy a used car with R](http://www.r-bloggers.com/how-to-buy-a-used-car-with-r-part-1/)<br>
 "I’m in the process of buying a used car. Since I enjoy making these decisions as complicated as possible, I’ve written some R code to scrape relevant websites for informative data. I’ve written this up as a blog entry because I think it’s a decent example of how one might use the XML package and Firebug to quickly and easily bring data from websites into R."<br>
