@@ -23,3 +23,12 @@
 [How to buy a used car with R](http://www.r-bloggers.com/how-to-buy-a-used-car-with-r-part-1/) "I’m in the process of buying a used car. Since I enjoy making these decisions as complicated as possible, I’ve written some R code to scrape relevant websites for informative data. I’ve written this up as a blog entry because I think it’s a decent example of how one might use the XML package and Firebug to quickly and easily bring data from websites into R."<br>
 [How to Access and Process XML-data with R](http://giventhedata.blogspot.ch/2012/06/r-and-web-for-beginners-part-ii-xml-in.html)<br>
 
+### Getting help within R
+Access R Documentation, type:<br>
+> help.start()<br>
+
+Getting Help with a Function:<br>
+> help(function_name)<br>
+> ?(function_name) # Shortcut for help()<br>
+> args(function_name)<br> 
+> example(function_name) # Runs the examples for you<br>
