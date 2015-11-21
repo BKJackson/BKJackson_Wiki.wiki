@@ -1,4 +1,4 @@
-*Copied from http://cran.r-project.org/web/views/
+*Saved from http://cran.r-project.org/web/views/
 
 <table summary="CRAN Task Views">
   <tr valign="top">
