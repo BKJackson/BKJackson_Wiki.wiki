@@ -2,7 +2,7 @@
 
 2. [Machine Learning](https://github.com/BKJackson/BKJackson_Wiki/wiki/Machine-Learning)
 
-3. Geophysics
+3. [Geophysics](https://github.com/BKJackson/BKJackson_Wiki/wiki/Geophysics)
 
 4. Other Geoscience
 
