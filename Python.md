@@ -6,6 +6,8 @@
 ### Anaconda & Conda
 [Official Conda docs](http://conda.pydata.org/docs/index.html)
 
+[Managing Python with Conda](http://conda.pydata.org/docs/py2or3.html)  
+
 [Create virtual environments for python with conda](http://uoa-eresearch.github.io/eresearch-cookbook/recipe/2014/11/20/conda/)  
 
 [What is the difference between pip and conda?](http://stackoverflow.com/questions/20994716/what-is-the-difference-between-pip-and-conda) See also the note on installing python packages from source using conda build. 
