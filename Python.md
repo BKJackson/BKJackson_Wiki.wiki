@@ -3,7 +3,7 @@
 
 [Python Practice Book](http://anandology.com/python-practice-book/index.html) Lean, simple book. Includes OOP and functional programming.
 
-### Conda
+### Anaconda & Conda
 [Official Conda docs](http://conda.pydata.org/docs/index.html)
 
 [Create virtual environments for python with conda](http://uoa-eresearch.github.io/eresearch-cookbook/recipe/2014/11/20/conda/)  
