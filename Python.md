@@ -12,8 +12,8 @@
 
 [Create virtual environments for python with conda](http://uoa-eresearch.github.io/eresearch-cookbook/recipe/2014/11/20/conda/)  
 
-    $ conda create -n py27 python=2.7 anaconda  
-    $ source activate py27  
+    $ conda create -n py27env python=2.7 anaconda  
+    $ source activate py27env  
     $ source deactivate  
     $ conda env remove -n py27env
 
