@@ -22,6 +22,8 @@
 
 [How to keep track of pip installed packages in an Anaconda (conda) env](http://stackoverflow.com/questions/18640305/how-to-keep-track-of-pip-installed-packages-in-an-anaconda-conda-env?rq=1) See pip installed with conda ~/anaconda/bin/pip.
 
+[A Sample Python Environment Workflow with Conda](http://stiglerdiet.com/blog/2015/Nov/24/my-python-environment-workflow-with-conda/)  
+
 [Building conda packages doc](http://conda.pydata.org/docs/building/meta-yaml.html)
 
 [Continuum.io Conda Google Group](https://groups.google.com/a/continuum.io/forum/#!forum/conda)
