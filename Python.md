@@ -30,3 +30,7 @@
 [Continuum.io Conda Google Group](https://groups.google.com/a/continuum.io/forum/#!forum/conda)
 
 [Continuum.io Anaconda Google Group](https://groups.google.com/a/continuum.io/forum/#!forum/anaconda)
+
+### Python on Windows
+
+[Reading and Writing Files](https://automatetheboringstuff.com/chapter8/)
