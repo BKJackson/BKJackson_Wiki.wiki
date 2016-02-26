@@ -8,6 +8,8 @@
 
 [Managing Python with Conda](http://conda.pydata.org/docs/py2or3.html)  
 
+[Anaconda package list](http://docs.continuum.io/anaconda/pkg-docs)  
+
 [A Handy Chart Comparing conda vs. pip vs. virtualenv](http://conda.pydata.org/docs/_downloads/conda-pip-virtualenv-translator.html)  
 
 [Create virtual environments for python with conda](http://uoa-eresearch.github.io/eresearch-cookbook/recipe/2014/11/20/conda/)  
