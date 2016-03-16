@@ -7,6 +7,7 @@
 [Official Conda docs](http://conda.pydata.org/docs/index.html)
 
 [Managing Python with Conda](http://conda.pydata.org/docs/py2or3.html)  
+
     $ conda search --outdated
     $ conda update --all  
 
