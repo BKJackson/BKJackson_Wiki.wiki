@@ -12,3 +12,6 @@
 ### Java
 [The Mines Java Toolkit](https://github.com/BKJackson/jtk)  
 [Seismic Image Processing for Geologic Faults](https://github.com/BKJackson/ipf)
+
+### INT Geotoolkit (Commercial)  
+[INT Geotoolkit](http://www.int.com/products/geotoolkit) GeoToolkit includes libraries for GUI visualization of seismic, log, schematic, contour, real-time data and more.  
