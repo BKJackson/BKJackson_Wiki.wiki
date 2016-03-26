@@ -14,6 +14,8 @@ Saving PIL image to TIFF format:
 
 [Python Practice Book](http://anandology.com/python-practice-book/index.html) Lean, simple book. Includes OOP and functional programming.
 
+[Awesome Python](https://github.com/vinta/awesome-python) A curated list of awesome Python frameworks, libraries, software and resources.  
+
 ### Anaconda & Conda
 [Official Conda docs](http://conda.pydata.org/docs/index.html)
 
