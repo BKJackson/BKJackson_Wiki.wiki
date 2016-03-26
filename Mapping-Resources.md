@@ -12,6 +12,7 @@
 ### Leaflet  
 [Leaflet](http://leafletjs.com) An open-source JavaScript library for mobile-friendly interactive maps.   
 [Building Interactive Maps with Leaflet](http://datascienceplus.com/building-interactive-maps-with-leaflet/) Tutorial.  
+[Folium](https://github.com/python-visualization/folium) Folium builds on the data wrangling strengths of the Python ecosystem and the mapping strengths of the Leaflet.js library. Manipulate your data in Python, then visualize it in on a Leaflet map via Folium.   
 
 ### TopoJSON  
 [TopoJSON github](https://github.com/mbostock/topojson) An extension to GeoJSON that encodes topology.  TopoJSON files are typically 80% smaller than their GeoJSON equivalents.  
