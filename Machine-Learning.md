@@ -27,6 +27,7 @@ Torch:
 #### Natural Language Processing
 [Text Analysis with NLTK Cheatsheet](https://blogs.princeton.edu/etc/files/2014/03/Text-Analysis-with-NLTK-Cheatsheet.pdf)  
 [Good Summary of Regular Expressions](https://developers.google.com/edu/python/regular-expressions)  
+[Voynich Manuscript: word vectors and t-SNE visualization of some patterns](http://blog.christianperone.com/2016/01/voynich-manuscript-word-vectors-and-t-sne-visualization-of-some-patterns/)  
 
 #### Machine Learning in Practice
 [10 more lessons learned from building real-life Machine Learning Systems](http://www.slideshare.net/SessionsEvents/xavier-amatriain-vp-of-engineering-quora-at-mlconf-sf-111315), Xavier Amatriain, VP of Engineering, Quora at MLconf SF, 11/13/15  
