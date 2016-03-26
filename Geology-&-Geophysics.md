@@ -1,6 +1,5 @@
 ### Open Source Seismic Software
 [Madagascar](http://www.ahay.org/wiki/Main_Page) Open source seismic processing.  
-
 [OpendTect](http://ftp.opendtect.org) Open source seismic interpretation.
 
 ### Python
