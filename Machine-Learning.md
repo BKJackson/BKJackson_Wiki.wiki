@@ -1,33 +1,8 @@
-#### Neural Networks & Deep Learning
-[Torch Cheatsheet](https://github.com/torch/torch7/wiki/Cheatsheet)  
-[Getting Started with Torch](http://torch.ch/docs/getting-started.html#_)  
-
-Luarocks package manager:
-
-    $ luarocks list
-    $ luarocks install image
-      
-Torch:  
-
-    $ th
-    th> torch.Tensor{1,2,3}
-    th> dofile "file.lua"
-    th> ?
-    th> ? funcname
-    th> os.exit()  
-    $ th file.lua
-
-[A neural network in 11 lines of Python (Part 1)](https://iamtrask.github.io/2015/07/12/basic-python-network/)  
-[A neural network in 13 lines of Python (Part 2 - Gradient Descent)](http://iamtrask.github.io/2015/07/27/python-network-part2/)  
-[Deep Learning & Natural Language Processing](http://cs224d.stanford.edu/syllabus.html)
+* [Neural Networks & Deep Learning](https://github.com/BKJackson/BKJackson_Wiki/wiki/Neural-Networks-&-Deep-Learning)  
+* [Natural Language Processing](https://github.com/BKJackson/BKJackson_Wiki/wiki/Natural-Language-Processing)  
 
 #### Bayesian Modeling
 [Bayesian Modeling in Python](https://github.com/markdregan/Bayesian-Modelling-in-Python) A collection of examples focusing on the [PyMC3](https://github.com/pymc-devs/pymc3) module using Markov Chain Monte Carlo fitting algorithms. 
-
-#### Natural Language Processing
-[Text Analysis with NLTK Cheatsheet](https://blogs.princeton.edu/etc/files/2014/03/Text-Analysis-with-NLTK-Cheatsheet.pdf)  
-[Good Summary of Regular Expressions](https://developers.google.com/edu/python/regular-expressions)  
-[Voynich Manuscript: word vectors and t-SNE visualization of some patterns](http://blog.christianperone.com/2016/01/voynich-manuscript-word-vectors-and-t-sne-visualization-of-some-patterns/)  
 
 #### Machine Learning in Practice
 [10 more lessons learned from building real-life Machine Learning Systems](http://www.slideshare.net/SessionsEvents/xavier-amatriain-vp-of-engineering-quora-at-mlconf-sf-111315), Xavier Amatriain, VP of Engineering, Quora at MLconf SF, 11/13/15  
