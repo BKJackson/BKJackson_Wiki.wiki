@@ -26,3 +26,4 @@ Torch:
 #### Courses
 [Stanford CS224d: Deep Learning for Natural Language Processing](http://cs224d.stanford.edu/syllabus.html)  
 [Stanford CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu/syllabus.html)  
+[Oxford: Machine Learning & Neural Networks](https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/) Course with  [Github practicals](https://github.com/oxford-cs-ml-2015) 
