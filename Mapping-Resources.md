@@ -53,6 +53,10 @@ Note: PySAL ships with Anaconda and Enthought Canopy.
 [dropchop.io](http://dropchop.io)  Drag and drop geospatial data file conversion between geojson, topojson, and shapefile formats.  
 [diligent_ogr](https://github.com/hammeiam/diligent_ogr) TopoJSON conversion for Natural Earth ESRI Shape Files.  
 
+## Academic Papers, Conference Proceedings, etc.  
+[GIScience 2014](http://www.giscience.org/index.html) Annual international conference on geographic information science. Lots of interesting papers and links available online.   
+- [GIScience 2014 workshops and tutorials](http://www.giscience.org/workshops_tutorials.html)  
+
 ## Commercial Packages  
 ### CartoDB  
 [CartoDB home](https://cartodb.com)  JavaScript-based commercial mapping platform.  
