@@ -17,13 +17,13 @@
 [TopoJSON github](https://github.com/mbostock/topojson) An extension to GeoJSON that encodes topology.  TopoJSON files are typically 80% smaller than their GeoJSON equivalents.  
 
 ## Python Mapping Tools
-### PySAL 
+### PySAL  
 Note: PySAL ships with Anaconda and Enthought Canopy.  
-[PySAL Project home](https://geodacenter.asu.edu/projects/pysal) Open Source Python Library for Spatial Analytical Functions 
-[PySAL documentation](http://pysal.readthedocs.org/en/latest/) 
+[PySAL Project home](https://geodacenter.asu.edu/projects/pysal) Open Source Python Library for Spatial Analytical Functions  
+[PySAL documentation](http://pysal.readthedocs.org/en/latest/)  
 [PySAL github](https://github.com/pysal/pysal)  
 [PySAL Python Notebook Examples & Tutorials](https://github.com/pysal/notebooks)  
-[Reading and writing shapefiles with PySAL](http://nbviewer.jupyter.org/github/pysal/notebooks/blob/master/notebooks/PySAL_io.ipynb) Python notebook tutorial. 
+[Reading and writing shapefiles with PySAL](http://nbviewer.jupyter.org/github/pysal/notebooks/blob/master/notebooks/PySAL_io.ipynb) Python notebook tutorial.  
 
 ### GDAL/OGR
 [GDAL/OGR in Python (OSGEO)](https://trac.osgeo.org/gdal/wiki/GdalOgrInPython)  This Python package and extensions are a number of tools for programming and manipulating the GDAL Geospatial Data Abstraction Library. Actually, it is two libraries -- GDAL for manipulating geospatial raster data and OGR for manipulating geospatial vector data.  
