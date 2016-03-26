@@ -8,8 +8,11 @@
 [Python Basics for Geosciences](https://github.com/BKJackson/python_for_geosciences)  
 [LASio - Log ASCII Standard I/O](https://github.com/BKJackson/lasio)
 [Python for Oceanographers](https://github.com/ocefpaf/python4oceanographers) Python lectures with oceanography examples.   
-[Seismicity Map and Rate using Basemap and Pandas](http://www.geophysique.be/2013/02/12/seismicity-map-and-rate-using-basemap-and-pandas/) Tutorial by Thomas Lecocq. Imagine we want to plot a map of the seismic activity in NW-Europe and, at the same time, count the number events per month.    
-[Seismicity Rate using Obspy and Pandas](http://www.geophysique.be/2013/09/25/seismicity-rate-using-obspy-and-pandas/) Tutorial by Thomas Lecocq.  
+
+Python tutorials by Thomas Lecocq:
+- [Seismicity Map and Rate using Basemap and Pandas](http://www.geophysique.be/2013/02/12/seismicity-map-and-rate-using-basemap-and-pandas/) Imagine we want to plot a map of the seismic activity in NW-Europe and, at the same time, count the number events per month.    
+- [Seismicity Rate using Obspy and Pandas](http://www.geophysique.be/2013/09/25/seismicity-rate-using-obspy-and-pandas/)   
+- [Plot waveforms of events on a dates axis](http://www.geophysique.be/2013/02/13/plot-waveforms-of-events-on-a-dates-axis/)  
 
 ### Java
 [The Mines Java Toolkit](https://github.com/BKJackson/jtk)  
