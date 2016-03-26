@@ -32,7 +32,7 @@
 [Flexible Sunshading in Python](http://nbviewer.jupyter.org/github/softwareunderground/notebooks/blob/master/Sunshading.ipynb) Python notebook tutorial.  
 
 ### High Performance Visualization  
-[ParaView home](http://www.paraview.org) ParaView is an open-source, multi-platform data analysis and visualization application developed to analyze extremely large datasets using distributed memory computing resources.   
+[ParaView home (VTK)](http://www.paraview.org) ParaView is an open-source, multi-platform data analysis and visualization application developed to analyze extremely large datasets using distributed memory computing resources.   
 [Volume Rendering with Python and VTK](https://pyscience.wordpress.com/2014/11/16/volume-rendering-with-python-and-vtk/)  Tutorial.  
 
 ### Geospatial Data Sources  
@@ -44,7 +44,7 @@
 [dropchop.io](http://dropchop.io)  Drag and drop geospatial data file conversion between geojson, topojson, and shapefile formats.  
 [diligent_ogr](https://github.com/hammeiam/diligent_ogr) TopoJSON conversion for Natural Earth ESRI Shape Files.  
 
-### Commercial Packages -----------------------------------------------------------------
+## Commercial Packages --------
 ### CartoDB  
 [CartoDB home](https://cartodb.com)  JavaScript-based commercial mapping platform.  
 [CartoDB docs](http://docs.cartodb.com/cartodb-platform/cartodb-js/)  
