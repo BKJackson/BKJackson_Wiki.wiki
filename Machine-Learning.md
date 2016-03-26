@@ -1,4 +1,5 @@
 #### Neural Networks & Deep Learning
+[Torch Cheatsheet](https://github.com/torch/torch7/wiki/Cheatsheet)  
 [Getting Started with Torch](http://torch.ch/docs/getting-started.html#_)  
 
 Luarocks package manager:
@@ -11,6 +12,8 @@ Torch:
     $ th
     th> torch.Tensor{1,2,3}
     th> dofile "file.lua"
+    th> ?
+    th> ? funcname
     th> os.exit()  
     $ th file.lua
 
