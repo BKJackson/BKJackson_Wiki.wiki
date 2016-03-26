@@ -17,12 +17,18 @@
 [TopoJSON github](https://github.com/mbostock/topojson) An extension to GeoJSON that encodes topology.  TopoJSON files are typically 80% smaller than their GeoJSON equivalents.  
 
 ## Python Mapping Tools
-[Open Source Approach to Mapping with Python](http://home.uchicago.edu/~cmaene/OpenSourceApproach_Python.html) Chieko Maene, U. Chicago, tutorial (actually many subtutorials) covering GDAL, OGR, Geopy, PyShp, chloropleth mapping, buffering, reprojection, distance calculations, interpolation.    
-[Mapping Data in Python with Pandas and Vincent](http://wrobstory.github.io/2013/10/mapping-data-python.html)  
+### PySAL 
+Note: PySAL ships with Anaconda and Enthought Canopy.  
+[PySAL Project home](https://geodacenter.asu.edu/projects/pysal) Open Source Python Library for Spatial Analytical Functions 
+[PySAL documentation](http://pysal.readthedocs.org/en/latest/) 
+[PySAL github](https://github.com/pysal/pysal)  
+[PySAL Python Notebook Examples & Tutorials](https://github.com/pysal/notebooks)  
+[Reading and writing shapefiles with PySAL](http://nbviewer.jupyter.org/github/pysal/notebooks/blob/master/notebooks/PySAL_io.ipynb) Python notebook tutorial. 
 
 ### GDAL/OGR
 [GDAL/OGR in Python (OSGEO)](https://trac.osgeo.org/gdal/wiki/GdalOgrInPython)  This Python package and extensions are a number of tools for programming and manipulating the GDAL Geospatial Data Abstraction Library. Actually, it is two libraries -- GDAL for manipulating geospatial raster data and OGR for manipulating geospatial vector data.  
-[Python GDAL/OGR Cookbook](https://pcjericks.github.io/py-gdalogr-cookbook/) This cookbook has simple code snippets on how to use the Python GDAL/OGR API.    
+[Python GDAL/OGR Cookbook](https://pcjericks.github.io/py-gdalogr-cookbook/) This cookbook has simple code snippets on how to use the Python GDAL/OGR API.   
+[Open Source Approach to Mapping with Python](http://home.uchicago.edu/~cmaene/OpenSourceApproach_Python.html) Chieko Maene, U. Chicago, tutorial (actually many subtutorials) covering GDAL, OGR, Geopy, PyShp, chloropleth mapping, buffering, reprojection, distance calculations, interpolation.    
 
 ### PyNGL and PyNIO
 [PyNGL homepage at UCAR](https://www.pyngl.ucar.edu)  For scientific visualization, spherical & 2D mapping, shapefiles, file I/O, data analysis. Pronounced "pingle."  
@@ -30,21 +36,24 @@
 
 ### Matplotlib
 [Flexible Sunshading in Python](http://nbviewer.jupyter.org/github/softwareunderground/notebooks/blob/master/Sunshading.ipynb) Python notebook tutorial.  
+[Mapping Data in Python with Pandas and Vincent](http://wrobstory.github.io/2013/10/mapping-data-python.html)  
 
-### High Performance Visualization  
+## High Performance Visualization  
 [ParaView home (VTK)](http://www.paraview.org) ParaView is an open-source, multi-platform data analysis and visualization application developed to analyze extremely large datasets using distributed memory computing resources.   
 [Volume Rendering with Python and VTK](https://pyscience.wordpress.com/2014/11/16/volume-rendering-with-python-and-vtk/)  Tutorial.  
 
-### Geospatial Data Sources  
+## Geospatial Data Sources  
 [Natural Earth](http://www.naturalearthdata.com) Natural Earth is a public domain map dataset available at 1:10m, 1:50m, and 1:110 million scales.   
 [GeoServer](http://geoserver.org) A community driven, open source server for sharing geospatial data. Designed for interoperability, it publishes data from any major spatial data source using open standards.  
 [GADM database of Global Administrative Areas](http://www.gadm.org) Country boundary data and lower level subdivisions (states, counties, etc.). The data are available as shapefile, ESRI geodatabase, RData, and Google Earth kmz format.      
+[The National Map - USGS](http://nationalmap.gov)  All kinds of geospatial data, including topography, historical maps, geographic names, landcover, hydrography, aerial photography.  
+[USGS Center of Excellence for Geospatial Information Science (CEGIS)](http://cegis.usgs.gov/index.html) The CEGIS vision is to conduct, lead, and influence the research and innovative solutions required by the National Spatial Data Infrastructure (NSDI) and the emerging GeoSpatial and GeoSemantic Web. CEGIS is a virtual organization with Federal and academic affiliate scientists conducting research in support of The National Map and the Three-Dimensional Elevation Program (3DEP).   
 
 ### Geospatial Data Conversion Tools
 [dropchop.io](http://dropchop.io)  Drag and drop geospatial data file conversion between geojson, topojson, and shapefile formats.  
 [diligent_ogr](https://github.com/hammeiam/diligent_ogr) TopoJSON conversion for Natural Earth ESRI Shape Files.  
 
-## Commercial Packages --------
+## Commercial Packages  
 ### CartoDB  
 [CartoDB home](https://cartodb.com)  JavaScript-based commercial mapping platform.  
 [CartoDB docs](http://docs.cartodb.com/cartodb-platform/cartodb-js/)  
