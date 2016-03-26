@@ -1,6 +1,7 @@
 ### Open Source Seismic Software
 [Madagascar](http://www.ahay.org/wiki/Main_Page) Open source seismic processing.  
 [OpendTect](http://ftp.opendtect.org) Open source seismic interpretation.
+[GPSeismic](http://www.gpseismic.com) GPSeismic is a suite of software applications that are geared towards the seismic survey industry and work hand in hand with the Trimble Access Land Seismic application. Windows support only.    
 
 ### Python
 [A Primer on Scientific Programming with Python](http://hplgit.github.io/primer.html/doc/pub/half/book.pdf) (PDF)  
