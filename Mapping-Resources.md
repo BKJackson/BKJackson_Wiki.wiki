@@ -5,13 +5,17 @@
 [geojson.xyz](http://geojson.xyz) A simple, open source website, CDN, and CLI utility for the fast access of GeoJSON data for web mapping examples and experiments.  
 [geojson-xyz github](https://github.com/geojson-xyz) 
 
-### GeoDjango for Web Applications
+### GeoDjango - Backend    
+[GeoDjango home](http://geodjango.org) GeoDjango intends to be a world-class geographic Web framework. Its goal is to make it as easy as possible to build GIS Web applications and harness the power of spatially enabled data.   
+[GeoDjango documentation](https://docs.djangoproject.com/en/dev/ref/contrib/gis/)  
 [Colorado Geology: A Simple GeoDjango Tutorial](http://davidwilson.me/2013/09/30/Colorado-Geology-GeoDjango-Tutorial/) Tutorial uses PostGIS and Leaflet.js as supporting tools.   
+[Finding near locations with GeoDjango and Postgis](http://davidmburke.com/2015/10/01/finding-near-locations-with-geodjango-and-postgis-part-i/) [Part 2](http://davidmburke.com/2015/10/02/finding-near-locations-with-geodjango-and-postgis-part-ii/) Tutorials by David Burke.    
 
-### Leaflet  
+### Leaflet - Frontend
 [Leaflet](http://leafletjs.com) An open-source JavaScript library for mobile-friendly interactive maps.   
 [Building Interactive Maps with Leaflet](http://datascienceplus.com/building-interactive-maps-with-leaflet/) Tutorial.  
 [Folium](https://github.com/python-visualization/folium) Folium builds on the data wrangling strengths of the Python ecosystem and the mapping strengths of the Leaflet.js library. Manipulate your data in Python, then visualize it in on a Leaflet map via Folium.   
+[Overview on Using Leaflet with GeoDjango for Geospatial Data Enabled Applications](http://www.tivix.com/blog/using-leaflet-geodjango-geospatial-data/) Good high-level overview of how Leaflet and GeoDjango work together for building geospatial web apps.   
 
 ### TopoJSON  
 [TopoJSON github](https://github.com/mbostock/topojson) An extension to GeoJSON that encodes topology.  TopoJSON files are typically 80% smaller than their GeoJSON equivalents.  
@@ -23,7 +27,7 @@ Note: PySAL ships with Anaconda and Enthought Canopy.
 [PySAL documentation](http://pysal.readthedocs.org/en/latest/)  
 [PySAL github](https://github.com/pysal/pysal)  
 [PySAL Python Notebook Examples & Tutorials](https://github.com/pysal/notebooks)  
-[Reading and writing shapefiles with PySAL](http://nbviewer.jupyter.org/github/pysal/notebooks/blob/master/notebooks/PySAL_io.ipynb) Python notebook tutorial.  
+[Reading and writing shapefiles with PySAL](http://nbviewer.jupyter.org/github/pysal/notebooks/blob/master/notebooks/PySAL_io.ipynb) Python notebook tutorial.   
 
 ### GDAL/OGR
 [GDAL/OGR in Python (OSGEO)](https://trac.osgeo.org/gdal/wiki/GdalOgrInPython)  This Python package and extensions are a number of tools for programming and manipulating the GDAL Geospatial Data Abstraction Library. Actually, it is two libraries -- GDAL for manipulating geospatial raster data and OGR for manipulating geospatial vector data.  
@@ -37,6 +41,9 @@ Note: PySAL ships with Anaconda and Enthought Canopy.
 ### Matplotlib
 [Flexible Sunshading in Python](http://nbviewer.jupyter.org/github/softwareunderground/notebooks/blob/master/Sunshading.ipynb) Python notebook tutorial.  
 [Mapping Data in Python with Pandas and Vincent](http://wrobstory.github.io/2013/10/mapping-data-python.html)  
+
+### Basemap (Matplotlib extension)
+[Basemap tutorial](https://basemaptutorial.readthedocs.org/en/latest/index.html) Basemap is a great tool for creating maps using python in a simple way. It’s a matplotlib extension, so it has got all its features to create data visualizations, and adds the geographical projections and some datasets to be able to plot coast lines, countries, and so on directly from the library.    
 
 ## High Performance Visualization  
 [ParaView home (VTK)](http://www.paraview.org) ParaView is an open-source, multi-platform data analysis and visualization application developed to analyze extremely large datasets using distributed memory computing resources.   
