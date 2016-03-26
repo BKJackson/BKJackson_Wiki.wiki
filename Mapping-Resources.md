@@ -68,6 +68,3 @@ Note: PySAL ships with Anaconda and Enthought Canopy.
 ### CartoDB  
 [CartoDB home](https://cartodb.com)  JavaScript-based commercial mapping platform.  
 [CartoDB docs](http://docs.cartodb.com/cartodb-platform/cartodb-js/)  
-
-### INT Geotoolkit
-[INT Geotoolkit](http://www.int.com/products/geotoolkit) GeoToolkit includes libraries for GUI visualization of seismic, log, schematic, contour, real-time data and more.  
