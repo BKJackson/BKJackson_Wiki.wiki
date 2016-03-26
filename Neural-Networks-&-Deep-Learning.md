@@ -1,4 +1,4 @@
-#### Neural Networks & Deep Learning
+#### Torch  
 [Torch Cheatsheet](https://github.com/torch/torch7/wiki/Cheatsheet)  
 [Getting Started with Torch](http://torch.ch/docs/getting-started.html#_)  
 
