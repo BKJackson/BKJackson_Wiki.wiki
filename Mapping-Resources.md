@@ -14,8 +14,15 @@
 [Building Interactive Maps with Leaflet](http://datascienceplus.com/building-interactive-maps-with-leaflet/) Tutorial.  
 
 ### TopoJSON  
-[diligent_ogr](https://github.com/hammeiam/diligent_ogr) TopoJSON conversion for NaturalEarth ESRI Shape Files.  
+[TopoJSON github](https://github.com/mbostock/topojson) An extension to GeoJSON that encodes topology.  TopoJSON files are typically 80% smaller than their GeoJSON equivalents.  
+
+### CartoDB  
+[CartoDB home](https://cartodb.com)  JavaScript-based commercial mapping platform.  
+[CartoDB docs](http://docs.cartodb.com/cartodb-platform/cartodb-js/)  
+
+### Geospatial data conversion
+[dropchop.io](http://dropchop.io)  Drag and drop geospatial data file conversion between geojson, topojson, and shapefile formats.  
+[diligent_ogr](https://github.com/hammeiam/diligent_ogr) TopoJSON conversion for Natural Earth ESRI Shape Files.  
 
 ### Earth Map Data Sources  
 [Natural Earth](http://www.naturalearthdata.com) Natural Earth is a public domain map dataset available at 1:10m, 1:50m, and 1:110 million scales.   
-
