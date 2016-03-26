@@ -17,6 +17,10 @@ Torch:
     th> os.exit()  
     $ th file.lua
 
+#### Tutorials & Notebooks
 [A neural network in 11 lines of Python (Part 1)](https://iamtrask.github.io/2015/07/12/basic-python-network/)  
 [A neural network in 13 lines of Python (Part 2 - Gradient Descent)](http://iamtrask.github.io/2015/07/27/python-network-part2/)  
-[Deep Learning & Natural Language Processing](http://cs224d.stanford.edu/syllabus.html)
+
+#### Courses
+[Stanford CS224d: Deep Learning for Natural Language Processing](http://cs224d.stanford.edu/syllabus.html)  
+
