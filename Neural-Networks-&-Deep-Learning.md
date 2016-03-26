@@ -1,8 +1,9 @@
-#### Torch  
+#### Torch & Lua   
 [Torch Cheatsheet](https://github.com/torch/torch7/wiki/Cheatsheet)  
 [Getting Started with Torch](http://torch.ch/docs/getting-started.html#_)  
+[Learn Lua](http://tylerneylon.com/a/learn-lua/)  
 
-Luarocks package manager:
+Luarocks package management:
 
     $ luarocks list
     $ luarocks install image
