@@ -3,16 +3,22 @@
 [OpendTect](http://ftp.opendtect.org) Open source seismic interpretation.
 [GPSeismic](http://www.gpseismic.com) GPSeismic is a suite of software applications that are geared towards the seismic survey industry and work hand in hand with the Trimble Access Land Seismic application. Windows support only.    
 
+### Earthquake seismicity plots, maps, and data analysis  
+[Using pyearthquake to plot Japan USGS earthquake data into the near real-time MODIS satellite imagery](http://blog.christianperone.com/2011/03/using-pyearthquake-to-plot-japan-usgs-earthquake-into-the-near-real-time-modis-satellite-imagery/)  
+[Exploring real-time Haiti USGS Earthquake data with near real-time MODIS Aqua+Terra satellite imagery using Python](http://blog.christianperone.com/2010/01/exploring-real-time-haiti-usgs-earthquake-data-with-near-real-time-modis-aquaterra-satellite-imagery-using-python/)  
+
+Python tutorials by Thomas Lecocq (see more on his blog):
+- [Seismicity Map and Rate using Basemap and Pandas](http://www.geophysique.be/2013/02/12/seismicity-map-and-rate-using-basemap-and-pandas/) Imagine we want to plot a map of the seismic activity in NW-Europe and, at the same time, count the number events per month.    
+- [Seismicity Rate using Obspy and Pandas](http://www.geophysique.be/2013/09/25/seismicity-rate-using-obspy-and-pandas/)   
+- [Plot waveforms of events on a dates axis](http://www.geophysique.be/2013/02/13/plot-waveforms-of-events-on-a-dates-axis/)  
+
+
+
 ### Python
 [A Primer on Scientific Programming with Python](http://hplgit.github.io/primer.html/doc/pub/half/book.pdf) (PDF)  
 [Python Basics for Geosciences](https://github.com/BKJackson/python_for_geosciences)  
 [LASio - Log ASCII Standard I/O](https://github.com/BKJackson/lasio)
 [Python for Oceanographers](https://github.com/ocefpaf/python4oceanographers) Python lectures with oceanography examples.   
-
-Python tutorials by Thomas Lecocq:
-- [Seismicity Map and Rate using Basemap and Pandas](http://www.geophysique.be/2013/02/12/seismicity-map-and-rate-using-basemap-and-pandas/) Imagine we want to plot a map of the seismic activity in NW-Europe and, at the same time, count the number events per month.    
-- [Seismicity Rate using Obspy and Pandas](http://www.geophysique.be/2013/09/25/seismicity-rate-using-obspy-and-pandas/)   
-- [Plot waveforms of events on a dates axis](http://www.geophysique.be/2013/02/13/plot-waveforms-of-events-on-a-dates-axis/)  
 
 ### Java
 [The Mines Java Toolkit](https://github.com/BKJackson/jtk)  
