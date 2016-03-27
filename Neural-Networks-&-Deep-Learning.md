@@ -18,6 +18,12 @@ Torch:
     th> os.exit()  
     $ th file.lua
 
+Torch [Tensor class](https://github.com/torch/torch7/blob/master/doc/tensor.md)  
+Torch [Tensor slicing and indexing](https://github.com/torch/torch7/blob/master/doc/tensor.md#querying-elements)  
+Torch [Storage](https://github.com/torch/torch7/blob/master/doc/storage.md)  
+Touch [Math Functions](https://github.com/torch/torch7/blob/master/doc/maths.md)    
+
+
 #### Tutorials & Notebooks
 [A neural network in 11 lines of Python (Part 1)](https://iamtrask.github.io/2015/07/12/basic-python-network/)  
 [A neural network in 13 lines of Python (Part 2 - Gradient Descent)](http://iamtrask.github.io/2015/07/27/python-network-part2/)  
