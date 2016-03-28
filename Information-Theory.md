@@ -1,6 +1,10 @@
 ### Information Theory
 [Entropy - Open Access Journal](http://www.mdpi.com/journal/entropy)
 
+#### Multiscale Entropy Analysis (MSE)
+[MSE Tutorial](http://www.physionet.org/physiotools/mse/tutorial/) Costa, Goldberger, and Peng. 
+[Sample Entropy](https://en.wikipedia.org/wiki/Sample_entropy)  Wikipedia   
+
 ### Quantum Computing
 
 
