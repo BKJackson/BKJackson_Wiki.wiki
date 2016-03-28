@@ -2,6 +2,7 @@
 * [Neural Networks & Deep Learning](https://github.com/BKJackson/BKJackson_Wiki/wiki/Neural-Networks-&-Deep-Learning)  
 * [Natural Language Processing](https://github.com/BKJackson/BKJackson_Wiki/wiki/Natural-Language-Processing)  
 * [Computer Vision](https://github.com/BKJackson/BKJackson_Wiki/wiki/Computer-Vision)
+* [Theory](https://github.com/BKJackson/BKJackson_Wiki/wiki/Theory)
 
 #### Bayesian Modeling
 [Bayesian Modeling in Python](https://github.com/markdregan/Bayesian-Modelling-in-Python) A collection of examples focusing on the [PyMC3](https://github.com/pymc-devs/pymc3) module using Markov Chain Monte Carlo fitting algorithms. 
