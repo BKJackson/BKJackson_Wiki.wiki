@@ -27,6 +27,11 @@ Touch [Math Functions](https://github.com/torch/torch7/blob/master/doc/maths.md)
 [Keras docs](http://keras.io)  
 [Deep Learning and Keras with François Chollet](http://softwareengineeringdaily.com/2016/01/29/deep-learning-and-keras-with-francois-chollet/) Article and podcast.    
 
+#### Theano: Python library for fast multidimensional array math     
+[Theano docs](http://deeplearning.net/software/theano/index.html)  
+[GPU Computing with Theano](https://archive.org/details/Scipy2010-JamesBergstra-TransparentGpuComputingWithTheano) James Bergstra talk at SciPy 2010. Good 20 minute intro to Theano.    
+
+
 #### Tutorials & Notebooks
 [A neural network in 11 lines of Python (Part 1)](https://iamtrask.github.io/2015/07/12/basic-python-network/)  
 [A neural network in 13 lines of Python (Part 2 - Gradient Descent)](http://iamtrask.github.io/2015/07/27/python-network-part2/)  
@@ -37,3 +42,7 @@ Touch [Math Functions](https://github.com/torch/torch7/blob/master/doc/maths.md)
 [Stanford CS224d: Deep Learning for Natural Language Processing](http://cs224d.stanford.edu/syllabus.html)  
 [Stanford CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu/syllabus.html)  
 [Oxford: Machine Learning & Neural Networks](https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/) Course with  [Github practicals](https://github.com/oxford-cs-ml-2015) 
+
+#### Research Groups  
+[Montreal Institute for Learning Algorithms](http://www.mila.umontreal.ca) Yoshua Bengio's group at U. Montreal.  
+  
