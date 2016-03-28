@@ -1,6 +1,5 @@
 ### Information Theory
-
-
+[Entropy - Open Access Journal](http://www.mdpi.com/journal/entropy)
 
 ### Quantum Computing
 
