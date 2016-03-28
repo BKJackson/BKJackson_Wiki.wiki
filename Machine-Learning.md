@@ -2,7 +2,7 @@
 * [Neural Networks & Deep Learning](https://github.com/BKJackson/BKJackson_Wiki/wiki/Neural-Networks-&-Deep-Learning)  
 * [Natural Language Processing](https://github.com/BKJackson/BKJackson_Wiki/wiki/Natural-Language-Processing)  
 * [Computer Vision](https://github.com/BKJackson/BKJackson_Wiki/wiki/Computer-Vision)
-* [Information Theory](https://github.com/BKJackson/BKJackson_Wiki/wiki/Information Theory)
+* [Information Theory](https://github.com/BKJackson/BKJackson_Wiki/wiki/Information-Theory)
 * [Bayesian Modeling](https://github.com/BKJackson/BKJackson_Wiki/wiki/Bayesian-Modeling)   
 
 #### Machine Learning in Industry 
