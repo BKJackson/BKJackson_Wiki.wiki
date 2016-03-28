@@ -3,9 +3,7 @@
 * [Natural Language Processing](https://github.com/BKJackson/BKJackson_Wiki/wiki/Natural-Language-Processing)  
 * [Computer Vision](https://github.com/BKJackson/BKJackson_Wiki/wiki/Computer-Vision)
 * [Information Theory](https://github.com/BKJackson/BKJackson_Wiki/wiki/Information Theory)
-
-#### Bayesian Modeling
-[Bayesian Modeling in Python](https://github.com/markdregan/Bayesian-Modelling-in-Python) A collection of examples focusing on the [PyMC3](https://github.com/pymc-devs/pymc3) module using Markov Chain Monte Carlo fitting algorithms. 
+* [Bayesian Modeling](https://github.com/BKJackson/BKJackson_Wiki/wiki/Bayesian-Modeling)   
 
 #### Machine Learning in Industry 
 [10 more lessons learned from building real-life Machine Learning Systems](http://www.slideshare.net/SessionsEvents/xavier-amatriain-vp-of-engineering-quora-at-mlconf-sf-111315), Xavier Amatriain, VP of Engineering, Quora at MLconf SF, 11/13/15  
