@@ -3,6 +3,6 @@
 [Measuring size of objects in an image with OpenCV](http://www.pyimagesearch.com/2016/03/28/measuring-size-of-objects-in-an-image-with-opencv/) Adrian Rosebrock   
 
 #### Journals, Blogs  
-[Pyimagesearch](http://www.pyimagesearch.com) Blog dedicated to building image search engines.  
+[Pyimagesearch](http://www.pyimagesearch.com) Blog dedicated to building image search engines.  Semi-commercial.
 
 #### Courses
