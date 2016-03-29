@@ -5,7 +5,7 @@
 #### Journals
 [Entropy - Open Access Journal](http://www.mdpi.com/journal/entropy) 
 [Tsallis Entropy - Entropy Journal Special Issue](http://www.mdpi.com/journal/entropy/special_issues/Tsallis_Entropy)  
-[NPJ Quantum Information](http://www.nature.com/npjqi/)  Natural Partner Journal, Mostly Open Source    
+[Quantum Information](http://www.nature.com/npjqi/)  Nature Partner Journal, Mostly Open Source    
 
 #### Research Groups & Institutes    
 [Santa Fe Institute](http://www.santafe.edu)  
