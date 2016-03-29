@@ -1,5 +1,5 @@
 ### Information Theory
-[Multiscale Entropy Analysis Tutorial](http://www.physionet.org/physiotools/mse/tutorial/) Costa, Goldberger, and Peng. 
+[Multiscale Entropy Analysis Tutorial](http://www.physionet.org/physiotools/mse/tutorial/) Costa, Goldberger, and Peng.  
 [Sample Entropy](https://en.wikipedia.org/wiki/Sample_entropy)  Wikipedia  
 
 #### Journals
