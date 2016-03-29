@@ -12,3 +12,5 @@
 #### corpkit
 [corpkit: a GUI tool for investigating text](http://interrogator.github.io/corpkit/)  
 
+#### Courses 
+[Stanford - Foundations of Statistical Natural Language Processing](http://nlp.stanford.edu/fsnlp/) Manning and Schutze.  
