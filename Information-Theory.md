@@ -1,4 +1,4 @@
-### Information Theory
+### Articles, Tutorials
 [Multiscale Entropy Analysis Tutorial](http://www.physionet.org/physiotools/mse/tutorial/) Costa, Goldberger, and Peng.  
 [Sample Entropy](https://en.wikipedia.org/wiki/Sample_entropy)  Wikipedia  
 
@@ -6,7 +6,6 @@
 [Entropy - Open Access Journal](http://www.mdpi.com/journal/entropy) 
 [Tsallis Entropy - Entropy Journal Special Issue](http://www.mdpi.com/journal/entropy/special_issues/Tsallis_Entropy)  
 [NPJ Quantum Information](http://www.nature.com/npjqi/)  Natural Partner Journal, Mostly Open Source    
-
 
 #### Research Groups & Institutes    
 [Santa Fe Institute](http://www.santafe.edu)  
