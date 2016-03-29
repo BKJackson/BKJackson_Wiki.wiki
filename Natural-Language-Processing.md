@@ -14,3 +14,4 @@
 
 #### Courses 
 [Stanford - Foundations of Statistical Natural Language Processing](http://nlp.stanford.edu/fsnlp/) Manning and Schutze.  
+[Natural Language Processing](http://web.stanford.edu/~jurafsky/NLPCourseraSlides.html) Dan Jurafsky and Christopher Manning's Stanford Coursera course slides.  
