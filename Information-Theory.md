@@ -5,11 +5,14 @@
 #### Journals
 [Entropy - Open Access Journal](http://www.mdpi.com/journal/entropy) 
 [Tsallis Entropy - Entropy Journal Special Issue](http://www.mdpi.com/journal/entropy/special_issues/Tsallis_Entropy)  
+[NPJ Quantum Information](http://www.nature.com/npjqi/)  Natural Partner Journal, Mostly Open Source    
+
 
 #### Research Groups & Institutes    
 [Santa Fe Institute](http://www.santafe.edu)  
 
 #### Courses
+[MIT 6.050J/2.110J - Information and Entropy](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-050j-information-and-entropy-spring-2008/index.htm) Seth Lloyd and Paul Penfield.  
 [PHYS771 Quantum Computing Since Democritus](http://scottaaronson.com/democritus/default.html) Course by Scott Aaronson. This course tries to connect quantum computing to the wider intellectual world.  
 [Complexity Theory Courses](http://www.complexityexplorer.org/courses) Santa Fe Institute.  
 [Readings, SFI Complex Systems Summer School](http://astarte.csustan.edu/~tom/SFI-CSSS/) Tom Carter.    
