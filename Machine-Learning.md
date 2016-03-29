@@ -5,7 +5,9 @@
 * [Information Theory](https://github.com/BKJackson/BKJackson_Wiki/wiki/Information-Theory)
 * [Bayesian Modeling](https://github.com/BKJackson/BKJackson_Wiki/wiki/Bayesian-Modeling)   
 
-#### Machine Learning in Industry 
+
+#### General Machine Learning Links
+[Classifier calibration](http://fastml.com/classifier-calibration-with-platts-scaling-and-isotonic-regression/)  Useful when a classifier outputs probabilities.  
 [10 more lessons learned from building real-life Machine Learning Systems](http://www.slideshare.net/SessionsEvents/xavier-amatriain-vp-of-engineering-quora-at-mlconf-sf-111315), Xavier Amatriain, VP of Engineering, Quora at MLconf SF, 11/13/15  
 
 #### Books
