@@ -1,4 +1,5 @@
 #### NLTK
+[NLTK 3.0](http://www.nltk.org)  
 [Text Analysis with NLTK Cheatsheet](https://blogs.princeton.edu/etc/files/2014/03/Text-Analysis-with-NLTK-Cheatsheet.pdf) 
 
 #### Regular Expressions 
@@ -6,8 +7,8 @@
 
 #### Word Vectors
 [Voynich Manuscript: word vectors and t-SNE visualization of some patterns](http://blog.christianperone.com/2016/01/voynich-manuscript-word-vectors-and-t-sne-visualization-of-some-patterns/)  
+[GloVe: Global Vectors for Word Representation](http://nlp.stanford.edu/projects/glove/) Pennington, Socher, Manning.   
 
 #### corpkit
 [corpkit: a GUI tool for investigating text](http://interrogator.github.io/corpkit/)  
-
 
