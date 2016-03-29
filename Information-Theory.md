@@ -13,7 +13,7 @@
 [PHYS771 Quantum Computing Since Democritus](http://scottaaronson.com/democritus/default.html) Course by Scott Aaronson. This course tries to connect quantum computing to the wider intellectual world.  
 [Complexity Theory Courses](http://www.complexityexplorer.org/courses) Santa Fe Institute.  
 [Readings, SFI Complex Systems Summer School](http://astarte.csustan.edu/~tom/SFI-CSSS/) Tom Carter.    
-[Statistical Mechanics: Algorithms and Computations](https://www.coursera.org/learn/statistical-mechanics) Werner Krauth, Ecole normale superieure.  
+[Statistical Mechanics: Algorithms and Computations](https://www.coursera.org/learn/statistical-mechanics) Werner Krauth, Ecole normale superieure. Coursera course.   
 
 #### Videos
 [Quantum Computing and Information](https://www.youtube.com/watch?v=s1bxNomtaTE) Scott Aaronson. 2.5 Hour video lecture, overview.  
