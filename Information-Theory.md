@@ -13,8 +13,8 @@
 #### Courses
 [MIT Information and Entropy](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-050j-information-and-entropy-spring-2008/index.htm) Seth Lloyd and Paul Penfield.  
 [PHYS771 Quantum Computing Since Democritus](http://scottaaronson.com/democritus/default.html)  Scott Aaronson. This course tries to connect quantum computing to the wider intellectual world.  
-[MIT Quantum Computation](http://ocw.mit.edu/courses/mathematics/18-435j-quantum-computation-fall-2003/) Peter Shor (2003). Introduction to the theory and practice of quantum computation.  
-[MIT Quantum Information Science](http://ocw.mit.edu/courses/media-arts-and-sciences/mas-865j-quantum-information-science-spring-2006/) Isaac Chuang and Peter Shor. Advanced graduate course on quantum computation and quantum information, for which prior knowledge of quantum mechanics is required.   
+[MIT Quantum Computation](http://ocw.mit.edu/courses/mathematics/18-435j-quantum-computation-fall-2003/) Peter Shor. (2003) Introduction to the theory and practice of quantum computation.  
+[MIT Quantum Information Science](http://ocw.mit.edu/courses/media-arts-and-sciences/mas-865j-quantum-information-science-spring-2006/) Isaac Chuang and Peter Shor. (2006) Advanced graduate course on quantum computation and quantum information, for which prior knowledge of quantum mechanics is required.   
 [Complexity Theory Courses](http://www.complexityexplorer.org/courses) Santa Fe Institute.  
 [Readings, SFI Complex Systems Summer School](http://astarte.csustan.edu/~tom/SFI-CSSS/) Tom Carter.    
 [Statistical Mechanics: Algorithms and Computations](https://www.coursera.org/learn/statistical-mechanics) Werner Krauth, Ecole normale superieure. Coursera course.   
