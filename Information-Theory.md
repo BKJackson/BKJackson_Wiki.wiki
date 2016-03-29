@@ -18,6 +18,7 @@
 [Quantum Complexity Theory](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-845-quantum-complexity-theory-fall-2010/) Scott Aaronson. (2010) Introduction to quantum computational complexity theory, the study of the fundamental capabilities and limitations of quantum computers.   
 [Great Ideas in Theoretical Computer Science](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-080-great-ideas-in-theoretical-computer-science-spring-2008/) Scott Aaronson. (2008) An introduction to some of the central ideas of theoretical computer science.  
 [Automata, Computability, and Complexity](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-045j-automata-computability-and-complexity-spring-2011/index.htm) Scott Aaronson. (2011) An introduction to some of the central ideas of theoretical computer science beginning in antiquity. (Similar to 2008 course.)    
+[Advanced Complexity Theory](http://ocw.mit.edu/courses/mathematics/18-405j-advanced-complexity-theory-fall-2001/index.htm) Daniel Spielman. (2001)  
 [Complexity Theory Courses](http://www.complexityexplorer.org/courses) Santa Fe Institute.  
 [Readings, SFI Complex Systems Summer School](http://astarte.csustan.edu/~tom/SFI-CSSS/) Tom Carter.    
 [Statistical Mechanics: Algorithms and Computations](https://www.coursera.org/learn/statistical-mechanics) Werner Krauth, Ecole normale superieure. Coursera course.   
