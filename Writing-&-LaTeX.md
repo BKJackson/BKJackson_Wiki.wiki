@@ -39,6 +39,8 @@ Select templates using \documentclass
 - beamer    
 - and more...   
 
+### MacTeX  
+[MacTeX](http://www.tug.org/mactex/) Download page.    
 #### List of Utilities Included with MacTeX (2015)
 TeX - main TeX program  
 XeTeX - extended TeX version with Unicode and native font support  
