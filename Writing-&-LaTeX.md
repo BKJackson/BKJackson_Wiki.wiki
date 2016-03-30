@@ -1,3 +1,6 @@
+#### On Writing
+[The Science of Scientific Writing](http://www.americanscientist.org/issues/feature/the-science-of-scientific-writing/99999) G. Gopen and J. Swan (1990), American Scientist.  
+
 #### LaTeX
 [MIT 2015 Intro to LaTeX](http://web.mit.edu/rsi/www/pdfs/new-latex.pdf)  Good, up-to-date summary document.  
 
@@ -26,3 +29,5 @@ Select templates using \documentclass
 - letter  
 - beamer    
 - and more...   
+
+#### BibTeX
