@@ -7,3 +7,6 @@
 [Solving Challenging Non-linear Regression Problems by Manipulating a Gaussian Distribution](http://videolectures.net/mlss09uk_rasmussen_gp/?q=gaussian%20process) Carl Rasmussen, U. Cambridge. (2009) 25 min lecture. Includes Bayesian inference.  
 [Bayesian Numerical Analysis](http://videolectures.net/nipsworkshops2012_diaconis_bayesian_analysis/) Persi Diaconis, Stanford U. NIPS Workshop (2012). 30 min lecture.  
  
+#### Books
+[Gaussian Processes for Machine Learning](http://www.gaussianprocess.org/gpml/chapters/) Carl Rasmussen and Christopher Williams. (2006)  
+[Gaussian Markov Processes](http://www.gaussianprocess.org/gpml/chapters/RWB.pdf) Carl Rasmussen and Christopher Williams. (2006)   
