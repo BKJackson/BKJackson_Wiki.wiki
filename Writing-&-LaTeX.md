@@ -51,7 +51,7 @@ TeXShop - GUI for TeX
 Ghoscript-9.16 - postscript interpreter used by some TeX utilities  
 BibDesk - editor for BibTeX databases  
 LaTeXiT - a utility to typeset LaTeX equations and export the resulting PDF by drag and drop  
-[TeX Live Utility](http://amaxwell.github.io/tlutility/) - a Max OS X GUI for TeX Live Manager, which is a tool provided iwth TeX Live 2008 for managing TeX Live. TeX Live Utility aims to provide a native Mac OS X interface for the most commonly used functions of the TeX Live Manager command-line tool.     
+[TeX Live Utility](http://amaxwell.github.io/tlutility/) - a Max OS X GUI for TeX Live Manager, which is a tool provided with TeX Live 2008 for managing TeX Live. TeX Live Utility aims to provide a native Mac OS X interface for the most commonly used functions of the TeX Live Manager command-line tool.  Useful for updating MacTeX installations.     
 Excalibur - a spell checker for TeX source code  
 BasicTeX-2015
 
