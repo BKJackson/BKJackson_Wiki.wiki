@@ -1,3 +1,2 @@
-
-### Courses
-[James Patterson Teaches Writing](https://www.masterclass.com/classes/james-patterson-teaches-writing?utm_source=Paid&utm_medium=Twitter&utm_term=Aq-Prospecting&utm_content=Video&utm_campaign=JP)  
+#### LaTeX
+[MIT 2015 Intro to LaTeX](http://web.mit.edu/rsi/www/pdfs/new-latex.pdf)  Good, up-to-date summary document.  
