@@ -6,6 +6,7 @@
 
 #### LaTeX
 [MIT 2015 Intro to LaTeX](http://web.mit.edu/rsi/www/pdfs/new-latex.pdf)  Good, up-to-date summary document.  
+[LaTeX for academics and researchers who (think they) don’t need it](https://www.tug.org/TUGboat/tb28-1/tb88flom.pdf) Peter Flom.   
 
 *Hello LaTeX Example*  
 Write a .tex file in a text editor, save in MiniPaper folder (or whatever name):  
