@@ -31,6 +31,9 @@ Touch [Math Functions](https://github.com/torch/torch7/blob/master/doc/maths.md)
 [Theano docs](http://deeplearning.net/software/theano/index.html)  
 [GPU Computing with Theano](https://archive.org/details/Scipy2010-JamesBergstra-TransparentGpuComputingWithTheano) James Bergstra talk at SciPy 2010. Good 20 minute intro to Theano.    
 
+#### ConvNetJS: Deep Learning in your browser
+[ConvNetJS Home](http://cs.stanford.edu/people/karpathy/convnetjs/) Andrew Karpathy    
+
 
 #### Tutorials & Notebooks
 [A neural network in 11 lines of Python (Part 1)](https://iamtrask.github.io/2015/07/12/basic-python-network/)  
