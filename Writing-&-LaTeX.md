@@ -1,5 +1,8 @@
 #### On Writing
 [The Science of Scientific Writing](http://www.americanscientist.org/issues/feature/the-science-of-scientific-writing/99999) G. Gopen and J. Swan (1990), American Scientist.  
+[Writing a Research Paper in Mathematics](http://web.mit.edu/jrickert/www/mathadvice.html) A. Reiter (1995).  
+[Tips on Research Paper Writing, Style, Tone](http://web.mit.edu/jrickert/www/paperadvice.html)  
+[Science Writing Pet Peeves](http://blogs.uoregon.edu/4dbio/2013/06/18/science-writing-pet-peeves/) One biologist's list of pet peeves.  
 
 #### LaTeX
 [MIT 2015 Intro to LaTeX](http://web.mit.edu/rsi/www/pdfs/new-latex.pdf)  Good, up-to-date summary document.  
