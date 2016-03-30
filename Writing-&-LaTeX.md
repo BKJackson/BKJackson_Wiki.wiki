@@ -19,4 +19,10 @@ Preview the results
 
     $ evince hello.pdf &
 
-
+Select templates using \documentclass  
+- book  
+- report  
+- article  
+- letter  
+- beamer    
+- and more...   
