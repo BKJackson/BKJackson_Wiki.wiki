@@ -3,6 +3,7 @@
 
 *Hello LaTeX Example*  
 Write a .tex file in a text editor, save in MiniPaper folder (or whatever name):  
+
     % this is hello.tex
     \documentclass{article}
     \begin{document}
@@ -10,10 +11,12 @@ Write a .tex file in a text editor, save in MiniPaper folder (or whatever name):
     \end{document}
 
 Compile using Makefile  
+
     $ cd ~/MiniPaper/
     $ make hello.pdf
 
 Preview the results  
+
     $ evince hello.pdf &
 
 
