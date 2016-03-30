@@ -8,7 +8,7 @@
 #### LaTeX
 [LaTeX Project Home](https://latex-project.org)  
 [Obtaining LaTeX](http://www.latex-project.org/ftp.html) From official LaTeX project home.  
-[MIT 2015 Intro to LaTeX](http://web.mit.edu/rsi/www/pdfs/new-latex.pdf)  Good, up-to-date summary document. 
+[MIT 2015 Intro to LaTeX](http://web.mit.edu/rsi/www/pdfs/new-latex.pdf)  Good, up-to-date summary document.  
 [American Mathematical Society LaTeX Resource Page](http://www.ams.org/publications/authors/tex/amslatex)     
 [LaTeX for academics and researchers who (think they) don’t need it](https://www.tug.org/TUGboat/tb28-1/tb88flom.pdf) Peter Flom.   
 
