@@ -9,8 +9,10 @@
 [Voynich Manuscript: word vectors and t-SNE visualization of some patterns](http://blog.christianperone.com/2016/01/voynich-manuscript-word-vectors-and-t-sne-visualization-of-some-patterns/)  
 [GloVe: Global Vectors for Word Representation](http://nlp.stanford.edu/projects/glove/) Pennington, Socher, Manning.   
 
-#### corpkit
+
+#### Apps
 [corpkit: a GUI tool for investigating text](http://interrogator.github.io/corpkit/)  
+[lazysummary](http://lazysummary.com) Summarize any PDF. Reduce by as much as 90%. Uses Chrome.  
 
 #### Courses 
 [Stanford - Foundations of Statistical Natural Language Processing](http://nlp.stanford.edu/fsnlp/) Manning and Schutze.  
