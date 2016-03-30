@@ -1,4 +1,5 @@
 #### On Writing
+[MIT Resources for Mathematics Research Writing](http://ocw.mit.edu/courses/mathematics/18-821-project-laboratory-in-mathematics-spring-2013/writing/) Includes LaTeX resources.    
 [The Science of Scientific Writing](http://www.americanscientist.org/issues/feature/the-science-of-scientific-writing/99999) G. Gopen and J. Swan (1990), American Scientist.  
 [Writing a Research Paper in Mathematics](http://web.mit.edu/jrickert/www/mathadvice.html) A. Reiter (1995).  
 [Tips on Research Paper Writing, Style, Tone](http://web.mit.edu/jrickert/www/paperadvice.html)  
