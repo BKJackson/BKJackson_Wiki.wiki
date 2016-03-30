@@ -39,4 +39,15 @@ Select templates using \documentclass
 - beamer    
 - and more...   
 
-#### BibTeX
+#### List of Utilities Included with MacTeX (2015)
+TeX - main TeX program  
+XeTeX - extended TeX version with Unicode and native font support  
+LaTeX - macro package  
+AMSTeX - macro package  
+ConTeXt - macro package  
+TeXShop - GUI for TeX  
+Ghoscript - postscript interpreter used by some TeX utilities  
+BibDesk - editor for BibTeX databases  
+LaTeXiT - a utility to typeset LaTeX equations and export the resulting PDF by drag and drop  
+TeX Live Utility - a utility to administer TeX Live and update packages in it over the network  
+Excalibur - a spell checker for TeX source code  
