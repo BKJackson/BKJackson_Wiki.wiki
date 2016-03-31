@@ -47,7 +47,7 @@ XeTeX - extended TeX version with Unicode and native font support
 LaTeX - macro package  
 AMSTeX - macro package  
 ConTeXt - macro package, includes and works with LuaTeX and XeTeX  
-TeXShop - GUI front end for TeX  
+TeXShop - GUI front end for TeX *Start Here*   
 Ghoscript-9.16 - postscript interpreter used by some TeX utilities. But can use the /usr/bin/pstopdf distiller that comes with Mac OS X.    
 BibDesk - editor for BibTeX databases  
 LaTeXiT - a utility to typeset LaTeX equations and export the resulting PDF by drag and drop  
