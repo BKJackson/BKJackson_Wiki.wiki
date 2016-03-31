@@ -12,7 +12,8 @@
 [10 more lessons learned from building real-life Machine Learning Systems](http://www.slideshare.net/SessionsEvents/xavier-amatriain-vp-of-engineering-quora-at-mlconf-sf-111315), Xavier Amatriain, VP of Engineering, Quora at MLconf SF, 11/13/15  
 
 #### Books
-[Artificial Intelligence: A Modern Approach](http://aima.cs.berkeley.edu) Stuart Russell and Peter Norvig    
+[Artificial Intelligence: A Modern Approach](http://aima.cs.berkeley.edu) Stuart Russell and Peter Norvig   
+- [Appendix A. Mathematical Background](http://aima.cs.berkeley.edu/newchapa.pdf) A handy summary of math needed for machine learning  
 [Foundations of Data Science (Draft, May 2015)](http://www.cs.cornell.edu/jeh/bookMay2015.pdf), by Blum, Hopcroft, and Kannan. Check [here](http://www.cs.cornell.edu/jeh/) for more recent drafts.  
 
 #### Courses 
