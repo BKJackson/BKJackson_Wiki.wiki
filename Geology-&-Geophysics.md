@@ -1,6 +1,6 @@
 ### Open Source Seismic Software
 [Madagascar](http://www.ahay.org/wiki/Main_Page) Open source seismic processing.  
-[OpendTect](http://ftp.opendtect.org) Open source seismic interpretation.
+[OpendTect](http://ftp.opendtect.org) Open source seismic interpretation.  
 [GPSeismic](http://www.gpseismic.com) GPSeismic is a suite of software applications that are geared towards the seismic survey industry and work hand in hand with the Trimble Access Land Seismic application. Windows support only.    
 
 ### Earthquake seismicity plots, maps, and data analysis  
@@ -23,6 +23,9 @@ Python tutorials by Thomas Lecocq (see more on his blog):
 ### Java
 [The Mines Java Toolkit](https://github.com/BKJackson/jtk)  
 [Seismic Image Processing for Geologic Faults](https://github.com/BKJackson/ipf)
+
+### Ill-posed problem
+A problem which may have more than one solution, or in which the solutions depend discontinuously upon the initial data. Also known as improperly posed problem.  
 
 ### INT Geotoolkit (Commercial)  
 [INT Geotoolkit](http://www.int.com/products/geotoolkit) GeoToolkit includes libraries for GUI visualization of seismic, log, schematic, contour, real-time data and more.  
