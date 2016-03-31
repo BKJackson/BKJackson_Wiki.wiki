@@ -47,7 +47,7 @@ XeTeX - extended TeX version with Unicode and native font support
 LaTeX - macro package  
 AMSTeX - macro package  
 ConTeXt - macro package, includes and works with LuaTeX and XeTeX  
-TeXShop - GUI front end for TeX *Start Here*   
+TeXShop - GUI front end for TeX *Start Here*  Note: Had to change engine path to /Library/TeX/texbin to make typeset work.   
 Ghoscript-9.16 - postscript interpreter used by some TeX utilities. But can use the /usr/bin/pstopdf distiller that comes with Mac OS X.    
 BibDesk - editor for BibTeX databases  
 LaTeXiT - a utility to typeset LaTeX equations and export the resulting PDF by drag and drop  
@@ -55,6 +55,3 @@ LaTeXiT - a utility to typeset LaTeX equations and export the resulting PDF by d
 Excalibur - a spell checker for TeX source code  
 BasicTeX-2015
 
-Notes from Setup-2015 fixer/installer package:   
-If you install TeXLive-2015 or BasicTeX-2015 on a computer with unusual permissions for /usr/local, TeX fails. This package fixes permissions.  
-If you install TeX Live using the TeX Live install script, no TeX Dist structure is created and the TeX Dist Pref Pane is not installed. This package installs the missing items.  
