@@ -20,7 +20,8 @@
 To remove Aux files that might be causing typesetting problems, click File -> Trash Aux Files (Ctl-Cmd-A)  
 
 ### BibDesk
-[Importing BibTeX records in BibDesk from Title, DOI, or just the PDF](https://www.youtube.com/watch?v=cTBJW85RuJs) YouTube intro by Ken Mankoff.   
+[Importing BibTeX records in BibDesk from Title, DOI, or just the PDF](https://www.youtube.com/watch?v=cTBJW85RuJs) YouTube intro by Ken Mankoff.  
+[mankoff/BibDeskAppleScripts](https://github.com/mankoff/BibDeskAppleScripts)   
 [BibDesk AppleScripts by Andreas Fischlin](http://se-server.ethz.ch/staff/af/bibdesk/index.html)  
 TeXShop & BibDesk:  
 - Enable BibDesk plugin by checking TeXShop -> Preferences -> Source -> Editor -> BibDesk Completions.  
