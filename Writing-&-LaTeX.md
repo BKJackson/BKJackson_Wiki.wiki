@@ -13,6 +13,27 @@
 [American Mathematical Society LaTeX Resource Page](http://www.ams.org/publications/authors/tex/amslatex)     
 [LaTeX for academics and researchers who (think they) don’t need it](https://www.tug.org/TUGboat/tb28-1/tb88flom.pdf) Peter Flom.   
 
+### MacTeX 2015   
+[MacTeX](http://www.tug.org/mactex/) Download page.   
+
+### TeXShop
+To remove Aux files that might be causing typesetting problems, click File -> Trash Aux Files (Ctl-Cmd-A)  
+Enable BibDesk plugin by checking TeXShop->Preferences->Source->Editor->BibDesk Completions.  
+
+#### List of Utilities Included with MacTeX (2015)
+TeX - main TeX program  
+XeTeX - extended TeX version with Unicode and native font support  
+LaTeX - macro package  
+AMSTeX - macro package  
+ConTeXt - macro package, includes and works with LuaTeX and XeTeX  
+TeXShop - GUI front end for TeX *Start Here*  Note: Had to change engine path to /Library/TeX/texbin to make typeset work.   
+Ghoscript-9.16 - postscript interpreter used by some TeX utilities. But can use the /usr/bin/pstopdf distiller that comes with Mac OS X.    
+BibDesk - editor for BibTeX databases  
+LaTeXiT - a utility to typeset LaTeX equations and export the resulting PDF by drag and drop  
+[TeX Live Utility](http://amaxwell.github.io/tlutility/) - Package manager for updating TeX Live 2015 packages. Can configure paper size in TeX.  Calls tlmgr, the command line utility.  
+Excalibur - a spell checker for TeX source code  
+BasicTeX-2015
+
 *Hello LaTeX Example*  
 Write a .tex file in a text editor, save in MiniPaper folder (or whatever name):  
 
@@ -32,26 +53,3 @@ Preview the results
     $ evince hello.pdf &
 
 Select templates using \documentclass  
-- book  
-- report  
-- article  
-- letter  
-- beamer    
-- and more...   
-
-### MacTeX 2015   
-[MacTeX](http://www.tug.org/mactex/) Download page.    
-#### List of Utilities Included with MacTeX (2015)
-TeX - main TeX program  
-XeTeX - extended TeX version with Unicode and native font support  
-LaTeX - macro package  
-AMSTeX - macro package  
-ConTeXt - macro package, includes and works with LuaTeX and XeTeX  
-TeXShop - GUI front end for TeX *Start Here*  Note: Had to change engine path to /Library/TeX/texbin to make typeset work.   
-Ghoscript-9.16 - postscript interpreter used by some TeX utilities. But can use the /usr/bin/pstopdf distiller that comes with Mac OS X.    
-BibDesk - editor for BibTeX databases  
-LaTeXiT - a utility to typeset LaTeX equations and export the resulting PDF by drag and drop  
-[TeX Live Utility](http://amaxwell.github.io/tlutility/) - Package manager for updating TeX Live 2015 packages. Can configure paper size in TeX.  Calls tlmgr, the command line utility.  
-Excalibur - a spell checker for TeX source code  
-BasicTeX-2015
-
