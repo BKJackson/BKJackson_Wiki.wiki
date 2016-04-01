@@ -18,7 +18,10 @@
 
 ### TeXShop
 To remove Aux files that might be causing typesetting problems, click File -> Trash Aux Files (Ctl-Cmd-A)  
-Enable BibDesk plugin by checking TeXShop -> Preferences -> Source -> Editor -> BibDesk Completions.  
+
+TeXShop & BibDesk:  
+- Enable BibDesk plugin by checking TeXShop -> Preferences -> Source -> Editor -> BibDesk Completions.  
+- The required bib file must be open to be used with the current tex document. 
 
 #### List of Utilities Included with MacTeX (2015)
 TeX - main TeX program  
