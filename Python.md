@@ -15,6 +15,7 @@ Saving PIL image to TIFF format:
 ### Programming in Python
 [Porting Python 2 code to Python 3](http://www.diveintopython3.net/porting-code-to-python-3-with-2to3.html) Includes handy, easy-to-skim tables with equivalent Python 2 and 3 commands.  
 [Python Practice Book](http://anandology.com/python-practice-book/index.html) Lean, simple book. Includes OOP and functional programming.  
+[How To Package Your Python Code](https://python-packaging.readthedocs.org/en/latest/) Hello, world! level tutorial.     
 
 ### Anaconda & Conda
 [Official Conda docs](http://conda.pydata.org/docs/index.html)  
