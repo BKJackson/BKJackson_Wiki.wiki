@@ -34,6 +34,8 @@ Touch [Math Functions](https://github.com/torch/torch7/blob/master/doc/maths.md)
 #### ConvNetJS: Deep Learning in your browser
 [ConvNetJS Home](http://cs.stanford.edu/people/karpathy/convnetjs/) Andrew Karpathy    
 
+#### Spark
+[The Unreasonable Effectiveness of Deep Learning on Spark](https://databricks.com/blog/2016/04/01/unreasonable-effectiveness-of-deep-learning-on-spark.html)  
 
 #### Tutorials & Notebooks
 [A neural network in 11 lines of Python (Part 1)](https://iamtrask.github.io/2015/07/12/basic-python-network/)  
