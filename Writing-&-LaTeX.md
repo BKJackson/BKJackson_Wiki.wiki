@@ -26,7 +26,7 @@ To remove Aux files that might be causing typesetting problems, click File -> Tr
 TeXShop & BibDesk:  
 - Enable BibDesk plugin by checking TeXShop -> Preferences -> Source -> Editor -> BibDesk Completions.  
 - The required bib file must be open to be used with the current tex document.  
-[MacTEX-2015+ and El Capitan](https://tug.org/mactex/UpdatingForElCapitan.pdf) Herbert Schulz.   
+[Fixing links and paths in MacTEX-2015 for Mac OS X El Capitan](https://tug.org/mactex/UpdatingForElCapitan.pdf) Herbert Schulz.   
 
 #### List of Utilities Included with MacTeX (2015)
 TeX - main TeX program  
