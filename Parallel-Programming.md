@@ -10,3 +10,7 @@
 
 Notes above from Li, Karpathy, and Johnson (2016) Lecture 11-92
 
+#### NVIDIA CUDA
+CUDA® is a parallel computing platform and programming model invented by NVIDIA. It enables dramatic increases in computing performance by harnessing the power of the graphics processing unit (GPU).
+[NVIDIA CUDA Getting Started Guide for Mac OS X](http://docs.nvidia.com/cuda/cuda-getting-started-guide-for-mac-os-x/index.html#axzz44nkOB86k)  
+  
