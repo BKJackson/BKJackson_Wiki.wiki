@@ -4,6 +4,7 @@
 * [Computer Vision](https://github.com/BKJackson/BKJackson_Wiki/wiki/Computer-Vision)
 * [Information Theory](https://github.com/BKJackson/BKJackson_Wiki/wiki/Information-Theory)
 * [Bayesian Modeling](https://github.com/BKJackson/BKJackson_Wiki/wiki/Bayesian-Modeling)   
+* [Parallel Programming & GPUs]() 
 
 
 #### General Machine Learning Links
