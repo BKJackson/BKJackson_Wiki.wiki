@@ -7,6 +7,6 @@
   - Usually slower :(
 - Udacity: Into to Parallel Programming http://www.udacity.com/cource/cs344
   - For deep learning use existing libraries
-- Credit for above: Li, Karpathy, Johnson, 2016
+Credit for above: Li, Karpathy, and Johnson (2016)  
 
 
