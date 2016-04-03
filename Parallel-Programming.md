@@ -12,4 +12,7 @@ Notes above from Li, Karpathy, and Johnson (2016) Lecture 11-92
 
 #### NVIDIA CUDA
 [NVIDIA CUDA Getting Started Guide for Mac OS X](http://docs.nvidia.com/cuda/cuda-getting-started-guide-for-mac-os-x/index.html#axzz44nkOB86k) Guide for installing CUDA development tools.    
+[NVIDIA GeForce GT 750m Info Page](http://www.geforce.com/hardware/notebook-gpus/geforce-gt-750m)  
+[CUDA Downloads Page](https://developer.nvidia.com/cuda-downloads)   
+
   
