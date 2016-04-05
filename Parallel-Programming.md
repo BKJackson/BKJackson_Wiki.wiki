@@ -17,3 +17,4 @@ Notes above from Li, Karpathy, and Johnson (2016) Lecture 11-92
 [CUDA Quick Start Guide](http://developer.download.nvidia.com/compute/cuda/7.5/Prod/docs/sidebar/CUDA_Quick_Start_Guide.pdf)  
 [NVIDIA IndeX Plug-in for ParaView: Analyze and Visualize Large Volume Geophysics Datasets](https://blog.kitware.com/nvidia-index-plug-in-for-paraview-analyze-and-visualize-large-volume-datasets/)    
 [Jetson TX1 - GIE GPU Inference Engine](https://devblogs.nvidia.com/parallelforall/inference-next-step-gpu-accelerated-deep-learning/)  For inference rather than training.    
+[Getting Started with NVIDIA and Deep Learning](https://developer.nvidia.com/deep-learning-courses)  Beginner-level tutorials.  
