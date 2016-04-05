@@ -9,5 +9,6 @@ Note: Part of GeoDa Center at Arizona State U.
 
 #### Journals, Blogs  
 [Pyimagesearch](http://www.pyimagesearch.com) Blog dedicated to building image search engines.  Semi-commercial.
+[Deep Learning for Computer Vision with Caffe and cuDNN](https://devblogs.nvidia.com/parallelforall/deep-learning-computer-vision-caffe-cudnn/)  
 
 #### Courses
