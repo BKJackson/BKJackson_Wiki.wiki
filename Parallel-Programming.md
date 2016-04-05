@@ -15,4 +15,4 @@ Notes above from Li, Karpathy, and Johnson (2016) Lecture 11-92
 [NVIDIA GeForce GT 750m Info Page](http://www.geforce.com/hardware/notebook-gpus/geforce-gt-750m)  
 [CUDA Downloads Page](https://developer.nvidia.com/cuda-downloads)   
 [CUDA Quick Start Guide](http://developer.download.nvidia.com/compute/cuda/7.5/Prod/docs/sidebar/CUDA_Quick_Start_Guide.pdf)  
-  
+[NVIDIA IndeX Plug-in for ParaView: Analyze and Visualize Large Volume Geophysics Datasets](https://blog.kitware.com/nvidia-index-plug-in-for-paraview-analyze-and-visualize-large-volume-datasets/)    
