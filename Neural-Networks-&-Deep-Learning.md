@@ -23,6 +23,9 @@ Torch [Tensor slicing and indexing](https://github.com/torch/torch7/blob/master/
 Torch [Storage](https://github.com/torch/torch7/blob/master/doc/storage.md)  
 Touch [Math Functions](https://github.com/torch/torch7/blob/master/doc/maths.md)    
 
+#### TensorFlow
+[TensorFlow Scan Examples](https://nbviewer.jupyter.org/github/rdipietro/tensorflow-notebooks/blob/master/tensorflow_scan_examples/tensorflow_scan_examples.ipynb)  
+
 #### Keras: Deep Learning library for Theano and TensorFlow
 [Keras docs](http://keras.io)  
 [Deep Learning and Keras with François Chollet](http://softwareengineeringdaily.com/2016/01/29/deep-learning-and-keras-with-francois-chollet/) Article and podcast.    
