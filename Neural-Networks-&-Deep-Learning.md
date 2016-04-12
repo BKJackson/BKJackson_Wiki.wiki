@@ -25,6 +25,7 @@ Touch [Math Functions](https://github.com/torch/torch7/blob/master/doc/maths.md)
 
 #### TensorFlow
 [TensorFlow Scan Examples](https://nbviewer.jupyter.org/github/rdipietro/tensorflow-notebooks/blob/master/tensorflow_scan_examples/tensorflow_scan_examples.ipynb)  
+[TensorFlow Playground](http://playground.tensorflow.org/#activation=tanh&regularization=L2&batchSize=10&dataset=circle&regDataset=reg-plane&learningRate=0.01&regularizationRate=0.1&noise=30&networkShape=8,2&seed=0.82868&showTestData=false&discretize=false&percTrainData=50&x=true&y=true&xTimesY=false&xSquared=false&ySquared=false&cosX=false&sinX=false&cosY=false&sinY=false&collectStats=false&problem=classification) Fun and games with TensorFlow.  
 
 #### Keras: Deep Learning library for Theano and TensorFlow
 [Keras docs](http://keras.io)  
