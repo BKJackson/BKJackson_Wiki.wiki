@@ -3,6 +3,9 @@
 
 [Bayesian machine learning](http://fastml.com/bayesian-machine-learning) An introduction.  Also good discussion on Latent Dirichlet Allocation.  
 
+#### Courses
+[Information Theory, Pattern Recognition, and Neural Networks](http://videolectures.net/course_information_theory_pattern_recognition/) David MacKay, University of Cambridge    
+
 #### Videos
 [Solving Challenging Non-linear Regression Problems by Manipulating a Gaussian Distribution](http://videolectures.net/mlss09uk_rasmussen_gp/?q=gaussian%20process) Carl Rasmussen, U. Cambridge. (2009) 25 min lecture. Includes Bayesian inference.  
 [Bayesian Numerical Analysis](http://videolectures.net/nipsworkshops2012_diaconis_bayesian_analysis/) Persi Diaconis, Stanford U. NIPS Workshop (2012). 30 min lecture.  
