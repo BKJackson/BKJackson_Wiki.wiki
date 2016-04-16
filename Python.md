@@ -20,9 +20,9 @@ Using re.compile(), search(), findall(), and group():
 To match all characters including newline:  
 
     newlineRegex = re.compile('.*', re.DOTALL)  
-    newlineRegex.search('Serve the public trust.\nProtect the innocent.\nUphold the law.').group()  
+    newlineRegex.search('Serve the public trust.\nProtect the innocent.').group()  
 
-'Serve the public trust.\nProtect the innocent.\nUphold the law.'  
+'Serve the public trust.\nProtect the innocent.'  
 
 ### Saving Images with PIL (Python Imaging Library)  
 scipy.misc.toimage followed by PIL Image.save() is nearly 2x faster than skimage.io.imsave or scipy.misc.imsave.  Also, skimage.io.imsave and scipy.misc.imsave do not easily pass parameters to underlying image save methods, including pil plugin. (Added: 3/16/2016)
