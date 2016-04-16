@@ -26,6 +26,10 @@ To match all characters including newline:
 
 'Serve the public trust.\nProtect the innocent.'  
 
+To ignore case, use re.I in second argument:  
+
+    robocop = re.compile(r'robocop', re.I)
+
 ### Saving Images with PIL (Python Imaging Library)  
 scipy.misc.toimage followed by PIL Image.save() is nearly 2x faster than skimage.io.imsave or scipy.misc.imsave.  Also, skimage.io.imsave and scipy.misc.imsave do not easily pass parameters to underlying image save methods, including pil plugin. (Added: 3/16/2016)
 
