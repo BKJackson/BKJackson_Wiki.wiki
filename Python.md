@@ -1,7 +1,8 @@
 ### Python Regular Expression Matching
 \* : match zero or more  
 \+ : match one or more  
-\? : match none or one  
+? : match none or one  
+{n,m} : match from n to m of the preceding group of characters  
 \. (dot) : wildcard, matches any single character except for newline  (\n)  
 \\d : any integer from 0 to 9 (opposite: \\D)  
 \\w : any letter, number, or underscore (opposite: \\W)  
