@@ -4,7 +4,7 @@
 \\d : any integer from 0 to 9 (opposite: \\D)  
 \\w : any letter, number, or underscore (opposite: \\W)  
 \\s : any space, tab, or newline character (opposite: \\S)  
-[a-zA-Z0-9] : make your own ranges for character matching   
+[a-zA-Z0-9] : make your own ranges for character matching (opposite: ^[a-zA-Z0-9])    
 
 Using re.compile(), search(), findall(), and group():  
 
