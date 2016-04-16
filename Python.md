@@ -1,4 +1,7 @@
 ### Python Regular Expression Matching
+* : match zero or more  
++ : match one or more  
+
 Using re.compile(), search(), and group():  
 
     import re
