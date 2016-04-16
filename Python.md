@@ -30,6 +30,12 @@ To ignore case, use re.I in second argument:
 
     robocop = re.compile(r'robocop', re.I)
 
+To substitute strings, use sub(): 
+
+    namesRegex = re.compile(r'Agent \w+')  
+    namesRegex.sub('CENSORED', 'Agent Alice gave the secret documents to Agent Bob.')  
+
+
 ### Saving Images with PIL (Python Imaging Library)  
 scipy.misc.toimage followed by PIL Image.save() is nearly 2x faster than skimage.io.imsave or scipy.misc.imsave.  Also, skimage.io.imsave and scipy.misc.imsave do not easily pass parameters to underlying image save methods, including pil plugin. (Added: 3/16/2016)
 
