@@ -6,7 +6,6 @@
 * [Bayesian Modeling](https://github.com/BKJackson/BKJackson_Wiki/wiki/Bayesian-Modeling)   
 * [Parallel Programming & GPUs](https://github.com/BKJackson/BKJackson_Wiki/wiki/Parallel-Programming) 
 
-
 #### General Machine Learning Links
 [Classifier calibration](http://fastml.com/classifier-calibration-with-platts-scaling-and-isotonic-regression/)  Useful when a classifier outputs probabilities.  
 [Scikit-learn Probability Calibration](http://scikit-learn.org/stable/modules/calibration.html)  
@@ -23,6 +22,9 @@
 [Andrew Ng's Coursera Machine Learning Course Video Lectures & Materials](https://class.coursera.org/ml-003/lecture)   
   - [Notes for Andrew Ng's Stanford machine learning course](http://www.holehouse.org/mlclass/), Alex Holehouse  
 [CS 598: Algorithms for Big Data](https://courses.engr.illinois.edu/cs598csc/fa2014/), taught by Chandra Chekuri at UIUC, Fall 2014  
+
+#### Videos
+[Machine Learning Recipes](https://www.youtube.com/watch?v=cKxRvEZd3Mw) Google Developers   
 
 #### Blogs  
 [FastML](http://fastml.com)  
