@@ -1,6 +1,9 @@
 ### Python Regular Expression Matching
 \* : match zero or more  
 \+ : match one or more  
+\\d : any integer from 0 to 9 (opposite: \\D)  
+\\w : any letter, number, or underscore (opposite: \\W)  
+\\s : any space, tab, or newline character (opposite: \\S)  
 
 Using re.compile(), search(), findall(), and group():  
 
