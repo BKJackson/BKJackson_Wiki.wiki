@@ -1,3 +1,10 @@
+### Python Regular Expression Matching
+Using re.compile(), search(), and group():  
+    phoneNumRegex = re.compile(r'\d\d\d-\d\d\d-\d\d\d\d')
+    mo = phoneNumRegex.search('My number is 415-555-4242.')
+    print('Phone number found: ' + mo.group())
+
+
 ### Saving Images with PIL (Python Imaging Library)  
 scipy.misc.toimage followed by PIL Image.save() is nearly 2x faster than skimage.io.imsave or scipy.misc.imsave.  Also, skimage.io.imsave and scipy.misc.imsave do not easily pass parameters to underlying image save methods, including pil plugin. (Added: 3/16/2016)
 
