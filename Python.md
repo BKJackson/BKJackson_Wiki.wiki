@@ -2,13 +2,14 @@
 \* : match zero or more  
 \+ : match one or more  
 
-Using re.compile(), search(), and group():  
+Using re.compile(), search(), findall(), and group():  
 
     import re
     phoneNumRegex = re.compile(r'\d\d\d-\d\d\d-\d\d\d\d')   # Remember to use a raw (r'...') string
-    mo = phoneNumRegex.search('My number is 415-555-4242.')
+    mo = phoneNumRegex.search('My number is 415-555-4242.')   # Returns first instance
     print('Phone number found: ' + mo.group())
-
+    phoneNumRegex.findall('Cell: 415-555-9999 Work: 212-555-0000') # Returns a list of strings
+    
 
 ### Saving Images with PIL (Python Imaging Library)  
 scipy.misc.toimage followed by PIL Image.save() is nearly 2x faster than skimage.io.imsave or scipy.misc.imsave.  Also, skimage.io.imsave and scipy.misc.imsave do not easily pass parameters to underlying image save methods, including pil plugin. (Added: 3/16/2016)
