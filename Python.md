@@ -1,7 +1,8 @@
 ### Python Regular Expression Matching
 Using re.compile(), search(), and group():  
 
-    phoneNumRegex = re.compile(r'\d\d\d-\d\d\d-\d\d\d\d')
+    import re
+    phoneNumRegex = re.compile(r'\d\d\d-\d\d\d-\d\d\d\d')   # Remember to use a raw (r'...') string
     mo = phoneNumRegex.search('My number is 415-555-4242.')
     print('Phone number found: ' + mo.group())
 
