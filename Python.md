@@ -32,7 +32,8 @@ To ignore case, use re.I in second argument:
 
 To substitute strings, use sub(): 
 
-    namesRegex = re.compile(r'Agent \w+')  # Replace word 'Agent' and following word 
+    # Replace word 'Agent' and following word with 'CENSORED'
+    namesRegex = re.compile(r'Agent \w+')  
     namesRegex.sub('CENSORED', 'Agent Alice gave the secret documents to Agent Bob.')  
 
 
