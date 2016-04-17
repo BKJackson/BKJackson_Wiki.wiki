@@ -26,6 +26,7 @@
 
 #### Videos
 [Quantum Computing and Information](https://www.youtube.com/watch?v=s1bxNomtaTE) Scott Aaronson. 2.5 Hour video lecture, overview.  
+[Michelle Simmons on Quantum Computation](https://www.youtube.com/watch?v=cugu4iW4W54) TEDxSydney   
 
 #### Books
 Cover, Thomas M., and Thomas, Joy A. (2006) *Elements of Information Theory, 2nd Edition.* Hoboken, New Jersey: John Wiley & Sons, Inc.   [Solutions - No Peeking!](http://www.scribd.com/doc/202341618/397-p-COMPLETE-SOLUTIONS-Elements-of-Information-Theory-2nd-Edition-COMPLETE-solutions-manual-chapters-1-17#scribd)
