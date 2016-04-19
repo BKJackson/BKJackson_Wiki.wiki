@@ -60,6 +60,7 @@ Saving PIL image to TIFF format:
 [Python Practice Book](http://anandology.com/python-practice-book/index.html) Lean, simple book. Includes OOP and functional programming.  
 [How To Package Your Python Code](https://python-packaging.readthedocs.org/en/latest/) Hello, world! level tutorial.    
 [Automate the Boring Stuff with Python](https://automatetheboringstuff.com)   
+[Problem Solving with Algorithms and Data Structures in Python](http://interactivepython.org/runestone/static/pythonds/index.html)  
 
 ### Anaconda & Conda
 [Official Conda docs](http://conda.pydata.org/docs/index.html)  
