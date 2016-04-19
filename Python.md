@@ -19,24 +19,6 @@ Using re.compile(), search(), findall(), and group():
     print('Phone number found: ' + mo.group())
     phoneNumRegex.findall('Cell: 415-555-9999 Work: 212-555-0000') # Returns a list of strings  
 
-To match all characters including newline:  
-
-    newlineRegex = re.compile('.*', re.DOTALL)  
-    newlineRegex.search('Serve the public trust.\nProtect the innocent.').group()  
-
-'Serve the public trust.\nProtect the innocent.'  
-
-To ignore case, use re.I in second argument:  
-
-    robocop = re.compile(r'robocop', re.I)
-
-To substitute strings, use sub(): 
-
-    # Replace word 'Agent' and following word with 'CENSORED'
-    namesRegex = re.compile(r'Agent \w+')  
-    namesRegex.sub('CENSORED', 'Agent Alice gave the secret documents to Agent Bob.')  
-
-
 ### Saving Images with PIL (Python Imaging Library)  
 scipy.misc.toimage followed by PIL Image.save() is nearly 2x faster than skimage.io.imsave or scipy.misc.imsave.  Also, skimage.io.imsave and scipy.misc.imsave do not easily pass parameters to underlying image save methods, including pil plugin. (Added: 3/16/2016)
 
