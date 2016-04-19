@@ -28,6 +28,7 @@ Touch [Math Functions](https://github.com/torch/torch7/blob/master/doc/maths.md)
 [TensorFlow Playground](http://playground.tensorflow.org/#activation=tanh&regularization=L2&batchSize=10&dataset=circle&regDataset=reg-plane&learningRate=0.01&regularizationRate=0.1&noise=30&networkShape=8,2&seed=0.82868&showTestData=false&discretize=false&percTrainData=50&x=true&y=true&xTimesY=false&xSquared=false&ySquared=false&cosX=false&sinX=false&cosY=false&sinY=false&collectStats=false&problem=classification) Fun and games with TensorFlow.  
 [Tensor Flow Tutorials](https://github.com/aymericdamien/TensorFlow-Examples) Includes basic classifiers and NN.   
 [TensorFlow with Rajat Monga](https://www.youtube.com/watch?v=wmw8Bbb_eIE) Rajat Monga, TensorFlow Technical Lead & Manager, Google   
+[First Contact with TensorFlow](http://www.jorditorres.org/first-contact-with-tensorflow/) Intro book by Jordi Torres.   
 
 #### Keras: Deep Learning library for Theano and TensorFlow
 [Keras docs](http://keras.io)  
