@@ -50,6 +50,9 @@ Touch [Math Functions](https://github.com/torch/torch7/blob/master/doc/maths.md)
 [Convolutional hypercolumns in Python](http://blog.christianperone.com/2016/01/convolutional-hypercolumns-in-python/)  Tutorial.     
 [What My Deep Model Doesn't Know](http://mlg.eng.cam.ac.uk/yarin/blog_3d801aa532c1ce.html) Probabilistic modeling and uncertainty with deep learning. By Yarin Gal, Cambridge machine learning group.  
 
+#### Books
+[Deep Learning](http://www.deeplearningbook.org) Ian Goodfellow, Yoshua Bengio and Aaron Courville (2016)    
+
 #### Courses
 [Stanford CS224d: Deep Learning for Natural Language Processing](http://cs224d.stanford.edu/syllabus.html)  
 [Stanford CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu/syllabus.html)  
