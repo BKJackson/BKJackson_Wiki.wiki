@@ -13,7 +13,7 @@
 
 #### Books
 [Artificial Intelligence: A Modern Approach](http://aima.cs.berkeley.edu) Stuart Russell and Peter Norvig (2009)  
-  [Appendix A. Mathematical Background](http://aima.cs.berkeley.edu/newchapa.pdf) A handy summary of math needed for machine learning  
+  [Appendix A. Mathematical Background](http://aima.cs.berkeley.edu/newchapa.pdf) From Russell and Norvig (2009). A handy summary of math needed for machine learning.  
 [Foundations of Data Science (Draft, May 2015)](http://www.cs.cornell.edu/jeh/bookMay2015.pdf), by Blum, Hopcroft, and Kannan. Check [here](http://www.cs.cornell.edu/jeh/) for more recent drafts.  
 [Planning Algorithms](http://planning.cs.uiuc.edu) By Steven M. LaValle (2006)    
 
