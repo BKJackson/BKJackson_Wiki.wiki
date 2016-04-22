@@ -25,7 +25,7 @@ Touch [Math Functions](https://github.com/torch/torch7/blob/master/doc/maths.md)
 
 #### TensorFlow
 [TensorFlow:Large-Scale Machine Learning on Heterogeneous Distributed Systems](http://download.tensorflow.org/paper/whitepaper2015.pdf) Abadi et al. (2015) white paper by the Google TensorFlow team. **Read this first**  
-[CS224D Lecture 7 - Introduction to TensorFlow (19th Apr 2016)](https://www.youtube.com/watch?v=L8Y2_Cq2X5s&feature=youtu.be)     
+[CS224D Lecture 7 - Introduction to TensorFlow](https://www.youtube.com/watch?v=L8Y2_Cq2X5s&feature=youtu.be) Video. Presented & published on 19th Apr 2016.    
 [TensorFlow Scan Examples](https://nbviewer.jupyter.org/github/rdipietro/tensorflow-notebooks/blob/master/tensorflow_scan_examples/tensorflow_scan_examples.ipynb)  
 [TensorFlow Playground](http://playground.tensorflow.org/#activation=tanh&regularization=L2&batchSize=10&dataset=circle&regDataset=reg-plane&learningRate=0.01&regularizationRate=0.1&noise=30&networkShape=8,2&seed=0.82868&showTestData=false&discretize=false&percTrainData=50&x=true&y=true&xTimesY=false&xSquared=false&ySquared=false&cosX=false&sinX=false&cosY=false&sinY=false&collectStats=false&problem=classification) Fun and games with TensorFlow.  
 [Tensor Flow Tutorials](https://github.com/aymericdamien/TensorFlow-Examples) Includes basic classifiers and NN.   
