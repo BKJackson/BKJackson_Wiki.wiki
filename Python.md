@@ -36,6 +36,7 @@ Saving PIL image to TIFF format:
 ### Python & Web Development
 [Tutorial Series: How to use Elasticsearch with Python and Django](https://qbox.io/blog/series/elasticsearch-python-django-series)  
 [Buidling a database driven RESTFUL JSON API in Python 3 with Flask Flask-Restful and SQLAlchemy](http://techarena51.com/index.php/buidling-a-database-driven-restful-json-api-in-python-3-with-flask-flask-restful-and-sqlalchemy/)    
+[Building Data Products with Python: Using Machine Learning to Provide Recommendations](https://www.codementor.io/python/tutorial/build-data-products-django-machine-learning-clustering-user-preferences)    
 
 ### Programming in Python
 [Porting Python 2 code to Python 3](http://www.diveintopython3.net/porting-code-to-python-3-with-2to3.html) Includes handy, easy-to-skim tables with equivalent Python 2 and 3 commands.  
