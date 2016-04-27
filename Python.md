@@ -48,6 +48,7 @@ Saving PIL image to TIFF format:
 [Python Practice Book](http://anandology.com/python-practice-book/index.html) Lean, simple book. Includes OOP and functional programming.  
 [Improve Your Python: Python Classes and Object Oriented Programming](https://jeffknupp.com/blog/2014/06/18/improve-your-python-python-classes-and-object-oriented-programming/) Good summary in one webpage.  By Jeff Knupp.   
 [Intro to OOP in Python 3](https://en.wikibooks.org/wiki/Non-Programmer%27s_Tutorial_for_Python_3/Intro_to_Object_Oriented_Programming_in_Python_3)  
+[Zetcode OOP Python Tutorial](http://zetcode.com/lang/python/oop/)  
 
 ### Anaconda & Conda
 [Official Conda docs](http://conda.pydata.org/docs/index.html)  
