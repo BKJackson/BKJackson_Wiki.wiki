@@ -7,7 +7,7 @@
 * [Quantum Computing](https://github.com/BKJackson/BKJackson_Wiki/wiki/Quantum-Computing)    
 * [Parallel Programming & GPUs](https://github.com/BKJackson/BKJackson_Wiki/wiki/Parallel-Programming) 
 
-#### General Machine Learning Links
+#### Misc Machine Learning Links
 [Classifier calibration](http://fastml.com/classifier-calibration-with-platts-scaling-and-isotonic-regression/)  Useful when a classifier outputs probabilities.  
 [Scikit-learn Probability Calibration](http://scikit-learn.org/stable/modules/calibration.html)  
 [Scikit-learn Tutorials](http://scikit-learn.org/stable/tutorial/index.html)  
