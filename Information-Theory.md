@@ -10,6 +10,9 @@
 #### Research Groups & Institutes    
 [Santa Fe Institute](http://www.santafe.edu)  
 
+#### Claude Shannon
+[Claude Shannon: Tinkerer, Prankster, and Father of Information Theory](http://spectrum.ieee.org/computing/software/.VyF2ZizgHoU.reddit) IEEE Spectrum, Apr. 27, 2016.      
+
 #### Courses
 [MIT Information and Entropy](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-050j-information-and-entropy-spring-2008/index.htm) Seth Lloyd and Paul Penfield. (2008)  
 [MIT Information Theory](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-441-information-theory-spring-2010/) Muriel Medard. (2010)  
