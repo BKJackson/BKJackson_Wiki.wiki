@@ -1,6 +1,7 @@
 ### Articles, Tutorials
 [Multiscale Entropy Analysis Tutorial](http://www.physionet.org/physiotools/mse/tutorial/) Costa, Goldberger, and Peng.  
 [Sample Entropy](https://en.wikipedia.org/wiki/Sample_entropy)  Wikipedia  
+[Intro to Cross-Entropy Loss](http://rdipietro.github.io/friendly-intro-to-cross-entropy-loss/) Python notebook. By Rob DiPietro.  
 
 #### Journals
 [Entropy - Open Access Journal](http://www.mdpi.com/journal/entropy) 
