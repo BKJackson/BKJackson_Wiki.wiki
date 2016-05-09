@@ -1,7 +1,7 @@
-#### Blog Articles
+#### Articles or Tutorials
 [Bayesian Modeling in Python](https://github.com/markdregan/Bayesian-Modelling-in-Python) A collection of examples focusing on the [PyMC3](https://github.com/pymc-devs/pymc3) module using Markov Chain Monte Carlo fitting algorithms.  
-
 [Bayesian machine learning](http://fastml.com/bayesian-machine-learning) An introduction.  Also good discussion on Latent Dirichlet Allocation.  
+[Anomaly Detection & Probabilistic Programming](https://github.com/fastforwardlabs/anomaly_detection/blob/master/Anomaly%20Detection%20Post.ipynb) By Fast Forward Labs  
 
 #### Courses
 [Information Theory, Pattern Recognition, and Neural Networks](http://videolectures.net/course_information_theory_pattern_recognition/) David MacKay, University of Cambridge    
