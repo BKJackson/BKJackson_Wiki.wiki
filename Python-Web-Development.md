@@ -1,5 +1,5 @@
 #### General Articles, Tutorials
-[Options for Building Python Web Apps](http://www.opendatascience.com/blog/options-for-building-python-web-apps/)   
+[Options for Building Python Web Apps](http://www.opendatascience.com/blog/options-for-building-python-web-apps/) Django and Flask are the most popular options.    
 [Tutorial Series: How to use Elasticsearch with Python and Django](https://qbox.io/blog/series/elasticsearch-python-django-series)  
 [Building a database driven RESTFUL JSON API in Python 3 with Flask Flask-Restful and SQLAlchemy](http://techarena51.com/index.php/buidling-a-database-driven-restful-json-api-in-python-3-with-flask-flask-restful-and-sqlalchemy/)    
 [Building Data Products with Python: Using Machine Learning to Provide Recommendations](https://www.codementor.io/python/tutorial/build-data-products-django-machine-learning-clustering-user-preferences)    
