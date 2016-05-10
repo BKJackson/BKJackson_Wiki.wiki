@@ -34,7 +34,7 @@ Saving PIL image to TIFF format:
 [Streamparse](https://github.com/Parsely/streamparse) Lets you run Python code against real-time streams of data with Apache Storm.  
 
 ### Python & Web Development
-* [Django page](https://github.com/BKJackson/BKJackson_Wiki/wiki/Django)  
+* [Python Web Development](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-Web-Development)  
 
 [Tutorial Series: How to use Elasticsearch with Python and Django](https://qbox.io/blog/series/elasticsearch-python-django-series)  
 [Building a database driven RESTFUL JSON API in Python 3 with Flask Flask-Restful and SQLAlchemy](http://techarena51.com/index.php/buidling-a-database-driven-restful-json-api-in-python-3-with-flask-flask-restful-and-sqlalchemy/)    
