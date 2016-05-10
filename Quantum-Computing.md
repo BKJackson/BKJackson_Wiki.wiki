@@ -1,3 +1,7 @@
+#### Complexity Theory
+[Scientists Who Simulate The End Of The World](https://www.fastcodesign.com/3058542/the-scientists-who-simulate-the-end-of-the-world) The scientists at the National Infrastructure Simulation and Analysis Center model cyberattacks, global pandemics, and megastorms.  
+
+
 #### Courses
 [PHYS771 Quantum Computing Since Democritus](http://scottaaronson.com/democritus/default.html)  Scott Aaronson. (2006) This course tries to connect quantum computing to the wider intellectual world.  
 [MIT Quantum Computation](http://ocw.mit.edu/courses/mathematics/18-435j-quantum-computation-fall-2003/) Peter Shor. (2003) Introduction to the theory and practice of quantum computation.  
@@ -8,5 +12,4 @@
 #### Videos
 [Quantum Computing and Information](https://www.youtube.com/watch?v=s1bxNomtaTE) Scott Aaronson. 2.5 Hour video lecture, overview.  
 [Michelle Simmons on Quantum Computation](https://www.youtube.com/watch?v=cugu4iW4W54) TEDxSydney   
-
 
