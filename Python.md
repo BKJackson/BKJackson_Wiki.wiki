@@ -1,4 +1,7 @@
-### Python Regular Expression Matching
+#### Python & Web Development
+* [Python Web Development](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-Web-Development)  
+
+#### Python Regular Expression Matching
 \* : match zero or more  
 \+ : match one or more  
 ? : match none or one  
@@ -19,40 +22,33 @@ Using re.compile(), search(), findall(), and group():
     print('Phone number found: ' + mo.group())
     phoneNumRegex.findall('Cell: 415-555-9999 Work: 212-555-0000') # Returns a list of strings  
 
-### Saving Images with PIL (Python Imaging Library)  
+#### Saving Images with PIL (Python Imaging Library)  
 scipy.misc.toimage followed by PIL Image.save() is nearly 2x faster than skimage.io.imsave or scipy.misc.imsave.  Also, skimage.io.imsave and scipy.misc.imsave do not easily pass parameters to underlying image save methods, including pil plugin. (Added: 3/16/2016)
 
 Saving PIL image to TIFF format: 
 - Following TIFF compression options throw error "encoder error -2 when writing image file": jpeg, tif_jpeg, tiff_ccitt, tiff_raw_16, group3, group4, tiff_adobe_deflate, tiff_thunderscan, tiff_deflate, tiff_sgilog, tiff_sgilog24  
 - Only TIFF compression options that work for input 150 KB image: Default/None (14,792 KB), raw (14,792 KB), tiff_lzw (184 KB, no detail info), packbits (477 KB, no detail info)  
 
-### Python Charts and Graphs  
+#### Python Charts and Graphs  
 [Creative tips and tricks for Matplotlib with examples] (http://www.labri.fr/perso/nrougier/teaching/matplotlib/matplotlib.html), by N. Rougier.    
 
 ### Interesting Python Packages  
 [Awesome Python](https://github.com/vinta/awesome-python) A curated list of awesome Python frameworks, libraries, software and resources.  
 [Streamparse](https://github.com/Parsely/streamparse) Lets you run Python code against real-time streams of data with Apache Storm.  
 
-### Python & Web Development
-* [Python Web Development](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-Web-Development)  
-
-[Tutorial Series: How to use Elasticsearch with Python and Django](https://qbox.io/blog/series/elasticsearch-python-django-series)  
-[Building a database driven RESTFUL JSON API in Python 3 with Flask Flask-Restful and SQLAlchemy](http://techarena51.com/index.php/buidling-a-database-driven-restful-json-api-in-python-3-with-flask-flask-restful-and-sqlalchemy/)    
-[Building Data Products with Python: Using Machine Learning to Provide Recommendations](https://www.codementor.io/python/tutorial/build-data-products-django-machine-learning-clustering-user-preferences)    
-
-### Programming in Python
+#### Programming in Python
 [Porting Python 2 code to Python 3](http://www.diveintopython3.net/porting-code-to-python-3-with-2to3.html) Includes handy, easy-to-skim tables with equivalent Python 2 and 3 commands.  
 [How To Package Your Python Code](https://python-packaging.readthedocs.org/en/latest/) Hello, world! level tutorial.    
 [Automate the Boring Stuff with Python](https://automatetheboringstuff.com)   
 [Problem Solving with Algorithms and Data Structures in Python](http://interactivepython.org/runestone/static/pythonds/index.html)  
 
-### OOP in Python  
+#### OOP in Python  
 [Python Practice Book](http://anandology.com/python-practice-book/index.html) Lean, simple book. Includes OOP and functional programming.  
 [Improve Your Python: Python Classes and Object Oriented Programming](https://jeffknupp.com/blog/2014/06/18/improve-your-python-python-classes-and-object-oriented-programming/) Good summary in one webpage.  By Jeff Knupp.   
 [Intro to OOP in Python 3](https://en.wikibooks.org/wiki/Non-Programmer%27s_Tutorial_for_Python_3/Intro_to_Object_Oriented_Programming_in_Python_3)  
 [Zetcode OOP Python Tutorial](http://zetcode.com/lang/python/oop/)  
 
-### Anaconda & Conda
+#### Anaconda & Conda
 [Official Conda docs](http://conda.pydata.org/docs/index.html)  
 [Managing Python with Conda](http://conda.pydata.org/docs/py2or3.html)  
 
@@ -80,5 +76,5 @@ Saving PIL image to TIFF format:
 [Continuum.io Conda Google Group](https://groups.google.com/a/continuum.io/forum/#!forum/conda)  
 [Continuum.io Anaconda Google Group](https://groups.google.com/a/continuum.io/forum/#!forum/anaconda)  
 
-### Python on Windows  
+#### Python on Windows  
 [Reading and Writing Files](https://automatetheboringstuff.com/chapter8/)
