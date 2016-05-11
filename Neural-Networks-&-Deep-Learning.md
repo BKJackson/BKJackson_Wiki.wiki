@@ -8,7 +8,7 @@
 [TensorFlow with Rajat Monga](https://www.youtube.com/watch?v=wmw8Bbb_eIE) Video. Rajat Monga, TensorFlow Technical Lead & Manager, Google   
 [First Contact with TensorFlow](http://www.jorditorres.org/first-contact-with-tensorflow/) Intro book by Jordi Torres.   
 [TensorFlow Scan Examples](http://rdipietro.github.io/tensorflow-scan-examples/) Python notebook by Rob DiPietro.  
-[The Good, Bad, & Ugly of TensorFlow](https://indico.io/blog/the-good-bad-ugly-of-tensorflow/)    
+[The Good, Bad, & Ugly of TensorFlow](https://indico.io/blog/the-good-bad-ugly-of-tensorflow/) A survey of six months rapid evolution (+ tips/hacks and code to fix the ugly stuff)     
 
 #### Torch & Lua   
 [Torch Cheatsheet](https://github.com/torch/torch7/wiki/Cheatsheet)  
