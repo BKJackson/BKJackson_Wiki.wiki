@@ -1,3 +1,6 @@
+### Ill-posed problem
+A problem which may have more than one solution, or in which the solutions depend discontinuously upon the initial data. Also known as improperly posed problem. Many geophysics problems are ill-posed.    
+
 ### Open Source Seismic Software
 [Madagascar](http://www.ahay.org/wiki/Main_Page) Open source seismic processing.  
 [OpendTect](http://ftp.opendtect.org) Open source seismic interpretation.  
@@ -23,9 +26,6 @@ Python tutorials by Thomas Lecocq (see more on his blog):
 ### Java
 [The Mines Java Toolkit](https://github.com/BKJackson/jtk)  
 [Seismic Image Processing for Geologic Faults](https://github.com/BKJackson/ipf)
-
-### Ill-posed problem
-A problem which may have more than one solution, or in which the solutions depend discontinuously upon the initial data. Also known as improperly posed problem.  
 
 ### INT Geotoolkit (Commercial)  
 [INT Geotoolkit](http://www.int.com/products/geotoolkit) GeoToolkit includes libraries for GUI visualization of seismic, log, schematic, contour, real-time data and more.  
