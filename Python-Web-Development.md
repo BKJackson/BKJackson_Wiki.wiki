@@ -6,6 +6,7 @@
 
 #### Web Scraping
 [pyquery](https://pythonhosted.org/pyquery/api.html) Make jquery queries on xml documents with python.  
+[Scraping Web Pages With jQuery, Node.js and Jsdom](http://liamkaufman.com/blog/2012/03/08/scraping-web-pages-with-jquery-nodejs-and-jsdom/)  
 
 #### Django Tutorials
 [Official Django Tutorial](https://docs.djangoproject.com/en/1.9/intro/tutorial01/)  
@@ -15,4 +16,3 @@
 [Tutorial Series: How to use Elasticsearch with Python and Django](https://qbox.io/blog/series/elasticsearch-python-django-series)  
 
   
-
