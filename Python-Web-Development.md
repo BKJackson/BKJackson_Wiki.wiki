@@ -5,7 +5,8 @@
 [Building Data Products with Python: Using Machine Learning to Provide Recommendations](https://www.codementor.io/python/tutorial/build-data-products-django-machine-learning-clustering-user-preferences)    
 
 #### Web Scraping
-[pyquery](https://pythonhosted.org/pyquery/api.html) Make jquery queries on xml documents with python.  
+[PyQuery](https://pythonhosted.org/pyquery/api.html) Make jquery queries on xml documents with python.  
+[Selenium](http://selenium-python.readthedocs.io)  
 [Scraping Web Pages With jQuery, Node.js and Jsdom](http://liamkaufman.com/blog/2012/03/08/scraping-web-pages-with-jquery-nodejs-and-jsdom/)  
 
 #### Django Tutorials
