@@ -21,7 +21,8 @@ Python tutorials by Thomas Lecocq (see more on his blog):
 [Python Basics for Geosciences](https://github.com/BKJackson/python_for_geosciences)  
 [LASio - Log ASCII Standard I/O](https://github.com/BKJackson/lasio)
 [Python for Oceanographers](https://github.com/ocefpaf/python4oceanographers) Python lectures with oceanography examples.   
-[seismo-live.org](http://seismo-live.org) Python notebooks for seismology    
+[seismo-live.org](http://seismo-live.org) Python notebooks for seismology   
+[Seismic Petrophysics](http://nbviewer.jupyter.org/github/aadm/geophysical_notes/blob/master/seismic_petrophysics.ipynb) How to create a synthetic dataset of elastic properties (Vp, Vs, density, etc.) starting from well logs.  
 
 ### Java
 [The Mines Java Toolkit](https://github.com/BKJackson/jtk)  
