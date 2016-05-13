@@ -4,6 +4,9 @@
 [Building a database driven RESTFUL JSON API in Python 3 with Flask Flask-Restful and SQLAlchemy](http://techarena51.com/index.php/buidling-a-database-driven-restful-json-api-in-python-3-with-flask-flask-restful-and-sqlalchemy/)    
 [Building Data Products with Python: Using Machine Learning to Provide Recommendations](https://www.codementor.io/python/tutorial/build-data-products-django-machine-learning-clustering-user-preferences)    
 
+#### Longer Resources, Books
+[Full Stack Python](http://www.fullstackpython.com/table-of-contents.html)  
+
 #### Web Scraping
 [PyQuery](https://pythonhosted.org/pyquery/api.html) Make jquery queries on xml documents with python.  
 [Selenium](http://selenium-python.readthedocs.io)  
