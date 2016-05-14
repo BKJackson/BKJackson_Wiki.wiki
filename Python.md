@@ -49,6 +49,7 @@ Saving PIL image to TIFF format:
 [Improve Your Python: Python Classes and Object Oriented Programming](https://jeffknupp.com/blog/2014/06/18/improve-your-python-python-classes-and-object-oriented-programming/) Good summary in one webpage.  By Jeff Knupp.   
 [Intro to OOP in Python 3](https://en.wikibooks.org/wiki/Non-Programmer%27s_Tutorial_for_Python_3/Intro_to_Object_Oriented_Programming_in_Python_3)  
 [Zetcode OOP Python Tutorial](http://zetcode.com/lang/python/oop/)  
+[OOP Python - Tutorials Point](http://www.tutorialspoint.com/python/python_classes_objects.htm)  
 
 #### Articles on Misc. Python Topics
 [Python Generator comprehensions](http://nedbatchelder.com//blog/201605/generator_comprehensions.html)  
