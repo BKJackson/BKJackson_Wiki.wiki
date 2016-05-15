@@ -18,5 +18,6 @@
 [Django Carrots](https://github.com/ggcarrots/django-carrots) On github  
 [Create a simple blog with Django](http://tutorial.djangogirls.org/en/django_start_project/)  
 [Tutorial Series: How to use Elasticsearch with Python and Django](https://qbox.io/blog/series/elasticsearch-python-django-series)  
+[Starting Django the Right Way](https://jeffknupp.com/blog/2013/12/18/starting-a-django-16-project-the-right-way/) By Jeff Knupp.  
 
   
