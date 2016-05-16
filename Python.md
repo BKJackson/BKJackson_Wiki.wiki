@@ -37,6 +37,7 @@ Saving PIL image to TIFF format:
 [Streamparse](https://github.com/Parsely/streamparse) Lets you run Python code against real-time streams of data with Apache Storm.  
 
 #### Programming in Python
+[The Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)  
 [Porting Python 2 code to Python 3](http://www.diveintopython3.net/porting-code-to-python-3-with-2to3.html) Includes handy, easy-to-skim tables with equivalent Python 2 and 3 commands.  
 [How To Package Your Python Code](https://python-packaging.readthedocs.org/en/latest/) Hello, world! level tutorial.    
 [Automate the Boring Stuff with Python](https://automatetheboringstuff.com)   
