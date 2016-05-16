@@ -14,6 +14,14 @@
 [First Contact with TensorFlow](http://www.jorditorres.org/first-contact-with-tensorflow/) Intro book by Jordi Torres.   
 [TensorFlow Scan Examples](http://rdipietro.github.io/tensorflow-scan-examples/) Python notebook by Rob DiPietro.  
 [The Good, Bad, & Ugly of TensorFlow](https://indico.io/blog/the-good-bad-ugly-of-tensorflow/) A survey of six months rapid evolution (+ tips/hacks and code to fix the ugly stuff)     
+[Announcing SyntaxNet: The World's Most Accurate Parser (and Parsey McParseface)]
+
+#### SyntaxNet & Parsey McParseface
+SyntaxNet:an open-source neural network framework implemented in TensorFlow that provides a foundation for Natural Language Understanding (NLU) systems
+Parsey McParseface: an English parser trained by Google that you can use to analyze English text
+[SyntaxNet - Github](https://github.com/tensorflow/models/tree/master/syntaxnet)  
+[Announcing SyntaxNet: The World’s Most Accurate Parser](http://googleresearch.blogspot.com/2016/05/announcing-syntaxnet-worlds-most.html) Google Research Blog, May 12, 2016, announcing SyntaxNet & Parsey McParseface. 
+[Bossy girls, Parser McParseface, and why deep learning is not just another fad](https://petewarden.com/2016/05/15/bossy-girls-parser-mcparseface-and-why-deep-learning-is-not-just-another-fad/) Blog article by Pete Warden.       
 
 #### Torch & Lua   
 [Torch Cheatsheet](https://github.com/torch/torch7/wiki/Cheatsheet)  
