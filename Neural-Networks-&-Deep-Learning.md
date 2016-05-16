@@ -1,3 +1,8 @@
+#### Types of Neural Networks
+#### LSTM
+[Backpropogating an LSTM: A Numerical Example](https://blog.aidangomez.ca/2016/04/17/Backpropogating-an-LSTM-A-Numerical-Example/?utm_content=buffercbc38&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer) Aiden Gomez, April 17, 2016   
+
+
 #### TensorFlow
 [TensorFlow:Large-Scale Machine Learning on Heterogeneous Distributed Systems]
 (http://download.tensorflow.org/paper/whitepaper2015.pdf) Abadi et al. (2015) white paper by the Google TensorFlow team. **Read this first**  
