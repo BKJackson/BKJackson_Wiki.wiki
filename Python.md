@@ -55,6 +55,7 @@ Saving PIL image to TIFF format:
 
 #### Articles on Misc. Python Topics
 [Python Generator comprehensions](http://nedbatchelder.com//blog/201605/generator_comprehensions.html)  
+[Improve Your Python: Understanding Unit Testing](http://jeffknupp.com/blog/2013/12/09/improve-your-python-understanding-unit-testing/) By Jeff Knupp.      
 
 #### Anaconda & Conda
 [Official Conda docs](http://conda.pydata.org/docs/index.html)  
