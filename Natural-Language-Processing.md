@@ -8,7 +8,7 @@
 #### Word Vectors
 [Voynich Manuscript: word vectors and t-SNE visualization of some patterns](http://blog.christianperone.com/2016/01/voynich-manuscript-word-vectors-and-t-sne-visualization-of-some-patterns/)  
 [GloVe: Global Vectors for Word Representation](http://nlp.stanford.edu/projects/glove/) Pennington, Socher, Manning.   
-
+[Skipgram isn’t Matrix Factorisation](https://building-babylon.net/2016/05/12/skipgram-isnt-matrix-factorisation/) Ben Wilson      
 
 #### Apps
 [corpkit: a GUI tool for investigating text](http://interrogator.github.io/corpkit/)  
