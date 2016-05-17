@@ -1,3 +1,6 @@
+#### News Articles
+[Google’s Quantum Dream Machine](https://www.technologyreview.com/s/544421/googles-quantum-dream-machine/) About John Martinis. MIT Tech Review, Dec. 18,2015.  
+
 #### Complexity Theory
 [Scientists Who Simulate The End Of The World](https://www.fastcodesign.com/3058542/the-scientists-who-simulate-the-end-of-the-world) The scientists at the National Infrastructure Simulation and Analysis Center model cyberattacks, global pandemics, and megastorms.  
 
@@ -12,4 +15,3 @@
 #### Videos
 [Quantum Computing and Information](https://www.youtube.com/watch?v=s1bxNomtaTE) Scott Aaronson. 2.5 Hour video lecture, overview.  
 [Michelle Simmons on Quantum Computation](https://www.youtube.com/watch?v=cugu4iW4W54) TEDxSydney   
-
