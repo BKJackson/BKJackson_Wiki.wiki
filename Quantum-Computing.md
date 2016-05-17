@@ -1,6 +1,7 @@
 #### News Articles
 [Google’s Quantum Dream Machine](https://www.technologyreview.com/s/544421/googles-quantum-dream-machine/) About John Martinis. MIT Tech Review, Dec. 18,2015.  
 >  The theoretical underpinnings of quantum computing are well established. And physicists can build the basic units, known as qubits, out of which a quantum computer would be made. They can even operate qubits together in small groups. But they have not made a fully working, practical quantum computer.  
+[Google Launches Effort to Build Its Own Quantum Computer](https://www.technologyreview.com/s/530516/google-launches-effort-to-build-its-own-quantum-computer/) Google hires John Martinis. MIT Tech Review, Sep. 3, 2015.  
 
 #### Complexity Theory
 [Scientists Who Simulate The End Of The World](https://www.fastcodesign.com/3058542/the-scientists-who-simulate-the-end-of-the-world) The scientists at the National Infrastructure Simulation and Analysis Center model cyberattacks, global pandemics, and megastorms.  
