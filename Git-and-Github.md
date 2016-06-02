@@ -6,3 +6,4 @@ https://discussions.apple.com/thread/6687771?start=0&tstart=0
 
 #### Documentation
 [Git Official Docs](https://git-scm.com/doc)  
+[Understanding the GitHub Workflow](https://guides.github.com/introduction/flow/)
