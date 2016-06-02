@@ -30,4 +30,5 @@
 
 
 #### Books
-Cover, Thomas M., and Thomas, Joy A. (2006) *Elements of Information Theory, 2nd Edition.* Hoboken, New Jersey: John Wiley & Sons, Inc.   [Solutions - No Peeking!](http://www.scribd.com/doc/202341618/397-p-COMPLETE-SOLUTIONS-Elements-of-Information-Theory-2nd-Edition-COMPLETE-solutions-manual-chapters-1-17#scribd)
+Cover, Thomas M., and Thomas, Joy A. (2006) *Elements of Information Theory, 2nd Edition.* Hoboken, New Jersey: John Wiley & Sons, Inc.   [Solutions - No Peeking!](http://www.scribd.com/doc/202341618/397-p-COMPLETE-SOLUTIONS-Elements-of-Information-Theory-2nd-Edition-COMPLETE-solutions-manual-chapters-1-17#scribd)  
+[Information Theory, Inference, and Learning Algorithms](http://www.inference.phy.cam.ac.uk/itila/p0.html) David MacKay   
