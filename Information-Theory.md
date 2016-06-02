@@ -5,7 +5,7 @@
 [Information Gain](http://www.autonlab.org/tutorials/infogain11.pdf) Slides by Andrew Moore, CMU.  
 
 #### Videos
-[9th Annual Shannon Memorial Lecture - Prof. Thomas M. Cover](https://www.youtube.com/watch?v=UCDHUheTN98) Uploaded 10/3/2011.      
+[9th Annual Shannon Memorial Lecture - Prof. Thomas M. Cover](https://www.youtube.com/watch?v=UCDHUheTN98) Uploaded October 3, 2011.      
 
 #### Journals
 [Entropy - Open Access Journal](http://www.mdpi.com/journal/entropy) 
