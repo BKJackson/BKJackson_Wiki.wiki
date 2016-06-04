@@ -1,7 +1,9 @@
+#### Articles
+[Jeff Dean On Large-Scale Deep Learning At Google](http://highscalability.com/blog/2016/3/16/jeff-dean-on-large-scale-deep-learning-at-google.html)    
+
 #### Types of Neural Networks
 #### LSTM
 [Backpropogating an LSTM: A Numerical Example](https://blog.aidangomez.ca/2016/04/17/Backpropogating-an-LSTM-A-Numerical-Example/?utm_content=buffercbc38&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer) Aiden Gomez, April 17, 2016   
-
 
 #### TensorFlow
 [TensorFlow:Large-Scale Machine Learning on Heterogeneous Distributed Systems]
