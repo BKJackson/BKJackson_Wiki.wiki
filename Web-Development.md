@@ -1,3 +1,7 @@
+#### Node.js
+[How to Use JSON files in Node.js](https://www.codementor.io/nodejs/tutorial/how-to-use-json-files-in-node-js)  
+[Getting Started with Node.js and MySQL](https://www.codementor.io/nodejs/tutorial/node-js-mysql) Tutorial. April 28, 2015  
+
 #### Backbone.js
 [Backbone.js](http://backbonejs.org) Gives structure to web applications by providing models with key-value binding and custom events, collections with a rich API of enumerable functions, views with declarative event handling, and connects it all to your existing API over a RESTful JSON interface. With Backbone, you represent your data as Models, which can be created, validated, destroyed, and saved to the server. Whenever a UI action causes an attribute of a model to change, the model triggers a "change" event; all the Views that display the model's state can be notified of the change, so that they are able to respond accordingly, re-rendering themselves with the new information.    
 [Examples of things built with Backbone.js](http://backbonejs.org/#examples)  
