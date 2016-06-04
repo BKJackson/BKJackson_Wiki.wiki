@@ -12,7 +12,7 @@
 [Scikit-learn Probability Calibration](http://scikit-learn.org/stable/modules/calibration.html)  
 [Scikit-learn Tutorials](http://scikit-learn.org/stable/tutorial/index.html)  
 [10 more lessons learned from building real-life Machine Learning Systems](http://www.slideshare.net/SessionsEvents/xavier-amatriain-vp-of-engineering-quora-at-mlconf-sf-111315), Xavier Amatriain, VP of Engineering, Quora at MLconf SF, 11/13/15  
-[The future of machine learning at Pinterest](https://engineering.pinterest.com/blog/future-machine-learning-pinterest)  
+[The future of machine learning at Pinterest](https://engineering.pinterest.com/blog/future-machine-learning-pinterest) Jan 2015   
 [Open AI Gym](https://gym.openai.com) Reinforcement learning.   
 
 #### Big Data Tools  
