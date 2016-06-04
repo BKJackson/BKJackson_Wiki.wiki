@@ -16,6 +16,7 @@
 #### JSON API
 [jsonapi.org](http://jsonapi.org) A specification for building APIs in JSON.     
 [JSON API Examples](http://jsonapi.org/examples/)    
+[JSON API Documentation](http://jsonapi.org/format/)  
 
 #### Thrift
 Apache Thrift allows you to define data types and service interfaces in a simple definition file. The Apache Thrift software framework, for scalable cross-language services development, combines a software stack with a code generation engine to build services that work efficiently and seamlessly between C++, Java, Python, PHP, Ruby, Erlang, Perl, Haskell, C#, Cocoa, JavaScript, Node.js, Smalltalk, OCaml and Delphi and other languages. The goal of Thrift is to make reliable, performant communication and data serialization across languages as efficient and seamless as possible.   
