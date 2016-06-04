@@ -16,6 +16,10 @@
 
 #### Big Data Tools  
 [Apache Spark](https://spark.apache.org) A fast and general engine for large-scale data processing   
+* [Spark SQL](https://spark.apache.org/sql/) Apache Spark's module for working with structured data  
+* [Spark Streaming](https://spark.apache.org/streaming/) Build scalable fault-tolerant streaming applications  
+* [MLib](https://spark.apache.org/mllib/) Apache Spark's scalable machine learning library  
+* [GraphX](https://spark.apache.org/graphx/) Apache Spark's API for graphs and graph-parallel computation   
 
 #### Books
 [Artificial Intelligence: A Modern Approach](http://aima.cs.berkeley.edu) Stuart Russell and Peter Norvig (2009)  
