@@ -14,6 +14,9 @@
 [10 more lessons learned from building real-life Machine Learning Systems](http://www.slideshare.net/SessionsEvents/xavier-amatriain-vp-of-engineering-quora-at-mlconf-sf-111315), Xavier Amatriain, VP of Engineering, Quora at MLconf SF, 11/13/15  
 [The future of machine learning at Pinterest](https://engineering.pinterest.com/blog/future-machine-learning-pinterest) Jan 2015   
 [Open AI Gym](https://gym.openai.com) Reinforcement learning.   
+[Under the hood: PinQueue, a generic content review system](https://engineering.pinterest.com/blog/under-hood-pinqueue-generic-content-review-system) "To date, PinQueue has helped us process more than three million items in more than 600 queues." March 11, 2106      
+[Automatically Categorizing Yelp Businesses](http://engineeringblog.yelp.com/2015/09/automatically-categorizing-yelp-businesses.html) A multi-label classification problem.   
+[How we increased active Pinners - By Optimizing Copy](https://engineering.pinterest.com/blog/how-we-increased-active-pinners-one-simple-trick) On the Copytune framework for optimizing copy.    
 
 #### Big Data Tools  
 #### Apache Spark
