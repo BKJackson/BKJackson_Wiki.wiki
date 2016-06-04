@@ -27,6 +27,7 @@
 #### Elasticsearch
 Elasticsearch is an open source project that acts as a database and search engine for JSON documents. Along with Logstash and Kibana, it forms the ELK stack. Logstash is a document ingestion and transformation pipeline and Kibana is a visual front end service.  
 [Elasticsearch at Yelp](http://engineeringblog.yelp.com/2015/10/elastalert-alerting-at-scale-with-elasticsearch.html) We decided to use Elasticsearch for indexing our logs for fast retrieval, powerful search tools and great visualizations.  With ELK, we are able to parse and ingest logs, store them, create dashboards for them, and perform full text search on them.   
+[Scaling Elasticsearch to Hundreds of Developers at Yelp](http://engineeringblog.yelp.com/2014/11/scaling-elasticsearch-to-hundreds-of-developers.html) Yelp uses Elasticsearch to rapidly prototype and launch new search applications.  
 
 
 #### Books
