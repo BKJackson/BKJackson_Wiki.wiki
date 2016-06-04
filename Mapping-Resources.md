@@ -1,5 +1,6 @@
 ## JavaScript & JSON Mapping Tools
 [How JavaScript & mapping works - Mapbox](https://www.mapbox.com/help/javascript-and-mapboxjs-fundamentals/) Tutorial on JavaScript basics and how you can use them when building a map with Mapbox.js.  
+[Drawing a Google Map with Data from an API](https://www.codementor.io/javascript/tutorial/drawing-a-google-map-with-markers-from-an-api) Tutorial     
 
 ### GeoJSON
 [geojson.xyz](http://geojson.xyz) A simple, open source website, CDN, and CLI utility for the fast access of GeoJSON data for web mapping examples and experiments.  
