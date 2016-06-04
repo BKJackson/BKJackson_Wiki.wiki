@@ -1,6 +1,8 @@
 #### Backbone.js
 [Backbone.js](http://backbonejs.org) Gives structure to web applications by providing models with key-value binding and custom events, collections with a rich API of enumerable functions, views with declarative event handling, and connects it all to your existing API over a RESTful JSON interface. With Backbone, you represent your data as Models, which can be created, validated, destroyed, and saved to the server. Whenever a UI action causes an attribute of a model to change, the model triggers a "change" event; all the Views that display the model's state can be notified of the change, so that they are able to respond accordingly, re-rendering themselves with the new information.    
 [Examples of things built with Backbone.js](http://backbonejs.org/#examples)  
+[Backbone as the Next Step After jQuery](https://www.codementor.io/backbonejs/tutorial/backbonejs-as-the-next-step-after-jquery) Tutorial. March 31, 2016  
+
 [Chaplin](http://chaplinjs.org) Chaplin is an architecture for JavaScript applications using the Backbone.js library. Chaplin addresses Backbone’s limitations by providing a lightweight and flexible structure that features well-proven design patterns and best practices. Chaplin empowers you to quickly develop scalable single-page web applications; allowing you to focus on designing and developing the underlying functionality in your web application.   
 
 #### Underscore.js
