@@ -12,5 +12,8 @@ Apache Thrift allows you to define data types and service interfaces in a simple
 #### Website Optimization  
 [How we increased active Pinners - By Optimizing Copy](https://engineering.pinterest.com/blog/how-we-increased-active-pinners-one-simple-trick) On the Copytune framework for optimizing copy.    
 
+#### Databases & Data Management
+[Apache Cassandra](http://www.planetcassandra.org/what-is-apache-cassandra/) A distributed database for managing large amounts of structured data across many commodity servers, while providing highly available service and no single point of failure.  
+
 #### Engineering Blogs
 [Pinterest Engineering Blog](https://engineering.pinterest.com/blog)  
