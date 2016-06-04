@@ -7,5 +7,8 @@ Apache Thrift allows you to define data types and service interfaces in a simple
 [ZooKeeper Resilience](https://engineering.pinterest.com/blog/zookeeper-resilience-pinterest) Apache ZooKeeper is an open source distributed coordination service that’s popular for use cases like service discovery, dynamic configuration management and distributed locking.     
 
 
+#### Website Optimization  
+[How we increased active Pinners - By Optimizing Copy](https://engineering.pinterest.com/blog/how-we-increased-active-pinners-one-simple-trick) On the Copytune framework for optimizing copy.    
+
 #### Engineering Blogs
 [Pinterest Engineering Blog](https://engineering.pinterest.com/blog)  
