@@ -17,3 +17,4 @@ Apache Thrift allows you to define data types and service interfaces in a simple
 
 #### Engineering Blogs
 [Pinterest Engineering Blog](https://engineering.pinterest.com/blog)  
+[Yelp Engineering Blog](http://engineeringblog.yelp.com)    
