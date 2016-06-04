@@ -14,6 +14,9 @@
 [10 more lessons learned from building real-life Machine Learning Systems](http://www.slideshare.net/SessionsEvents/xavier-amatriain-vp-of-engineering-quora-at-mlconf-sf-111315), Xavier Amatriain, VP of Engineering, Quora at MLconf SF, 11/13/15  
 [Open AI Gym](https://gym.openai.com) Reinforcement learning.   
 
+#### Big Data Tools  
+[Apache Spark](https://spark.apache.org) A fast and general engine for large-scale data processing   
+
 #### Books
 [Artificial Intelligence: A Modern Approach](http://aima.cs.berkeley.edu) Stuart Russell and Peter Norvig (2009)  
   [Appendix A. Mathematical Background](http://aima.cs.berkeley.edu/newchapa.pdf) From Russell and Norvig (2009). A handy summary of math needed for machine learning.  
