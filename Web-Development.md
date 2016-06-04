@@ -1,3 +1,15 @@
+#### Backbone.js
+[Backbone.js](http://backbonejs.org) Backbone.js gives structure to web applications by providing models with key-value binding and custom events, collections with a rich API of enumerable functions, views with declarative event handling, and connects it all to your existing API over a RESTful JSON interface. With Backbone, you represent your data as Models, which can be created, validated, destroyed, and saved to the server. Whenever a UI action causes an attribute of a model to change, the model triggers a "change" event; all the Views that display the model's state can be notified of the change, so that they are able to respond accordingly, re-rendering themselves with the new information.     
+
+#### Underscore.js
+[Underscore.js](http://underscorejs.org)  
+
+#### jQuery  
+[jQuery Home](http://jquery.com)  
+[jQuery API Documentation](http://api.jquery.com)  
+[jQuery Learning Center](http://learn.jquery.com)  
+[Ajax & jQuery](http://learn.jquery.com/ajax/) Asynchronous JavaScript and XML   
+
 #### Thrift
 Apache Thrift allows you to define data types and service interfaces in a simple definition file. The Apache Thrift software framework, for scalable cross-language services development, combines a software stack with a code generation engine to build services that work efficiently and seamlessly between C++, Java, Python, PHP, Ruby, Erlang, Perl, Haskell, C#, Cocoa, JavaScript, Node.js, Smalltalk, OCaml and Delphi and other languages. The goal of Thrift is to make reliable, performant communication and data serialization across languages as efficient and seamless as possible.   
 [Apache Thrift](https://thrift.apache.org)   
