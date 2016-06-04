@@ -2,7 +2,9 @@
 [Codementor Python Tutorials](https://www.codementor.io/python/tutorial)  
 [Google Github - Web Fundamentals](https://github.com/google/WebFundamentals) "Web Fundamentals is a technical documentation center for multi-device web development. Our goal is to build a resource for modern web developers that’s as curated and thorough as developer.android.com or iOS Dev Center."    
 [Options for Building Python Web Apps](http://www.opendatascience.com/blog/options-for-building-python-web-apps/) Django and Flask are the most popular options. (4/21/2016)   
+[Building Data Products with Python: Adding User Management to a Django website](https://www.codementor.io/python/tutorial/build-data-product-django-user-management)    
 [Building Data Products with Python: Using Machine Learning to Provide Recommendations](https://www.codementor.io/python/tutorial/build-data-products-django-machine-learning-clustering-user-preferences)    
+[Building Data Products with Python: A Wine Review Website using Django and Bootstrap](https://www.codementor.io/python/tutorial/get-started-with-django-building-recommendation-review-app)  
 
 #### Longer Resources, Books
 [Full Stack Python](http://www.fullstackpython.com/table-of-contents.html)  
