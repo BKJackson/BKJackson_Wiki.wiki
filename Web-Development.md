@@ -24,6 +24,7 @@ Apache Thrift allows you to define data types and service interfaces in a simple
 
 #### Databases & Data Management
 [Apache Cassandra](http://www.planetcassandra.org/what-is-apache-cassandra/) A distributed database for managing large amounts of structured data across many commodity servers, while providing highly available service and no single point of failure.  
+[ParseKit](http://enigma.io/parsekit/) (Commercial) ParseKit, by Enigma.io, is a library of reusable data code for building data pipelines. Can be extended with Python.  
 
 #### Engineering Blogs
 [Pinterest Engineering Blog](https://engineering.pinterest.com/blog)  
