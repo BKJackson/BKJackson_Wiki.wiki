@@ -1,17 +1,19 @@
 #### General Articles, Tutorials
 [Google Github - Web Fundamentals](https://github.com/google/WebFundamentals) "Web Fundamentals is a technical documentation center for multi-device web development. Our goal is to build a resource for modern web developers that’s as curated and thorough as developer.android.com or iOS Dev Center."    
 [Options for Building Python Web Apps](http://www.opendatascience.com/blog/options-for-building-python-web-apps/) Django and Flask are the most popular options.    
-[Tutorial Series: How to use Elasticsearch with Python and Django](https://qbox.io/blog/series/elasticsearch-python-django-series)  
-[Building a database driven RESTFUL JSON API in Python 3 with Flask Flask-Restful and SQLAlchemy](http://techarena51.com/index.php/buidling-a-database-driven-restful-json-api-in-python-3-with-flask-flask-restful-and-sqlalchemy/)    
 [Building Data Products with Python: Using Machine Learning to Provide Recommendations](https://www.codementor.io/python/tutorial/build-data-products-django-machine-learning-clustering-user-preferences)    
 
 #### Longer Resources, Books
 [Full Stack Python](http://www.fullstackpython.com/table-of-contents.html)  
 
-#### Python & Databases
+#### Python, Databases, & APIs
 [SQLAlchemy](http://www.sqlalchemy.org) SQLAlchemy is the Python SQL toolkit and Object Relational Mapper that gives application developers the full power and flexibility of SQL. SQLAlchemy considers the database to be a relational algebra engine, not just a collection of tables. SQLAlchemy is most famous for its object-relational mapper (ORM), an optional component that provides the data mapper pattern, where classes can be mapped to the database in open ended, multiple ways - allowing the object model and database schema to develop in a cleanly decoupled way from the beginning.     
 
 [Marshmallow (Github)](https://github.com/marshmallow-code) Python object serialization and deserialization, lightweight and fluffy. Includes JSON API formatting, SQLAlchemy integration, API creation with Flask+marshmallow. 
+
+[Building a database driven RESTFUL JSON API in Python 3 with Flask Flask-Restful and SQLAlchemy](http://techarena51.com/index.php/buidling-a-database-driven-restful-json-api-in-python-3-with-flask-flask-restful-and-sqlalchemy/)    
+
+[Tutorial Series: How to use Elasticsearch with Python and Django](https://qbox.io/blog/series/elasticsearch-python-django-series)  
 
 #### Web Scraping
 [PyQuery](https://pythonhosted.org/pyquery/api.html) Make jquery queries on xml documents with python.  
