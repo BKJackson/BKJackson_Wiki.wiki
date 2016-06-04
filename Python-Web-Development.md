@@ -13,6 +13,7 @@
 #### Python, Databases, & APIs
 [SQLAlchemy](http://www.sqlalchemy.org) SQLAlchemy is the Python SQL toolkit and Object Relational Mapper that gives application developers the full power and flexibility of SQL. SQLAlchemy considers the database to be a relational algebra engine, not just a collection of tables. SQLAlchemy is most famous for its object-relational mapper (ORM), an optional component that provides the data mapper pattern, where classes can be mapped to the database in open ended, multiple ways - allowing the object model and database schema to develop in a cleanly decoupled way from the beginning.     
 [SQLAlchemy Cheat Sheet](https://www.codementor.io/python/tutorial/understanding-sqlalchemy-cheat-sheet) March 18, 2015   
+[SQLAlchemy Tutorials](http://www.sqlalchemy.org/library.html#tutorials) Including "Introduction to SQLAchemy."   
 
 [Marshmallow (Github)](https://github.com/marshmallow-code) Python object serialization and deserialization, lightweight and fluffy. Includes JSON API formatting, SQLAlchemy integration, API creation with Flask+marshmallow. 
 
