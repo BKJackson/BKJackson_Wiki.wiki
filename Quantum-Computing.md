@@ -22,3 +22,4 @@
 #### Videos
 [Quantum Computing and Information](https://www.youtube.com/watch?v=s1bxNomtaTE) Scott Aaronson. 2.5 Hour video lecture, overview.  
 [Michelle Simmons on Quantum Computation](https://www.youtube.com/watch?v=cugu4iW4W54) TEDxSydney   
+[Quantum Computing and AI Tutorial](https://www.youtube.com/watch?v=ETJcALOplOA) Nathan Wiebe, Microsoft Research  
