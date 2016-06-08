@@ -18,22 +18,6 @@
 [Automatically Categorizing Yelp Businesses](http://engineeringblog.yelp.com/2015/09/automatically-categorizing-yelp-businesses.html) A multi-label classification problem.   
 [How we increased active Pinners - By Optimizing Copy](https://engineering.pinterest.com/blog/how-we-increased-active-pinners-one-simple-trick) On the Copytune framework for optimizing copy.    
 
-#### Big Data Machine Learning Tools  
-#### Apache Spark
-[Apache Spark Home](https://spark.apache.org) A fast and general engine for large-scale data processing   
-[Spark SQL](https://spark.apache.org/sql/) Apache Spark's module for working with structured data  
-[Spark Streaming](https://spark.apache.org/streaming/) Build scalable fault-tolerant streaming applications  
-[MLib](https://spark.apache.org/mllib/) Apache Spark's scalable machine learning library  
-[GraphX](https://spark.apache.org/graphx/) Apache Spark's API for graphs and graph-parallel computation  
-[Spark RDD](https://spark.apache.org/docs/latest/api/scala/index.html#org.apache.spark.rdd.RDD) A Resilient Distributed Dataset (RDD), the basic abstraction in Spark.    
-[Spark Python Tutorial Notebooks](https://github.com/jadianes/spark-py-notebooks) This is a collection of IPython notebook/Jupyter notebooks intended to train the reader on different Apache Spark concepts, from basic to advanced, by using the Python language.   
-[Spark & Python: SQL & DataFrames Tutorial](https://www.codementor.io/spark/tutorial/python-spark-sql-dataframes)  
-
-#### Elasticsearch
-Elasticsearch is an open source project built in Java that acts as a database and search engine for JSON documents. It is an alternative to traditional document stores. Along with Logstash and Kibana, it forms the ELK stack. Logstash is a document ingestion and transformation pipeline and Kibana is a visual front end service.  
-[Elasticsearch at Yelp](http://engineeringblog.yelp.com/2015/10/elastalert-alerting-at-scale-with-elasticsearch.html) We decided to use Elasticsearch for indexing our logs for fast retrieval, powerful search tools and great visualizations.  With ELK, we are able to parse and ingest logs, store them, create dashboards for them, and perform full text search on them.   
-[Scaling Elasticsearch to Hundreds of Developers](http://engineeringblog.yelp.com/2014/11/scaling-elasticsearch-to-hundreds-of-developers.html) Yelp uses Elasticsearch to rapidly prototype and launch new search applications.  
-[Beginner's Guide to ElasticSearch](https://www.codementor.io/javascript/tutorial/getting-started-with-elasticsearch) JavaScript Tutorial  
 
 #### Books
 [Artificial Intelligence: A Modern Approach](http://aima.cs.berkeley.edu) Stuart Russell and Peter Norvig (2009)  
