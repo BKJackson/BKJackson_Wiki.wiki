@@ -8,6 +8,9 @@
 * [Parallel Programming & GPUs](https://github.com/BKJackson/BKJackson_Wiki/wiki/Parallel-Programming) 
 * [Quantum Computing](https://github.com/BKJackson/BKJackson_Wiki/wiki/Quantum-Computing)    
 
+#### Putting it all Together: ML Pipelines & Stacks
+[Advanced Spark PANCAKE STACK](http://advancedspark.com)    
+
 #### Misc Machine Learning Links
 [Classifier calibration](http://fastml.com/classifier-calibration-with-platts-scaling-and-isotonic-regression/)  Useful when a classifier outputs probabilities.  
 [Scikit-learn Probability Calibration](http://scikit-learn.org/stable/modules/calibration.html)  
