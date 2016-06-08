@@ -8,9 +8,18 @@
 [MLib](https://spark.apache.org/mllib/) Apache Spark's scalable machine learning library  
 [GraphX](https://spark.apache.org/graphx/) Apache Spark's API for graphs and graph-parallel computation  
 [Spark RDD](https://spark.apache.org/docs/latest/api/scala/index.html#org.apache.spark.rdd.RDD) A Resilient Distributed Dataset (RDD), the basic abstraction in Spark.    
+
+**Spark Tutorials**
 [Spark Python Tutorial Notebooks](https://github.com/jadianes/spark-py-notebooks) This is a collection of IPython notebook/Jupyter notebooks intended to train the reader on different Apache Spark concepts, from basic to advanced, by using the Python language.   
 [Spark & Python: SQL & DataFrames Tutorial](https://www.codementor.io/spark/tutorial/python-spark-sql-dataframes)  
+Code Project Apache Spark/Cassandra Tutorial Series  
+[Part 1 : Introduction to Apache Spark (general purpose grid computation engine)](http://www.codeproject.com/Articles/1023037/Introduction-to-Apache-Spark)  
+[Part 2 : Installing Apache Cassandra](http://www.codeproject.com/Articles/1073158/Apache-Spark-Cassandra-of)  
+[Part 3 : Saving/Retrieving data to/from Cassandra into/from Apache Spark](http://www.codeproject.com/Articles/1077934/Apache-Spark-Cassandra-of)    
+
+**Spark Related Apps & Tools**
 [Spark-config-gen](http://ehiggs.github.io/spark-config-gen/) Small web app for generating spark configuration parameters.  
+
 
 #### Elasticsearch
 Elasticsearch is an open source project built in Java that acts as a database and search engine for JSON documents. It is an alternative to traditional document stores. Along with Logstash and Kibana, it forms the ELK stack. Logstash is a document ingestion and transformation pipeline and Kibana is a visual front end service.  
