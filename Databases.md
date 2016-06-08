@@ -12,7 +12,7 @@
 **Spark Tutorials**
 [Spark Python Tutorial Notebooks](https://github.com/jadianes/spark-py-notebooks) This is a collection of IPython notebook/Jupyter notebooks intended to train the reader on different Apache Spark concepts, from basic to advanced, by using the Python language.   
 [Spark & Python: SQL & DataFrames Tutorial](https://www.codementor.io/spark/tutorial/python-spark-sql-dataframes)  
-Code Project Apache Spark/Cassandra Tutorial Series  
+Code Project Apache Spark/Cassandra Tutorial Series:  
 [Part 1 : Introduction to Apache Spark (general purpose grid computation engine)](http://www.codeproject.com/Articles/1023037/Introduction-to-Apache-Spark)  
 [Part 2 : Installing Apache Cassandra](http://www.codeproject.com/Articles/1073158/Apache-Spark-Cassandra-of)  
 [Part 3 : Saving/Retrieving data to/from Cassandra into/from Apache Spark](http://www.codeproject.com/Articles/1077934/Apache-Spark-Cassandra-of)    
