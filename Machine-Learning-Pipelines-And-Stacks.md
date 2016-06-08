@@ -7,6 +7,8 @@
 Fork on Github: https://github.com/fluxcapacitor/pipeline/     
 Pull from Docker hub: https://hub.docker.com/r/fluxcapacitor/pipeline/  
 [Pipeline Environment Setup Wiki](https://github.com/fluxcapacitor/pipeline/wiki)  
+[Pipeline TensorFlow Examples](https://github.com/fluxcapacitor/pipeline/wiki/TensorFlow-Examples)  
+[Pipeline ML Prediction Layer Example](https://github.com/fluxcapacitor/pipeline/wiki/ML-Prediction-Layer)    
 
 **Docker**  
 [Docker](https://hub.docker.com) Build, ship, & run any app, anywhere. Dev-test pipeline automation.  
