@@ -23,6 +23,7 @@ See NiFi, Kafka, Spark Streaming, Flink
 
 #### Videos
 [Advanced Apache Spark Meetups](https://www.youtube.com/channel/UCvlZKtekcKkBUuz8f9dhobw/videos)   
+[Advanced Apache Spark Meetup 01-12-2016 Spark Stanford CoreNLP Succinct Word2Vec](https://www.youtube.com/watch?v=s0eigpBUcQo) Four talks (3 hours). NLP/Text Analytics: Spark ML & Pipelines, Stanford CoreNLP, Succint, KeystoneML. March 19, 2016    
 
 #### People
 Chris Fregly  
