@@ -2,14 +2,12 @@
 * [Bayesian Modeling](https://github.com/BKJackson/BKJackson_Wiki/wiki/Bayesian-Modeling)   
 * [Computer Vision](https://github.com/BKJackson/BKJackson_Wiki/wiki/Computer-Vision)
 * [Databases](https://github.com/BKJackson/BKJackson_Wiki/wiki/Databases)  
-* [Information Theory](https://github.com/BKJackson/BKJackson_Wiki/wiki/Information-Theory)
+* [Information Theory](https://github.com/BKJackson/BKJackson_Wiki/wiki/Information-Theory)  
+* [Machine Learning Pipelines & Stacks](https://github.com/BKJackson/BKJackson_Wiki/wiki/Machine-Learning-Pipelines-And-Stacks)
 * [Natural Language Processing](https://github.com/BKJackson/BKJackson_Wiki/wiki/Natural-Language-Processing)  
 * [Neural Networks & Deep Learning](https://github.com/BKJackson/BKJackson_Wiki/wiki/Neural-Networks-&-Deep-Learning)  
 * [Parallel Programming & GPUs](https://github.com/BKJackson/BKJackson_Wiki/wiki/Parallel-Programming) 
 * [Quantum Computing](https://github.com/BKJackson/BKJackson_Wiki/wiki/Quantum-Computing)    
-
-#### Putting it all Together: ML Pipelines & Stacks
-[Advanced Spark PANCAKE STACK](http://advancedspark.com)    
 
 #### Misc Machine Learning Links
 [Classifier calibration](http://fastml.com/classifier-calibration-with-platts-scaling-and-isotonic-regression/)  Useful when a classifier outputs probabilities.  
