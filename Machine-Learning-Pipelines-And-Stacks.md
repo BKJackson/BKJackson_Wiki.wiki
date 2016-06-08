@@ -13,6 +13,7 @@ Pull from Docker hub: https://hub.docker.com/r/fluxcapacitor/pipeline/
 **Docker**  
 [Docker](https://hub.docker.com) Build, ship, & run any app, anywhere. Dev-test pipeline automation.  
 [Docker Docs](https://docs.docker.com)   
+[What's so special about Docker and containers in general?](https://www.reddit.com/r/learnprogramming/comments/4n5cq0/whats_so_special_about_docker_and_containers_in/) Reddit discussion.  
 
 ### Interactively analyze, approximate, and visualize streaming data
 See NiFi, Kafka, Spark Streaming, Flink
