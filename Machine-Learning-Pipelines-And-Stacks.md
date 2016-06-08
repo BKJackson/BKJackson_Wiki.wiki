@@ -2,7 +2,9 @@
 [Advanced Spark PANCAKE STACK](http://advancedspark.com)   
 
 #### Create a complete, end-to-end streaming data analytics pipeline
-[pipeline.io](http://pipeline.io) From Notebook Training to Production Serving in 1-Click. Works with Jupyter, Spark, TensorFlow, Zepplin, Docker, NVIDIA Cuda GPU, and more. Fork on Github: [fluxcapacitor/pipeline](https://github.com/fluxcapacitor/pipeline/wiki).       
+[pipeline.io](http://pipeline.io) From Notebook Training to Production Serving in 1-Click. Works with Jupyter, Spark, TensorFlow, Zepplin, Docker, NVIDIA Cuda GPU, and more. 
+- Fork on Github: https://github.com/fluxcapacitor/pipeline/        
+- Pull from Docker hub: https://hub.docker.com/r/fluxcapacitor/pipeline/ 
 
 #### Interactively analyze, approximate, and visualize streaming data
 See NiFi, Kafka, Spark Streaming, Flink
