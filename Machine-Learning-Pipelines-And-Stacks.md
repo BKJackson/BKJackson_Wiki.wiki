@@ -1,0 +1,25 @@
+#### Putting it all Together
+[Advanced Spark PANCAKE STACK](http://advancedspark.com)   
+
+#### Create a complete, end-to-end streaming data analytics pipeline
+[pipeline.io](http://pipeline.io) From Notebook Training to Production Serving in 1-Click. Works with Jupyter, Spark, TensorFlow, Zepplin, Docker, NVIDIA Cuda GPU, and more. Fork on Github: [fluxcapacitor/pipeline](https://github.com/fluxcapacitor/pipeline/wiki).       
+
+#### Interactively analyze, approximate, and visualize streaming data
+See NiFi, Kafka, Spark Streaming, Flink
+
+#### Generate machine learning, graph & NLP recommendation models on streaming data
+* Cluster-based Recommendation: Spark ML, Scikit-Learn
+* Graph-based Recommendation: Spark ML, Spark Graph
+* Collaborative-based Recommendation: Spark ML
+* NLP-based Recommendation: CoreNLP, NLTK
+* Geo-based Recommendation: ElasticSearch
+
+#### Productionize ML models to serve real-time recommendations
+
+
+#### Perform a hybrid on-premise and cloud deployment 
+* Hybrid On-Premise+Cloud Auto-scale Deploy: Docker
+
+
+#### People
+Chris Fregly  
