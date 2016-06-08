@@ -1,6 +1,6 @@
 [NetworkX](http://networkx.github.io) a Python language software package for the creation, manipulation, and study of the structure, dynamics, and functions of complex networks.   
 [NetworkX Documentation](http://networkx.readthedocs.io/en/stable/)  
-[NetworkX Tutorial](http://networkx.readthedocs.io/en/stable/tutorial/tutorial.html)
-Notes from tutorial:
+[NetworkX Tutorial](http://networkx.readthedocs.io/en/stable/tutorial/tutorial.html)  
+Notes from tutorial:  
 You can create graphs of graphs, graphs of files, graphs of functions, and much more. A node can be any hashable object. Edges are built from pairs of nodes. Edges may have attributes, e.g. G.add_edge(2,3,{'weight':3.1415}), and may be associated with any object x, e.g., G.add_edge(n1, n2, object=x). As an example, n1 and n2 could be protein objects from the RCSB Protein Data Bank, and x could refer to an XML record of publications detailing experimental observations of their interaction.  Iterator versions of basic methods (e.g. Graph.edges_iter(), Graph.nodes_iter(), Graph.adjacency_iter()) can save you from creating large lists when you are just going to iterate through them anyway. 
-... and more
+... and more  
