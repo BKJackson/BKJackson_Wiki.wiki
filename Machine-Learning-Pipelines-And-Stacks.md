@@ -1,31 +1,36 @@
-#### Putting it all Together
+## Putting it all Together
 [Advanced Spark PANCAKE STACK](http://advancedspark.com)   
 
-#### Create a complete, end-to-end streaming data analytics pipeline
+## Create a complete, end-to-end streaming data analytics pipeline
+#### Pipeline.io
 [pipeline.io](http://pipeline.io) From Notebook Training to Production Serving in 1-Click. Works with Jupyter, Spark, TensorFlow, Zepplin, Docker, NVIDIA Cuda GPU, and more. 
 - Fork on Github: https://github.com/fluxcapacitor/pipeline/        
 - Pull from Docker hub: https://hub.docker.com/r/fluxcapacitor/pipeline/ 
 
-#### Interactively analyze, approximate, and visualize streaming data
+#### Docker
+[Docker](https://hub.docker.com) Build, ship, & run any app, anywhere. Dev-test pipeline automation.  
+[Docker Docs](https://docs.docker.com)   
+
+## Interactively analyze, approximate, and visualize streaming data
 See NiFi, Kafka, Spark Streaming, Flink
 
-#### Generate machine learning, graph & NLP recommendation models on streaming data
+## Generate machine learning, graph & NLP recommendation models on streaming data
 * Cluster-based Recommendation: Spark ML, Scikit-Learn
 * Graph-based Recommendation: Spark ML, Spark Graph
 * Collaborative-based Recommendation: Spark ML
 * NLP-based Recommendation: CoreNLP, NLTK
 * Geo-based Recommendation: ElasticSearch
 
-#### Productionize ML models to serve real-time recommendations
+## Productionize ML models to serve real-time recommendations
 
 
-#### Perform a hybrid on-premise and cloud deployment 
+## Perform a hybrid on-premise and cloud deployment 
 * Hybrid On-Premise+Cloud Auto-scale Deploy: Docker
 
 
-#### Videos
+## Videos
 [Advanced Apache Spark Meetups](https://www.youtube.com/channel/UCvlZKtekcKkBUuz8f9dhobw/videos)   
 [Advanced Apache Spark Meetup 01-12-2016 Spark Stanford CoreNLP Succinct Word2Vec](https://www.youtube.com/watch?v=s0eigpBUcQo) Four talks (3 hours). NLP/Text Analytics: Spark ML & Pipelines, Stanford CoreNLP, Succint, KeystoneML. March 19, 2016    
 
-#### People
+## People
 Chris Fregly  
