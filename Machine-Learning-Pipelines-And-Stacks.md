@@ -21,5 +21,8 @@ See NiFi, Kafka, Spark Streaming, Flink
 * Hybrid On-Premise+Cloud Auto-scale Deploy: Docker
 
 
+#### Videos
+[Advanced Apache Spark Meetups](https://www.youtube.com/channel/UCvlZKtekcKkBUuz8f9dhobw/videos)   
+
 #### People
 Chris Fregly  
