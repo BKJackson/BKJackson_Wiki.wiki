@@ -20,6 +20,7 @@
 [Under the hood: PinQueue, a generic content review system](https://engineering.pinterest.com/blog/under-hood-pinqueue-generic-content-review-system) "To date, PinQueue has helped us process more than three million items in more than 600 queues." March 11, 2106      
 [Automatically Categorizing Yelp Businesses](http://engineeringblog.yelp.com/2015/09/automatically-categorizing-yelp-businesses.html) A multi-label classification problem.   
 [How we increased active Pinners - By Optimizing Copy](https://engineering.pinterest.com/blog/how-we-increased-active-pinners-one-simple-trick) On the Copytune framework for optimizing copy.    
+[Log Sum of Exponentials for Robust Sums](http://andrewgelman.com/2016/06/11/log-sum-of-exponentials/) Andrew Gelman.  About overflow, underflow errors.    
 
 
 #### Books
