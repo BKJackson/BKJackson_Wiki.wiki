@@ -85,6 +85,7 @@ Touch [Math Functions](https://github.com/torch/torch7/blob/master/doc/maths.md)
 [Stanford CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu/syllabus.html)  
 [Oxford: Machine Learning & Neural Networks](https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/) Course with  [Github practicals](https://github.com/oxford-cs-ml-2015) 
 [CSC321 Winter 2015: Introduction to Neural Networks](http://www.cs.toronto.edu/~rgrosse/csc321/calendar.html) Roger Grosse & Nitish Srivastava, University of Toronto. Based largely on lectures produced by Geoff Hinton.     
+[Neural Networks](https://www.youtube.com/watch?v=SGZ6BttHMPw&list=PL6Xpj9I5qXYEcOhn7TqghAJ6NAPrNmUBH) Hugo Larochelle  
 
 #### Research Groups  
 [Montreal Institute for Learning Algorithms](http://www.mila.umontreal.ca) Yoshua Bengio's group at U. Montreal.  
