@@ -3,6 +3,7 @@
 [Drum Sample Variational Autoencoder t-SNE Experiment](https://vimeo.com/155326793) (Video) This shows around 28k "drum samples", mostly one-shot hits, all less than 6 seconds, only the first second is analyzed. They come from a few different sample packs. I run them through two different 512-512 layer variational autoencoders, one with a 2d (position) bottleneck and another with 3d (color) bottleneck. I used librosa to extract the constant-q transform of each sound with 84 bins and 6 time steps making for a 504 element vector per sample. See also [kylemcdonald.net](http://kylemcdonald.net).   
 [Deep Learning and Convolutional Neural Networks for Image Recognition](https://medium.com/@ageitgey/machine-learning-is-fun-part-3-deep-learning-and-convolutional-neural-networks-f40359318721#.xjacxtgrv) Adam Geitgey  
 [Neural Network Architectures](http://linkis.com/github.io/kDnqR) Eugenio Culurciello  
+[Navigating the Unsupervised Learning Landscape](http://linkis.com/github.io/kDnqR) Eugenio Culcurciello    
 
 #### Types of Neural Networks
 #### LSTM
