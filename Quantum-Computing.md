@@ -7,8 +7,9 @@
 > We’ve already developed some quantum machine learning algorithms. One produces very compact, efficient recognizers -- very useful when you’re short on power, as on a mobile device. Another can handle highly polluted training data, where a high percentage of the examples are mislabeled, as they often are in the real world. And we’ve learned some useful principles: e.g., you get the best results not with pure quantum computing, but by mixing quantum and classical computing.  
 
 #### Quantum Computers
-[D-Wave](http://www.dwavesys.com)  
-[D-Wave Tutorials](http://www.dwavesys.com/resources/tutorials)  
+[D-Wave](http://www.dwavesys.com) D-Wave home.    
+[D-Wave Tutorials](http://www.dwavesys.com/resources/tutorials)   
+[How D-Wave Systems Work](http://www.dwavesys.com/quantum-computing)  
 
 #### Complexity Theory
 [Scientists Who Simulate The End Of The World](https://www.fastcodesign.com/3058542/the-scientists-who-simulate-the-end-of-the-world) The scientists at the National Infrastructure Simulation and Analysis Center model cyberattacks, global pandemics, and megastorms.  
