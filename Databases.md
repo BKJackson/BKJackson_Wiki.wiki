@@ -16,6 +16,7 @@ Code Project Apache Spark/Cassandra Tutorial Series:
 [Part 1 : Introduction to Apache Spark (general purpose grid computation engine)](http://www.codeproject.com/Articles/1023037/Introduction-to-Apache-Spark)  
 [Part 2 : Installing Apache Cassandra](http://www.codeproject.com/Articles/1073158/Apache-Spark-Cassandra-of)  
 [Part 3 : Saving/Retrieving data to/from Cassandra into/from Apache Spark](http://www.codeproject.com/Articles/1077934/Apache-Spark-Cassandra-of)    
+[](https://hub.docker.com/r/andypetrella/spark-notebook-demo/) Spark notebook demo by Andy Petrella  
 
 **Spark Related Apps & Tools**
 [Spark-config-gen](http://ehiggs.github.io/spark-config-gen/) Small web app for generating spark configuration parameters.  
