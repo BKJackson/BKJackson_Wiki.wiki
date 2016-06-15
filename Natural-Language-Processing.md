@@ -1,6 +1,6 @@
 #### NLP Toolkits 
 [NLTK 3.0](http://www.nltk.org)  
-[Text Analysis with NLTK Cheatsheet](https://blogs.princeton.edu/etc/files/2014/03/Text-Analysis-with-NLTK-Cheatsheet.pdf) 
+[Text Analysis with NLTK Cheatsheet](https://blogs.princeton.edu/etc/files/2014/03/Text-Analysis-with-NLTK-Cheatsheet.pdf)   
 [MALLET](http://mallet.cs.umass.edu) A Java-based package for statistical natural language processing, document classification, clustering, topic modeling, information extraction, and other machine learning applications to text.  
 
 #### Regular Expressions 
