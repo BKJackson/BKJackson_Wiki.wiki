@@ -7,7 +7,7 @@
 > We’ve already developed some quantum machine learning algorithms. One produces very compact, efficient recognizers -- very useful when you’re short on power, as on a mobile device. Another can handle highly polluted training data, where a high percentage of the examples are mislabeled, as they often are in the real world. And we’ve learned some useful principles: e.g., you get the best results not with pure quantum computing, but by mixing quantum and classical computing.  
 
 #### Quantum Computers
-[D-Wave](http://www.dwavesys.com) D-Wave home. D-Wave’s flagship product is the 1000-qubit D-Wave 2X quantum computer.   
+[D-Wave](http://www.dwavesys.com) D-Wave’s flagship product is the 1000-qubit D-Wave 2X quantum computer.   
 [D-Wave Tutorials](http://www.dwavesys.com/resources/tutorials)   
 [How D-Wave Systems Work](http://www.dwavesys.com/quantum-computing) Use quantum annealing to tune qubits from their superposition state to a classical state, at which point the set of scored answers show the best solution. D-Wave systems are designed to be used in conjunction with classical computers, as a quantum co-processor.    
 
