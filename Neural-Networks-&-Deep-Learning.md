@@ -6,8 +6,8 @@
 [Navigating the Unsupervised Learning Landscape](http://linkis.com/github.io/kDnqR) Eugenio Culcurciello    
 
 #### Types of Neural Networks
-#### LSTM
 [Backpropogating an LSTM: A Numerical Example](https://blog.aidangomez.ca/2016/04/17/Backpropogating-an-LSTM-A-Numerical-Example/?utm_content=buffercbc38&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer) Aiden Gomez, April 17, 2016   
+[RNN and LSTM Resources](http://handong1587.github.io/deep_learning/2015/10/09/rnn-and-lstm.html) Handy list of resources and tutorials.     
 
 #### TensorFlow
 [TensorFlow:Large-Scale Machine Learning on Heterogeneous Distributed Systems]
