@@ -21,6 +21,7 @@
 [Automatically Categorizing Yelp Businesses](http://engineeringblog.yelp.com/2015/09/automatically-categorizing-yelp-businesses.html) A multi-label classification problem.   
 [How we increased active Pinners - By Optimizing Copy](https://engineering.pinterest.com/blog/how-we-increased-active-pinners-one-simple-trick) On the Copytune framework for optimizing copy.    
 [Log Sum of Exponentials for Robust Sums](http://andrewgelman.com/2016/06/11/log-sum-of-exponentials/) Andrew Gelman.  About overflow, underflow errors.    
+[Memo Akten's ML Resources](https://medium.com/@memoakten/selection-of-resources-to-learn-artificial-intelligence-machine-learning-statistical-inference-23bc56ba655#.uajy75ygn)     
 
 
 #### Books
