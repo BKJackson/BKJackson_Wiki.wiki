@@ -1,6 +1,8 @@
 #### Big Data Machine Learning Tools  
 * See also [ML Pipelines & Stacks](https://github.com/BKJackson/BKJackson_Wiki/wiki/Machine-Learning-Pipelines-And-Stacks) page.  
 
+
+
 #### Apache Spark
 [Apache Spark Home](https://spark.apache.org) A fast and general engine for large-scale data processing   
 [Spark SQL](https://spark.apache.org/sql/) Apache Spark's module for working with structured data  
@@ -8,6 +10,8 @@
 [MLib](https://spark.apache.org/mllib/) Apache Spark's scalable machine learning library  
 [GraphX](https://spark.apache.org/graphx/) Apache Spark's API for graphs and graph-parallel computation  
 [Spark RDD](https://spark.apache.org/docs/latest/api/scala/index.html#org.apache.spark.rdd.RDD) A Resilient Distributed Dataset (RDD), the basic abstraction in Spark.    
+![ClouderaSpark2016](https://raw.githubusercontent.com/BKJackson/BKJackson_Wiki/master/clouderspark2016.jpeg)
+
 
 **Spark Tutorials**
 [Spark Python Tutorial Notebooks](https://github.com/jadianes/spark-py-notebooks) This is a collection of IPython notebook/Jupyter notebooks intended to train the reader on different Apache Spark concepts, from basic to advanced, by using the Python language.   
