@@ -5,6 +5,7 @@
 [Neural Network Architectures](http://linkis.com/github.io/kDnqR) Eugenio Culurciello  
 [Navigating the Unsupervised Learning Landscape](http://linkis.com/github.io/kDnqR) Eugenio Culcurciello    
 [OpenAI - Generative Models](https://openai.com/blog/generative-models/)    
+[DeepMind Blog](https://deepmind.com/blog)  
 
 #### Types of Neural Networks
 [Backpropogating an LSTM: A Numerical Example](https://blog.aidangomez.ca/2016/04/17/Backpropogating-an-LSTM-A-Numerical-Example/?utm_content=buffercbc38&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer) Aiden Gomez, April 17, 2016   
