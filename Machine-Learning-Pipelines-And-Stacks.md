@@ -1,5 +1,6 @@
 ### Putting it all Together
 [Advanced Spark PANCAKE STACK](http://advancedspark.com)   
+[Grappa](http://grappa.io) Grappa makes an entire cluster look like a single, powerful, shared-memory machine.   
 
 ### Create a complete, end-to-end streaming data analytics pipeline
 **Pipeline.io**  
