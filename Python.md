@@ -35,7 +35,6 @@ Saving PIL image to TIFF format:
 ### Interesting Python Packages  
 [Awesome Python](https://github.com/vinta/awesome-python) A curated list of awesome Python frameworks, libraries, software and resources.  
 [Streamparse](https://github.com/Parsely/streamparse) Lets you run Python code against real-time streams of data with Apache Storm.  
-[Numba](http://numba.pydata.org) Speed up applications with high performance functions written directly in Python.  
 
 #### Programming in Python
 [The Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)  
@@ -56,8 +55,9 @@ Saving PIL image to TIFF format:
 [OOP Python - Tutorials Point](http://www.tutorialspoint.com/python/python_classes_objects.htm)  
 [Python 3 Course: OOP](http://www.python-course.eu/python3_object_oriented_programming.php)   
 
-#### Articles on Misc. Python Topics
+#### Misc. Python Topics
 [Python Generator comprehensions](http://nedbatchelder.com//blog/201605/generator_comprehensions.html)  
+[Speeding up Python with Numba - Examples](http://numba.pydata.org/numba-doc/dev/user/examples.html)  
 
 #### Testing
 [Improve Your Python: Understanding Unit Testing](http://jeffknupp.com/blog/2013/12/09/improve-your-python-understanding-unit-testing/) By Jeff Knupp.      
