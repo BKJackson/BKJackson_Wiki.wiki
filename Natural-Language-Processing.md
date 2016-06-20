@@ -11,6 +11,8 @@
 [GloVe: Global Vectors for Word Representation](http://nlp.stanford.edu/projects/glove/) Pennington, Socher, Manning.   
 [Skipgram isn’t Matrix Factorisation](https://building-babylon.net/2016/05/12/skipgram-isnt-matrix-factorisation/) Ben Wilson      
 [Introducing our Hybrid lda2vec Algorithm](http://multithreaded.stitchfix.com/blog/2016/05/27/lda2vec/#topic=38&lambda=1&term=) By Chris Moody at Stitch Fix.     
+[Skipgram isn’t Matrix Factorisation](https://building-babylon.net/2016/05/12/skipgram-isnt-matrix-factorisation/)
+
 
 #### Apps
 [corpkit: a GUI tool for investigating text](http://interrogator.github.io/corpkit/)  
