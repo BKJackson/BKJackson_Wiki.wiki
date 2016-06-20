@@ -10,8 +10,7 @@
 [Voynich Manuscript: word vectors and t-SNE visualization of some patterns](http://blog.christianperone.com/2016/01/voynich-manuscript-word-vectors-and-t-sne-visualization-of-some-patterns/)  
 [GloVe: Global Vectors for Word Representation](http://nlp.stanford.edu/projects/glove/) Pennington, Socher, Manning.   
 [Skipgram isn’t Matrix Factorisation](https://building-babylon.net/2016/05/12/skipgram-isnt-matrix-factorisation/) Ben Wilson      
-[Introducing our Hybrid lda2vec Algorithm](http://multithreaded.stitchfix.com/blog/2016/05/27/lda2vec/#topic=38&lambda=1&term=) By Chris Moody at Stitch Fix.     
-[Skipgram isn’t Matrix Factorisation](https://building-babylon.net/2016/05/12/skipgram-isnt-matrix-factorisation/) Ben Wilson  
+[Introducing our Hybrid lda2vec Algorithm](http://multithreaded.stitchfix.com/blog/2016/05/27/lda2vec/#topic=38&lambda=1&term=) By Chris Moody at Stitch Fix.      
 [Softmax parameterisation and optimisation](https://building-babylon.net/2016/04/25/softmax-parameterisation-and-optimisation/) Ben Wilson   
 
 #### Apps
