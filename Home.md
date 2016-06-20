@@ -13,3 +13,5 @@
 7. [C and C++ Programming](https://github.com/BKJackson/BKJackson_Wiki/wiki/C-and-Cpp--Programming)  
 
 8. [JavaScript](https://github.com/BKJackson/BKJackson_Wiki/wiki/JavaScript)  
+
+9. [Scala](https://github.com/BKJackson/BKJackson_Wiki/wiki/Scala)  
