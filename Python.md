@@ -36,6 +36,7 @@ Saving PIL image to TIFF format:
 [Awesome Python](https://github.com/vinta/awesome-python) A curated list of awesome Python frameworks, libraries, software and resources.  
 [Streamparse](https://github.com/Parsely/streamparse) Lets you run Python code against real-time streams of data with Apache Storm.  
 [PySpark Python Programming Guide](https://spark.apache.org/docs/0.9.0/python-programming-guide.html)  
+[Spark Programming Guide](https://spark.apache.org/docs/0.9.0/scala-programming-guide.html)  
 
 #### Programming in Python
 [The Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)  
