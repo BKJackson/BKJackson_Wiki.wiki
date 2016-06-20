@@ -29,14 +29,14 @@ Saving PIL image to TIFF format:
 - Following TIFF compression options throw error "encoder error -2 when writing image file": jpeg, tif_jpeg, tiff_ccitt, tiff_raw_16, group3, group4, tiff_adobe_deflate, tiff_thunderscan, tiff_deflate, tiff_sgilog, tiff_sgilog24  
 - Only TIFF compression options that work for input 150 KB image: Default/None (14,792 KB), raw (14,792 KB), tiff_lzw (184 KB, no detail info), packbits (477 KB, no detail info)  
 
-#### Python Charts and Graphs  
-[Creative tips and tricks for Matplotlib with examples] (http://www.labri.fr/perso/nrougier/teaching/matplotlib/matplotlib.html), by N. Rougier.    
-
-### Misc Python Packages  
+### Misc Python Topics  
+[Creative tips and tricks for Matplotlib with examples] (http://www.labri.fr/perso/nrougier/teaching/matplotlib/matplotlib.html), by N. Rougier.  
 [Awesome Python](https://github.com/vinta/awesome-python) A curated list of awesome Python frameworks, libraries, software and resources.  
 [Streamparse](https://github.com/Parsely/streamparse) Lets you run Python code against real-time streams of data with Apache Storm.  
 [PySpark Python Programming Guide](https://spark.apache.org/docs/0.9.0/python-programming-guide.html)  
 [Spark Programming Guide](https://spark.apache.org/docs/0.9.0/scala-programming-guide.html)  
+[Python Generator comprehensions](http://nedbatchelder.com//blog/201605/generator_comprehensions.html)  
+[Speeding up Python with Numba - Examples](http://numba.pydata.org/numba-doc/dev/user/examples.html)  
 
 #### Programming in Python
 [The Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)  
@@ -56,10 +56,6 @@ Saving PIL image to TIFF format:
 [Zetcode OOP Python Tutorial](http://zetcode.com/lang/python/oop/)  
 [OOP Python - Tutorials Point](http://www.tutorialspoint.com/python/python_classes_objects.htm)  
 [Python 3 Course: OOP](http://www.python-course.eu/python3_object_oriented_programming.php)   
-
-#### Misc. Python Topics
-[Python Generator comprehensions](http://nedbatchelder.com//blog/201605/generator_comprehensions.html)  
-[Speeding up Python with Numba - Examples](http://numba.pydata.org/numba-doc/dev/user/examples.html)  
 
 #### Testing
 [Improve Your Python: Understanding Unit Testing](http://jeffknupp.com/blog/2013/12/09/improve-your-python-understanding-unit-testing/) By Jeff Knupp.      
