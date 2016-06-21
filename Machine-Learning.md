@@ -39,6 +39,7 @@
 
 #### Research Groups
 [Microsoft Research](http://research.microsoft.com/en-us/default.aspx)  
+[DMLC for Scalable and Reliable Machine Learning](http://dmlc.ml)    
 
 #### Journals
 [JMLR - Machine Learning Open Source Software](http://www.jmlr.org/mloss/)  
