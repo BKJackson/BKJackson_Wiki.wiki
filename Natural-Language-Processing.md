@@ -3,6 +3,9 @@
 [Text Analysis with NLTK Cheatsheet](https://blogs.princeton.edu/etc/files/2014/03/Text-Analysis-with-NLTK-Cheatsheet.pdf)   
 [MALLET](http://mallet.cs.umass.edu) A Java-based package for statistical natural language processing, document classification, clustering, topic modeling, information extraction, and other machine learning applications to text.  
 
+#### Deep Learning & NLP
+[Misha Denil's Deep Learning for NLP Project Page](http://mdenil.com/projects/#deep-nlp)  
+
 #### Regular Expressions 
 [Google Summary of Regular Expressions](https://developers.google.com/edu/python/regular-expressions)  
 
