@@ -42,6 +42,7 @@
 
 #### Journals
 [JMLR - Machine Learning Open Source Software](http://www.jmlr.org/mloss/)  
+[JMLR 2016 Conference Papers](http://jmlr.org/proceedings/papers/v48/)  
 
 #### Videos
 [Machine Learning Recipes](https://www.youtube.com/watch?v=cKxRvEZd3Mw) Google Developers   
