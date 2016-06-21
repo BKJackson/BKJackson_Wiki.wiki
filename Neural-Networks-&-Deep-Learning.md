@@ -5,6 +5,7 @@
 [Neural Network Architectures](http://linkis.com/github.io/kDnqR) Eugenio Culurciello  
 [Navigating the Unsupervised Learning Landscape](http://linkis.com/github.io/kDnqR) Eugenio Culcurciello    
 [OpenAI - Generative Models](https://openai.com/blog/generative-models/)    
+[OpenAI Gym](https://gym.openai.com) A toolkit for developing and comparing reinforcement learning algorithms.  
 [DeepMind Blog](https://deepmind.com/blog)  
 [DeepLearning.net](http://deeplearning.net)   
 
