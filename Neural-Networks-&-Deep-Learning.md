@@ -10,7 +10,7 @@
 [DeepLearning.net](http://deeplearning.net)   
 
 #### Types of Neural Networks
-[Backpropogating an LSTM: A Numerical Example](https://blog.aidangomez.ca/2016/04/17/Backpropogating-an-LSTM-A-Numerical-Example/?utm_content=buffercbc38&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer) Aiden Gomez, April 17, 2016   
+[Backpropagating an LSTM: A Numerical Example](https://blog.aidangomez.ca/2016/04/17/Backpropogating-an-LSTM-A-Numerical-Example/?utm_content=buffercbc38&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer) Aiden Gomez, April 17, 2016   
 [RNN and LSTM Resources](http://handong1587.github.io/deep_learning/2015/10/09/rnn-and-lstm.html) Handy list of resources and tutorials.  
 [NTM-Lasagne](https://github.com/snipsco/ntm-lasagne) A github library to create Neural Turing Machines (NTMs) in Theano using the Lasagne library  
 [NTM-Lasagne: A Library for Neural Turing Machines in Lasagne](https://medium.com/snips-ai/ntm-lasagne-a-library-for-neural-turing-machines-in-lasagne-2cdce6837315#.gty844alz) Blog post by Tristan Deleu.   
