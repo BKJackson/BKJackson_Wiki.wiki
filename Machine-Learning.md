@@ -48,6 +48,7 @@
 #### Videos
 [Machine Learning Recipes](https://www.youtube.com/watch?v=cKxRvEZd3Mw) Google Developers   
 [Causal Reasoning and Learning Systems](https://www.youtube.com/watch?v=6NDAt0qgFfU)  Leon Bottou, Sackler Big Data Colloquium, March 26-27, 2015  
+[ICML 2016 Webcast](http://techtalks.tv/icml2016/) NYC.      
 
 #### Blogs  
 [FastML](http://fastml.com)  
