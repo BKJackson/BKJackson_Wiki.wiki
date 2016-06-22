@@ -14,6 +14,7 @@
 [RNN and LSTM Resources](http://handong1587.github.io/deep_learning/2015/10/09/rnn-and-lstm.html) Handy list of resources and tutorials.  
 [NTM-Lasagne](https://github.com/snipsco/ntm-lasagne) A github library to create Neural Turing Machines (NTMs) in Theano using the Lasagne library  
 [NTM-Lasagne: A Library for Neural Turing Machines in Lasagne](https://medium.com/snips-ai/ntm-lasagne-a-library-for-neural-turing-machines-in-lasagne-2cdce6837315#.gty844alz) Blog post by Tristan Deleu.   
+[Awesome Recurrent Neural Networks](https://github.com/aidangomez/awesome-rnn) A curated list of resources dedicated to recurrent neural networks   
 
 #### TensorFlow
 [TensorFlow:Large-Scale Machine Learning on Heterogeneous Distributed Systems]
