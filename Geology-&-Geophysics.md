@@ -30,7 +30,10 @@ Python tutorials by Thomas Lecocq (see more on his blog):
 
 ### Java
 [The Mines Java Toolkit](https://github.com/BKJackson/jtk)  
-[Seismic Image Processing for Geologic Faults](https://github.com/BKJackson/ipf)
+[Seismic Image Processing for Geologic Faults](https://github.com/BKJackson/ipf)  
+
+### Time Series  
+[Autocorrelation](http://www.alanzucconi.com/2016/06/06/autocorrelation-function/)  
 
 ### INT Geotoolkit (Commercial)  
 [INT Geotoolkit](http://www.int.com/products/geotoolkit) GeoToolkit includes libraries for GUI visualization of seismic, log, schematic, contour, real-time data and more.  
