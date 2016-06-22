@@ -43,7 +43,10 @@
 
 #### Journals
 [JMLR - Machine Learning Open Source Software](http://www.jmlr.org/mloss/)  
-[JMLR 2016 Conference Papers](http://jmlr.org/proceedings/papers/v48/)  
+
+#### ICML @ NYC June 19-24, 2016  
+[ICML 2016 Conference Papers](http://jmlr.org/proceedings/papers/v48/)  
+[ICML 2016 Workshops](http://icml.cc/2016/?page_id=1519)  
 
 #### Videos
 [Machine Learning Recipes](https://www.youtube.com/watch?v=cKxRvEZd3Mw) Google Developers   
