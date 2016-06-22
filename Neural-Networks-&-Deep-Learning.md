@@ -97,6 +97,6 @@ Touch [Math Functions](https://github.com/torch/torch7/blob/master/doc/maths.md)
 [CSC321 Winter 2015: Introduction to Neural Networks](http://www.cs.toronto.edu/~rgrosse/csc321/calendar.html) Roger Grosse & Nitish Srivastava, University of Toronto. Based largely on lectures produced by Geoff Hinton.     
 [Neural Networks](https://www.youtube.com/watch?v=SGZ6BttHMPw&list=PL6Xpj9I5qXYEcOhn7TqghAJ6NAPrNmUBH) Hugo Larochelle  
 
-#### Research Groups  
+#### Research Groups & People 
 [Montreal Institute for Learning Algorithms](http://www.mila.umontreal.ca) Yoshua Bengio's group at U. Montreal.  
-  
+[Alex Graves Pubs at U Toronto](http://www.cs.toronto.edu/~graves/) RNN, LSTM Through 2013 or 2014   
