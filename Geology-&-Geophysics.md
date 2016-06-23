@@ -27,6 +27,7 @@ Python tutorials by Thomas Lecocq (see more on his blog):
 [Python for Oceanographers](https://github.com/ocefpaf/python4oceanographers) Python lectures with oceanography examples.   
 [seismo-live.org](http://seismo-live.org) Python notebooks for seismology   
 [Seismic Petrophysics](http://nbviewer.jupyter.org/github/aadm/geophysical_notes/blob/master/seismic_petrophysics.ipynb) How to create a synthetic dataset of elastic properties (Vp, Vs, density, etc.) starting from well logs.  
+[xarray](http://xarray.pydata.org/en/stable/index.html) Python package that aims to bring the labeled data power of pandas to the physical sciences, by providing N-dimensional variants of the core pandas data structures.  
 
 ### Java
 [The Mines Java Toolkit](https://github.com/BKJackson/jtk)  
