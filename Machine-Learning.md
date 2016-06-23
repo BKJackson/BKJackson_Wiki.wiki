@@ -37,9 +37,10 @@
 [CS 598: Algorithms for Big Data](https://courses.engr.illinois.edu/cs598csc/fa2014/), taught by Chandra Chekuri at UIUC, Fall 2014  
 [Machine Learning for Artists](http://ml4a.github.io/classes/itp-S16/) (github) ITP-NYU camp session taught by @genekogan.  
 
-#### Research Groups
+#### Research Groups & People
 [Microsoft Research](http://research.microsoft.com/en-us/default.aspx)  
 [DMLC for Scalable and Reliable Machine Learning](http://dmlc.ml)    
+[Jason Weston](http://www.thespermwhale.com/jaseweston/)    
 
 #### Journals
 [JMLR - Machine Learning Open Source Software](http://www.jmlr.org/mloss/)  
