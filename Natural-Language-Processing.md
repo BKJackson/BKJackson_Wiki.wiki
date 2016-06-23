@@ -5,6 +5,7 @@
 
 #### Deep Learning & NLP
 [Misha Denil's Deep Learning for NLP Project Page](http://mdenil.com/projects/#deep-nlp)  
+[Memory Networks for Language Understanding, ICML Tutorial 2016](http://www.thespermwhale.com/jaseweston/icml2016/) Jason Weston, Facebook  
 
 #### Regular Expressions 
 [Google Summary of Regular Expressions](https://developers.google.com/edu/python/regular-expressions)  
