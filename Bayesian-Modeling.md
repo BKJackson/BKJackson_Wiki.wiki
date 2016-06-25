@@ -3,6 +3,7 @@
 [Bayesian machine learning](http://fastml.com/bayesian-machine-learning) An introduction.  Also good discussion on Latent Dirichlet Allocation.  
 [Anomaly Detection & Probabilistic Programming](https://github.com/fastforwardlabs/anomaly_detection/blob/master/Anomaly%20Detection%20Post.ipynb) By Fast Forward Labs  
 [Combinatorial Stochastic Processes and Nonparametric Bayesian Modeling](https://www.youtube.com/watch?v=s-fkf1RB_CA) Michael Jordan, UC Berkeley. Video.  
+[Making Deep Networks Probabilistic via Test-time Dropout](http://www.computervisionblog.com/2016/06/making-deep-networks-probabilistic-via.html) Includes discussion of Bayesian Convolutional Neural Networks.     
 
 #### Courses
 [Information Theory, Pattern Recognition, and Neural Networks](http://videolectures.net/course_information_theory_pattern_recognition/) David MacKay, University of Cambridge    
