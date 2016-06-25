@@ -23,6 +23,8 @@
 [Log Sum of Exponentials for Robust Sums](http://andrewgelman.com/2016/06/11/log-sum-of-exponentials/) Andrew Gelman.  About overflow, underflow errors.    
 [Memo Akten's ML Resources](https://medium.com/@memoakten/selection-of-resources-to-learn-artificial-intelligence-machine-learning-statistical-inference-23bc56ba655#.uajy75ygn)     
 
+#### Engineering
+[Non-Mathematical Feature Engineering techniques for Data Science](https://codesachin.wordpress.com/2016/06/25/non-mathematical-feature-engineering-techniques-for-data-science/) The biggest gains usually come from being smart about representing data, rather than using some sort of complex algorithm.   
 
 #### Books
 [Artificial Intelligence: A Modern Approach](http://aima.cs.berkeley.edu) Stuart Russell and Peter Norvig (2009)  
