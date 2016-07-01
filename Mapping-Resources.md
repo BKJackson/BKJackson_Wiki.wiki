@@ -30,6 +30,7 @@ From [this](http://www.slideshare.net/rajrsingh/geo-no-sql-42484582) talk.
 [Neo4j Spatial: Finding Things Close to Other Things](https://neo4j.com/blog/neo4j-spatial-part1-finding-things-close-to-other-things/) From Neo4j blog.    
 [The Chemical Knowledge Graph](https://neo4j.com/news/the-chemical-knowledge-graph/)   
 [Natural Language Analytics made simple and visual with Neo4j](https://neo4j.com/blog/natural-language-analytics-made-simple-visual-neo4j/)       
+[Modeling Time Series Data with Neo4j](https://www.graphgrid.com/modeling-time-series-data-with-neo4j/)     
 
 ## Python Mapping Tools
 ### PySAL  
