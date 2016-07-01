@@ -28,7 +28,7 @@ From [this](http://www.slideshare.net/rajrsingh/geo-no-sql-42484582) talk.
 ### Neo4j Spatial 
 [Neo4J Spatial Github](https://github.com/neo4j-contrib/spatial) Neo4j Spatial is a library of utilities for Neo4j that faciliates the enabling of spatial operations on data.  
 [Neo4j Spatial: Finding Things Close to Other Things](https://neo4j.com/blog/neo4j-spatial-part1-finding-things-close-to-other-things/) From Neo4j blog.    
-
+[The Chemical Knowledge Graph](https://neo4j.com/news/the-chemical-knowledge-graph/)       
 
 ## Python Mapping Tools
 ### PySAL  
