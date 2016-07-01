@@ -1,3 +1,5 @@
+![geodata](https://github.com/BKJackson/BKJackson_Wiki/blob/master/geodata.jpeg)
+
 ## JavaScript & JSON Mapping Tools
 [How JavaScript & mapping works - Mapbox](https://www.mapbox.com/help/javascript-and-mapboxjs-fundamentals/) Tutorial on JavaScript basics and how you can use them when building a map with Mapbox.js.  
 [Drawing a Google Map with Data from an API](https://www.codementor.io/javascript/tutorial/drawing-a-google-map-with-markers-from-an-api) Tutorial     
