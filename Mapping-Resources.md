@@ -22,6 +22,11 @@
 ### TopoJSON  
 [TopoJSON github](https://github.com/mbostock/topojson) An extension to GeoJSON that encodes topology.  TopoJSON files are typically 80% smaller than their GeoJSON equivalents.  
 
+### Neo4j Spatial 
+[Neo4J Spatial Github](https://github.com/neo4j-contrib/spatial) Neo4j Spatial is a library of utilities for Neo4j that faciliates the enabling of spatial operations on data. 
+[Neo4j Spatial: Finding Things Close to Other Things](https://neo4j.com/blog/neo4j-spatial-part1-finding-things-close-to-other-things/) From Neo4j blog.    
+
+
 ## Python Mapping Tools
 ### PySAL  
 Note: PySAL ships with Anaconda and Enthought Canopy.  
