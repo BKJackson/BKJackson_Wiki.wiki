@@ -1,4 +1,4 @@
-![geodata](https://github.com/BKJackson/BKJackson_Wiki/blob/master/geodata.jpeg)
+![geodata](https://github.com/BKJackson/BKJackson_Wiki/blob/master/geodata.jpeg)   
 From [this](http://www.slideshare.net/rajrsingh/geo-no-sql-42484582) talk.   
 
 ## JavaScript & JSON Mapping Tools
