@@ -86,3 +86,6 @@ Note: PySAL ships with Anaconda and Enthought Canopy.
 ### Mapzen
 [Mapzen Home](https://mapzen.com) Mapzen is an open, sustainable, and accessible mapping platform.  
 [Tangram](https://mapzen.com/products/tangram/) Tangram is an open-source map renderer designed to grant you ludicrous levels of control over your map design in 2D and 3D. By drawing vector tiles live in a web browser or mobile device, it allows real-time map design, display, and interactivity.    
+[Mapzen's Vector Tile Service](https://mapzen.com/projects/vector-tiles/) Mapzen’s vector tile service delivers worldwide coverage of OpenStreetMap (OSM) base layer data with up-to-the-minute updates, and is available in GeoJSON, TopoJSON, and binary formats (Mapbox and OpenScienceMap). Our vector tiles can be displayed via a number of open technologies, including SVG/d3, Canvas and WebGL. A vector tile contains mathematical descriptions and metadata of buildings, roads and other features in the OSM base layer.  
+
+  
