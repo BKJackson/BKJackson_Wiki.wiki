@@ -32,6 +32,21 @@ From [this](http://www.slideshare.net/rajrsingh/geo-no-sql-42484582) talk.
 [Natural Language Analytics made simple and visual with Neo4j](https://neo4j.com/blog/natural-language-analytics-made-simple-visual-neo4j/)       
 [Modeling Time Series Data with Neo4j](https://www.graphgrid.com/modeling-time-series-data-with-neo4j/)     
 
+### CartoDB  
+[CartoDB home](https://cartodb.com)  JavaScript-based commercial mapping platform.  
+[CartoDB docs](http://docs.cartodb.com/cartodb-platform/cartodb-js/)  
+
+### Mapzen
+[Mapzen Home](https://mapzen.com) Mapzen is an open, sustainable, and accessible mapping platform.  
+[Tangram](https://mapzen.com/products/tangram/) Tangram is an open-source map renderer designed to grant you ludicrous levels of control over your map design in 2D and 3D. By drawing vector tiles live in a web browser or mobile device, it allows real-time map design, display, and interactivity.    
+[Mapzen's Vector Tile Service](https://mapzen.com/projects/vector-tiles/) Mapzen’s vector tile service delivers worldwide coverage of OpenStreetMap (OSM) base layer data with up-to-the-minute updates, and is available in GeoJSON, TopoJSON, and binary formats (Mapbox and OpenScienceMap). Our vector tiles can be displayed via a number of open technologies, including SVG/d3, Canvas and WebGL. A vector tile contains mathematical descriptions and metadata of buildings, roads and other features in the OSM base layer.  
+
+### Open Science Map
+[Open Science Map](http://www.opensciencemap.org/) OpenScienceMap provides free and open maps for Android with the fastest and 100% pure vector maps around. OpenScienceMap consists of a map data server, vector data, and a super-fast client.     
+
+## Geographic Search
+[Pelias](https://github.com/pelias) A distributed full-text geographic search engine. An open source project sponsored by Mapzen.  
+
 ## Python Mapping Tools
 ### PySAL  
 Note: PySAL ships with Anaconda and Enthought Canopy.  
@@ -78,14 +93,3 @@ Note: PySAL ships with Anaconda and Enthought Canopy.
 [GIScience 2014](http://www.giscience.org/index.html) Annual international conference on geographic information science. Lots of interesting papers and links available online.   
 - [GIScience 2014 workshops and tutorials](http://www.giscience.org/workshops_tutorials.html)  
   
-### CartoDB  
-[CartoDB home](https://cartodb.com)  JavaScript-based commercial mapping platform.  
-[CartoDB docs](http://docs.cartodb.com/cartodb-platform/cartodb-js/)  
-
-### Mapzen
-[Mapzen Home](https://mapzen.com) Mapzen is an open, sustainable, and accessible mapping platform.  
-[Tangram](https://mapzen.com/products/tangram/) Tangram is an open-source map renderer designed to grant you ludicrous levels of control over your map design in 2D and 3D. By drawing vector tiles live in a web browser or mobile device, it allows real-time map design, display, and interactivity.    
-[Mapzen's Vector Tile Service](https://mapzen.com/projects/vector-tiles/) Mapzen’s vector tile service delivers worldwide coverage of OpenStreetMap (OSM) base layer data with up-to-the-minute updates, and is available in GeoJSON, TopoJSON, and binary formats (Mapbox and OpenScienceMap). Our vector tiles can be displayed via a number of open technologies, including SVG/d3, Canvas and WebGL. A vector tile contains mathematical descriptions and metadata of buildings, roads and other features in the OSM base layer.  
-
-### Open Science Map
-[Open Science Map](http://www.opensciencemap.org/) OpenScienceMap provides free and open maps for Android with the fastest and 100% pure vector maps around. OpenScienceMap consists of a map data server, vector data, and a super-fast client.     
