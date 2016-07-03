@@ -88,4 +88,4 @@ Note: PySAL ships with Anaconda and Enthought Canopy.
 [Mapzen's Vector Tile Service](https://mapzen.com/projects/vector-tiles/) Mapzen’s vector tile service delivers worldwide coverage of OpenStreetMap (OSM) base layer data with up-to-the-minute updates, and is available in GeoJSON, TopoJSON, and binary formats (Mapbox and OpenScienceMap). Our vector tiles can be displayed via a number of open technologies, including SVG/d3, Canvas and WebGL. A vector tile contains mathematical descriptions and metadata of buildings, roads and other features in the OSM base layer.  
 
 ### Open Science Map
-[Open Science Map](http://www.opensciencemap.org/?page_id=2) OpenScienceMap provides free and open maps for Android with the fastest and 100% pure vector maps around. OpenScienceMap consists of a map data server, vector data, and a super-fast client.     
+[Open Science Map](http://www.opensciencemap.org/) OpenScienceMap provides free and open maps for Android with the fastest and 100% pure vector maps around. OpenScienceMap consists of a map data server, vector data, and a super-fast client.     
