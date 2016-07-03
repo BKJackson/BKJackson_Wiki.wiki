@@ -18,3 +18,6 @@ Notes above from Li, Karpathy, and Johnson (2016) Lecture 11-92
 [NVIDIA IndeX Plug-in for ParaView: Analyze and Visualize Large Volume Geophysics Datasets](https://blog.kitware.com/nvidia-index-plug-in-for-paraview-analyze-and-visualize-large-volume-datasets/)    
 [Jetson TX1 - GIE GPU Inference Engine](https://devblogs.nvidia.com/parallelforall/inference-next-step-gpu-accelerated-deep-learning/)  For inference rather than training.    
 [Getting Started with NVIDIA and Deep Learning](https://developer.nvidia.com/deep-learning-courses)  Beginner-level tutorials including Caffe, Theano, and Torch.  
+
+#### Array Fire
+[Array Fire Home](http://arrayfire.com) ArrayFire is a blazing fast software library for GPU computing. A few lines of code in ArrayFire can replace dozens of lines of raw GPU code.  
