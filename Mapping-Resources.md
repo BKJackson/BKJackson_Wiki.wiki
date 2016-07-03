@@ -45,7 +45,7 @@ From [this](http://www.slideshare.net/rajrsingh/geo-no-sql-42484582) talk.
 [Open Science Map](http://www.opensciencemap.org/) OpenScienceMap provides free and open maps for Android with the fastest and 100% pure vector maps around. OpenScienceMap consists of a map data server, vector data, and a super-fast client.     
 
 ## Geographic Search
-[Pelias](https://github.com/pelias) A distributed full-text geographic search engine built on top of ElasticSearch. An open source project sponsored by Mapzen used to power Mapzen search.  
+[Pelias](https://github.com/pelias) A distributed full-text geographic search engine built on top of ElasticSearch. An open source project sponsored by Mapzen used to power Mapzen search. Written in Node.   
 
 ## Python Mapping Tools
 ### PySAL  
