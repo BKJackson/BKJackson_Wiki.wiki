@@ -8,6 +8,7 @@
 
 #### IDEs
 [Apple XCode for C and C++](http://www.cprogramming.com/xcode.html)  
+[Sublime Text](https://www.sublimetext.com) Has an indefinite trial mode.  
 
 #### MIT Two-part Course
 [MIT - Practical Programming in C](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-087-practical-programming-in-c-january-iap-2010/) MIT 6.087. Taught in 2010. Includes data structures and algorithms. 14 Lectures.     
