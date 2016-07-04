@@ -24,7 +24,8 @@
 
 #### DeepDive  
 [DeepDive Home](http://deepdive.stanford.edu) DeepDive is a system to extract value from dark data. Like dark matter, dark data is the great mass of data buried in text, tables, figures, and images, which lacks structure and so is essentially unprocessable by existing software.   
-[DeepDive - CyberPunk Article](https://n0where.net/machine-learning-data-analysis-deepdive/)
+[DeepDive - CyberPunk Article](https://n0where.net/machine-learning-data-analysis-deepdive/)  
+[UW DeepDive Infrastructure Github](https://github.com/UW-Deepdive-Infrastructure)  
 
 #### Apps
 [corpkit: a GUI tool for investigating text](http://interrogator.github.io/corpkit/)  
