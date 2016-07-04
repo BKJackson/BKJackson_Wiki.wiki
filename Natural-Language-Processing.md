@@ -11,6 +11,10 @@
 #### Regular Expressions 
 [Google Summary of Regular Expressions](https://developers.google.com/edu/python/regular-expressions)  
 
+#### Optical Character Recognition and Layout Parsing
+[Tesseract OCR](https://github.com/tesseract-ocr) Optical character recognition and layout parsing   
+[Cuneiform](https://launchpad.net/cuneiform-linux) Optical character recognition and layout parsing  
+
 #### Word Vectors
 [Voynich Manuscript: word vectors and t-SNE visualization of some patterns](http://blog.christianperone.com/2016/01/voynich-manuscript-word-vectors-and-t-sne-visualization-of-some-patterns/)  
 [GloVe: Global Vectors for Word Representation](http://nlp.stanford.edu/projects/glove/) Pennington, Socher, Manning.   
