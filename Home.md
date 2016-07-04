@@ -14,4 +14,6 @@
 
 8. [JavaScript](https://github.com/BKJackson/BKJackson_Wiki/wiki/JavaScript)  
 
-9. [Scala](https://github.com/BKJackson/BKJackson_Wiki/wiki/Scala)  
+9. [Java](https://github.com/BKJackson/BKJackson_Wiki/wiki/Java)  
+
+10. [Scala](https://github.com/BKJackson/BKJackson_Wiki/wiki/Scala)  
