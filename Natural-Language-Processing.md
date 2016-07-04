@@ -17,6 +17,10 @@
 [Introducing our Hybrid lda2vec Algorithm](http://multithreaded.stitchfix.com/blog/2016/05/27/lda2vec/#topic=38&lambda=1&term=) By Chris Moody at Stitch Fix.      
 [Softmax parameterisation and optimisation](https://building-babylon.net/2016/04/25/softmax-parameterisation-and-optimisation/) Ben Wilson   
 
+#### DeepDive  
+[DeepDive Home](http://deepdive.stanford.edu) DeepDive is a system to extract value from dark data. Like dark matter, dark data is the great mass of data buried in text, tables, figures, and images, which lacks structure and so is essentially unprocessable by existing software.   
+[DeepDive - CyberPunk Article](https://n0where.net/machine-learning-data-analysis-deepdive/)
+
 #### Apps
 [corpkit: a GUI tool for investigating text](http://interrogator.github.io/corpkit/)  
 [lazysummary](http://lazysummary.com) Summarize any PDF. Reduce by as much as 90%. Uses Chrome.  
