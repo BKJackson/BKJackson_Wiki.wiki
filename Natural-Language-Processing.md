@@ -2,6 +2,7 @@
 [NLTK 3.0](http://www.nltk.org)  
 [Text Analysis with NLTK Cheatsheet](https://blogs.princeton.edu/etc/files/2014/03/Text-Analysis-with-NLTK-Cheatsheet.pdf)   
 [MALLET](http://mallet.cs.umass.edu) A Java-based package for statistical natural language processing, document classification, clustering, topic modeling, information extraction, and other machine learning applications to text.  
+[Stanford CoreNLP](http://stanfordnlp.github.io/CoreNLP/index.html) A set of natural language analysis tools.   
 
 #### Deep Learning & NLP
 [Misha Denil's Deep Learning for NLP Project Page](http://mdenil.com/projects/#deep-nlp)  
