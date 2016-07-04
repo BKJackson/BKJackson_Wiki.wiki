@@ -1,6 +1,6 @@
 #### C Tutorials
 [C Tutorial](http://www.cprogramming.com/tutorial/c-tutorial.html)
-
+[How to code using the C programming language in Mac OS X](http://www.macworld.co.uk/how-to/mac/learn-c-in-mac-os-x-3639920/)    
 
 #### C++ Tutorials
 [C++ Primer](https://github.com/pezy/CppPrimer) On Github.  
