@@ -1,6 +1,10 @@
+#### C Tutorials
+[C Tutorial](http://www.cprogramming.com/tutorial/c-tutorial.html)
 
-#### Tutorials
+
+#### C++ Tutorials
 [C++ Primer](https://github.com/pezy/CppPrimer) On Github.  
+[C++ Tutorial](http://www.cprogramming.com/tutorial/c++-tutorial.html)  
 
 #### IDEs
 [Apple XCode for C and C++](http://www.cprogramming.com/xcode.html)  
