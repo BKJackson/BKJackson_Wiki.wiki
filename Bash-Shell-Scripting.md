@@ -1,7 +1,17 @@
 #### Bash Tutorials
 [Learn Bash in Y Minutes](https://learnxinyminutes.com/docs/bash/)  
 
+#### Some Bash terminology
+PID - Process group ID. A unique identifier that represents a 'process group' during its lifetime.  
 
+#### Misc Bash details to remember
+*  Single quotes suppress all interpretation of a sequence of characters, while double quotes suppress most but not all interpretation ($, ', \, *, @, and ! when history expansion is enabled).  
+* Pipeline format: ['time' ['-p']] ['!'] COMMAND1 ['|' COMMAND2 ...], where 'time' prints timing statistics.   
+* Control operator '&' following a command executes the command asynchronously in a subshell (i.e., in the background).   
+* Commands separated by ';' execute sequentially.  
+* AND execution operator CMD1 && CMD2: CMD2 executes if and only if CMD1 returns exit status 0.
+* OR execution operator CMD1 || CMD2: CMD2 executes if and only if CMD1 returns a non-zero exit status.
+ 
 #### Bash Conditionals
 To compare strings use: =, !=, <, >  
 To compare integers: -eq, -ne, -lt, -gt, -le, -ge  
@@ -57,12 +67,21 @@ Bash for loops iterate for each of the arguments given in the evaluation express
         cat "$Output"
     done
 
-#### Bash Loops: while/do/done loop
+#### Bash while/do/done loop
     while [ true ]
     do
-        echo "loop body here..."
+        echo "The condition is true..."
         break
     done
+
+#### Bash until/do/done loop
+Like a while [not true] loop  
+
+   until [ true ]
+   do 
+        echo "It is not true yet..."
+        break
+   done
 
 #### Bash Functions
 With or without the keyword "function."    
@@ -85,3 +104,48 @@ The functions below are called with simply "foo" or "bar."
         return 0
     }
 
+#### Useful Bash commands 
+    tail -n 5 file.txt  # Print the last 5 lines of file.txt
+    head -n 5 file.txt  # Print the first 5 lines of file.txt
+    sort file.txt       # Print sorted contents of file.txt (empty lines are printed first)
+    uniq file.txt       # Print unique lines in file.txt
+    uniq -d file.txt    # Print repeated lines (-d option) in file.txt (excludes repeated empty lines)
+    cut -d ',' -f 1 file.txt    # Print first column before ',' character
+    sed -i '.bak' 's/std/OMG/g' file.txt   # Replace std w/OMG in file.txt & save backup w/.bak extension (file.txt.bak)
+    grep "^foo.*bar$" file.txt   # Print all lines of file.txt which begin w/foo and end w/bar
+    grep -c "^foo.*bar$" file.txt   # Print a count of the number of matching lines instead of the text
+    grep -F "foobar" file.txt    # Print lines containing exact string
+    fgrep "foobar" file.txt      # Print lines containing exact string (same as grep -F)
+
+#### Bash Help for builtin shell commands 
+Note: Builtin Bash shell commands are not covered in man pages.  
+    help              # Output includes list of Bash commands
+    help help         # Prints help short synopsis
+    help for          # Print help for keyword "for"
+    help source       # Print help for command "source"
+    help .            # Print help for operator "." 
+
+#### Other documentation: Man, Apropos, and Info
+Apropros - Searches the whatis database for strings  
+
+    apropos <string>       # Search whatis database for <string>
+    apropos bash           # Returns bash(1) and bashbug(1)
+    apropos csh            # Returns tcsh (C shell)
+
+Man - Formats and displays on-line manual pages  
+
+    man bash               # Returns man page for bash, the definitive bash reference   
+    man man                # Returns man page for man  
+    man grep               # Returns man page for grep 
+
+Info - A stand-alone program designed to read Info files, which are GNU Project online manuals in the Info format.  
+    
+    info info             # Returns info documentation and help on how to use Info  
+    info bash             # Returns an introduction to features of the Bash shell  
+
+
+#### Other popular shells
+sh - Bourne shell  (Note: bash = Bourne-Again SHell)
+ksh - Korn shell  
+csh - C shell  
+tcsh - Successor to the C shell  
