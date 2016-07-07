@@ -110,7 +110,7 @@ The functions below are called with simply "foo" or "bar."
         return 0
     }
 
-#### Useful Bash commands 
+#### Other useful commands 
     tail -n 5 file.txt  # Print the last 5 lines of file.txt
     head -n 5 file.txt  # Print the first 5 lines of file.txt
     sort file.txt       # Print sorted contents of file.txt (empty lines are printed first)
