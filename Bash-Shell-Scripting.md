@@ -20,6 +20,7 @@ Compound expressions: &&, !!
 
 #### Bash case/in/esac 
 Similar to switch in C++ and Java  
+
     case "$Variable" in
         #List patterns for the conditions you want to meet
         0) echo "There is a zero.";;
@@ -29,14 +30,17 @@ Similar to switch in C++ and Java
 
 #### Bash for/do/done loop
 Note the many ways to set up loop condition  
+
     # Traditional for loop
     for ((a=1; a <= 3; a++))
     do
         echo $a
     done
 
-    # Loop over files - This will run the command 'cat' on file1 and file2
+    # Loop over files 
+    # Run the command 'cat' on file1 and file2
     for Variable in file1 file2
     do
         cat "$Variable"
     done
+
