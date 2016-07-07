@@ -3,28 +3,28 @@
 
 
 ### Bash conditionals
-To compare strings use: =, !=, <, >
-To compare integers: -eq, -ne, -lt, -gt, -le, -ge
-To compare expressions: !, -a, -o (not, and, or)
-Booleans: 0, 1, (>0 means error occurred)
-Compound expressions: &&, !!
+To compare strings use: =, !=, <, >  
+To compare integers: -eq, -ne, -lt, -gt, -le, -ge  
+To compare expressions: !, -a, -o (not, and, or)  
+Booleans: 0, 1, (>0 means error occurred)  
+Compound expressions: &&, !!  
 
 ### Bash Flow Control
 #### Bash if/then/else/fi structure
-if [ $Name != $USER ] && [ "$Age" -eq 15 ]
-then
-    echo "Your name isn't your username"
-else
-    echo "Your name is your username"
-fi
+    if [ $Name != $USER ] && [ "$Age" -eq 15 ]
+    then
+        echo "Your name isn't your username"
+    else
+        echo "Your name is your username"
+    fi
 
 #### Bash case/in/esac (similar to switch in C++ and Java)
-case "$Variable" in
-    #List patterns for the conditions you want to meet
-    0) echo "There is a zero.";;
-    1) echo "There is a one.";;
-    *) echo "It is not null.";;  # Default case
-esac
+    case "$Variable" in
+        #List patterns for the conditions you want to meet
+        0) echo "There is a zero.";;
+        1) echo "There is a one.";;
+        *) echo "It is not null.";;  # Default case
+    esac
 
 ### Bash Loops - Note: many ways to set up loop condition
 #### Bash for/do/done loop
