@@ -73,11 +73,11 @@ Bash for loops iterate for each of the arguments given in the evaluation express
 #### Bash until/do/done loop
 Like a while [not true] loop  
 
-   until [ true ]
-   do 
+    until [ true ]
+    do 
         echo "It is not true yet..."
         break
-   done
+    done
 
 #### Bash select/do/done
 Similar to a for loop that executes for each item in a list.  
