@@ -13,8 +13,7 @@ Compound expressions: &&, !!
 { command; command; } : executes commands in current shell. Braces are reserved words, must be separated from the list by whitespace.  
 
 #### Expansion parameters
-Many types of expansion parameters exist.   
-* See "info bash"
+Many types of expansion parameters exist. See "info bash."   
  
 #### Bash Flow Control: if/then/else/fi 
     if [ $Name != $USER ] && [ "$Age" -eq 15 ]
