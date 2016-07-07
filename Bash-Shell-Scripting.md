@@ -1,15 +1,6 @@
 #### Bash Tutorials
 [Learn Bash in Y Minutes](https://learnxinyminutes.com/docs/bash/)  
 
-#### Misc Bash process details to remember
-* PID - Process group ID. A unique identifier that represents a 'process group' during its lifetime.  
-* Single quotes suppress all interpretation of a sequence of characters, while double quotes suppress most but not all interpretation ($, ', \, *, @, and ! when history expansion is enabled).  
-* Pipeline format: ['time' ['-p']] ['!'] COMMAND1 ['|' COMMAND2 ...], where 'time' prints timing statistics.   
-* Control operator '&' following a command executes the command asynchronously in a subshell (i.e., in the background).   
-* Commands separated by ';' execute sequentially.  
-* AND execution CMD1 && CMD2: CMD2 executes if and only if CMD1 returns exit status 0.
-* OR execution CMD1 || CMD2: CMD2 executes if and only if CMD1 returns a non-zero exit status.
- 
 #### Bash Conditionals
 To compare strings use: =, !=, <, >  
 To compare integers: -eq, -ne, -lt, -gt, -le, -ge  
@@ -172,3 +163,13 @@ sh - Bourne shell  (Note: bash = Bourne-Again SHell)
 ksh - Korn shell  
 csh - C shell  
 tcsh - Successor to the C shell  
+
+#### Misc Bash process details to remember
+PID - Process group ID. A unique identifier that represents a 'process group' during its lifetime.  
+Single quotes suppress all interpretation of a sequence of characters, while double quotes suppress most but not all interpretation ($, ', \, *, @, and ! when history expansion is enabled).  
+Pipeline format: ['time' ['-p']] ['!'] COMMAND1 ['|' COMMAND2 ...], where 'time' prints timing statistics.   
+Control operator '&' following a command executes the command asynchronously in a subshell (i.e., in the background).   
+Commands separated by ';' execute sequentially.  
+AND execution CMD1 && CMD2: CMD2 executes if and only if CMD1 returns exit status 0.  
+OR execution CMD1 || CMD2: CMD2 executes if and only if CMD1 returns a non-zero exit status.  
+ 
