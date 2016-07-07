@@ -117,7 +117,7 @@ The functions below are called with simply "foo" or "bar."
     uniq file.txt       # Print unique lines in file.txt
     uniq -d file.txt    # Print repeated lines (-d option) in file.txt (excludes repeated empty lines)
     cut -d ',' -f 1 file.txt    # Print first column before ',' character
-    sed -i '.bak' 's/std/OMG/g' file.txt   # Replace std w/OMG in file.txt & save backup w/.bak extension (file.txt.bak)
+    sed -i '.bak' 's/std/OMG/g' file.txt   # Replace std w/OMG & save file.txt backup as file.txt.bak
     grep "^foo.*bar$" file.txt   # Print all lines of file.txt which begin w/foo and end w/bar
     grep -c "^foo.*bar$" file.txt   # Print a count of the number of matching lines instead of the text
     grep -F "foobar" file.txt    # Print lines containing exact string
@@ -131,6 +131,7 @@ The functions below are called with simply "foo" or "bar."
 
 #### Bash Help for builtin shell commands 
 Note: Builtin Bash shell commands are not covered in man pages.  
+
     help              # Output includes list of Bash commands
     help help         # Prints help short synopsis
     help for          # Print help for keyword "for"
@@ -159,10 +160,11 @@ Info - A stand-alone program designed to read Info files, which are GNU Project 
     info --apropos bash   # Returns list of indices of all manuals containing the string "bash" 
 
 #### Other popular shells
-sh - Bourne shell  (Note: bash = Bourne-Again SHell)
-ksh - Korn shell  
-csh - C shell  
-tcsh - Successor to the C shell  
+
+    sh     # Bourne shell  (Note: bash = Bourne-Again SHell)
+    ksh    # Korn shell  
+    csh    # C shell  
+    tcsh   # Successor to the C shell  
 
 #### Misc Bash process details to remember
 PID - Process group ID. A unique identifier that represents a 'process group' during its lifetime.  
