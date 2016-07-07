@@ -114,11 +114,11 @@ The functions below are called with simply "foo" or "bar."
     head -n 5 file.txt  # Print the first 5 lines of file.txt
     sort file.txt       # Print sorted contents of file.txt (empty lines are printed first)
     uniq file.txt       # Print unique lines in file.txt
-    uniq -d file.txt    # Print repeated lines (-d option) in file.txt (excludes repeated empty lines)
+    uniq -d file.txt    # Print repeated lines (-d option) in file.txt (excludes empty lines)
     cut -d ',' -f 1 file.txt    # Print first column before ',' character
     sed -i '.bak' 's/std/OMG/g' file.txt   # Replace std w/OMG & save file.txt backup as file.txt.bak
     grep "^foo.*bar$" file.txt   # Print all lines of file.txt which begin w/foo and end w/bar
-    grep -c "^foo.*bar$" file.txt   # Print a count of the number of matching lines instead of the text
+    grep -c "^foo.*bar$" file.txt   # Print a count of matching lines instead of the text
     grep -F "foobar" file.txt    # Print lines containing exact string
     fgrep "foobar" file.txt      # Print lines containing exact string (same as grep -F)
 
@@ -143,7 +143,7 @@ Apropros - Searches the whatis database for strings
     apropos <string>       # Search whatis database for <string>
     apropos bash           # Returns bash(1) and bashbug(1)
     apropos csh            # Returns tcsh (C shell)
-    apropos info | grep '^info.*('   # Returns list of files with title "info" and internal keyword "info"  
+    apropos info | grep '^info.*('   # Return file list w/title "info" & internal "info"  
 
 Man - Formats and displays on-line manual pages  
 
@@ -151,12 +151,12 @@ Man - Formats and displays on-line manual pages
     man man                # Returns man page for man  
     man grep               # Returns man page for grep 
 
-Info - A stand-alone program designed to read Info files, which are GNU Project online manuals in the Info format.  
+Info - Reads GNU Project online manuals in the Info format.  
     
     info info             # Returns info documentation and help on how to use Info  
-    info bash             # Returns an introduction to features of the Bash shell (Very long and detailed)  
+    info bash             # Returns an intro to Bash shell (Very long and detailed)  
     info bash 'Bash Features'   # Returns a subsection of "info bash"
-    info --apropos bash   # Returns list of indices of all manuals containing the string "bash" 
+    info --apropos bash   # Returns list of all manuals containing the string "bash" 
 
 #### Other popular shells
 
