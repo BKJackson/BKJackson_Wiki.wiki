@@ -7,8 +7,8 @@
 * Pipeline format: ['time' ['-p']] ['!'] COMMAND1 ['|' COMMAND2 ...], where 'time' prints timing statistics.   
 * Control operator '&' following a command executes the command asynchronously in a subshell (i.e., in the background).   
 * Commands separated by ';' execute sequentially.  
-* AND execution operator CMD1 && CMD2: CMD2 executes if and only if CMD1 returns exit status 0.
-* OR execution operator CMD1 || CMD2: CMD2 executes if and only if CMD1 returns a non-zero exit status.
+* AND execution CMD1 && CMD2: CMD2 executes if and only if CMD1 returns exit status 0.
+* OR execution CMD1 || CMD2: CMD2 executes if and only if CMD1 returns a non-zero exit status.
  
 #### Bash Conditionals
 To compare strings use: =, !=, <, >  
@@ -17,6 +17,14 @@ To compare expressions: !, -a, -o (not, and, or)
 Booleans: 0, 1, (>0 means error occurred)  
 Compound expressions: &&, !!  
 
+#### Grouping Bash commands
+( command; command;...) : creates a subshell environment. Parentheses are operators, not required to be separated from the list by whitespace.    
+{ command; command; } : executes commands in current shell. Braces are reserved words, must be separated from the list by whitespace.  
+
+#### Expansion parameters
+Many types of expansion parameters exist.   
+* See "info bash"
+ 
 #### Bash Flow Control: if/then/else/fi 
     if [ $Name != $USER ] && [ "$Age" -eq 15 ]
     then
@@ -81,6 +89,15 @@ Like a while [not true] loop
         break
    done
 
+#### Bash select/do/done
+Similar to a for loop that executes for each item in a list.  
+
+    select fname in *;
+    do 
+        echo You picked $fname 
+        break;
+    done
+
 #### Bash Functions
 With or without the keyword "function."    
 Note that an integer is returned like in C++ and no semicolons are used to terminate statements.  
@@ -115,6 +132,12 @@ The functions below are called with simply "foo" or "bar."
     grep -F "foobar" file.txt    # Print lines containing exact string
     fgrep "foobar" file.txt      # Print lines containing exact string (same as grep -F)
 
+#### Bash redirections
+'/dev/tcp/HOST/PORT' If HOST is a valid hostname or Internet address, and PORT is an integer port number or service name, Bash attempts to open a TCP connection to the corresponding socket.  
+
+'/dev/udp/HOST/PORT' If HOST is a valid hostname or Internet address, and PORT is an integer port number or service name, Bash attempts to open a UDP connection to the corresponding socket.  
+
+
 #### Bash Help for builtin shell commands 
 Note: Builtin Bash shell commands are not covered in man pages.  
     help              # Output includes list of Bash commands
@@ -129,6 +152,7 @@ Apropros - Searches the whatis database for strings
     apropos <string>       # Search whatis database for <string>
     apropos bash           # Returns bash(1) and bashbug(1)
     apropos csh            # Returns tcsh (C shell)
+    apropos info | grep '^info.*('   # Returns list of files with title "info" and internal keyword "info"  
 
 Man - Formats and displays on-line manual pages  
 
@@ -139,8 +163,9 @@ Man - Formats and displays on-line manual pages
 Info - A stand-alone program designed to read Info files, which are GNU Project online manuals in the Info format.  
     
     info info             # Returns info documentation and help on how to use Info  
-    info bash             # Returns an introduction to features of the Bash shell  
-
+    info bash             # Returns an introduction to features of the Bash shell (Very long and detailed)  
+    info bash 'Bash Features'   # Returns a subsection of "info bash"
+    info --apropos bash   # Returns list of indices of all manuals containing the string "bash" 
 
 #### Other popular shells
 sh - Bourne shell  (Note: bash = Bourne-Again SHell)
