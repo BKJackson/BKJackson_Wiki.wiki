@@ -1,4 +1,4 @@
-#### Bash Tutorials
+#### Bash Tutorials (#!/bin/bash)
 [Learn Bash in Y Minutes](https://learnxinyminutes.com/docs/bash/)  
 
 #### Bash Conditionals
@@ -11,6 +11,14 @@ Compound expressions: &&, !!
 #### Grouping Bash commands
 ( command; command;...) : creates a subshell environment. Parentheses are operators, not required to be separated from the list by whitespace.    
 { command; command; } : executes commands in current shell. Braces are reserved words, must be separated from the list by whitespace.  
+
+#### Combining commands  
+    # Substitute commands in other commands with $()
+    # Print list of files in current directory
+    echo "There are $(ls | wc -l) items here."
+
+    # Print list of files with .txt extension
+    ls -l | grep "\.txt" 
 
 #### Expansion parameters
 Many types of expansion parameters exist. See "info bash."   
