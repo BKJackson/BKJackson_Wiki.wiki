@@ -19,7 +19,7 @@ Compound expressions: &&, !!
     fi
 
 #### Bash case/in/esac 
-Similar to switch in C++ and Java
+Similar to switch in C++ and Java  
     case "$Variable" in
         #List patterns for the conditions you want to meet
         0) echo "There is a zero.";;
@@ -28,7 +28,7 @@ Similar to switch in C++ and Java
     esac
 
 #### Bash for/do/done loop
-Note the many ways to set up loop condition
+Note the many ways to set up loop condition  
     # Traditional for loop
     for ((a=1; a <= 3; a++))
     do
