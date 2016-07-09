@@ -63,6 +63,7 @@ Saving PIL image to TIFF format:
 
 #### Anaconda & Conda
 [Official Conda docs](http://conda.pydata.org/docs/index.html)  
+[Anaconda Navigator](https://docs.continuum.io/anaconda/navigator) Replaces old Launcher app.  
 [Managing Python with Conda](http://conda.pydata.org/docs/py2or3.html)  
 
     $ conda search --outdated
