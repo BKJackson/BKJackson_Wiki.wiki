@@ -14,6 +14,7 @@
 #### Latent Dirichlet Allocation
 [Introduction to Latent Dirichlet Allocation](http://blog.echen.me/2011/08/22/introduction-to-latent-dirichlet-allocation/)      
 [A Hybrid lda2vec Algorithm](http://multithreaded.stitchfix.com/blog/2016/05/27/lda2vec/#topic=38&lambda=1&term=) Chris Moody   
+[pyLDAvis](https://pyldavis.readthedocs.io/en/latest/readme.html) Designed to help users interpret the topics in a topic model that has been fit to a corpus of text data. The package extracts information from a fitted LDA topic model to inform an interactive web-based visualization.    
 
 #### Regular Expressions 
 [Google Summary of Regular Expressions](https://developers.google.com/edu/python/regular-expressions)  
