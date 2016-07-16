@@ -34,7 +34,7 @@ Python tutorials by Thomas Lecocq (see more on his blog):
 [Seismic Image Processing for Geologic Faults](https://github.com/BKJackson/ipf)  
 
 ### Time Series  
-[Time-Contrastive Learning for Latent Variable Models](http://www.inference.vc/temporal-contrastive-learning-for-latent-variable-models/) Review of paper by Hyvärinen and Morioka (2016).       
+[Time-Contrastive Learning for Latent Variable Models](http://www.inference.vc/temporal-contrastive-learning-for-latent-variable-models/) Review of paper by Hyvärinen and Morioka (2016). TCL trains a classifier that looks at a datapoint and guesses what part of the time series it came from.        
 [Autocorrelation](http://www.alanzucconi.com/2016/06/06/autocorrelation-function/)  
 
 ### INT Geotoolkit (Commercial)  
