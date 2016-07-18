@@ -54,6 +54,8 @@ Saving PIL image to TIFF format:
 [Open Sourcing a Python Project the Right Way](https://jeffknupp.com/blog/2013/08/16/open-sourcing-a-python-project-the-right-way/) Jeff Knupp  
 [A Python Project Skeleton](http://learnpythonthehardway.org/book/ex46.html) From Learn Python the Hard Way (book)  
 [Structuring Your Python Project](http://docs.python-guide.org/en/latest/writing/structure/) From The Hitchhiker's Guide to Python (book)             
+[A Sample Python Repo](https://github.com/kennethreitz/samplemod) Kenneth Reitz    
+
 
 #### OOP in Python  
 [Python Practice Book](http://anandology.com/python-practice-book/index.html) Lean, simple book. Includes OOP and functional programming.  
