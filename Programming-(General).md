@@ -9,3 +9,7 @@ See also, [Peter Norvig's homepage.](http://norvig.com)
 
 #### Object Relational Mapping (ORM)
 [ORM Wikipedia](https://en.wikipedia.org/wiki/Object-relational_mapping) A programming technique for converting data between incompatible type systems in object-oriented programming languages.   
+
+#### Software Copyright 
+[Creative Commons](https://creativecommons.org) Creative Commons helps you legally share your knowledge and creativity.   
+
