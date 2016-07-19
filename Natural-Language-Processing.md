@@ -37,10 +37,11 @@
 [UW DeepDive Infrastructure Github](https://github.com/UW-Deepdive-Infrastructure)  
 [Hazy Research Github](https://github.com/HazyResearch) Chris Ré's github repo  
 
-#### Apps
+#### NLP Apps
 [corpkit: a GUI tool for investigating text](http://interrogator.github.io/corpkit/)  
 [lazysummary](http://lazysummary.com) Summarize any PDF. Reduce by as much as 90%. Uses Chrome.  
+[Gender Decoder for Job Ads](http://gender-decoder.katmatfield.com) A quick app to check whether a job advert has  linguistic gender-coding.   
 
-#### Courses 
+#### NLP Courses 
 [Stanford - Foundations of Statistical Natural Language Processing](http://nlp.stanford.edu/fsnlp/) Manning and Schutze.  
 [Natural Language Processing](http://web.stanford.edu/~jurafsky/NLPCourseraSlides.html) Dan Jurafsky and Christopher Manning's Stanford Coursera course slides.  
