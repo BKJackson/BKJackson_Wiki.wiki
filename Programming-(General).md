@@ -13,3 +13,5 @@ See also, [Peter Norvig's homepage.](http://norvig.com)
 #### Software Copyright 
 [Creative Commons](https://creativecommons.org) Creative Commons helps you legally share your knowledge and creativity.   
 
+#### Fun Stuff
+[Graal & Truffle](https://medium.com/@octskyward/graal-truffle-134d8f28fb69#.af6mvtdl1) An obscure research project could radically accelerate innovation in programming language design     
