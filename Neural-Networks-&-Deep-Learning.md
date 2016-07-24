@@ -16,6 +16,9 @@
 [NTM-Lasagne: A Library for Neural Turing Machines in Lasagne](https://medium.com/snips-ai/ntm-lasagne-a-library-for-neural-turing-machines-in-lasagne-2cdce6837315#.gty844alz) Blog post by Tristan Deleu.   
 [Awesome Recurrent Neural Networks](https://github.com/aidangomez/awesome-rnn) A curated list of resources dedicated to recurrent neural networks   
 
+#### Visualization of Neural Networks  
+[Visual Analysis for RNNs and LSTMs](http://lstm.seas.harvard.edu)   
+
 #### TensorFlow
 [TensorFlow:Large-Scale Machine Learning on Heterogeneous Distributed Systems]
 (http://download.tensorflow.org/paper/whitepaper2015.pdf) Abadi et al. (2015) white paper by the Google TensorFlow team. **Read this first**  
