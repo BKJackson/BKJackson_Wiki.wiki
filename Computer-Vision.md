@@ -12,3 +12,4 @@ Note: Part of GeoDa Center at Arizona State U.
 [Deep Learning for Computer Vision with Caffe and cuDNN](https://devblogs.nvidia.com/parallelforall/deep-learning-computer-vision-caffe-cudnn/)  
 
 #### Courses
+[RIT Introduction to Digital Image Processing](https://www.cis.rit.edu/class/simg782) Taught by Harvey Rhody.    
