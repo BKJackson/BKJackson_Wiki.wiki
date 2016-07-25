@@ -31,3 +31,6 @@ Elasticsearch is an open source project built in Java that acts as a database an
 [Elasticsearch at Yelp](http://engineeringblog.yelp.com/2015/10/elastalert-alerting-at-scale-with-elasticsearch.html) We decided to use Elasticsearch for indexing our logs for fast retrieval, powerful search tools and great visualizations.  With ELK, we are able to parse and ingest logs, store them, create dashboards for them, and perform full text search on them.   
 [Scaling Elasticsearch to Hundreds of Developers](http://engineeringblog.yelp.com/2014/11/scaling-elasticsearch-to-hundreds-of-developers.html) Yelp uses Elasticsearch to rapidly prototype and launch new search applications.  
 [Beginner's Guide to ElasticSearch](https://www.codementor.io/javascript/tutorial/getting-started-with-elasticsearch) JavaScript Tutorial  
+
+#### SQL  
+[Databases and SQL](http://swcarpentry.github.io/sql-novice-survey/) Tutorial by Software Carpentry. (~4 hour lesson plan)   
