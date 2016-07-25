@@ -49,6 +49,9 @@ Saving PIL image to TIFF format:
 [Open Sourcing a Python Project the Right Way](https://jeffknupp.com/blog/2013/08/16/open-sourcing-a-python-project-the-right-way/)  
 [Separate IO from Algorithms](http://www.machinalis.com/blog/separate-io-from-algorithms/) Tips for creating easy-to-maintain code.   
 
+#### Pandas
+[Combining DataFrames with Pandas](http://www.datacarpentry.org/python-ecology-lesson/04-merging-data) Tutorial includes writing joins, saving new DataFrames.  By Data Carpentry.   
+
 #### Python Project Boilerplates
 [Python Boilerplate Template](https://pypi.python.org/pypi/python_boilerplate_template)   
 [Open Sourcing a Python Project the Right Way](https://jeffknupp.com/blog/2013/08/16/open-sourcing-a-python-project-the-right-way/) Jeff Knupp  
