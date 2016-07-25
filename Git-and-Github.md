@@ -7,3 +7,6 @@ https://discussions.apple.com/thread/6687771?start=0&tstart=0
 #### Documentation
 [Git Official Docs](https://git-scm.com/doc)  
 [Understanding the GitHub Workflow](https://guides.github.com/introduction/flow/)
+
+#### Tutorials  
+[Version Control with Git](http://swcarpentry.github.io/git-novice/) From Software Carpentry (~3 hour lesson plan)     
