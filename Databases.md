@@ -33,4 +33,6 @@ Elasticsearch is an open source project built in Java that acts as a database an
 [Beginner's Guide to ElasticSearch](https://www.codementor.io/javascript/tutorial/getting-started-with-elasticsearch) JavaScript Tutorial  
 
 #### SQL  
-[Databases and SQL](http://swcarpentry.github.io/sql-novice-survey/) Tutorial by Software Carpentry. (~4 hour lesson plan)   
+[Databases and SQL](http://swcarpentry.github.io/sql-novice-survey/) Tutorial by Software Carpentry. (~4 hour lesson plan)  
+[Programming with SQL Databases](http://swcarpentry.github.io/sql-novice-survey/10-prog/) Tutorial on using Python with SQlite3 (~45 minutes)   
+  
