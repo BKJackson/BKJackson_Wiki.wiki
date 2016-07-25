@@ -1,0 +1,1 @@
+[Intro to Cloud Computing for Genomics](https://github.com/datacarpentry/cloud-genomics/tree/gh-pages/lessons) From Data Carpentry.  
