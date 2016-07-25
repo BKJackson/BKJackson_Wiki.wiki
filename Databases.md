@@ -35,4 +35,5 @@ Elasticsearch is an open source project built in Java that acts as a database an
 #### SQL  
 [Databases and SQL](http://swcarpentry.github.io/sql-novice-survey/) Tutorial by Software Carpentry. (~4 hour lesson plan)  
 [Programming with SQL Databases](http://swcarpentry.github.io/sql-novice-survey/10-prog/) Tutorial on using Python with SQlite3 (~45 minutes)   
+[Data Management with SQL](http://www.datacarpentry.org/sql-ecology-lesson/) Data Carpentry Tutorial w/4 lessons    
   
