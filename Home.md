@@ -17,3 +17,5 @@
 9. [Java](https://github.com/BKJackson/BKJackson_Wiki/wiki/Java)  
 
 10. [Scala](https://github.com/BKJackson/BKJackson_Wiki/wiki/Scala)  
+
+11. [Cloud Computing](https://github.com/BKJackson/BKJackson_Wiki/wiki/Cloud-Computing)  
