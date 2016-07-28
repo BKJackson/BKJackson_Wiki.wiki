@@ -37,6 +37,7 @@ Saving PIL image to TIFF format:
 [Spark Programming Guide](https://spark.apache.org/docs/0.9.0/scala-programming-guide.html)  
 [Python Generator comprehensions](http://nedbatchelder.com//blog/201605/generator_comprehensions.html)  
 [Speeding up Python with Numba - Examples](http://numba.pydata.org/numba-doc/dev/user/examples.html)  
+[Scipy Lecture Notes](http://www.scipy-lectures.org) Handy collection of quick tutorials.   
 
 #### Programming in Python
 [The Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)  
