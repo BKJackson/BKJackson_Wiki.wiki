@@ -50,6 +50,19 @@ Saving PIL image to TIFF format:
 [Open Sourcing a Python Project the Right Way](https://jeffknupp.com/blog/2013/08/16/open-sourcing-a-python-project-the-right-way/)  
 [Separate IO from Algorithms](http://www.machinalis.com/blog/separate-io-from-algorithms/) Tips for creating easy-to-maintain code.   
 
+#### Python, Unicode, & Character Sets
+[Python 3.5.2 Unicode HOWTO](https://docs.python.org/3.5/howto/unicode.html) Python Docs  
+[The Absolute Minimum Every Software Developer Absolutely, Positively Must Know About Unicode and Character Sets](http://joelonsoftware.com/articles/Unicode.html) Joel Spolsky (2003) Might be a bit out of date.  
+[Pragmatic Unicode, or, How do I stop the pain?](http://nedbatchelder.com/text/unipain.html)      
+
+    # str: a sequence of bytes
+    my_string = "Hello World" 
+    type(my_string)   # <type 'str'>
+
+    # unicode: a sequence of code points (unicode)
+    my_unicode = u"Hi \u2119\u01b4\u2602\u210c\xf8\u1f24"
+    type(my_unicode)  # <type 'unicode'> 
+
 #### Pandas
 [Combining DataFrames with Pandas](http://www.datacarpentry.org/python-ecology-lesson/04-merging-data) Tutorial includes writing joins, saving new DataFrames.  By Data Carpentry.   
 
