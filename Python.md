@@ -1,6 +1,10 @@
 #### Python Subpages
 * [Python Web Development](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-Web-Development)  
 
+#### Python & NLP
+[Introduction to Natural Language Processing with Python](https://www.youtube.com/watch?v=IMKweOTFjXw) Jess Bowden, May 31, 2016  
+[PDFMiner](http://euske.github.io/pdfminer/index.html) Python PDF parser and analyzer.  
+
 #### Python Regular Expression Matching
 \* : match zero or more  
 \+ : match one or more  
@@ -21,38 +25,6 @@ Using re.compile(), search(), findall(), and group():
     mo = phoneNumRegex.search('My number is 415-555-4242.')   # Returns first instance
     print('Phone number found: ' + mo.group())
     phoneNumRegex.findall('Cell: 415-555-9999 Work: 212-555-0000') # Returns a list of strings  
-
-#### Python & NLP
-[Introduction to Natural Language Processing with Python](https://www.youtube.com/watch?v=IMKweOTFjXw) Jess Bowden, May 31, 2016  
-[PDFMiner](http://euske.github.io/pdfminer/index.html) Python PDF parser and analyzer.       
-
-#### Saving Images with PIL (Python Imaging Library)  
-scipy.misc.toimage followed by PIL Image.save() is nearly 2x faster than skimage.io.imsave or scipy.misc.imsave.  Also, skimage.io.imsave and scipy.misc.imsave do not easily pass parameters to underlying image save methods, including pil plugin. (Added: 3/16/2016)
-
-Saving PIL image to TIFF format: 
-- Following TIFF compression options throw error "encoder error -2 when writing image file": jpeg, tif_jpeg, tiff_ccitt, tiff_raw_16, group3, group4, tiff_adobe_deflate, tiff_thunderscan, tiff_deflate, tiff_sgilog, tiff_sgilog24  
-- Only TIFF compression options that work for input 150 KB image: Default/None (14,792 KB), raw (14,792 KB), tiff_lzw (184 KB, no detail info), packbits (477 KB, no detail info)  
-
-### Misc Python Topics  
-[Creative tips and tricks for Matplotlib with examples] (http://www.labri.fr/perso/nrougier/teaching/matplotlib/matplotlib.html), by N. Rougier.  
-[Awesome Python](https://github.com/vinta/awesome-python) A curated list of awesome Python frameworks, libraries, software and resources.  
-[Streamparse](https://github.com/Parsely/streamparse) Lets you run Python code against real-time streams of data with Apache Storm.  
-[PySpark Python Programming Guide](https://spark.apache.org/docs/0.9.0/python-programming-guide.html)  
-[Spark Programming Guide](https://spark.apache.org/docs/0.9.0/scala-programming-guide.html)  
-[Python Generator comprehensions](http://nedbatchelder.com//blog/201605/generator_comprehensions.html)  
-[Speeding up Python with Numba - Examples](http://numba.pydata.org/numba-doc/dev/user/examples.html)  
-[Scipy Lecture Notes](http://www.scipy-lectures.org) Handy collection of quick tutorials.   
-
-#### Programming in Python
-[The Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)  
-[Porting Python 2 code to Python 3](http://www.diveintopython3.net/porting-code-to-python-3-with-2to3.html) Includes handy, easy-to-skim tables with equivalent Python 2 and 3 commands.  
-[How To Package Your Python Code](https://python-packaging.readthedocs.org/en/latest/) Hello, world! level tutorial.    
-[Automate the Boring Stuff with Python](https://automatetheboringstuff.com)   
-[Problem Solving with Algorithms and Data Structures in Python](http://interactivepython.org/runestone/static/pythonds/index.html)  
-[The Hitchhiker’s Guide to Python](https://python-guide.readthedocs.io/en/latest/) Includes coding style, OOP, web dev, more.   
-[Python progression path - From apprentice to guru](http://stackoverflow.com/questions/2573135/python-progression-path-from-apprentice-to-guru)    
-[Open Sourcing a Python Project the Right Way](https://jeffknupp.com/blog/2013/08/16/open-sourcing-a-python-project-the-right-way/)  
-[Separate IO from Algorithms](http://www.machinalis.com/blog/separate-io-from-algorithms/) Tips for creating easy-to-maintain code.   
 
 #### Unicode, & Character Sets
 [Python 3.5.2 Unicode HOWTO](https://docs.python.org/3.5/howto/unicode.html) Python Docs  
@@ -104,7 +76,36 @@ Facts of Life
 #2: Need more than 256 symbols  
 #3: Need both bytes and unicode  
 #4: Can't infer encodings, so figure out how you're going to get that information.  
-#5: Declared encodings can be wrong     
+#5: Declared encodings can be wrong         
+
+#### Saving Images with PIL (Python Imaging Library)  
+scipy.misc.toimage followed by PIL Image.save() is nearly 2x faster than skimage.io.imsave or scipy.misc.imsave.  Also, skimage.io.imsave and scipy.misc.imsave do not easily pass parameters to underlying image save methods, including pil plugin. (Added: 3/16/2016)
+
+Saving PIL image to TIFF format: 
+- Following TIFF compression options throw error "encoder error -2 when writing image file": jpeg, tif_jpeg, tiff_ccitt, tiff_raw_16, group3, group4, tiff_adobe_deflate, tiff_thunderscan, tiff_deflate, tiff_sgilog, tiff_sgilog24  
+- Only TIFF compression options that work for input 150 KB image: Default/None (14,792 KB), raw (14,792 KB), tiff_lzw (184 KB, no detail info), packbits (477 KB, no detail info)  
+
+### Misc Python Topics  
+[Creative tips and tricks for Matplotlib with examples] (http://www.labri.fr/perso/nrougier/teaching/matplotlib/matplotlib.html), by N. Rougier.  
+[Awesome Python](https://github.com/vinta/awesome-python) A curated list of awesome Python frameworks, libraries, software and resources.  
+[Streamparse](https://github.com/Parsely/streamparse) Lets you run Python code against real-time streams of data with Apache Storm.  
+[PySpark Python Programming Guide](https://spark.apache.org/docs/0.9.0/python-programming-guide.html)  
+[Spark Programming Guide](https://spark.apache.org/docs/0.9.0/scala-programming-guide.html)  
+[Python Generator comprehensions](http://nedbatchelder.com//blog/201605/generator_comprehensions.html)  
+[Speeding up Python with Numba - Examples](http://numba.pydata.org/numba-doc/dev/user/examples.html)  
+[Scipy Lecture Notes](http://www.scipy-lectures.org) Handy collection of quick tutorials.   
+
+#### Programming in Python
+[The Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)  
+[Porting Python 2 code to Python 3](http://www.diveintopython3.net/porting-code-to-python-3-with-2to3.html) Includes handy, easy-to-skim tables with equivalent Python 2 and 3 commands.  
+[How To Package Your Python Code](https://python-packaging.readthedocs.org/en/latest/) Hello, world! level tutorial.    
+[Automate the Boring Stuff with Python](https://automatetheboringstuff.com)   
+[Problem Solving with Algorithms and Data Structures in Python](http://interactivepython.org/runestone/static/pythonds/index.html)  
+[The Hitchhiker’s Guide to Python](https://python-guide.readthedocs.io/en/latest/) Includes coding style, OOP, web dev, more.   
+[Python progression path - From apprentice to guru](http://stackoverflow.com/questions/2573135/python-progression-path-from-apprentice-to-guru)    
+[Open Sourcing a Python Project the Right Way](https://jeffknupp.com/blog/2013/08/16/open-sourcing-a-python-project-the-right-way/)  
+[Separate IO from Algorithms](http://www.machinalis.com/blog/separate-io-from-algorithms/) Tips for creating easy-to-maintain code.   
+
 
 #### Pandas
 [Combining DataFrames with Pandas](http://www.datacarpentry.org/python-ecology-lesson/04-merging-data) Tutorial includes writing joins, saving new DataFrames.  By Data Carpentry.   
