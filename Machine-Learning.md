@@ -27,6 +27,7 @@
 [Organizing an ML Project Portfolio](https://www.dataquest.io/blog/data-science-portfolio-machine-learning/) Covers git setup, python, etc.  
 
 #### Engineering
+[API First for Data Science](http://engineering.pivotal.io/post/api-first-for-data-science/) Pivotal Labs    
 [Non-Mathematical Feature Engineering techniques for Data Science](https://codesachin.wordpress.com/2016/06/25/non-mathematical-feature-engineering-techniques-for-data-science/) The biggest gains usually come from being smart about representing data, rather than using some sort of complex algorithm.   
 
 #### Books
