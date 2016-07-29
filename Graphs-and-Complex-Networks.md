@@ -1,3 +1,7 @@
+#### Trees
+[Degrees of separation on a tree algorithm](https://medium.com/@sienaduplan/degrees-of-separation-on-a-tree-algorithm-802d3deb7680#.t930xogya) Siena Duplan      
+
+
 #### Social Relationship Modeling
 [Relationship modeling networks (NAACL 2016)](https://github.com/miyyer/rmn)  
 
