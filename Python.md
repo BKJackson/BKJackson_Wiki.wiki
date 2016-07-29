@@ -4,7 +4,7 @@
 #### Python & NLP
 [Introduction to Natural Language Processing with Python](https://www.youtube.com/watch?v=IMKweOTFjXw) Jess Bowden, May 31, 2016  
 [PDFMiner](http://euske.github.io/pdfminer/index.html) Python PDF parser and analyzer.  
-[PyPDF2](https://pythonhosted.org/PyPDF2/)   
+[PyPDF2](https://pythonhosted.org/PyPDF2/) A utility to read and write PDFs with Python.      
 
 #### Python Regular Expression Matching
 \* : match zero or more  
