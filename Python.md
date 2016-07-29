@@ -55,13 +55,52 @@ Saving PIL image to TIFF format:
 [The Absolute Minimum Every Software Developer Absolutely, Positively Must Know About Unicode and Character Sets](http://joelonsoftware.com/articles/Unicode.html) Joel Spolsky (2003) Might be a bit out of date.  
 [Pragmatic Unicode, or, How do I stop the pain?](http://nedbatchelder.com/text/unipain.html)      
 
-    # str: a sequence of bytes
+    # Python 3: str: a sequence of bytes
     my_string = "Hello World" 
-    type(my_string)   # <type 'str'>
+    type(my_string)   # <class 'str'>
+    my_bytes = b"Hello World"   # <class 'bytes'>
+    "Hello" == b"Hello"  # False
 
     # unicode: a sequence of code points (unicode)
+    # Note: u = 4 hex units, U = 8 hex units
     my_unicode = u"Hi \u2119\u01b4\u2602\u210c\xf8\u1f24"
     type(my_unicode)  # <type 'unicode'> 
+
+    # .encode() and .decode()
+    my_unicode.encode()  # Converts unicode to bytes. Only meant for unicode!
+    my_string.decode()   # Converts bytes to unicode. Only meant for bytes going to unicode!
+
+    # Moving between bytes and unicode, and back again.
+    # Note: 'ascii' encoding can only handle 127 characters, unlike utf-8.
+    my_utf8 = my_unicode.encode('utf-8')
+    my_unicode2 = my_utf8.decode('utf-8')
+
+    # Error handling options (similar with .decode())
+    my_unicode.encode('ascii', 'replace')
+    my_unicode.encode('ascii', 'xmlcharrefreplace')
+    my_unicode.encode('ascii', 'ignore')
+
+    # Reading files
+    # Reading in default text mode will return a unicode string
+    open("hello.txt", "r").read()   # Returns unicode
+    # Reading in binary mode returns a byte string
+    open("hello.txt", "rb").read()  # Returns bytes
+    # Reading a file encoded in utf-8, you'll get the correct unicode encoding
+    open("hi_utf8.txt", "r", encoding="utf-8").read()    # Returns unicode
+    # Reading a file encoded in utf-f using "rb" returns bytes
+    open("hi_utf8.txt", "rb").read()     # Returns bytes
+
+Pro Tips   
+Pro tip #1: Bytes on the outside, unicode on the inside. Encode and decode at edges. 
+Pro tip #2: Know whether you have a byte or unicode string. Other types of encodings: utf-8, iso8859-1 (read: iso Latin 1)  
+Pro tip #3: Test your unicode in some kind of generator.     
+
+Facts of Life  
+#1: I/O is always bytes  
+#2: Need more than 256 symbols  
+#3: Need both bytes and unicode  
+#4: Can't infer encodings, so figure out how you're going to get that information.  
+#5: Declared encodings can be wrong     
 
 #### Pandas
 [Combining DataFrames with Pandas](http://www.datacarpentry.org/python-ecology-lesson/04-merging-data) Tutorial includes writing joins, saving new DataFrames.  By Data Carpentry.   
