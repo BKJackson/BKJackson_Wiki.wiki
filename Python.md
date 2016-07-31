@@ -73,11 +73,11 @@ Pro tip #2: Know whether you have a byte or unicode string. Other types of encod
 Pro tip #3: Test your unicode in some kind of generator.     
 
 Facts of Life  
-#1: I/O is always bytes  
-#2: Need more than 256 symbols  
-#3: Need both bytes and unicode  
-#4: Can't infer encodings, so figure out how you're going to get that information.  
-#5: Declared encodings can be wrong    
+1: I/O is always bytes  
+2: Need more than 256 symbols  
+3: Need both bytes and unicode  
+4: Can't infer encodings, so figure out how you're going to get that information.  
+5: Declared encodings can be wrong    
 
 #### Saving Images with PIL (Python Imaging Library)  
 scipy.misc.toimage followed by PIL Image.save() is nearly 2x faster than skimage.io.imsave or scipy.misc.imsave.  Also, skimage.io.imsave and scipy.misc.imsave do not easily pass parameters to underlying image save methods, including pil plugin. (Added: 3/16/2016)
