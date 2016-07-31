@@ -68,7 +68,7 @@ Using re.compile(), search(), findall(), and group():
     open("hi_utf8.txt", "rb").read()     # Returns bytes
 
 Pro Tips   
-Pro tip #1: Bytes on the outside, unicode on the inside. Encode and decode at edges. 
+Pro tip #1: Bytes on the outside, unicode on the inside. Encode and decode at edges.  
 Pro tip #2: Know whether you have a byte or unicode string. Other types of encodings: utf-8, iso8859-1 (read: iso Latin 1)  
 Pro tip #3: Test your unicode in some kind of generator.     
 
@@ -77,7 +77,7 @@ Facts of Life
 #2: Need more than 256 symbols  
 #3: Need both bytes and unicode  
 #4: Can't infer encodings, so figure out how you're going to get that information.  
-#5: Declared encodings can be wrong         
+#5: Declared encodings can be wrong    
 
 #### Saving Images with PIL (Python Imaging Library)  
 scipy.misc.toimage followed by PIL Image.save() is nearly 2x faster than skimage.io.imsave or scipy.misc.imsave.  Also, skimage.io.imsave and scipy.misc.imsave do not easily pass parameters to underlying image save methods, including pil plugin. (Added: 3/16/2016)
