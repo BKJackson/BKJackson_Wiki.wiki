@@ -31,6 +31,7 @@
 [TensorFlow Scan Examples](http://rdipietro.github.io/tensorflow-scan-examples/) Python notebook by Rob DiPietro.  
 [The Good, Bad, & Ugly of TensorFlow](https://indico.io/blog/the-good-bad-ugly-of-tensorflow/) A survey of six months rapid evolution (+ tips/hacks and code to fix the ugly stuff)     
 [Announcing SyntaxNet: The World's Most Accurate Parser (and Parsey McParseface)]
+[The Ultimate List of TensorFlow Resources: Books, Tutorials, Libraries and More](https://hackerlists.com/tensorflow-resources/) From HackerLists.     
 
 #### SyntaxNet & Parsey McParseface
 SyntaxNet:an open-source neural network framework implemented in TensorFlow that provides a foundation for Natural Language Understanding (NLU) systems
