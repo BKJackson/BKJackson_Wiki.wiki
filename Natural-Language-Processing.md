@@ -35,7 +35,8 @@
 [Skipgram isn’t Matrix Factorisation](https://building-babylon.net/2016/05/12/skipgram-isnt-matrix-factorisation/) Ben Wilson      
 [Introducing our Hybrid lda2vec Algorithm](http://multithreaded.stitchfix.com/blog/2016/05/27/lda2vec/#topic=38&lambda=1&term=) By Chris Moody at Stitch Fix.      
 [Softmax parameterisation and optimisation](https://building-babylon.net/2016/04/25/softmax-parameterisation-and-optimisation/) Ben Wilson   
-[Making Sense of Everything with words2map](http://blog.yhat.com/posts/words2map.html) By Yhat      
+[Making Sense of Everything with words2map](http://blog.yhat.com/posts/words2map.html) By Yhat  
+[wevi: Word Embedding Visual Inspector](https://docs.google.com/document/d/1qUH1LvNcp5msoh2FEwTQAUX8KfMq2faGpNv4s4WXhgg/pub)        
 
 #### DeepDive  
 [DeepDive Home](http://deepdive.stanford.edu) DeepDive is a system to extract value from dark data. Like dark matter, dark data is the great mass of data buried in text, tables, figures, and images, which lacks structure and so is essentially unprocessable by existing software.   
