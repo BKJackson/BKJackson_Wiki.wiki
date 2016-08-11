@@ -25,6 +25,7 @@
 [Memo Akten's ML Resources](https://medium.com/@memoakten/selection-of-resources-to-learn-artificial-intelligence-machine-learning-statistical-inference-23bc56ba655#.uajy75ygn)     
 [R2D3 Video Intro to Machine Learning](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/) Nice use of d3 graphics for illustrating decision trees.   
 [Organizing an ML Project Portfolio](https://www.dataquest.io/blog/data-science-portfolio-machine-learning/) Covers git setup, python, etc.  
+[Time Series Prediction With Deep Learning in Keras](http://machinelearningmastery.com/time-series-prediction-with-deep-learning-in-python-with-keras/) Jason Brownlee      
 
 #### Engineering
 [API First for Data Science](http://engineering.pivotal.io/post/api-first-for-data-science/) Pivotal Labs    
