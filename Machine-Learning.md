@@ -40,6 +40,7 @@
 #### Courses 
 [Berkeley CS188x_1 Artificial Intelligence](https://courses.edx.org/courses/BerkeleyX/CS188x_1/1T2013/info) Semester-long course with materials hosted on edX.   
 [Andrew Ng's Coursera Machine Learning Course Video Lectures & Materials](https://class.coursera.org/ml-003/lecture)   
+[All of Andrew Ng's Machine Learning Course in Python](http://www.johnwittenauer.net/machine-learning-exercises-in-python-part-1/) John Wittenauer   
 [Notes for Andrew Ng's Stanford machine learning course](http://www.holehouse.org/mlclass/), Alex Holehouse  
 [CS 598: Algorithms for Big Data](https://courses.engr.illinois.edu/cs598csc/fa2014/), taught by Chandra Chekuri at UIUC, Fall 2014  
 [Machine Learning for Artists](http://ml4a.github.io/classes/itp-S16/) (github) ITP-NYU camp session taught by @genekogan.  
