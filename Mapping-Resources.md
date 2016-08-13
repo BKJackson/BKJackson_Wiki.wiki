@@ -21,6 +21,7 @@ From [this](http://www.slideshare.net/rajrsingh/geo-no-sql-42484582) talk.
 [Building Interactive Maps with Leaflet](http://datascienceplus.com/building-interactive-maps-with-leaflet/) Tutorial.  
 [Folium](https://github.com/python-visualization/folium) Folium builds on the data wrangling strengths of the Python ecosystem and the mapping strengths of the Leaflet.js library. Manipulate your data in Python, then visualize it in on a Leaflet map via Folium.   
 [Overview on Using Leaflet with GeoDjango for Geospatial Data Enabled Applications](http://www.tivix.com/blog/using-leaflet-geodjango-geospatial-data/) Good high-level overview of how Leaflet and GeoDjango work together for building geospatial web apps.   
+[Interactive Data Visualization of Geospatial Data using D3.js, DC.js, Leaflet.js and Python](http://adilmoujahid.com/posts/2016/08/interactive-data-visualization-geospatial-d3-dc-leaflet-python/)  
 
 ### TopoJSON  
 [TopoJSON github](https://github.com/mbostock/topojson) An extension to GeoJSON that encodes topology.  TopoJSON files are typically 80% smaller than their GeoJSON equivalents.  
