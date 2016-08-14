@@ -37,7 +37,7 @@
 [Softmax parameterisation and optimisation](https://building-babylon.net/2016/04/25/softmax-parameterisation-and-optimisation/) Ben Wilson   
 [Making Sense of Everything with words2map](http://blog.yhat.com/posts/words2map.html) By Yhat  
 [wevi: Word Embedding Visual Inspector](https://docs.google.com/document/d/1qUH1LvNcp5msoh2FEwTQAUX8KfMq2faGpNv4s4WXhgg/pub)   
-[Sebastian Ruder's take on word embeddings Part 1](http://sebastianruder.com/word-embeddings-1/index.html) [Part 2 on Softmax](http://sebastianruder.com/word-embeddings-softmax/index.html)         
+[Sebastian Ruder's take on word embeddings Part 1](http://sebastianruder.com/word-embeddings-1/index.html), [Part 2 on Softmax](http://sebastianruder.com/word-embeddings-softmax/index.html)         
 
 
 #### DeepDive  
