@@ -24,6 +24,8 @@ Code Project Apache Spark/Cassandra Tutorial Series:
 
 **Spark Related Apps & Tools**
 [Spark-config-gen](http://ehiggs.github.io/spark-config-gen/) Small web app for generating spark configuration parameters.  
+[Salt library](http://unchartedsoftware.github.io/salt/) A library for creating interactive visualizations of massive datasets. Useful for geographic data visualization. Generate with Salt and visualize with Leaflet.        
+[sparkpipe](http://unchartedsoftware.github.io/sparkpipe-core/) A modular, non-linear data pipeline framework for Apache Spark.     
 
 
 #### Elasticsearch
