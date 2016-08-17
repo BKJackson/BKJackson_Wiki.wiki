@@ -9,4 +9,5 @@ https://discussions.apple.com/thread/6687771?start=0&tstart=0
 [Understanding the GitHub Workflow](https://guides.github.com/introduction/flow/)
 
 #### Tutorials  
+[MIT Git Intro](http://fab.cba.mit.edu/classes/MAS.863/doc/tutorials/version_control/index.html) Dhruv Jain   
 [Version Control with Git](http://swcarpentry.github.io/git-novice/) From Software Carpentry (~3 hour lesson plan)     
