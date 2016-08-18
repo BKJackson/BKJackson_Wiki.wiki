@@ -17,6 +17,7 @@
 #### TeX/LaTeX Examples and Templates
 [The TeX showcase](http://www.tug.org/texshowcase/) on tug.org  
 [Free LaTeX Templates](http://www.latextemplates.com)  
+[Overleaf LaTeX templates](https://www.overleaf.com/latex/templates/)  
 
 #### LaTeX and arXiv
 [Notes on posting to the arXiv](https://math.berkeley.edu/~gbergman/papers/arXiv.html) UC Berkeley math notes  
