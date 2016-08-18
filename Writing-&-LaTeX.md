@@ -14,6 +14,10 @@
 [American Mathematical Society LaTeX Resource Page](http://www.ams.org/publications/authors/tex/amslatex)     
 [LaTeX for academics and researchers who (think they) don’t need it](https://www.tug.org/TUGboat/tb28-1/tb88flom.pdf) Peter Flom.   
 
+#### TeX/LaTeX Examples and Templates
+[The TeX showcase](http://www.tug.org/texshowcase/) on tug.org  
+[Free LaTeX Templates](http://www.latextemplates.com)  
+
 #### LaTeX and arXiv
 [Notes on posting to the arXiv](https://math.berkeley.edu/~gbergman/papers/arXiv.html) UC Berkeley math notes  
 [Submission instructions for posting to arXiv](http://front.math.ucdavis.edu/submissions) US Davis math notes  
