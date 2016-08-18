@@ -17,7 +17,7 @@
 #### LaTeX and arXiv
 [Notes on posting to the arXiv](https://math.berkeley.edu/~gbergman/papers/arXiv.html) UC Berkeley math notes  
 [Submission instructions for posting to arXiv](http://front.math.ucdavis.edu/submissions) US Davis math notes  
-   
+[Tips for Submitting to arXiv for the first time](https://mandymejia.wordpress.com/2014/09/18/tips-for-using-arxiv-for-the-first-time/) Mandy Mejia    
 
 ### MacTeX 2015   
 [MacTeX](http://www.tug.org/mactex/) Download page.   
