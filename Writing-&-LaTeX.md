@@ -14,6 +14,11 @@
 [American Mathematical Society LaTeX Resource Page](http://www.ams.org/publications/authors/tex/amslatex)     
 [LaTeX for academics and researchers who (think they) don’t need it](https://www.tug.org/TUGboat/tb28-1/tb88flom.pdf) Peter Flom.   
 
+#### LaTeX and arXiv
+[Notes on posting to the arXiv](https://math.berkeley.edu/~gbergman/papers/arXiv.html) UC Berkeley math notes  
+[Submission instructions for posting to arXiv](http://front.math.ucdavis.edu/submissions) US Davis math notes  
+   
+
 ### MacTeX 2015   
 [MacTeX](http://www.tug.org/mactex/) Download page.   
 [Fixing links and paths in MacTEX-2015 for Mac OS X El Capitan](https://tug.org/mactex/UpdatingForElCapitan.pdf) Herbert Schulz.   
