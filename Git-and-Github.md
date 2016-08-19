@@ -7,6 +7,7 @@ https://discussions.apple.com/thread/6687771?start=0&tstart=0
 #### Documentation
 [Git Official Docs](https://git-scm.com/doc)  
 [Understanding the GitHub Workflow](https://guides.github.com/introduction/flow/)
+[Git quick reference](https://git-scm.com/docs)  
 
 #### Tutorials  
 [MIT Git Intro](http://fab.cba.mit.edu/classes/MAS.863/doc/tutorials/version_control/index.html) Dhruv Jain   
