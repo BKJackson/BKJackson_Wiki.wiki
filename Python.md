@@ -3,23 +3,22 @@
 * [Python Web Development](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-Web-Development)  
 * [Python, NLP, and Working with Text](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python,-NLP,-and-Working-with-Text)  
 
-
-
-### Misc Python Topics  
+#### Python for Data Analysis
+[Scipy Lecture Notes](http://www.scipy-lectures.org) Handy collection of quick tutorials.  
+[Python's Data Science Stack](https://speakerdeck.com/jakevdp/pythons-data-science-stack-jsm-2016)  
 [Creative tips and tricks for Matplotlib with examples] (http://www.labri.fr/perso/nrougier/teaching/matplotlib/matplotlib.html), by N. Rougier.  
-[Awesome Python](https://github.com/vinta/awesome-python) A curated list of awesome Python frameworks, libraries, software and resources.  
+[Combining DataFrames with Pandas](http://www.datacarpentry.org/python-ecology-lesson/04-merging-data) Tutorial includes writing joins, saving new DataFrames.  By Data Carpentry.   
+
+#### Python and Big Data
 [Streamparse](https://github.com/Parsely/streamparse) Lets you run Python code against real-time streams of data with Apache Storm.  
 [PySpark Python Programming Guide](https://spark.apache.org/docs/0.9.0/python-programming-guide.html)  
 [Spark Programming Guide](https://spark.apache.org/docs/0.9.0/scala-programming-guide.html)  
-[Python Generator comprehensions](http://nedbatchelder.com//blog/201605/generator_comprehensions.html)  
-[Scipy Lecture Notes](http://www.scipy-lectures.org) Handy collection of quick tutorials.  
-[Python's Data Science Stack](https://speakerdeck.com/jakevdp/pythons-data-science-stack-jsm-2016)  
 
 #### Speeding up Python
 [Why Python is Slow: Looking Under the Hood](https://jakevdp.github.io/blog/2014/05/09/why-python-is-slow/)  
 [Speeding up Python with Numba - Examples](http://numba.pydata.org/numba-doc/dev/user/examples.html)  
 
-#### Programming in Python
+#### Learning Programming with Python
 [The Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)  
 [Porting Python 2 code to Python 3](http://www.diveintopython3.net/porting-code-to-python-3-with-2to3.html) Includes handy, easy-to-skim tables with equivalent Python 2 and 3 commands.  
 [Automate the Boring Stuff with Python](https://automatetheboringstuff.com)   
@@ -27,9 +26,8 @@
 [The Hitchhiker’s Guide to Python](https://python-guide.readthedocs.io/en/latest/) Includes coding style, OOP, web dev, more.   
 [Python progression path - From apprentice to guru](http://stackoverflow.com/questions/2573135/python-progression-path-from-apprentice-to-guru)    
 [Separate IO from Algorithms](http://www.machinalis.com/blog/separate-io-from-algorithms/) Tips for creating easy-to-maintain code.   
-
-#### Pandas
-[Combining DataFrames with Pandas](http://www.datacarpentry.org/python-ecology-lesson/04-merging-data) Tutorial includes writing joins, saving new DataFrames.  By Data Carpentry.   
+[Python Generator comprehensions](http://nedbatchelder.com//blog/201605/generator_comprehensions.html)  
+[Awesome Python](https://github.com/vinta/awesome-python) A curated list of awesome Python frameworks, libraries, software and resources.  
 
 #### Python Packages, Projects, and Open Source
 [How To Package Your Python Code](https://python-packaging.readthedocs.org/en/latest/) Hello, world! level tutorial.    
