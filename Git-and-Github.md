@@ -5,7 +5,7 @@ Simple output:
     git log --pretty=format:"%h - %an, %ar : %s"
 
 
-#### Git / Safari issue  
+#### Github / Safari issue  
 Flush DNS cache when Github freezes Safari windows:  
 http://osxdaily.com/2015/11/16/howto-flush-dns-cache-os-x-elcap/
 Reference: OSX 10.10.1 Safari freezing when browsing Github.com (And some other cases)  
