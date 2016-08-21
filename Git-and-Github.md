@@ -2,7 +2,7 @@
 
 #### Formatting Git logs
 Simple output:  
-    git log --pretty=format:"%h - %an, %ar : %s"
+  git log --pretty=format:"%h - %an, %ar : %s"
 
 
 #### Github / Safari issue  
