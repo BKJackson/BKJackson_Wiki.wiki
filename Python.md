@@ -9,6 +9,7 @@
 [Creative tips and tricks for Matplotlib with examples] (http://www.labri.fr/perso/nrougier/teaching/matplotlib/matplotlib.html) By N. Rougier.  
 [Combining DataFrames with Pandas](http://www.datacarpentry.org/python-ecology-lesson/04-merging-data) Tutorial includes writing joins, saving new DataFrames.  By Data Carpentry.   
 [Cheat Sheet for Exploratory Data Analysis in Python](https://www.analyticsvidhya.com/blog/2015/06/infographic-cheat-sheet-data-exploration-python/) Mainly about NumPy, Pandas, and Matplotlib. By Manish Saraswat, June 8, 2015.      
+[PyData SF 2016 Videos](https://www.youtube.com/playlist?list=PLGVZCDnMOq0q9qZsHfueAJsMiCbtvlvWr) YouTube.      
 
 #### Python and Big Data
 [Streamparse](https://github.com/Parsely/streamparse) Lets you run Python code against real-time streams of data with Apache Storm.  
