@@ -1,6 +1,7 @@
 #### Tutorials and Notebooks
 [Simple and effective coin segmentation using Python and OpenCV](http://blog.christianperone.com/2014/06/simple-and-effective-coin-segmentation-using-python-and-opencv/)    
 [Measuring size of objects in an image with OpenCV](http://www.pyimagesearch.com/2016/03/28/measuring-size-of-objects-in-an-image-with-opencv/) Adrian Rosebrock   
+[A curated list of deep learning resources for computer vision](https://github.com/kjw0612/awesome-deep-vision) Jiwon Kim and others.    
 
 #### PyStretch: Image Processing and Analysis for Large Raster Datasets in a Parallelized Environment
 Note: Part of GeoDa Center at Arizona State U.  
