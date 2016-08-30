@@ -12,6 +12,9 @@
 #### Underscore.js
 [Underscore.js](http://underscorejs.org) A JavaScript library that provides a whole mess of useful functional programming helpers without extending any built-in objects. It’s the answer to the question: “If I sit down in front of a blank HTML page, and want to start being productive immediately, what do I need?” … and the tie to go along with jQuery's tux and Backbone's suspenders.   
 
+#### D3
+[D3 in Depth](http://d3indepth.com) D3 in Depth aims to bridge the gap between introductory tutorials/books and the official documentation. By Peter Cook.     
+
 #### jQuery  
 [jQuery Home](http://jquery.com)  
 [jQuery API Documentation](http://api.jquery.com)  
