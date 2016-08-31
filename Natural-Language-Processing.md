@@ -1,6 +1,7 @@
 #### NLP Articles
 [Data Mining Novels Reveals the Six Basic Emotional Arcs of Storytelling](https://www.technologyreview.com/s/601848/data-mining-novels-reveals-the-six-basic-emotional-arcs-of-storytelling/) Scientists at the Computational Story Laboratory have identified the six emotional arcs that form the building blocks of all stories. (July 6, 2016)    
 [Everything You Always Wanted to Know About NLP but Were Afraid to Ask](https://github.com/srbutler/pygotham16_NLP/blob/master/pyg16_NLPtalk.ipynb) S. Butler   
+[Language Translation with Deep Learning and the Magic of Sequences](https://medium.com/@ageitgey/machine-learning-is-fun-part-5-language-translation-with-deep-learning-and-the-magic-of-sequences-2ace0acca0aa#.42uborcpq) Adam Geitgey      
 
 #### NLP Math Topics
 [Log Sum of Exponentials](https://lingpipe-blog.com/2009/06/25/log-sum-of-exponentials/) LingPipe Blog (NLP)       
