@@ -9,6 +9,7 @@
 [OpenAI Gym](https://gym.openai.com) A toolkit for developing and comparing reinforcement learning algorithms.  
 [DeepMind Blog](https://deepmind.com/blog)  
 [DeepLearning.net](http://deeplearning.net)   
+[Deep Learning and Long-Term Investing](http://www.euclidean.com/deep-learning-long-term-investing-1)  
 
 #### Types of Neural Networks
 [Backpropagating an LSTM: A Numerical Example](https://blog.aidangomez.ca/2016/04/17/Backpropogating-an-LSTM-A-Numerical-Example/?utm_content=buffercbc38&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer) Aiden Gomez, April 17, 2016   
