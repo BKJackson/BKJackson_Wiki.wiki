@@ -18,6 +18,7 @@
 [NTM-Lasagne: A Library for Neural Turing Machines in Lasagne](https://medium.com/snips-ai/ntm-lasagne-a-library-for-neural-turing-machines-in-lasagne-2cdce6837315#.gty844alz) Blog post by Tristan Deleu.   
 [Awesome Recurrent Neural Networks](https://github.com/aidangomez/awesome-rnn) A curated list of resources dedicated to recurrent neural networks   
 [How to teach logic to your neural networks](https://medium.com/autonomous-agents/how-to-teach-logic-to-your-neuralnetworks-116215c71a49#.gb7yyjxpf) Preetham     
+[Attention and Augmented Recurrent Neural Networks](http://distill.pub/2016/augmented-rnns/) Chris Olah and Shan Carter, Google Brain, Sept. 8, 2016.       
 
 #### Visualization of Neural Networks  
 [Visual Analysis for RNNs and LSTMs](http://lstm.seas.harvard.edu)   
