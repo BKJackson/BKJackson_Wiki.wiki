@@ -11,6 +11,7 @@ A problem which may have more than one solution, or in which the solutions depen
 [GPSeismic](http://www.gpseismic.com) GPSeismic is a suite of software applications that are geared towards the seismic survey industry and work hand in hand with the Trimble Access Land Seismic application. Windows support only.    
 
 ### Earthquake seismicity plots, maps, and data analysis  
+[Mapping Global Earthquake Activity](http://introtopython.org/visualization_earthquakes.html) Good examples with Python code.   
 [Using pyearthquake to plot Japan USGS earthquake data into the near real-time MODIS satellite imagery](http://blog.christianperone.com/2011/03/using-pyearthquake-to-plot-japan-usgs-earthquake-into-the-near-real-time-modis-satellite-imagery/) Christian S. Perone   
 [Exploring real-time Haiti USGS Earthquake data with near real-time MODIS Aqua+Terra satellite imagery using Python](http://blog.christianperone.com/2010/01/exploring-real-time-haiti-usgs-earthquake-data-with-near-real-time-modis-aquaterra-satellite-imagery-using-python/) Christian S. Perone   
 [SeismoVisualize](https://github.com/BKJackson/SeismoVisualize) Tool to automatically visualize seismometer data.  
