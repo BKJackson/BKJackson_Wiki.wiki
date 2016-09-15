@@ -15,6 +15,7 @@ A problem which may have more than one solution, or in which the solutions depen
 [Using pyearthquake to plot Japan USGS earthquake data into the near real-time MODIS satellite imagery](http://blog.christianperone.com/2011/03/using-pyearthquake-to-plot-japan-usgs-earthquake-into-the-near-real-time-modis-satellite-imagery/) Christian S. Perone   
 [Exploring real-time Haiti USGS Earthquake data with near real-time MODIS Aqua+Terra satellite imagery using Python](http://blog.christianperone.com/2010/01/exploring-real-time-haiti-usgs-earthquake-data-with-near-real-time-modis-aquaterra-satellite-imagery-using-python/) Christian S. Perone   
 [SeismoVisualize](https://github.com/BKJackson/SeismoVisualize) Tool to automatically visualize seismometer data.  
+[Robert Herrmann's Computer Programs in Seismology](http://www.eas.slu.edu/eqc/eqccps.html)   
 
 Python tutorials by Thomas Lecocq (see more on his blog):
 - [Seismicity Map and Rate using Basemap and Pandas](http://www.geophysique.be/2013/02/12/seismicity-map-and-rate-using-basemap-and-pandas/) Imagine we want to plot a map of the seismic activity in NW-Europe and, at the same time, count the number events per month.    
