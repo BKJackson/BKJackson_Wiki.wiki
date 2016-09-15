@@ -12,6 +12,8 @@
 [Deep Learning and Long-Term Investing](http://www.euclidean.com/deep-learning-long-term-investing-1)  
 
 #### Types of Neural Networks
+#### LSTM
+[Time Series Prediction with LSTM Recurrent Neural Networks in Python with Keras](http://machinelearningmastery.com/time-series-prediction-lstm-recurrent-neural-networks-python-keras/) Jason Brownlee, July 21, 2016   
 [Backpropagating an LSTM: A Numerical Example](https://blog.aidangomez.ca/2016/04/17/Backpropogating-an-LSTM-A-Numerical-Example/?utm_content=buffercbc38&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer) Aiden Gomez, April 17, 2016   
 [RNN and LSTM Resources](http://handong1587.github.io/deep_learning/2015/10/09/rnn-and-lstm.html) Handy list of resources and tutorials.  
 [NTM-Lasagne](https://github.com/snipsco/ntm-lasagne) A github library to create Neural Turing Machines (NTMs) in Theano using the Lasagne library  
