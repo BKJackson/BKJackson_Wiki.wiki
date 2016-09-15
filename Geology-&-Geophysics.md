@@ -16,6 +16,8 @@ A problem which may have more than one solution, or in which the solutions depen
 [Exploring real-time Haiti USGS Earthquake data with near real-time MODIS Aqua+Terra satellite imagery using Python](http://blog.christianperone.com/2010/01/exploring-real-time-haiti-usgs-earthquake-data-with-near-real-time-modis-aquaterra-satellite-imagery-using-python/) Christian S. Perone   
 [SeismoVisualize](https://github.com/BKJackson/SeismoVisualize) Tool to automatically visualize seismometer data.  
 [Robert Herrmann's Computer Programs in Seismology](http://www.eas.slu.edu/eqc/eqccps.html)   
+[How to acquire earthquake waveforms from data centers](http://www.eas.slu.edu/eqc/eqc_cps/TUTORIAL/DATASOURCES/index.html) Specifically SEED volumes.  
+[Tutorial for regional moment tensor inversion](http://www.eas.slu.edu/eqc/eqc_cps/TUTORIAL/RMT/index.html)    
 
 Python tutorials by Thomas Lecocq (see more on his blog):
 - [Seismicity Map and Rate using Basemap and Pandas](http://www.geophysique.be/2013/02/12/seismicity-map-and-rate-using-basemap-and-pandas/) Imagine we want to plot a map of the seismic activity in NW-Europe and, at the same time, count the number events per month.    
