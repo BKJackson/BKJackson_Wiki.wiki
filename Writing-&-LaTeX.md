@@ -18,6 +18,7 @@
 [The TeX showcase](http://www.tug.org/texshowcase/) on tug.org  
 [Free LaTeX Templates](http://www.latextemplates.com)  
 [Overleaf LaTeX templates](https://www.overleaf.com/latex/templates/)  
+[LaTeX Formatting for Thesis/Dissertation Preparation](http://www.eas.slu.edu/People/RBHerrmann/THESIS/thesis.html)  
 
 #### LaTeX and arXiv
 [Notes on posting to the arXiv](https://math.berkeley.edu/~gbergman/papers/arXiv.html) UC Berkeley math notes  
