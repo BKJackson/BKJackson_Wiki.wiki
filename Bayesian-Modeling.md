@@ -4,6 +4,7 @@
 [Anomaly Detection & Probabilistic Programming](https://github.com/fastforwardlabs/anomaly_detection/blob/master/Anomaly%20Detection%20Post.ipynb) By Fast Forward Labs  
 [Combinatorial Stochastic Processes and Nonparametric Bayesian Modeling](https://www.youtube.com/watch?v=s-fkf1RB_CA) Michael Jordan, UC Berkeley. Video.  
 [Making Deep Networks Probabilistic via Test-time Dropout](http://www.computervisionblog.com/2016/06/making-deep-networks-probabilistic-via.html) Includes discussion of Bayesian Convolutional Neural Networks.     
+[NIPS 2016 Workshop on Bayesian Optimization](http://bayesopt.com) Black-box Optimization and Beyond  See papers.    
 
 #### Probabilistic Soft Logic
 [Probabilistic Soft Logic](http://psl.umiacs.umd.edu/index.php) A machine learning framework for developing probabilistic models. PSL models are easy and fast: you can define them using a straightforward logical syntax and solve them with fast convex optimization. PSL has produced state-of-the-art results in many areas spanning natural language processing, social-network analysis, and computer vision. 
