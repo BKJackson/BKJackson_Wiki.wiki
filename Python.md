@@ -12,7 +12,7 @@
 [PyData SF 2016 Videos](https://www.youtube.com/playlist?list=PLGVZCDnMOq0q9qZsHfueAJsMiCbtvlvWr) YouTube.      
 
 #### Data Visualization 
-[10 Plotting Libraries](http://www.xavierdupre.fr/app/jupytalk/helpsphinx/notebooks/10_plotting_libraries) Xavier Dupre. Includes python notebook, matplotlib, network maps/plots, ete3 for trees, reportlab for PDF, ggplot, missingno for missing values, bokeh for interactivity, plotly, mpdl3, Azure ML studio, how to wrap a javascript library.  
+[(Way more than) 10 Plotting Libraries](http://www.xavierdupre.fr/app/jupytalk/helpsphinx/notebooks/10_plotting_libraries) Xavier Dupre. Includes python notebook, matplotlib, network maps/plots, ete3 for trees, reportlab for PDF, ggplot, missingno for missing values, bokeh for interactivity, plotly, mpdl3, Azure ML studio, how to wrap a javascript library.  
 
 #### Python and Big Data
 [Streamparse](https://github.com/Parsely/streamparse) Lets you run Python code against real-time streams of data with Apache Storm.  
