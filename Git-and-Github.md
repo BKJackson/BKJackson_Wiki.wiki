@@ -16,6 +16,16 @@ https://discussions.apple.com/thread/6687771?start=0&tstart=0
 [Git Official Docs](https://git-scm.com/doc)  
 [Understanding the GitHub Workflow](https://guides.github.com/introduction/flow/)  
 [Git quick reference](https://git-scm.com/docs)  
+[Github Help](https://help.github.com)<br>
+[Github - Bootcamp](https://help.github.com/categories/54/articles )<br>
+[Official gittutorial Manual Page](http://git-scm.com/docs/gittutorial)<br>
+[Gitref.org - Git reference site & tutorial](http://gitref.org)<br>
+[Git Immersion Guided Tour](http://gitimmersion.com)<br>
+[Git for Designers](http://hoth.entp.com/output/git_for_designers.html)<br>
+[Git for Computer Scientists](http://eagain.net/articles/git-for-computer-scientists/)<br>
+[Git Ready: Learn git one commit at a time](http://gitready.com)<br>
+[Learn GitHub.com](http://learn.github.com)  
+[Git-SCM Useful links](http://git-scm.com/doc/ext)  
 
 #### Tutorials  
 [MIT Git Intro](http://fab.cba.mit.edu/classes/MAS.863/doc/tutorials/version_control/index.html) Dhruv Jain   
@@ -23,6 +33,20 @@ https://discussions.apple.com/thread/6687771?start=0&tstart=0
 [A git Primer](https://danielmiessler.com/study/git/) Daniel Miessler    
 [Updating Git on Mac OS X](https://modulesunraveled.com/installing-git/updating-git-if-you-have-only-version-comes-xcode-or-command-line-developer-tools)   
 
+#### Books
+[Pro Git, by Scott Chacon](http://git-scm.com/book)  
+
+#### Cheat Sheets
+[Err the Blog - Git Cheat Sheet](http://cheat.errtheblog.com/s/git)<br>
+[Everyday GIT with ~20 Commands Manual Page](http://git-scm.com/docs/everyday)<br>
+
+#### Articles
+[A List Apart - Getting Started with Git](http://www.alistapart.com/articles/get-started-with-git/): See notes for this article [here](https://github.com/BKJackson/GettingStartedwithGit/wiki/Get-Started-with-Git-%7C-Notes).
+
+#### Videos
+[Pro Git Videos](http://git-scm.com/videos)<br>
+[Hitler is Informed That He Uses Git](http://www.youtube.com/watch?v=CDeG4S-mJts&feature=fvwrel)
+
 #### Other (old) Git Notes Pages
 [Getting Started with Git | Notes](https://github.com/BKJackson/BKJackson_Wiki/wiki/Get-Started-with-Git-%7C-Notes) Old notes.  
-[Useful Git Links]()  
+ 
