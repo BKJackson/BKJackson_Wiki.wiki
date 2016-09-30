@@ -2,6 +2,9 @@
 [Simple and effective coin segmentation using Python and OpenCV](http://blog.christianperone.com/2014/06/simple-and-effective-coin-segmentation-using-python-and-opencv/)    
 [Measuring size of objects in an image with OpenCV](http://www.pyimagesearch.com/2016/03/28/measuring-size-of-objects-in-an-image-with-opencv/) Adrian Rosebrock   
 
+#### Image Cleaning and Filtering
+[Compressing and enhancing hand-written notes](https://mzucker.github.io/2016/09/20/noteshrink.html) A program to clean up scans of handwritten notes while simultaneously reducing file size.    
+
 #### Deep Learning and Computer Vision
 [A curated list of deep learning resources for computer vision](https://github.com/kjw0612/awesome-deep-vision) Jiwon Kim and others.    
 
