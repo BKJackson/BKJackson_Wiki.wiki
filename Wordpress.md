@@ -1,6 +1,6 @@
 Additional WordPress pages:
-* [WordPress Sample Workflow w Github]()  
-*   
+* [WordPress Sample Workflow w Github](https://github.com/BKJackson/BKJackson_Wiki/wiki/WordPress-Sample-Workflow-w-Github)   
+* [WordPress Mac OS X Sample Toolsets](https://github.com/BKJackson/BKJackson_Wiki/wiki/WordPress-Mac-OS-X-Sample-Toolsets)    
 
 #### WordPress Installation
 * [Giving WordPress Its Own Directory](http://codex.wordpress.org/Giving_WordPress_Its_Own_Directory)
