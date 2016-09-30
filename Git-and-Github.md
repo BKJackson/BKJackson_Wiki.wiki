@@ -21,7 +21,7 @@ https://discussions.apple.com/thread/6687771?start=0&tstart=0
 [Official gittutorial Manual Page](http://git-scm.com/docs/gittutorial)<br>
 [Gitref.org - Git reference site & tutorial](http://gitref.org)<br>
 [Git Immersion Guided Tour](http://gitimmersion.com)<br>
-[Git for Designers](http://hoth.entp.com/output/git_for_designers.html)<br>
+[Git for Designers](http://hoth.entp.com/output/git_for_designers.html) My [Notes](https://github.com/BKJackson/BKJackson_Wiki/wiki/Version-Control-for-Designers-%7C-Notes) <br>
 [Git for Computer Scientists](http://eagain.net/articles/git-for-computer-scientists/)<br>
 [Git Ready: Learn git one commit at a time](http://gitready.com)<br>
 [Learn GitHub.com](http://learn.github.com)  
