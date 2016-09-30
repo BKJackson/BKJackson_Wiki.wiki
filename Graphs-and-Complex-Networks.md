@@ -1,6 +1,8 @@
 #### Trees
 [Degrees of separation on a tree algorithm](https://medium.com/@sienaduplan/degrees-of-separation-on-a-tree-algorithm-802d3deb7680#.t930xogya) Siena Duplan      
 
+#### Graphs & Neural Networks
+[Graph Convolutional Networks](http://tkipf.github.io/graph-convolutional-networks/) Thomas Kipf, Sept. 30, 2016.    
 
 #### Social Relationship Modeling
 [Relationship modeling networks (NAACL 2016)](https://github.com/miyyer/rmn)  
