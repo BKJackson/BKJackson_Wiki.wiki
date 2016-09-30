@@ -22,3 +22,6 @@ https://discussions.apple.com/thread/6687771?start=0&tstart=0
 [Version Control with Git](http://swcarpentry.github.io/git-novice/) From Software Carpentry (~3 hour lesson plan)     
 [A git Primer](https://danielmiessler.com/study/git/) Daniel Miessler    
 [Updating Git on Mac OS X](https://modulesunraveled.com/installing-git/updating-git-if-you-have-only-version-comes-xcode-or-command-line-developer-tools)   
+
+#### Other (old) Git Notes Pages
+[Getting Started with Git | Notes]()
