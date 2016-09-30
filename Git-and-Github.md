@@ -24,4 +24,5 @@ https://discussions.apple.com/thread/6687771?start=0&tstart=0
 [Updating Git on Mac OS X](https://modulesunraveled.com/installing-git/updating-git-if-you-have-only-version-comes-xcode-or-command-line-developer-tools)   
 
 #### Other (old) Git Notes Pages
-[Getting Started with Git | Notes](https://github.com/BKJackson/BKJackson_Wiki/wiki/Get-Started-with-Git-%7C-Notes)
+[Getting Started with Git | Notes](https://github.com/BKJackson/BKJackson_Wiki/wiki/Get-Started-with-Git-%7C-Notes) Old notes.  
+[Useful Git Links]()  
