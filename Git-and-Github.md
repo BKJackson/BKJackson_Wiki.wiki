@@ -48,6 +48,9 @@ https://discussions.apple.com/thread/6687771?start=0&tstart=0
 [Pro Git Videos](http://git-scm.com/videos)<br>
 [Hitler is Informed That He Uses Git](http://www.youtube.com/watch?v=CDeG4S-mJts&feature=fvwrel)
 
+#### GitHub Pages
+[GitHub Pages Home](https://pages.github.com)  
+
 #### Other (old) Git Notes Pages
 [Getting Started with Git | Notes](https://github.com/BKJackson/BKJackson_Wiki/wiki/Get-Started-with-Git-%7C-Notes) Old notes.  
  
