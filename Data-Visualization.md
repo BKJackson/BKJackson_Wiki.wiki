@@ -1,7 +1,7 @@
 Note that many other data vis links are contained in other pages of this wiki. Only now am I creating a dedicated page.  
 
 #### Software
-[VTK - The Vizualization Toolkit](http://www.vtk.org) Open source, freely available library written in C++ with several interpretation layers, including Python, Java, and Tcl/Tk. But you have to buy the book to learn how to use it. :(   
+[VTK - The Vizualization Toolkit](http://www.vtk.org) Open source, freely available library written in C++ with several interpretation layers, including Python, Java, and Tcl/Tk. But you have to buy the [books](http://www.kitware.com/products/books.php) to learn how to use it. :(   
 
 
 #### Academic Papers
