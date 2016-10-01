@@ -9,4 +9,7 @@ Note that many other data vis links are contained in other pages of this wiki. O
 [Intro to Computer Graphics](http://www.ugrad.cs.ubc.ca/~cs314/Vjan2016/) Tamara Munzner.  
 [CS838: Computer Graphics Rendering](http://pages.cs.wisc.edu/~schenney/courses/cs838-f2000/cs838.html) Stephen Chenney, WISC. Includes Monte Carlo methods for ray tracing.  
 [CS838 Topic 5: Rendering Large Models in real time](http://pages.cs.wisc.edu/~schenney/courses/cs838-f2000/large-models/large-models.html) Stephen Chenney, WISC.      
+[CSE169: Computer Animation](http://graphics.ucsd.edu/courses/cse169_w14/) Steve Rotenberg, UCSD.      
     
+#### Research Labs
+[Computer Graphics Lab at UCSD](http://graphics.ucsd.edu)     
