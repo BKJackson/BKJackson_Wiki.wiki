@@ -1,4 +1,4 @@
-* Note that many other data vis links are contained in other pages of this wiki. Only now am I creating a dedicated page.  
+Note that many other data vis links are contained in other pages of this wiki. Only now am I creating a dedicated page.  
 
 #### Academic Papers
 [Timelines Revisited: A Design Space and Considerations for Expressive Storytelling](https://timelinesrevisited.github.io/#paper) Matthew Brehmer et al., 2016.  
