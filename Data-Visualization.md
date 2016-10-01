@@ -1,0 +1,11 @@
+
+
+#### Academic Papers
+[Timelines Revisited: A Design Space and Considerations for Expressive Storytelling](https://timelinesrevisited.github.io/#paper) Matthew Brehmer et al., 2016.  
+
+
+#### Courses
+[Information Visualization](https://www.cs.ubc.ca/~tmm/courses/547-17/) Tamara Munzner.  
+[Intro to Computer Graphics](http://www.ugrad.cs.ubc.ca/~cs314/Vjan2016/) Tamara Munzner.  
+
+    
