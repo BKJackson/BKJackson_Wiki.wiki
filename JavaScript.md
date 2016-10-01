@@ -22,6 +22,9 @@
 [Ajax & jQuery](http://learn.jquery.com/ajax/) Asynchronous JavaScript and XML   
 [Zepto](http://zeptojs.com) A minimalist JavaScript library for modern browsers with a largely jQuery-compatible API. If you use jQuery, you already know how to use Zepto.    
 
+#### JavaScript with Sounds
+[Stinky Sounds](http://theonion.github.io/fartscroll.js/)  
+
 #### JSON API
 [jsonapi.org](http://jsonapi.org) A specification for building APIs in JSON.     
 [JSON API Examples](http://jsonapi.org/examples/)    
