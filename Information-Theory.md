@@ -4,6 +4,7 @@
 [Intro to Cross-Entropy Loss](http://rdipietro.github.io/friendly-intro-to-cross-entropy-loss/) Python notebook. By Rob DiPietro.  
 [Information Gain](http://www.autonlab.org/tutorials/infogain11.pdf) Slides by Andrew Moore, CMU.  
 [How to unit test randomized algorithms using information entropy and t-test](http://data.faridani.me/author/admin/) M. Faridani      
+[Relationship between softmax and cross-entropy in neural networks](http://peterroelants.github.io/posts/neural_network_implementation_intermezzo02/)  
 
 #### Videos
 [9th Annual Shannon Memorial Lecture - Prof. Thomas M. Cover](https://www.youtube.com/watch?v=UCDHUheTN98) Uploaded October 3, 2011.      
