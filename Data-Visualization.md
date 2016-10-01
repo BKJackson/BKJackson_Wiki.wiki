@@ -13,3 +13,4 @@ Note that many other data vis links are contained in other pages of this wiki. O
     
 #### Research Labs
 [Computer Graphics Lab at UCSD](http://graphics.ucsd.edu)     
+[InfoVis Group at UBC](http://www.cs.ubc.ca/group/infovis/) UBC Computer Science.  
