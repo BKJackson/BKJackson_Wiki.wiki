@@ -6,18 +6,20 @@
 
 4. [Writing & LaTeX](https://github.com/BKJackson/BKJackson_Wiki/wiki/Writing-&-LaTeX)  
 
-5. [R](https://github.com/BKJackson/BKJackson_Wiki/wiki/R)
+5. [Data Visualization](https://github.com/BKJackson/BKJackson_Wiki/wiki/Data-Visualization)
 
-6. [Git and Github](https://github.com/BKJackson/BKJackson_Wiki/wiki/Git-and-Github)  
+6. [R](https://github.com/BKJackson/BKJackson_Wiki/wiki/R)
 
-7. [C and C++ Programming](https://github.com/BKJackson/BKJackson_Wiki/wiki/C-and-Cpp--Programming)  
+7. [Git and Github](https://github.com/BKJackson/BKJackson_Wiki/wiki/Git-and-Github)  
 
-8. [JavaScript](https://github.com/BKJackson/BKJackson_Wiki/wiki/JavaScript)  
+8. [C and C++ Programming](https://github.com/BKJackson/BKJackson_Wiki/wiki/C-and-Cpp--Programming)  
 
-9. [Java](https://github.com/BKJackson/BKJackson_Wiki/wiki/Java)  
+9. [JavaScript](https://github.com/BKJackson/BKJackson_Wiki/wiki/JavaScript)  
 
-10. [Scala](https://github.com/BKJackson/BKJackson_Wiki/wiki/Scala)  
+10. [Java](https://github.com/BKJackson/BKJackson_Wiki/wiki/Java)  
 
-11. [Cloud Computing](https://github.com/BKJackson/BKJackson_Wiki/wiki/Cloud-Computing)  
+11. [Scala](https://github.com/BKJackson/BKJackson_Wiki/wiki/Scala)  
 
-12. [WordPress (Old)](https://github.com/BKJackson/BKJackson_Wiki/wiki/Wordpress)   
+12. [Cloud Computing](https://github.com/BKJackson/BKJackson_Wiki/wiki/Cloud-Computing)  
+
+13. [WordPress (Old)](https://github.com/BKJackson/BKJackson_Wiki/wiki/Wordpress)   
