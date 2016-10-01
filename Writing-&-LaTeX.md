@@ -20,6 +20,9 @@
 [Overleaf LaTeX templates](https://www.overleaf.com/latex/templates/)  
 [LaTeX Formatting for Thesis/Dissertation Preparation](http://www.eas.slu.edu/People/RBHerrmann/THESIS/thesis.html)  
 
+#### Keeping Research Notes in LaTeX
+[WriteLaTeX for Research](https://www.overleaf.com/blog/14-writelatex-for-research#.V_BJcjsqnfI) Blog post by Mikhail Klassen on how he used WriteLaTeX for Research to maintain a research diary.   
+
 #### LaTeX and arXiv
 [Notes on posting to the arXiv](https://math.berkeley.edu/~gbergman/papers/arXiv.html) UC Berkeley math notes  
 [Submission instructions for posting to arXiv](http://front.math.ucdavis.edu/submissions) US Davis math notes  
