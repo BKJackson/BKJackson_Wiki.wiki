@@ -13,6 +13,7 @@
 [MIT 2015 Intro to LaTeX](http://web.mit.edu/rsi/www/pdfs/new-latex.pdf)  Good, up-to-date summary document.  
 [American Mathematical Society LaTeX Resource Page](http://www.ams.org/publications/authors/tex/amslatex)     
 [LaTeX for academics and researchers who (think they) don’t need it](https://www.tug.org/TUGboat/tb28-1/tb88flom.pdf) Peter Flom.   
+[CTAN root directory](http://ctan.sharelatex.com/tex-archive/) Comprehensive TEX Archive Network root. 
 
 #### TeX/LaTeX Examples and Templates
 [The TeX showcase](http://www.tug.org/texshowcase/) on tug.org  
