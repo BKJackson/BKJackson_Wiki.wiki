@@ -23,8 +23,6 @@
 [Free LaTeX Templates](http://www.latextemplates.com)  
 [Overleaf LaTeX templates](https://www.overleaf.com/latex/templates/)  
 [LaTeX Formatting for Thesis/Dissertation Preparation](http://www.eas.slu.edu/People/RBHerrmann/THESIS/thesis.html)  
-
-#### Keeping Research Notes in LaTeX
 [LaTeX templates for Notetaking](http://tex.stackexchange.com/questions/95677/a-good-template-for-note-taking) A stackexchange conversation.  
 [How to add Todo Notes in LaTeX](http://tex.stackexchange.com/questions/9796/how-to-add-todo-notes) Using the todonotes package  
 
