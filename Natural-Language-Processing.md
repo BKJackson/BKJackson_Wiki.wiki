@@ -13,6 +13,7 @@
 [MALLET](http://mallet.cs.umass.edu) A Java-based package for statistical natural language processing, document classification, clustering, topic modeling, information extraction, and other machine learning applications to text.  
 [Stanford CoreNLP](http://stanfordnlp.github.io/CoreNLP/index.html) A set of natural language analysis tools.   
 [Stanford Sentiment Analysis](http://nlp.stanford.edu/sentiment/index.html) Richard Socher and others. Background info, code, and web app.    
+[DARPA Open Catalog: Deep Exploration and Filtering of Text (DEFT)](http://opencatalog.darpa.mil/DEFT.html) A huge list of NLP software, papers, etc., mostly from academic institutions.      
 
 #### Deep Learning & NLP
 [Misha Denil's Deep Learning for NLP Project Page](http://mdenil.com/projects/#deep-nlp)  
