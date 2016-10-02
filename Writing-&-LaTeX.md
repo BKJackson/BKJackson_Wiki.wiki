@@ -58,6 +58,7 @@ LaTeXiT - a utility to typeset LaTeX equations and export the resulting PDF by d
 Excalibur - a spell checker for TeX source code  
 BasicTeX-2015
 Useful commands to know:  
+
     tlmgr update --list
     tlmgr update --all
     tlmgr update --self
