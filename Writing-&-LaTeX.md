@@ -21,6 +21,7 @@
 [LaTeX Formatting for Thesis/Dissertation Preparation](http://www.eas.slu.edu/People/RBHerrmann/THESIS/thesis.html)  
 
 #### Keeping Research Notes in LaTeX
+[LaTeX templates for Notetaking](http://tex.stackexchange.com/questions/95677/a-good-template-for-note-taking) A stackexchange conversation.  
 [WriteLaTeX (Now Overleaf) for Research](https://www.overleaf.com/blog/14-writelatex-for-research#.V_BJcjsqnfI) Blog post by Mikhail Klassen on how he used WriteLaTeX for Research to maintain a research diary.   
 
 #### LaTeX and arXiv
@@ -56,6 +57,14 @@ LaTeXiT - a utility to typeset LaTeX equations and export the resulting PDF by d
 [TeX Live Utility](http://amaxwell.github.io/tlutility/) - Package manager for updating TeX Live 2015 packages. Can configure paper size in TeX.  Calls tlmgr, the command line utility.  
 Excalibur - a spell checker for TeX source code  
 BasicTeX-2015
+Useful commands to know:  
+    tlmgr update --list
+    tlmgr update --all
+    tlmgr update --self
+
+
+    
+
 
 *Hello LaTeX Example*  
 Write a .tex file in a text editor, save in MiniPaper folder (or whatever name):  
