@@ -26,7 +26,8 @@
 
 #### Keeping Research Notes in LaTeX
 [LaTeX templates for Notetaking](http://tex.stackexchange.com/questions/95677/a-good-template-for-note-taking) A stackexchange conversation.  
-[WriteLaTeX (Now Overleaf) for Research](https://www.overleaf.com/blog/14-writelatex-for-research#.V_BJcjsqnfI) Blog post by Mikhail Klassen on how he used WriteLaTeX for Research to maintain a research diary.   
+[How to add Todo Notes in LaTeX](http://tex.stackexchange.com/questions/9796/how-to-add-todo-notes) Using the todonotes package  
+
 
 #### LaTeX and arXiv
 [Notes on posting to the arXiv](https://math.berkeley.edu/~gbergman/papers/arXiv.html) UC Berkeley math notes  
