@@ -19,7 +19,7 @@ Simple output:
 [A List Apart - Getting Started with Git](http://www.alistapart.com/articles/get-started-with-git/): See notes for this article [here](https://github.com/BKJackson/GettingStartedwithGit/wiki/Get-Started-with-Git-%7C-Notes).
 
 #### GitHub Docs & Guides
-[Understanding the GitHub Flow](https://guides.github.com/introduction/flow/?utm_source=onboarding-series&utm_medium=email&utm_content=read-the-guide-cta&utm_campaign=learn-github-flow-email)
+[Understanding the GitHub Flow](https://guides.github.com/introduction/flow/?utm_source=onboarding-series&utm_medium=email&utm_content=read-the-guide-cta&utm_campaign=learn-github-flow-email) 5 minute read.   
 [Github Help](https://help.github.com)<br>
 [Github - Bootcamp](https://help.github.com/categories/54/articles )<br>
 [Learn GitHub.com](http://learn.github.com)   
