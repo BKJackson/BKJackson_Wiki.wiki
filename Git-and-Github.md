@@ -5,27 +5,24 @@ Simple output:
 
     git log --pretty=format:"%h - %an, %ar : %s"
 
-
-#### Github / Safari issue  
-Flush DNS cache when Github freezes Safari windows:  
-http://osxdaily.com/2015/11/16/howto-flush-dns-cache-os-x-elcap/
-Reference: OSX 10.10.1 Safari freezing when browsing Github.com (And some other cases)  
-https://discussions.apple.com/thread/6687771?start=0&tstart=0
-
-#### Documentation
+#### Git Docs & Guides
 [Git Official Docs](https://git-scm.com/doc)  
 [Understanding the GitHub Workflow](https://guides.github.com/introduction/flow/)  
 [Git quick reference](https://git-scm.com/docs)  
-[Github Help](https://help.github.com)<br>
-[Github - Bootcamp](https://help.github.com/categories/54/articles )<br>
 [Official gittutorial Manual Page](http://git-scm.com/docs/gittutorial)<br>
 [Gitref.org - Git reference site & tutorial](http://gitref.org)<br>
 [Git Immersion Guided Tour](http://gitimmersion.com)<br>
 [Git for Designers](http://hoth.entp.com/output/git_for_designers.html) - My [Notes]  (https://github.com/BKJackson/BKJackson_Wiki/wiki/Version-Control-for-Designers-%7C-Notes) <br>
 [Git for Computer Scientists](http://eagain.net/articles/git-for-computer-scientists/)<br>
 [Git Ready: Learn git one commit at a time](http://gitready.com)<br>
-[Learn GitHub.com](http://learn.github.com)  
 [Git-SCM Useful links](http://git-scm.com/doc/ext)  
+[A List Apart - Getting Started with Git](http://www.alistapart.com/articles/get-started-with-git/): See notes for this article [here](https://github.com/BKJackson/GettingStartedwithGit/wiki/Get-Started-with-Git-%7C-Notes).
+
+#### GitHub Docs & Guides
+[Understanding the GitHub Flow](https://guides.github.com/introduction/flow/?utm_source=onboarding-series&utm_medium=email&utm_content=read-the-guide-cta&utm_campaign=learn-github-flow-email)
+[Github Help](https://help.github.com)<br>
+[Github - Bootcamp](https://help.github.com/categories/54/articles )<br>
+[Learn GitHub.com](http://learn.github.com)   
 
 #### Tutorials  
 [MIT Git Intro](http://fab.cba.mit.edu/classes/MAS.863/doc/tutorials/version_control/index.html) Dhruv Jain   
@@ -41,15 +38,18 @@ https://discussions.apple.com/thread/6687771?start=0&tstart=0
 [Err the Blog - Git Cheat Sheet](http://cheat.errtheblog.com/s/git)<br>
 [Everyday GIT with ~20 Commands Manual Page](http://git-scm.com/docs/everyday)<br>
 
-#### Articles
-[A List Apart - Getting Started with Git](http://www.alistapart.com/articles/get-started-with-git/): See notes for this article [here](https://github.com/BKJackson/GettingStartedwithGit/wiki/Get-Started-with-Git-%7C-Notes).
-
 #### Videos
 [Pro Git Videos](http://git-scm.com/videos)<br>
 [Hitler is Informed That He Uses Git](http://www.youtube.com/watch?v=CDeG4S-mJts&feature=fvwrel)
 
 #### GitHub Pages
 [GitHub Pages Home](https://pages.github.com)  
+
+#### Github / Safari issue  
+Flush DNS cache when Github freezes Safari windows:  
+http://osxdaily.com/2015/11/16/howto-flush-dns-cache-os-x-elcap/
+Reference: OSX 10.10.1 Safari freezing when browsing Github.com (And some other cases)  
+https://discussions.apple.com/thread/6687771?start=0&tstart=0
 
 #### Other (old) Git Notes Pages
 [Getting Started with Git | Notes](https://github.com/BKJackson/BKJackson_Wiki/wiki/Get-Started-with-Git-%7C-Notes) Old notes.  
