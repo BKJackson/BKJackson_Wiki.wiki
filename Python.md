@@ -4,6 +4,7 @@
 * [Python, NLP, and Working with Text](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python,-NLP,-and-Working-with-Text)  
 
 #### Python for Data Analysis
+[Computational Statistics in Python](https://people.duke.edu/~ccc14/sta-663/) Useful summary from a course taught at Duke.     
 [Scipy Lecture Notes](http://www.scipy-lectures.org) Handy collection of quick tutorials.  
 [Python's Data Science Stack](https://speakerdeck.com/jakevdp/pythons-data-science-stack-jsm-2016)  
 [Creative tips and tricks for Matplotlib with examples] (http://www.labri.fr/perso/nrougier/teaching/matplotlib/matplotlib.html) By N. Rougier.  
