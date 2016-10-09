@@ -24,14 +24,14 @@
 [Why Python is Slow: Looking Under the Hood](https://jakevdp.github.io/blog/2014/05/09/why-python-is-slow/)  
 [Speeding up Python with Numba - Examples](http://numba.pydata.org/numba-doc/dev/user/examples.html)  
 
-#### Sphinx
-Use Sphinx for Python (and other code) documentation.  
+#### Sphinx for Python (& other code) documentation   
 [Sphinx Home](http://www.sphinx-doc.org/en/stable/)   
 [First Steps with Sphinx Tutorial](http://www.sphinx-doc.org/en/stable/tutorial.html) Includes installation info.      
 [Math Support for Sphinx](http://www.sphinx-doc.org/en/stable/ext/math.html)  
 [Selecting an HTML Theme](http://www.sphinx-doc.org/en/stable/theming.html) A theme is a collection of HTML templates, stylesheet(s) and other static files. See this page for built-in theme examples also.    
 [Jinja/Sphinx Templating](http://www.sphinx-doc.org/en/stable/templating.html#templating) Sphinx uses the Jinja templating engine for its HTML templates. Jinja is a text-based engine, and inspired by Django templates.   
 [Sampledoc Tutorial](http://matplotlib.org/sampledoc/) For getting started with Sphinx.  
+[Pygments](http://pygments.org) Python syntax highlighter.  
 
 #### Learning Programming with Python
 [The Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)  
