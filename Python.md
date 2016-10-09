@@ -33,6 +33,7 @@
 [Sampledoc Tutorial](http://matplotlib.org/sampledoc/) For getting started with Sphinx.  
 [Pygments](http://pygments.org) Python syntax highlighter.  
 [Generate PDFs with LaTeXBuilder](http://www.sphinx-doc.org/en/stable/builders.html#sphinx.builders.latex.LaTeXBuilder) This builder produces a bunch of LaTeX files in the output directory.    
+[reStructuredText Docs](http://docutils.sourceforge.net/rst.html) For the reStructuredText plaintext markup syntax and parser system.  
 
 #### Learning Programming with Python
 [The Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)  
