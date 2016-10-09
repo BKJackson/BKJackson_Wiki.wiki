@@ -6,6 +6,11 @@
 [How to unit test randomized algorithms using information entropy and t-test](http://data.faridani.me/author/admin/) M. Faridani      
 [Relationship between softmax and cross-entropy in neural networks](http://peterroelants.github.io/posts/neural_network_implementation_intermezzo02/)  
 
+#### Expectation Maximization
+[EM Algorithm](https://people.duke.edu/~ccc14/sta-663/EMAlgorithm.html)  
+[Maximum Likelihood with Complete Information](https://people.duke.edu/~ccc14/sta-663/EMAlgorithm.html#maximum-likelihood-with-complete-information)  
+[Maximum Likelihood with Incomplete Information](https://people.duke.edu/~ccc14/sta-663/EMAlgorithm.html#incomplete-information)  
+
 #### Videos
 [9th Annual Shannon Memorial Lecture - Prof. Thomas M. Cover](https://www.youtube.com/watch?v=UCDHUheTN98) Uploaded October 3, 2011.      
 
