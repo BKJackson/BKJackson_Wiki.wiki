@@ -5,6 +5,8 @@
 
     $ conda search --outdated
     $ conda update --all  
+    $ conda remove --name somepackage
+
 
 [Anaconda package list](http://docs.continuum.io/anaconda/pkg-docs)  
 
