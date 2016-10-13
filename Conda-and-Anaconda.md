@@ -1,5 +1,6 @@
 #### Docs & Frequently Used Commands
 [Official Conda docs](http://conda.pydata.org/docs/index.html)  
+[Conda Cheatsheet (PDF)](http://conda.pydata.org/docs/_downloads/conda-cheatsheet.pdf)  
 [Anaconda Navigator](https://docs.continuum.io/anaconda/navigator) Replaces old Launcher app.  
 [Managing Python with Conda](http://conda.pydata.org/docs/py2or3.html)  
 
