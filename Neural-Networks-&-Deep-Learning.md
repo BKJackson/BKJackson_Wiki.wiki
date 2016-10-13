@@ -26,7 +26,7 @@
 [Visual Analysis for RNNs and LSTMs](http://lstm.seas.harvard.edu)   
 
 #### TensorFlow
-[TensorFlow Official Installation Info](http://tflearn.org/installation/)   
+[TensorFlow Official Home](https://www.tensorflow.org)   
 [TensorFlow:Large-Scale Machine Learning on Heterogeneous Distributed Systems]
 (http://download.tensorflow.org/paper/whitepaper2015.pdf) Abadi et al. (2015) white paper by the Google TensorFlow team. **Read this first**  
 [CS224D Lecture 7 - Introduction to TensorFlow](https://www.youtube.com/watch?v=L8Y2_Cq2X5s&feature=youtu.be) Video. Presented & published on 19th Apr 2016.    
