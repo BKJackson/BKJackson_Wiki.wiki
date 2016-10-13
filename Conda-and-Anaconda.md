@@ -5,7 +5,7 @@
 
     $ conda search --outdated
     $ conda update --all  
-    $ conda remove --name somepackage
+    $ conda remove --name pkga pkgb  
 
 
 [Anaconda package list](http://docs.continuum.io/anaconda/pkg-docs)  
