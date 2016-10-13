@@ -5,7 +5,7 @@
 - OpenCL
   - Similar to CUDA, but runs on anything
   - Usually slower :(
-- Udacity: Into to Parallel Programming http://www.udacity.com/cource/cs344
+- Udacity: Intro to Parallel Programming http://www.udacity.com/cource/cs344
   - For deep learning use existing libraries
 
 Credit for above: Li, Karpathy, and Johnson (2016)  
