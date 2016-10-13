@@ -25,7 +25,7 @@
     $ conda env remove -n py27env
 
 #### Pip
-[pip docs](https://pip.pypa.io)
+[pip docs](https://pip.pypa.io)  
 [What is the difference between pip and conda?](http://stackoverflow.com/questions/20994716/what-is-the-difference-between-pip-and-conda) See also the note on installing python packages from source using conda build.  
 [How to keep track of pip installed packages in an Anaconda (conda) env](http://stackoverflow.com/questions/18640305/how-to-keep-track-of-pip-installed-packages-in-an-anaconda-conda-env?rq=1) See pip installed with conda ~/anaconda/bin/pip.  
 
