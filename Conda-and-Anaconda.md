@@ -5,7 +5,8 @@
 
     $ conda search --outdated
     $ conda update --all  
-    $ conda remove --name pkga pkgb  
+    $ conda remove --name enva pkg    # remove pkg from environment enva
+    $ conda remove pkg                # remove pkg from active environment    
 
 
 [Anaconda package list](http://docs.continuum.io/anaconda/pkg-docs)  
