@@ -16,7 +16,7 @@
 
 ## Python environment issues   
 [OS X - Deciding between anaconda and homebrew Python environments](http://stackoverflow.com/questions/33541876/os-x-deciding-between-anaconda-and-homebrew-python-environments) Stackoverflow   
-     
+[wget Sanity after Installing Homebrew and F*cking Up PATH/PYTHONPATH](http://mathamy.com/homebrew-path-pythonpath.html)        
      
 
 
