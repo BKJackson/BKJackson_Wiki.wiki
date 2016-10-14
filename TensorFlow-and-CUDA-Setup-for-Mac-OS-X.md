@@ -4,7 +4,7 @@
 
 ## Setup info by individuals
 [How to enable cuda support for tensor flow on Mac OS X (Updated on April:2016 Tensorflow 0.8)](https://gist.github.com/Mistobaan/dd32287eeb6859c6668d) Github Gist by Mistobaan/tensorflow_cuda_osx.md. "These instructions will explain how to install tensorflow on mac with cuda enabled GPU support."     
-
+[How to fix dyld: Library not loaded: @rpath/libcudart.7.5.dylib issue when you build tensorflow on your Mac](https://github.com/JimmyKon/tensorflow_build_issue_fix/tree/master) JimmyKon/tensorflow_build_issue_fix     
 
 ## Tensorflow issues from github repository  
 ### Open  
@@ -25,4 +25,3 @@
 
 
   
-
