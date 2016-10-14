@@ -8,6 +8,7 @@
 
 ## Tensorflow issues from github repository  
 ### Open  
+[All Open Issues for TensorFlow on Github](https://github.com/tensorflow/tensorflow/issues)   
 
 ### Closed    
 [Tensorflow with GPU on Mac OSX: Works in Python but NOT IPython #3321](https://github.com/tensorflow/tensorflow/issues/3321) Closed on 7/28/2016   
@@ -24,5 +25,4 @@
 
 
   
-
 
