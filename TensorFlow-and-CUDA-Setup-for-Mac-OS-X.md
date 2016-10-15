@@ -20,11 +20,17 @@
 [Homebrew Terminology Doc](https://github.com/Homebrew/brew/blob/master/docs/Formula-Cookbook.md#homebrew-terminology)   
    
 **Homebrew/brew Notes:**    
-Homebrew installs to the `Cellar`.  
+Homebrew uses Git for downloading updates and contributing to the project.  
+Homebrew installs Kegs to the `Cellar` and then symlinks some of the installation into `/usr/local`.  
+Check `/usr/lib` for dependencies.  
+`Cask` is an extension of homebrew to install macOS native apps.   
+Packages (formulae) are installed in `/usr/local/Homebrew/Library/Taps/homebrew/homebrew-core/Formula`.   
+A Bottle is a pre-built Keg that is used instead of building from source (they have extension .bottle.tar.gz).  
 
     $ brew update
     $ brew ls         # see kegs in your Cellar
-
+    $ brew install --debug --verbose $FORMULA     # debug installation
+    $ brew install $FORMULA      
 
 
 
