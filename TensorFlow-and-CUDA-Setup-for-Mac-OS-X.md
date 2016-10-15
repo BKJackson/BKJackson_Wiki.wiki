@@ -1,6 +1,6 @@
 ## Official setup info
 [TensorFlow Download & Setup Page (r0.11)](https://www.tensorflow.org/versions/r0.11/get_started/index.html#introduction)  
-
+[Setup GPU for Mac OSX](https://www.tensorflow.org/versions/r0.11/get_started/os_setup.html#optional-setup-gpu-for-mac)   
 
 ## Setup info by individuals
 [How to enable cuda support for tensor flow on Mac OS X (Updated on April:2016 Tensorflow 0.8)](https://gist.github.com/Mistobaan/dd32287eeb6859c6668d) Github Gist by Mistobaan/tensorflow_cuda_osx.md. "These instructions will explain how to install tensorflow on mac with cuda enabled GPU support."     
