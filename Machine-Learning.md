@@ -28,6 +28,9 @@
 [Time Series Prediction With Deep Learning in Keras](http://machinelearningmastery.com/time-series-prediction-with-deep-learning-in-python-with-keras/) Jason Brownlee      
 [How Beginners Get It Wrong In Machine Learning](http://machinelearningmastery.com/beginners-get-it-wrong/) J. Brownlee   
 
+#### Gradient Descent
+[An overview of gradient descent optimization algorithms](http://sebastianruder.com/optimizing-gradient-descent/) Nice overview by Sebastian Ruder.        
+
 #### Engineering
 [API First for Data Science](http://engineering.pivotal.io/post/api-first-for-data-science/) Pivotal Labs    
 [Non-Mathematical Feature Engineering techniques for Data Science](https://codesachin.wordpress.com/2016/06/25/non-mathematical-feature-engineering-techniques-for-data-science/) The biggest gains usually come from being smart about representing data, rather than using some sort of complex algorithm.   
