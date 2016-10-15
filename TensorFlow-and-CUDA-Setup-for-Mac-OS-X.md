@@ -14,10 +14,11 @@
 [Tensorflow with GPU on Mac OSX: Works in Python but NOT IPython #3321](https://github.com/tensorflow/tensorflow/issues/3321) Closed on 7/28/2016   
 
 
-## Python environment issues   
+## Python brew/homebrew issues   
 [OS X - Deciding between anaconda and homebrew Python environments](http://stackoverflow.com/questions/33541876/os-x-deciding-between-anaconda-and-homebrew-python-environments) Stackoverflow   
 [wget Sanity after Installing Homebrew and F*cking Up PATH/PYTHONPATH](http://mathamy.com/homebrew-path-pythonpath.html)        
-     
+[Homebrew Terminology Doc](https://github.com/Homebrew/brew/blob/master/docs/Formula-Cookbook.md#homebrew-terminology)   
+   
 
 
 
