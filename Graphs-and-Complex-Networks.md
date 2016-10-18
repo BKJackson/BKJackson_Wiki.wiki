@@ -17,3 +17,6 @@ You can create graphs of graphs, graphs of files, graphs of functions, and much 
 
 #### SNAP - Stanford Network Analysis Platform  
 [SNAP Home](http://snap.stanford.edu/snap/) is a general purpose, high performance system for analysis and manipulation of large networks. The core SNAP library is written in C++ and optimized for maximum performance and compact graph representation. It easily scales to massive networks with hundreds of millions of nodes, and billions of edges.   
+
+#### Misc Courses
+[Advanced Statistical Network Models - CMU](http://www.stat.cmu.edu/~cshalizi/networks/16-2/) CMU graduate level course. Recent work on infinite-dimensional models of networks is based on the related notions of graph limits and of decomposing symmetric network models into mixtures of simpler ones. This course aims to bring students with a working knowledge of network modeling close to the research frontier.   
