@@ -27,6 +27,7 @@
 [Organizing an ML Project Portfolio](https://www.dataquest.io/blog/data-science-portfolio-machine-learning/) Covers git setup, python, etc.  
 [Time Series Prediction With Deep Learning in Keras](http://machinelearningmastery.com/time-series-prediction-with-deep-learning-in-python-with-keras/) Jason Brownlee      
 [How Beginners Get It Wrong In Machine Learning](http://machinelearningmastery.com/beginners-get-it-wrong/) J. Brownlee   
+[Python/Sklearn Framework for Approaching (Almost) Any Machine Learning Problem](http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/) A. Thakur, 7/21/2016     
 
 #### Gradient Descent
 [An overview of gradient descent optimization algorithms](http://sebastianruder.com/optimizing-gradient-descent/) Nice overview by Sebastian Ruder.        
