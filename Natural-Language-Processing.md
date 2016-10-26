@@ -7,7 +7,6 @@
 #### NLP Math Topics
 [Log Sum of Exponentials](https://lingpipe-blog.com/2009/06/25/log-sum-of-exponentials/) LingPipe Blog (NLP)       
 
-
 #### NLP Toolkits 
 [NLTK 3.0](http://www.nltk.org)  
 [Text Analysis with NLTK Cheatsheet](https://blogs.princeton.edu/etc/files/2014/03/Text-Analysis-with-NLTK-Cheatsheet.pdf)   
@@ -49,10 +48,11 @@
 [UW DeepDive Infrastructure Github](https://github.com/UW-Deepdive-Infrastructure)  
 [Hazy Research Github](https://github.com/HazyResearch) Chris Ré's github repo  
 
-#### NLP Apps
+#### NLP Apps or Projects
 [corpkit: a GUI tool for investigating text](http://interrogator.github.io/corpkit/)  
 [lazysummary](http://lazysummary.com) Summarize any PDF. Reduce by as much as 90%. Uses Chrome.  
 [Gender Decoder for Job Ads](http://gender-decoder.katmatfield.com) A quick app to check whether a job advert has  linguistic gender-coding.   
+[Visual Genome](http://visualgenome.org/) a dataset, a knowledge base, an ongoing effort to connect structured image concepts to language. Use graphs to express relationships.     
 
 #### NLP Courses 
 [Stanford - Foundations of Statistical Natural Language Processing](http://nlp.stanford.edu/fsnlp/) Manning and Schutze.  
