@@ -47,6 +47,7 @@
 [DeepDive - CyberPunk Article](https://n0where.net/machine-learning-data-analysis-deepdive/)  
 [UW DeepDive Infrastructure Github](https://github.com/UW-Deepdive-Infrastructure)  
 [Hazy Research Github](https://github.com/HazyResearch) Chris Ré's github repo  
+[Incremental knowledge base construction using DeepDive](https://blog.acolyer.org/2016/10/07/incremental-knowledge-base-construction-using-deepdive/) Review of Shin's 2015 paper by Adrian Colyer.  
 
 #### NLP Apps or Projects
 [corpkit: a GUI tool for investigating text](http://interrogator.github.io/corpkit/)  
