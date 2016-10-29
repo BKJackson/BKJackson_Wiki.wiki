@@ -66,6 +66,7 @@
 [Converting PDF to Text using Tesseract and ghostscript](http://www.barryhubbard.com/linux/converting-pdf-to-text-using-tesseract/) Hubbard, 2015.  
 [pypdfocr 0.9.1](https://pypi.python.org/pypi/pypdfocr) Take a scanned PDF file and run OCR on it (using the Tesseract OCR software from Google), generating a searchable PDF. Last updated 10/2016.  
 [Tutorial: Text Extraction and OCR with Tesseract and ImageMagick](https://diging.atlassian.net/wiki/display/DCH/Tutorial%3A+Text+Extraction+and+OCR+with+Tesseract+and+ImageMagick) Erick Peirson, Dec. 2015   
+[PDFMiner](https://github.com/euske/pdfminer/) Github. PDFMiner is a tool for extracting information from PDF documents written entirely in Python.   
 
 #### Optical Character Recognition
 [Google's Tesseract OCR](https://github.com/tesseract-ocr/tesseract) On github.  
