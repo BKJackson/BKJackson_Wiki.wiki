@@ -45,6 +45,9 @@
 [Visualizing Clusteres of Clickbait Headlines Using Spark, Word2vec, and Plotly](http://minimaxir.com/2016/08/clickbait-cluster/) Max Woolf      
 [Whiskey Embeddings](http://wrec.herokuapp.com/methodology)  
 
+#### Facebook fastText
+[fastText Github](https://github.com/facebookresearch/fastText) Github repository for fastText, a library for efficient learning of word representations and sentence classification.  A variation of word2vec.  
+
 #### DeepDive  
 [DeepDive Home](http://deepdive.stanford.edu) DeepDive is a system to extract value from dark data. Like dark matter, dark data is the great mass of data buried in text, tables, figures, and images, which lacks structure and so is essentially unprocessable by existing software.   
 [DeepDive - CyberPunk Article](https://n0where.net/machine-learning-data-analysis-deepdive/)  
