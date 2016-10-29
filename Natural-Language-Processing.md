@@ -41,6 +41,7 @@
 [wevi: Word Embedding Visual Inspector](https://docs.google.com/document/d/1qUH1LvNcp5msoh2FEwTQAUX8KfMq2faGpNv4s4WXhgg/pub)   
 [Sebastian Ruder's take on word embeddings Part 1](http://sebastianruder.com/word-embeddings-1/index.html), [Part 2 on Softmax](http://sebastianruder.com/word-embeddings-softmax/index.html)         
 [Visualizing Clusteres of Clickbait Headlines Using Spark, Word2vec, and Plotly](http://minimaxir.com/2016/08/clickbait-cluster/) Max Woolf      
+[Whiskey Embeddings](http://wrec.herokuapp.com/methodology)  
 
 #### DeepDive  
 [DeepDive Home](http://deepdive.stanford.edu) DeepDive is a system to extract value from dark data. Like dark matter, dark data is the great mass of data buried in text, tables, figures, and images, which lacks structure and so is essentially unprocessable by existing software.   
