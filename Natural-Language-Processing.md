@@ -64,6 +64,7 @@
 [Turning PDF documents into analyzable data](https://ssds.stanford.edu/turning-pdf-documents-analyzable-data) Stanford Social Science Data and Software (SSDS) Group     
 [PDFMiner](http://www.unixuser.org/~euske/python/pdfminer/) For PDFMiner API and pdf2txt.py  
 [Converting PDF to Text using Tesseract and ghostscript](http://www.barryhubbard.com/linux/converting-pdf-to-text-using-tesseract/) Hubbard, 2015.  
+[pypdfocr 0.9.1](https://pypi.python.org/pypi/pypdfocr) Take a scanned PDF file and run OCR on it (using the Tesseract OCR software from Google), generating a searchable PDF. Last updated 10/2016.  
 
 #### Optical Character Recognition
 [Google's Tesseract OCR](https://github.com/tesseract-ocr/tesseract) On github.  
