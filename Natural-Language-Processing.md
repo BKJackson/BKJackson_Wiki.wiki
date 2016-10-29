@@ -18,6 +18,8 @@
 #### Deep Learning & NLP
 [Misha Denil's Deep Learning for NLP Project Page](http://mdenil.com/projects/#deep-nlp)  
 [Memory Networks for Language Understanding, ICML Tutorial 2016](http://www.thespermwhale.com/jaseweston/icml2016/) Jason Weston, Facebook  
+[Memory Networks](https://github.com/facebook/MemNN) for question answering, etc. Jason Weston, Facebook  
+[The bAbI project](https://research.facebook.com/research/babi/) Resources related to the bAbI project of Facebook AI Research which is organized towards the goal of automatic text understanding and reasoning.    
 
 #### Latent Dirichlet Allocation
 [Introduction to Latent Dirichlet Allocation](http://blog.echen.me/2011/08/22/introduction-to-latent-dirichlet-allocation/)      
