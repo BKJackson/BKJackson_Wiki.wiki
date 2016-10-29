@@ -44,6 +44,7 @@
 [Sebastian Ruder's take on word embeddings Part 1](http://sebastianruder.com/word-embeddings-1/index.html), [Part 2 on Softmax](http://sebastianruder.com/word-embeddings-softmax/index.html)         
 [Visualizing Clusteres of Clickbait Headlines Using Spark, Word2vec, and Plotly](http://minimaxir.com/2016/08/clickbait-cluster/) Max Woolf      
 [Whiskey Embeddings](http://wrec.herokuapp.com/methodology)  
+[Text Classification With Word2Vec](http://nadbordrozd.github.io/blog/2016/05/20/text-classification-with-word2vec/) Includes some examples of using the sklearn pipeline and multiple classifiers.  
 
 #### Facebook fastText
 [fastText Github](https://github.com/facebookresearch/fastText) Github repository for fastText, a library for efficient learning of word representations and sentence classification.  A variation of word2vec.  
