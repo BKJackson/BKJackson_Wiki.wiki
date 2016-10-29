@@ -41,6 +41,7 @@ Python tutorials by Thomas Lecocq (see more on his blog):
 [Time-Contrastive Learning for Latent Variable Models](http://www.inference.vc/temporal-contrastive-learning-for-latent-variable-models/) Review of paper by Hyvärinen and Morioka (2016). TCL trains a classifier that looks at a datapoint and guesses what part of the time series it came from.        
 [Autocorrelation](http://www.alanzucconi.com/2016/06/06/autocorrelation-function/)  
 [PyFlux: time-series for Python](http://www.pyflux.com/docs/index.html) Official docs.   
+[tsfresh](https://github.com/blue-yonder/tsfresh) Automatic extraction of relevant features from time series (github)   
 
 ### INT Geotoolkit (Commercial)  
 [INT Geotoolkit](http://www.int.com/products/geotoolkit) GeoToolkit includes libraries for GUI visualization of seismic, log, schematic, contour, real-time data and more.  
