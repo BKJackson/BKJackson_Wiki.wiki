@@ -5,6 +5,11 @@ Simple output:
 
     git log --pretty=format:"%h - %an, %ar : %s"
 
+
+#### Cloning an existing git repository
+
+    git clone <url>  
+
 #### Git Docs & Guides
 [Git Official Docs](https://git-scm.com/doc)  
 [Understanding the GitHub Workflow](https://guides.github.com/introduction/flow/)  
