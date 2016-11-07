@@ -77,3 +77,24 @@ Facts of Life
 3: Need both bytes and unicode  
 4: Can't infer encodings, so figure out how you're going to get that information.  
 5: Declared encodings can be wrong    
+
+#### Reading text files  
+
+    # Read lines of text into a python list, removing trailing characters and view text  
+    messages = [line.rstrip() for line in open('./data/textfile')]  
+    for message_no, message in enumerate(messages[:10]):  
+        print(message_no, message)  
+
+    # Read TSV file into pandas, adding custom column labels  
+    messages = pandas.read_csv('./data/textfile', sep='\t', quoting=csv.QUOTE_NONE,
+                           names=["label", "message"])  
+
+    # View aggregate text statistics by sentence label  
+    messages.groupby('label').describe()   
+
+    # Find character length of sentences using a lambda function  
+    messages['length'] = messages['message'].map(lambda text: len(text))    
+    print(messages.head())  
+
+    # Plot sentence lengths in a histogram  
+    messages.length.plot(bins=20, kind='hist')  
