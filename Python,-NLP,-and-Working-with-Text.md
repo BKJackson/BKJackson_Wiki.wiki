@@ -105,3 +105,19 @@ Facts of Life
     # Create multiple histogram plots of sentence length by label  
     messages.hist(column='length', by='label', bins=50)  
 
+#### Tokenization and Part of speech tagging with TextBlob  
+
+    # Tokenization  
+    TextBlob("Hello world, how is it going?").words  
+
+    # Create list of (word, POS) pairs  
+    TextBlob("Hello world, how is it going?").tags  
+
+    # Normalize words into their base form (lemmas)  
+    def split_into_lemmas(message):  
+        message = message.lower()  
+        words = TextBlob(message).words  
+        return [word.lemma for word in words]  
+
+    messages.message.head().apply(split_into_lemmas)  
+
