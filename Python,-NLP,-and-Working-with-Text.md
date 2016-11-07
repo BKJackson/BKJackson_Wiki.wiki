@@ -96,6 +96,9 @@ Facts of Life
     messages['length'] = messages['message'].map(lambda text: len(text))    
     print(messages.head())  
 
+    # Print summary statistics of sentence length  
+    messages.length.describe()  
+
     # Plot sentence lengths in a histogram  
     messages.length.plot(bins=20, kind='hist')  
 
