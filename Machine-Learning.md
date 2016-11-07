@@ -13,8 +13,6 @@
 
 #### Misc Machine Learning Links
 [Classifier calibration](http://fastml.com/classifier-calibration-with-platts-scaling-and-isotonic-regression/)  Useful when a classifier outputs probabilities.  
-[Scikit-learn Probability Calibration](http://scikit-learn.org/stable/modules/calibration.html)  
-[Scikit-learn Tutorials](http://scikit-learn.org/stable/tutorial/index.html)  
 [10 more lessons learned from building real-life Machine Learning Systems](http://www.slideshare.net/SessionsEvents/xavier-amatriain-vp-of-engineering-quora-at-mlconf-sf-111315), Xavier Amatriain, VP of Engineering, Quora at MLconf SF, 11/13/15  
 [The future of machine learning at Pinterest](https://engineering.pinterest.com/blog/future-machine-learning-pinterest) Jan 2015   
 [Open AI Gym](https://gym.openai.com) Reinforcement learning.   
@@ -27,8 +25,13 @@
 [Organizing an ML Project Portfolio](https://www.dataquest.io/blog/data-science-portfolio-machine-learning/) Covers git setup, python, etc.  
 [Time Series Prediction With Deep Learning in Keras](http://machinelearningmastery.com/time-series-prediction-with-deep-learning-in-python-with-keras/) Jason Brownlee      
 [How Beginners Get It Wrong In Machine Learning](http://machinelearningmastery.com/beginners-get-it-wrong/) J. Brownlee   
-[Python/Sklearn Framework for Approaching (Almost) Any Machine Learning Problem](http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/) A. Thakur, 7/21/2016     
+
+
+#### Scikit-Learn  
 [Random Forests in Python](http://blog.yhat.com/posts/python-random-forest.html) Yhat   
+[Python/Sklearn Framework for Approaching (Almost) Any Machine Learning Problem](http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/) A. Thakur, 7/21/2016     
+[Scikit-learn Probability Calibration](http://scikit-learn.org/stable/modules/calibration.html)  
+[Scikit-learn Tutorials](http://scikit-learn.org/stable/tutorial/index.html)  
 
 
 #### Gradient Descent
