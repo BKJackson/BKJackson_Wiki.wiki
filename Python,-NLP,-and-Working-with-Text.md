@@ -78,7 +78,7 @@ Facts of Life
 4: Can't infer encodings, so figure out how you're going to get that information.  
 5: Declared encodings can be wrong    
 
-#### Reading text files  
+#### Reading and working with text files  
 
     # Read lines of text into a python list, removing trailing characters and view text  
     messages = [line.rstrip() for line in open('./data/textfile')]  
@@ -98,3 +98,7 @@ Facts of Life
 
     # Plot sentence lengths in a histogram  
     messages.length.plot(bins=20, kind='hist')  
+
+    # Create multiple histogram plots of sentence length by label  
+    messages.hist(column='length', by='label', bins=50)  
+
