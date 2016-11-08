@@ -7,13 +7,17 @@
 [Computational Statistics in Python](https://people.duke.edu/~ccc14/sta-663/) Useful summary from a course taught at Duke.     
 [Scipy Lecture Notes](http://www.scipy-lectures.org) Handy collection of quick tutorials.  
 [Python's Data Science Stack](https://speakerdeck.com/jakevdp/pythons-data-science-stack-jsm-2016)  
-[Creative tips and tricks for Matplotlib with examples] (http://www.labri.fr/perso/nrougier/teaching/matplotlib/matplotlib.html) By N. Rougier.  
+[PyData SF 2016 Videos](https://www.youtube.com/playlist?list=PLGVZCDnMOq0q9qZsHfueAJsMiCbtvlvWr) YouTube.      
+
+#### Pandas, NumPy
 [Combining DataFrames with Pandas](http://www.datacarpentry.org/python-ecology-lesson/04-merging-data) Tutorial includes writing joins, saving new DataFrames.  By Data Carpentry.   
 [Cheat Sheet for Exploratory Data Analysis in Python](https://www.analyticsvidhya.com/blog/2015/06/infographic-cheat-sheet-data-exploration-python/) Mainly about NumPy, Pandas, and Matplotlib. By Manish Saraswat, June 8, 2015.      
-[PyData SF 2016 Videos](https://www.youtube.com/playlist?list=PLGVZCDnMOq0q9qZsHfueAJsMiCbtvlvWr) YouTube.      
+
 
 #### Python Data Visualization 
 [(Way more than) 10 Plotting Libraries](http://www.xavierdupre.fr/app/jupytalk/helpsphinx/notebooks/10_plotting_libraries) Xavier Dupre. Includes python notebook, matplotlib, network maps/plots, ete3 for trees, reportlab for PDF, ggplot, missingno for missing values, bokeh for interactivity, plotly, mpdl3, Azure ML studio, how to wrap a javascript library.  
+[Creative tips and tricks for Matplotlib with examples] (http://www.labri.fr/perso/nrougier/teaching/matplotlib/matplotlib.html) By N. Rougier.  
+
 
 #### Python and Big Data
 [Streamparse](https://github.com/Parsely/streamparse) Lets you run Python code against real-time streams of data with Apache Storm.  
