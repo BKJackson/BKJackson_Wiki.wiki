@@ -1,7 +1,8 @@
 #### Python Subpages
 * [Conda and Anaconda](https://github.com/BKJackson/BKJackson_Wiki/wiki/Conda-and-Anaconda)  
 * [Python Web Development](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-Web-Development)  
-* [Python, NLP, and Working with Text](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python,-NLP,-and-Working-with-Text)  
+* [Python, NLP, and Working with Text](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python,-NLP,-and-Working-with-Text)
+* [Python and Data Visualization](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-and-Data-Visualization)  
 
 #### Python for Data Analysis
 [Computational Statistics in Python](https://people.duke.edu/~ccc14/sta-663/) Useful summary from a course taught at Duke.     
@@ -13,11 +14,6 @@
 [Combining DataFrames with Pandas](http://www.datacarpentry.org/python-ecology-lesson/04-merging-data) Tutorial includes writing joins, saving new DataFrames.  By Data Carpentry.   
 [Cheat Sheet for Exploratory Data Analysis in Python](https://www.analyticsvidhya.com/blog/2015/06/infographic-cheat-sheet-data-exploration-python/) Mainly about NumPy, Pandas, and Matplotlib. By Manish Saraswat, June 8, 2015.      
 [Pandas Cheatsheet](https://assets.datacamp.com/blog_assets/PandasPythonForDataScience.pdf) Pandas basics by DataCamp.   
-
-#### Python Data Visualization 
-[(Way more than) 10 Plotting Libraries](http://www.xavierdupre.fr/app/jupytalk/helpsphinx/notebooks/10_plotting_libraries) Xavier Dupre. Includes python notebook, matplotlib, network maps/plots, ete3 for trees, reportlab for PDF, ggplot, missingno for missing values, bokeh for interactivity, plotly, mpdl3, Azure ML studio, how to wrap a javascript library.  
-[Creative tips and tricks for Matplotlib with examples] (http://www.labri.fr/perso/nrougier/teaching/matplotlib/matplotlib.html) By N. Rougier.  
-
 
 #### Python and Big Data
 [Streamparse](https://github.com/Parsely/streamparse) Lets you run Python code against real-time streams of data with Apache Storm.  
