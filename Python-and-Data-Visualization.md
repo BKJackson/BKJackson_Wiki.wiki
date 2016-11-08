@@ -1,9 +1,12 @@
-#### Matplotlib
+### Matplotlib
 
     import matplotlib.pyplot as plt  
 
-    # View grayscale raster image  
-    plt.imshow(image, cmap=plt.cm.gray_r)
+
+#### Matplotlib for viewing raster images  
+
+    # View grayscale raster image   
+    plt.imshow(image, cmap=plt.cm.gray_r)  
     
 
 
