@@ -13,4 +13,13 @@
     plt.imshow(image, cmap=plt.cm.gray_r)  
     
 
+#### Matplotlib plus Pandas scatterplot  
+
+    import pandas  
+    from pandas.tools.plotting import scatter_matrix  
+    colnames = ['col1', 'col2', 'col3']
+    data = pandas.read_csv(filename, names=names)
+    scatter_matrix(data)
+    plt.show()  
+
 
