@@ -101,6 +101,7 @@ Touch [Math Functions](https://github.com/torch/torch7/blob/master/doc/maths.md)
 [What My Deep Model Doesn't Know](http://mlg.eng.cam.ac.uk/yarin/blog_3d801aa532c1ce.html) Probabilistic modeling and uncertainty with deep learning. By Yarin Gal, Cambridge machine learning group.  
 [NeuralForecast](https://github.com/maxpumperla/neuralforecast) The purpose of this library is using neural networks to replicate classical forecast models from the financial industry.   
 [Calculus on Computational Graphs: Backpropagation](http://colah.github.io/posts/2015-08-Backprop/) August 31, 2015   
+[An Intro to Deep Learning & Various Deep Learning Libraries](http://blog.algorithmia.com/introduction-to-deep-learning-2016/) By Algorithmia, Nov. 4, 2016    
 
 #### Books
 [Deep Learning](http://www.deeplearningbook.org) Ian Goodfellow, Yoshua Bengio and Aaron Courville (2016)    
