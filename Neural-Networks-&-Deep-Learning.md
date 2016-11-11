@@ -42,6 +42,7 @@
 [The Ultimate List of TensorFlow Resources: Books, Tutorials, Libraries and More](https://hackerlists.com/tensorflow-resources/) From HackerLists.    
 [Recurrent Highway Networks for Tensorflow and Torch](https://github.com/julian121266/RecurrentHighwayNetworks/)   
 [TF Learn](https://github.com/tensorflow/tensorflow/tree/master/tensorflow/contrib/learn/python/learn) TF Learn is a simplified interface for TensorFlow, to get people started on predictive analytics and data mining. The library covers a variety of needs: from linear models to Deep Learning applications like text and image understanding.  
+[Edward: A library for probabilistic modeling, inference, and criticism](https://arxiv.org/abs/1610.09787) Builds on top of TensorFlow.   
 
 #### SyntaxNet & Parsey McParseface
 SyntaxNet:an open-source neural network framework implemented in TensorFlow that provides a foundation for Natural Language Understanding (NLU) systems
