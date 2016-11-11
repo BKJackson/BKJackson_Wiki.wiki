@@ -61,6 +61,9 @@
 [lazysummary](http://lazysummary.com) Summarize any PDF. Reduce by as much as 90%. Uses Chrome.  
 [Gender Decoder for Job Ads](http://gender-decoder.katmatfield.com) A quick app to check whether a job advert has  linguistic gender-coding.   
 [Visual Genome](http://visualgenome.org/) a dataset, a knowledge base, an ongoing effort to connect structured image concepts to language. Use graphs to express relationships.     
+[AIVA](http://kengz.me/aiva/#aiva) AI general purpose virtual assistant for developers.  Use it to create bots. Previously known as Jarvis.  Mainly interfaces with Python and Node.js.       
+[AIVA Contextual Graph Knowledge Base](http://kengz.me/aiva/#contextual-graph-knowledge-base) Information storage for the Turing machine. Example: CGKB(graphdb, fn = call, i_p = "John").         
+[AIVA Human-Turing Machine Interface](http://kengz.me/aiva/#human-turing-machine-interface) For question answering.        
 
 #### NLP Courses 
 [Stanford - Foundations of Statistical Natural Language Processing](http://nlp.stanford.edu/fsnlp/) Manning and Schutze.  
