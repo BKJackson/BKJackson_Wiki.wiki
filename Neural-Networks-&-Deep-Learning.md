@@ -10,6 +10,7 @@
 [DeepMind Blog](https://deepmind.com/blog)  
 [DeepLearning.net](http://deeplearning.net)   
 [Deep Learning and Long-Term Investing](http://www.euclidean.com/deep-learning-long-term-investing-1)  
+[Summaries and notes on Deep Learning research papers](https://github.com/dennybritz/deeplearning-papernotes) Danny Britz   
 
 #### Types of Neural Networks
 #### LSTM
