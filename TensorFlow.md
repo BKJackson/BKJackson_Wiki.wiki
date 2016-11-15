@@ -34,9 +34,16 @@
 * Use tf.placeholder variables - dummy nodes that provide entry points for data to computational graph  
 * feed_dict - maps from tf.placeholder vars (or their names) to python data (numpy arrays, lists, etc.)  
 
+```
+    # Multiply two floats  
+    input1 =  tf.placeholder(tf.float32)  
+    input2 =  tf.placeholder(tf.float32)  
+    output = tf.mul(input1, input2)  
+    with tf.Session() as sess:  
+        # use feed_dict to put data into computation graph
+        # [output] fetches value of output from the computation graph  
+        print(sess.run([output], feed_dict={input1:[7.0], input2:[2.0]}))  
 
-    
-     
      
     
 ```
