@@ -56,5 +56,14 @@
             v = tf.get_variable("v", [1])  
     assert v.name == "foo/bar/v:0"      
 ```    
+#### Variable Shapes  
+* TensorFlow is finicky about shapes, so learn to resize (for broadcasting)  
 
+```
+    n_samples = 1000
+    batch_size = 100  
+    X_data = np.reshape(X_data, (n_samples,1))
+    X = tf.placeholder(tf.float32, shape=(batch_size, 1))
+
+```
 
