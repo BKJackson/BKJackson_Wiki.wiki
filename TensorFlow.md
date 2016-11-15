@@ -43,7 +43,5 @@
         # use feed_dict to put data into computation graph
         # [output] fetches value of output from the computation graph  
         print(sess.run([output], feed_dict={input1:[7.0], input2:[2.0]}))  
-
-     
-    
+ 
 ```
