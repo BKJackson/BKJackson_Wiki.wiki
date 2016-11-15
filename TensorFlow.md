@@ -45,3 +45,16 @@
         print(sess.run([output], feed_dict={input1:[7.0], input2:[2.0]}))  
  
 ```
+#### Variable Scope
+* tf.variable_scope() - provides simple name-spacing to avoid clashes  
+* tf.get_variable() - creates/accesses variables from within a variable scope  
+* tf.get_variable_scope().reuse_variables() - reuses weights at each time step in RNNs, needed to avoid memory blowup  
+
+```
+    with tf.variable_scope("foo"):  
+        with tf.variable_scope("bar"):  
+            v = tf.get_variable("v", [1])  
+    assert v.name == "foo/bar/v:0"      
+```    
+
+
