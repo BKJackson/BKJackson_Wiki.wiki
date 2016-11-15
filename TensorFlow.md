@@ -3,6 +3,7 @@
 * construction phase: assembles variables, etc. into a graph  
 * execution phase: uses a session to execute ops in the graph  
 
+
     # Set up an interactive session within python  
     tf.InteractiveSession()    
 
