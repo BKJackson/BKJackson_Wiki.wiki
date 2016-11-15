@@ -4,7 +4,7 @@
 * execution phase: uses a session to execute ops in the graph  
 
 
-    # Set up an interactive session within python  
+    Set up an interactive session within python  
     tf.InteractiveSession()    
 
     ta = tf.zeros((2,2))  
