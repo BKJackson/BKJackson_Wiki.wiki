@@ -1,7 +1,7 @@
 #### Basic variable manipulation and math  
 * TensorFlow programs are usually structured into a construction phase and an execution phase.  
-* construction phase: assembles variables, etc. into a graph  
-* execution phase: uses a session to execute ops in the graph  
+* construction phase: assembles variables, etc. into computation graph  
+* execution phase: uses a session to execute ops in the computation graph  
 
 ```
     # Set up an interactive session within python  
@@ -27,5 +27,16 @@
         print(sess.run(state))  
         for _ in range(3)):   
             sess.run(update)  
-            print(sess.run(state))  
+            print(sess.run(state))  # This Fetches Variable State from Computation Graph 
+```
+#### Placeholders and feed dictionaries  
+* tf.convert_to_tensor() is convenient but it does not scale  
+* Use tf.placeholder variables - dummy nodes that provide entry points for data to computational graph  
+* feed_dict - maps from tf.placeholder vars (or their names) to python data (numpy arrays, lists, etc.)  
+
+
+    
+     
+     
+    
 ```
