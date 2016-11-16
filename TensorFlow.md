@@ -27,7 +27,7 @@
         print(sess.run(state))  
         for _ in range(3)):   
             sess.run(update)  
-            print(sess.run(state))  # This Fetches Variable State from Computation Graph 
+            print(sess.run(state))  # Fetch Variable State from Computation Graph 
 ```
 #### Placeholders and feed dictionaries  
 * tf.convert_to_tensor() is convenient but it does not scale  
