@@ -67,3 +67,14 @@
 
 ```
 
+#### Linear Regression in TensorFlow  
+```
+    # Define variables to be learned  
+    with tf.variable_scope("linear-regression"):  
+        W = tf.get_variable("weights", (1,1)), initializer=tf.random_normal_initializer())  
+        b = tf.get_variable("bias", (1,), initalizer=tf.constant_initializer(0.0))  
+        y_pred = tf.matmul(X, W) + b  
+        # mean sum of squared error loss  
+        loss = tf.reduce_sum((y - y_pred)**2/n_samples)   
+```
+
