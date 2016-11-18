@@ -64,6 +64,10 @@
 [OOP Python - Tutorials Point](http://www.tutorialspoint.com/python/python_classes_objects.htm)  
 [Python 3 Course: OOP](http://www.python-course.eu/python3_object_oriented_programming.php)   
 
+#### Python and Twitter
+[Tweepy](http://tweepy.readthedocs.io/en/v3.5.0/#)  
+
+
 #### Testing
 [Improve Your Python: Understanding Unit Testing](http://jeffknupp.com/blog/2013/12/09/improve-your-python-understanding-unit-testing/) By Jeff Knupp.      
 [pytest](http://pytest.org/latest/) Python testing tool that helps you write better programs.  
