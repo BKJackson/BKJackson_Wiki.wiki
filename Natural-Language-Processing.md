@@ -68,6 +68,7 @@
 #### NLP Courses 
 [Stanford - Foundations of Statistical Natural Language Processing](http://nlp.stanford.edu/fsnlp/) Manning and Schutze.  
 [Natural Language Processing](http://web.stanford.edu/~jurafsky/NLPCourseraSlides.html) Dan Jurafsky and Christopher Manning's Stanford Coursera course slides.  
+[U. Washington - CSE 517: Natural Language Processing Winter 2016](http://courses.cs.washington.edu/courses/cse517/16wi/syllabus.pdf) Syllabus.   
 
 #### Converting PDFs to text
 [Turning PDF documents into analyzable data](https://ssds.stanford.edu/turning-pdf-documents-analyzable-data) Stanford Social Science Data and Software (SSDS) Group     
