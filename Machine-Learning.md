@@ -21,7 +21,7 @@
 [How we increased active Pinners - By Optimizing Copy](https://engineering.pinterest.com/blog/how-we-increased-active-pinners-one-simple-trick) On the Copytune framework for optimizing copy.    
 [Log Sum of Exponentials for Robust Sums](http://andrewgelman.com/2016/06/11/log-sum-of-exponentials/) Andrew Gelman.  About overflow, underflow errors.    
 [Memo Akten's ML Resources](https://medium.com/@memoakten/selection-of-resources-to-learn-artificial-intelligence-machine-learning-statistical-inference-23bc56ba655#.uajy75ygn)     
-[R2D3 Video Intro to Machine Learning](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/) Nice use of d3 graphics for illustrating decision trees.   
+[R2D3 Visual Intro to Machine Learning](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/) Nice use of d3 graphics for illustrating decision trees.   
 [Organizing an ML Project Portfolio](https://www.dataquest.io/blog/data-science-portfolio-machine-learning/) Covers git setup, python, etc.  
 [Time Series Prediction With Deep Learning in Keras](http://machinelearningmastery.com/time-series-prediction-with-deep-learning-in-python-with-keras/) Jason Brownlee      
 [How Beginners Get It Wrong In Machine Learning](http://machinelearningmastery.com/beginners-get-it-wrong/) J. Brownlee   
