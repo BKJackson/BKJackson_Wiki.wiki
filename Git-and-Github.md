@@ -48,7 +48,8 @@ Simple output:
 [Hitler is Informed That He Uses Git](http://www.youtube.com/watch?v=CDeG4S-mJts&feature=fvwrel)
 
 #### GitHub Pages
-[GitHub Pages Home](https://pages.github.com)  
+[GitHub Pages Home](https://pages.github.com) - Includes instructions for getting set up.  
+[Using Jekyll as a static site generator with GitHub Pages](https://help.github.com/articles/using-jekyll-as-a-static-site-generator-with-github-pages/) - For customizing GitHub pages.    
 
 #### Github / Safari issue  
 Flush DNS cache when Github freezes Safari windows:  
