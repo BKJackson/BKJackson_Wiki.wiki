@@ -50,6 +50,9 @@ Simple output:
 #### GitHub Pages
 [GitHub Pages Home](https://pages.github.com) - Includes instructions for getting set up.  
 [Using Jekyll as a static site generator with GitHub Pages](https://help.github.com/articles/using-jekyll-as-a-static-site-generator-with-github-pages/) - For customizing GitHub pages.    
+[Jekyll templates](http://jekyllrb.com/docs/templates/)  
+[Creating and Hosting a Personal Site on GitHub](http://jmcglone.com/guides/github-pages/) - Step-by-step beginner's guide.    
+
 
 #### Github / Safari issue  
 Flush DNS cache when Github freezes Safari windows:  
