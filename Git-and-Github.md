@@ -53,7 +53,7 @@ Simple output:
 [Jekyll templates](http://jekyllrb.com/docs/templates/)  
 [Creating a GitHub Pages site with the Jekyll Theme Chooser](https://help.github.com/articles/creating-a-github-pages-site-with-the-jekyll-theme-chooser/)  
 [Creating and Hosting a Personal Site on GitHub](http://jmcglone.com/guides/github-pages/) - Step-by-step beginner's guide.    
-
+[Cayman Jekyll Theme](https://github.com/pages-themes/cayman)  
 
 #### Github / Safari issue  
 Flush DNS cache when Github freezes Safari windows:  
