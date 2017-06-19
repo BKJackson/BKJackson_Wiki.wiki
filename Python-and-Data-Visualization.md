@@ -24,3 +24,5 @@
     scatter_matrix(data)
     plt.show()  
 
+### Matplotlib colormap normalization
+[Colormap Normalization](https://matplotlib.org/users/colormapnorms.html)  
