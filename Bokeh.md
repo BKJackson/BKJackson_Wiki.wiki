@@ -12,10 +12,10 @@
 ## Bokeh Examples  
 
 ### Create shaded plot with datetime X-axis  (notebook version)  
-    from bokeh.plotting import figure, output_notebook, show
-    import numpy as np  
+    from bokeh.plotting import figure, output_notebook, show  
     import pandas as pd  
     
+    # For use in a jupyter notebook  
     output_notebook()  
     
     # Get AAPL stock timeseries data
@@ -24,5 +24,24 @@
     X_time = aapl['Date'] 
     Y_val = aapl['Close']
     
+    # Use matplotlib to create colormap from data
+    import matplotlib.colors, matplotlib.cm
 
+    # Scale data from min to max values into interval [0,1] for use in ScalarMappable
+    norm = matplotlib.colors.Normalize(vmin=min(Y_val), vmax=max(Y_val))
+
+    # Map normalized values to RGBA
+    Y_rgba = matplotlib.cm.ScalarMappable(norm=norm, cmap='Spectral_r').to_rgba(Y_val)
+    colors = ["#%02x%02x%02x" % (int(r), int(g), int(b))
+              for r, g, b, _ in 255*Y_rgba]
+
+    # Create a plot with a datetime axis type
+    p = figure(plot_width=700, plot_height=300, x_axis_type="datetime")
+
+    # Use vbar to create vertical "shading"
+    p.vbar(x=X_time, width=0.1, bottom=0, top=200, color=colors)
+
+    # Overlay timeseries over shaded bar plot
+    p.line(X_time, Y_val, color='navy', alpha=0.5)
+    show(p)
 
