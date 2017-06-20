@@ -45,3 +45,4 @@
     p.line(X_time, Y_val, color='navy', alpha=0.5)
     show(p)
 
+![gitdataflow](https://github.com/BKJackson/BKJackson_Wiki/blob/master/gitgraphic.pnghttps://github.com/BKJackson/BKJackson_Wiki/blob/master/bokeh_shadedtimeseries.png)  
