@@ -11,3 +11,18 @@
 
 ## Bokeh Examples  
 
+### Create shaded plot with datetime X-axis  (notebook version)  
+    from bokeh.plotting import figure, output_notebook, show
+    import numpy as np  
+    import pandas as pd  
+    
+    output_notebook()  
+    
+    # Get AAPL stock timeseries data
+    aapl = pd.read_csv("aapl.csv")
+    aapl['Date'] = pd.to_datetime(aapl['Date'])
+    X_time = aapl['Date'] 
+    Y_val = aapl['Close']
+    
+
+
