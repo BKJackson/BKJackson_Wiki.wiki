@@ -47,4 +47,3 @@
 
 ![bokeh_shadedtimeseries](https://github.com/BKJackson/BKJackson_Wiki/blob/master/bokeh_shadedtimeseries.png)  
 
-![gitdataflow](https://github.com/BKJackson/BKJackson_Wiki/blob/master/gitgraphic.png)
