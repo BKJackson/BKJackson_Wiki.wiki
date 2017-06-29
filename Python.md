@@ -1,28 +1,9 @@
 #### Python Subpages
 * [Conda and Anaconda](https://github.com/BKJackson/BKJackson_Wiki/wiki/Conda-and-Anaconda)  
+* [Python for Data Analysis](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-for-Data-Analysis)  
 * [Python Web Development](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-Web-Development)  
 * [Python, NLP, and Working with Text](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python,-NLP,-and-Working-with-Text)
 * [Python and Data Visualization](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-and-Data-Visualization)  
-
-#### Python for Data Analysis
-[Computational Statistics in Python](https://people.duke.edu/~ccc14/sta-663/) Useful summary from a course taught at Duke.     
-[Scipy Lecture Notes](http://www.scipy-lectures.org) Handy collection of quick tutorials.  
-[Python's Data Science Stack](https://speakerdeck.com/jakevdp/pythons-data-science-stack-jsm-2016)  
-[PyData SF 2016 Videos](https://www.youtube.com/playlist?list=PLGVZCDnMOq0q9qZsHfueAJsMiCbtvlvWr) YouTube.      
-
-#### Pandas, NumPy
-[Combining DataFrames with Pandas](http://www.datacarpentry.org/python-ecology-lesson/04-merging-data) Tutorial includes writing joins, saving new DataFrames.  By Data Carpentry.   
-[Cheat Sheet for Exploratory Data Analysis in Python](https://www.analyticsvidhya.com/blog/2015/06/infographic-cheat-sheet-data-exploration-python/) Mainly about NumPy, Pandas, and Matplotlib. By Manish Saraswat, June 8, 2015.      
-[Pandas Cheatsheet](https://assets.datacamp.com/blog_assets/PandasPythonForDataScience.pdf) Pandas basics by DataCamp.   
-
-#### Python and Big Data
-[Streamparse](https://github.com/Parsely/streamparse) Lets you run Python code against real-time streams of data with Apache Storm.  
-[PySpark Python Programming Guide](https://spark.apache.org/docs/0.9.0/python-programming-guide.html)  
-[Spark Programming Guide](https://spark.apache.org/docs/0.9.0/scala-programming-guide.html)  
-
-#### Speeding up Python
-[Why Python is Slow: Looking Under the Hood](https://jakevdp.github.io/blog/2014/05/09/why-python-is-slow/)  
-[Speeding up Python with Numba - Examples](http://numba.pydata.org/numba-doc/dev/user/examples.html)  
 
 #### Learning Programming with Python
 [The Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)  
@@ -54,12 +35,16 @@
 [OOP Python - Tutorials Point](http://www.tutorialspoint.com/python/python_classes_objects.htm)  
 [Python 3 Course: OOP](http://www.python-course.eu/python3_object_oriented_programming.php)   
 
-#### Python and Twitter
-[Tweepy](http://tweepy.readthedocs.io/en/v3.5.0/#)  
+#### Speeding up Python
+[Why Python is Slow: Looking Under the Hood](https://jakevdp.github.io/blog/2014/05/09/why-python-is-slow/)  
+[Speeding up Python with Numba - Examples](http://numba.pydata.org/numba-doc/dev/user/examples.html)  
 
 #### Testing
 [Improve Your Python: Understanding Unit Testing](http://jeffknupp.com/blog/2013/12/09/improve-your-python-understanding-unit-testing/) By Jeff Knupp.      
 [pytest](http://pytest.org/latest/) Python testing tool that helps you write better programs.  
+
+#### Python and Twitter
+[Tweepy](http://tweepy.readthedocs.io/en/v3.5.0/#)  
 
 #### Sphinx for Python (& other code) documentation   
 [Sphinx Home](http://www.sphinx-doc.org/en/stable/)   
