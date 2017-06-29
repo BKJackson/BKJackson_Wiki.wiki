@@ -24,17 +24,6 @@
 [Why Python is Slow: Looking Under the Hood](https://jakevdp.github.io/blog/2014/05/09/why-python-is-slow/)  
 [Speeding up Python with Numba - Examples](http://numba.pydata.org/numba-doc/dev/user/examples.html)  
 
-#### Sphinx for Python (& other code) documentation   
-[Sphinx Home](http://www.sphinx-doc.org/en/stable/)   
-[First Steps with Sphinx Tutorial](http://www.sphinx-doc.org/en/stable/tutorial.html) Includes installation info.      
-[Math Support for Sphinx](http://www.sphinx-doc.org/en/stable/ext/math.html)  
-[Selecting an HTML Theme](http://www.sphinx-doc.org/en/stable/theming.html) A theme is a collection of HTML templates, stylesheet(s) and other static files. See this page for built-in theme examples also.    
-[Jinja/Sphinx Templating](http://www.sphinx-doc.org/en/stable/templating.html#templating) Sphinx uses the Jinja templating engine for its HTML templates. Jinja is a text-based engine, and inspired by Django templates.   
-[Sampledoc Tutorial](http://matplotlib.org/sampledoc/) For getting started with Sphinx.  
-[Pygments](http://pygments.org) Python syntax highlighter.  
-[Generate PDFs with LaTeXBuilder](http://www.sphinx-doc.org/en/stable/builders.html#sphinx.builders.latex.LaTeXBuilder) This builder produces a bunch of LaTeX files in the output directory.    
-[reStructuredText Docs](http://docutils.sourceforge.net/rst.html) For the reStructuredText plaintext markup syntax and parser system.  
-
 #### Learning Programming with Python
 [The Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)  
 [Porting Python 2 code to Python 3](http://www.diveintopython3.net/porting-code-to-python-3-with-2to3.html) Includes handy, easy-to-skim tables with equivalent Python 2 and 3 commands.  
@@ -68,10 +57,20 @@
 #### Python and Twitter
 [Tweepy](http://tweepy.readthedocs.io/en/v3.5.0/#)  
 
-
 #### Testing
 [Improve Your Python: Understanding Unit Testing](http://jeffknupp.com/blog/2013/12/09/improve-your-python-understanding-unit-testing/) By Jeff Knupp.      
 [pytest](http://pytest.org/latest/) Python testing tool that helps you write better programs.  
+
+#### Sphinx for Python (& other code) documentation   
+[Sphinx Home](http://www.sphinx-doc.org/en/stable/)   
+[First Steps with Sphinx Tutorial](http://www.sphinx-doc.org/en/stable/tutorial.html) Includes installation info.      
+[Math Support for Sphinx](http://www.sphinx-doc.org/en/stable/ext/math.html)  
+[Selecting an HTML Theme](http://www.sphinx-doc.org/en/stable/theming.html) A theme is a collection of HTML templates, stylesheet(s) and other static files. See this page for built-in theme examples also.    
+[Jinja/Sphinx Templating](http://www.sphinx-doc.org/en/stable/templating.html#templating) Sphinx uses the Jinja templating engine for its HTML templates. Jinja is a text-based engine, and inspired by Django templates.   
+[Sampledoc Tutorial](http://matplotlib.org/sampledoc/) For getting started with Sphinx.  
+[Pygments](http://pygments.org) Python syntax highlighter.  
+[Generate PDFs with LaTeXBuilder](http://www.sphinx-doc.org/en/stable/builders.html#sphinx.builders.latex.LaTeXBuilder) This builder produces a bunch of LaTeX files in the output directory.    
+[reStructuredText Docs](http://docutils.sourceforge.net/rst.html) For the reStructuredText plaintext markup syntax and parser system.  
 
 #### Python on Windows  
 [Reading and Writing Files](https://automatetheboringstuff.com/chapter8/)
