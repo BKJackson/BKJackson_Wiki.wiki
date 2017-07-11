@@ -6,6 +6,10 @@
 [Making Deep Networks Probabilistic via Test-time Dropout](http://www.computervisionblog.com/2016/06/making-deep-networks-probabilistic-via.html) Includes discussion of Bayesian Convolutional Neural Networks.     
 [NIPS 2016 Workshop on Bayesian Optimization](http://bayesopt.com) Black-box Optimization and Beyond  See papers.    
 
+#### Dynamic Bayesian Networks  
+[amidstoolbox for Dynamic Bayesian Networks](http://www.amidsttoolbox.com/documentation/0-6-1/examples-061/dbnetworks-061/): Example code in Java.  See arxiv paper by [Masegosa et al (2017)](https://arxiv.org/pdf/1707.02293.pdf).   
+
+
 #### Probabilistic Soft Logic
 [Probabilistic Soft Logic](http://psl.umiacs.umd.edu/index.php) A machine learning framework for developing probabilistic models. PSL models are easy and fast: you can define them using a straightforward logical syntax and solve them with fast convex optimization. PSL has produced state-of-the-art results in many areas spanning natural language processing, social-network analysis, and computer vision. 
 
