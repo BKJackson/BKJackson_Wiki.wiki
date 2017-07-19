@@ -15,8 +15,10 @@ Simple output:
     git checkout -- <filename>  
 
 
-#### Take new commits from `development` branch and add them to `development_joe` branch  
+#### Take new commits from group `development` branch and add them to personal `development_joe` branch  
 
+    git checkout development
+    git pull  
     git checkout development_joe  
     git merge development  
 
