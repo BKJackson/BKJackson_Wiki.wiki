@@ -10,6 +10,10 @@ Simple output:
 
     git clone <url>  
 
+#### Reverting uncommitted changes to a file  
+
+    git checkout -- <filename>  
+
 #### Git Docs & Guides
 [Git Official Docs](https://git-scm.com/doc)  
 [Understanding the GitHub Workflow](https://guides.github.com/introduction/flow/)  
