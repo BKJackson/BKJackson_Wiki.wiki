@@ -14,6 +14,12 @@ Simple output:
 
     git checkout -- <filename>  
 
+
+#### Take new commits from `development` branch and add them to `development_joe` branch  
+
+    git checkout development_joe  
+    git merge development  
+
 #### Git Docs & Guides
 [Git Official Docs](https://git-scm.com/doc)  
 [Understanding the GitHub Workflow](https://guides.github.com/introduction/flow/)  
