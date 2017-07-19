@@ -33,7 +33,7 @@ Simple output:
 [Git for Computer Scientists](http://eagain.net/articles/git-for-computer-scientists/)<br>
 [Git Ready: Learn git one commit at a time](http://gitready.com)<br>
 [Git-SCM Useful links](http://git-scm.com/doc/ext)  
-[A List Apart - Getting Started with Git](http://www.alistapart.com/articles/get-started-with-git/): See notes for this article [here](https://github.com/BKJackson/GettingStartedwithGit/wiki/Get-Started-with-Git-%7C-Notes).
+[A List Apart - Getting Started with Git](http://www.alistapart.com/articles/get-started-with-git/): See notes for this article [here](https://github.com/BKJackson/GettingStartedwithGit/wiki/Get-Started-with-Git-%7C-Notes).  
 [Atlassian Git Tutorials](https://www.atlassian.com/git/tutorials)  
 
 #### GitHub Docs & Guides
