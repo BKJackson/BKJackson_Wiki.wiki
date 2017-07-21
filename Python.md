@@ -57,6 +57,7 @@
 [Generate PDFs with LaTeXBuilder](http://www.sphinx-doc.org/en/stable/builders.html#sphinx.builders.latex.LaTeXBuilder) This builder produces a bunch of LaTeX files in the output directory.    
 [reStructuredText Docs](http://docutils.sourceforge.net/rst.html) For the reStructuredText plaintext markup syntax and parser system.  
 [Documentation using Sphinx and ReadTheDocs.org](http://dont-be-afraid-to-commit.readthedocs.io/en/latest/documentation.html)   
+[Sphinx for Python Documentation](http://gisellezeno.com/tutorials/sphinx-for-python-documentation.html) - a detailed tutorial  
 
 #### Python on Windows  
 [Reading and Writing Files](https://automatetheboringstuff.com/chapter8/)
