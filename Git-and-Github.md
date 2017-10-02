@@ -22,6 +22,11 @@ Simple output:
     git checkout development_joe  
     git merge development  
 
+#### Push local branch to remote repository  
+
+    git push origin development_joe  
+
+
 #### Git Docs & Guides
 [Git Official Docs](https://git-scm.com/doc)  
 [Understanding the GitHub Workflow](https://guides.github.com/introduction/flow/)  
