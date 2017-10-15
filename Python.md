@@ -4,6 +4,7 @@
 * [Python Web Development](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-Web-Development)  
 * [Python, NLP, and Working with Text](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python,-NLP,-and-Working-with-Text)
 * [Python and Data Visualization](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-and-Data-Visualization)  
+* [Python Interfaces to Other Languages](https://www-uxsup.csx.cam.ac.uk/courses/moved.PythonFortran/f2py.pdf) (e.g., Fortran, C/C++)  
 
 #### Learning Programming with Python
 [The Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)  
