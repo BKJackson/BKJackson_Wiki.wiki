@@ -17,7 +17,7 @@
 [A Handy Chart Comparing conda vs. pip vs. virtualenv](http://conda.pydata.org/docs/_downloads/conda-pip-virtualenv-translator.html)  
 [Create virtual environments for python with conda](http://uoa-eresearch.github.io/eresearch-cookbook/recipe/2014/11/20/conda/)  
 
-    $ conda create -n py27env python=2.7 anaconda 
+    $ conda create -n py27env python=2.7 
     $ source activate py27env  # OSX
     $ activate py27env # Windows
     $ conda info -e
