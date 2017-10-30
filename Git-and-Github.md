@@ -15,6 +15,10 @@ Simple output:
     git checkout -- <filename>  
 
 
+#### Fetch any new work that has been pushed to the server since you last cloned or fetched  
+
+    git fetch origin  
+
 #### Take new commits from group `development` branch and add them to personal `development_joe` branch  
 
     git checkout development
