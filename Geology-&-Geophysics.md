@@ -30,8 +30,12 @@ Python tutorials by Thomas Lecocq (see more on his blog):
 [LASio - Log ASCII Standard I/O](https://github.com/BKJackson/lasio)
 [Python for Oceanographers](https://github.com/ocefpaf/python4oceanographers) Python lectures with oceanography examples.   
 [seismo-live.org](http://seismo-live.org) Python notebooks for seismology   
-[Seismic Petrophysics](http://nbviewer.jupyter.org/github/aadm/geophysical_notes/blob/master/seismic_petrophysics.ipynb) How to create a synthetic dataset of elastic properties (Vp, Vs, density, etc.) starting from well logs.  
 [xarray](http://xarray.pydata.org/en/stable/index.html) Python package that aims to bring the labeled data power of pandas to the physical sciences, by providing N-dimensional variants of the core pandas data structures.  
+
+### Working with well log data
+[LASReader](http://scipy.github.io/old-wiki/pages/Cookbook/LASReader) This cookbook example contains a module that implements a reader for a LAS (Log ASCII Standard) well log file (LAS 2.0). See the [Canadian Well Logging Society page](http://www.cwls.org/las/) about this format for more information.  
+[Seismic Petrophysics](http://nbviewer.jupyter.org/github/aadm/geophysical_notes/blob/master/seismic_petrophysics.ipynb) How to create a synthetic dataset of elastic properties (Vp, Vs, density, etc.) starting from well logs.  
+
 
 ### Java
 [The Mines Java Toolkit](https://github.com/BKJackson/jtk)  
