@@ -4,7 +4,7 @@
 #### Tutorials  
 [Reinforcement Learning for Absolute Beginners Part 1 – With Python Programming With Material From: Reinforcement Learning: An Introduction “Sutton"](https://www.linkedin.com/pulse/reinforcement-learning-absolute-beginners-part-1-python-mueller) Vitali Mueller   
 [The very basics of Reinforcement Learning](https://becominghuman.ai/the-very-basics-of-reinforcement-learning-154f28a79071) Aneek Das    
-[Introduction to Q-Learning](https://towardsdatascience.com/introduction-to-q-learning-88d1c4f2b49c) Aneek Das     
+[Introduction to Q-Learning](https://towardsdatascience.com/introduction-to-q-learning-88d1c4f2b49c) Aneek Das - Simple Python code example       
 
 #### Articles
 [Reinforcement Learning for Profit](http://korymathewson.com/rl-for-profit/) Kory W. Mathewson  
