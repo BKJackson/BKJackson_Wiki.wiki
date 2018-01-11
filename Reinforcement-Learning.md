@@ -1,9 +1,19 @@
 #### Video Lectures  
 [Deep RL Bootcamp](https://sites.google.com/view/deep-rl-bootcamp/lectures)  
 
+#### Tutorials  
+[Reinforcement Learning for Absolute Beginners Part 1 – With Python Programming With Material From: Reinforcement Learning: An Introduction “Sutton"](https://www.linkedin.com/pulse/reinforcement-learning-absolute-beginners-part-1-python-mueller)  
+[The very basics of Reinforcement Learning](https://becominghuman.ai/the-very-basics-of-reinforcement-learning-154f28a79071) Aneek Das    
+
+
 #### Articles
 [Reinforcement Learning for Profit](http://korymathewson.com/rl-for-profit/) Kory W. Mathewson  
 [Deep Deterministic Policy Gradients in TensorFlow](http://pemami4911.github.io/blog_posts/2016/08/21/ddpg-rl.html#References) Patrick Emami   
+
+#### Sample Code, Python Notebooks    
+[K-Armed Bandit Problem](https://github.com/CloneMindTechnology/RL/blob/master/K-Armed%20Bandit%20Problem.ipynb) From Vitali Mueller tutorial above.  
+
+      
 
 #### Books
 [Reinforcement Learning: An Introduction](https://webdocs.cs.ualberta.ca/~sutton/book/ebook/the-book.html) Sutton and Barto  
