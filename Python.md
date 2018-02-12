@@ -6,6 +6,11 @@
 * [Python and Data Visualization](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-and-Data-Visualization)  
 * [Python Interfaces to Other Languages](https://www-uxsup.csx.cam.ac.uk/courses/moved.PythonFortran/f2py.pdf) (e.g., Fortran, C/C++)  
 
+
+#### Handy reference  
+[Useful Pandas Snippets](https://gist.github.com/bsweger/e5817488d161f37dcbd2)  
+
+
 #### Learning Programming with Python
 [The Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)  
 [Porting Python 2 code to Python 3](http://www.diveintopython3.net/porting-code-to-python-3-with-2to3.html) Includes handy, easy-to-skim tables with equivalent Python 2 and 3 commands.  
