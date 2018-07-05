@@ -19,6 +19,10 @@ Simple output:
 
     git fetch origin  
 
+#### Create new branch on local machine and switch to this branch  
+
+    git checkout -b [name_of_new_branch]
+
 #### Take new commits from group `development` branch and add them to personal `development_joe` branch  
 
     git checkout development
