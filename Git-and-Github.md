@@ -23,6 +23,12 @@ Simple output:
 
     git checkout -b [name_of_new_branch]
 
+
+#### Push local branch to remote  
+
+    git push -u origin [name_of_new_branch]  
+
+
 #### Take new commits from group `development` branch and add them to personal `development_joe` branch  
 
     git checkout development
