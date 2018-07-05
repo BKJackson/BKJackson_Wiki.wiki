@@ -24,7 +24,7 @@ Simple output:
     git checkout -b [name_of_new_branch]
 
 
-#### Push local branch to remote  
+#### Push NEW local branch to remote  
 
     git push -u origin [name_of_new_branch]  
 
