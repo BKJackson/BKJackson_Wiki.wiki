@@ -34,6 +34,9 @@ Simple output:
 
     git push origin development_joe  
 
+#### Delete a local branch  
+
+    git branch -d the_local_branch  
 
 #### Git Docs & Guides
 [Git Official Docs](https://git-scm.com/doc)  
