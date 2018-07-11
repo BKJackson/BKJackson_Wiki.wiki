@@ -50,6 +50,7 @@ Simple output:
 [Git quick reference](https://git-scm.com/docs)  
 [Official gittutorial Manual Page](http://git-scm.com/docs/gittutorial)<br>
 [Gitref.org - Git reference site & tutorial](http://gitref.org)<br>
+[How to undo almost anything with Git](https://blog.github.com/2015-06-08-how-to-undo-almost-anything-with-git/)  
 [Git Immersion Guided Tour](http://gitimmersion.com)<br>
 [Git for Designers](http://hoth.entp.com/output/git_for_designers.html) - My [Notes]  (https://github.com/BKJackson/BKJackson_Wiki/wiki/Version-Control-for-Designers-%7C-Notes) <br>
 [Git for Computer Scientists](http://eagain.net/articles/git-for-computer-scientists/)<br>
