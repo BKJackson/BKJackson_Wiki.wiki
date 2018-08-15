@@ -29,6 +29,11 @@ Simple output:
     git push -u origin [name_of_new_branch]  
 
 
+#### Create local branch that tracks remote branch  
+
+git checkout --track origin/daves_branch  
+
+
 #### Take new commits from group `development` branch and add them to personal `development_joe` branch  
 
     git checkout development
@@ -39,6 +44,7 @@ Simple output:
 #### Push local branch to remote repository  
 
     git push origin development_joe  
+
 
 #### Delete a local branch  
 
