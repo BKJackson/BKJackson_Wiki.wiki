@@ -31,7 +31,7 @@ Simple output:
 
 #### Create local branch that tracks remote branch  
 
-    git checkout --track origin/daves_branch  
+    git checkout --track origin/development    
 
 
 #### Take new commits from group `development` branch and add them to personal `development_joe` branch  
