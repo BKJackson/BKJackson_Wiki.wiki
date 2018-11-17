@@ -12,7 +12,7 @@ Simple output:
 
 #### Clone a single branch from a remote git repository   
 
-    git clone -b opencv-2.4 --single-branch https://github.com/Itseez/opencv.git  
+    git clone -b <my-branch> --single-branch git@<remote-repo>    
 
 #### Reverting uncommitted changes to a file  
 
