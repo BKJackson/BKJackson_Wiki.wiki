@@ -10,6 +10,10 @@ Simple output:
 
     git clone <url>  
 
+#### Clone a single branch from a remote git repository   
+
+    git clone -b opencv-2.4 --single-branch https://github.com/Itseez/opencv.git  
+
 #### Reverting uncommitted changes to a file  
 
     git checkout -- <filename>  
