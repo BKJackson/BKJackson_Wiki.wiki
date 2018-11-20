@@ -54,6 +54,15 @@ Simple output:
 
     git branch -d the_local_branch  
 
+#### Git Best Practices   
+[5 Git Workflow Best Practices You've Got To Use [2018]](https://raygun.com/blog/git-workflow/)  
+[How Git best practices saved me hours of rework](https://medium.freecodecamp.org/how-git-best-practices-saved-me-hours-of-rework-cf227bad9a50)  
+
+
+#### Git Tips  
+[Git tip: How to "merge" specific files from another branch](https://jasonrudolph.com/blog/2009/02/25/git-tip-how-to-merge-specific-files-from-another-branch/)  
+
+
 #### Git Docs & Guides
 [Git Official Docs](https://git-scm.com/doc)  
 [Understanding the GitHub Workflow](https://guides.github.com/introduction/flow/)  
@@ -81,6 +90,8 @@ Simple output:
 [A git Primer](https://danielmiessler.com/study/git/) Daniel Miessler    
 [Updating Git on Mac OS X](https://modulesunraveled.com/installing-git/updating-git-if-you-have-only-version-comes-xcode-or-command-line-developer-tools)   
 [git-it](https://github.com/BKJackson/git-it) A workshop for learning Git and GitHub. Based on this guide [Git-it](http://jlord.us/git-it/).   
+[Version Control Best Practices](https://www.git-tower.com/learn/git/ebook/en/command-line/appendix/best-practices)  
+[Get the Most Out of Git: 7 Best Practices for Budding Developers](https://yeti.co/blog/get-the-most-out-of-git-7-best-practices-for-budding-developers/)    
 
 #### Books
 [Pro Git, by Scott Chacon](http://git-scm.com/book)  
