@@ -12,6 +12,7 @@
 * [Parallel Programming & GPUs](https://github.com/BKJackson/BKJackson_Wiki/wiki/Parallel-Programming) 
 * [Quantum Computing](https://github.com/BKJackson/BKJackson_Wiki/wiki/Quantum-Computing)    
 * [Reinforcement Learning](https://github.com/BKJackson/BKJackson_Wiki/wiki/Reinforcement-Learning)  
+* [Classification Methods]()  
 
 #### Misc Machine Learning Links
 [Classifier calibration](http://fastml.com/classifier-calibration-with-platts-scaling-and-isotonic-regression/)  Useful when a classifier outputs probabilities.  
