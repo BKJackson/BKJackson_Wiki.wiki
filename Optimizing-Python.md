@@ -9,6 +9,7 @@
             d += (i % 3 - 1) * i  
         return d  
 
+
 Usage:  
 
     %timeit func_python(10000)
