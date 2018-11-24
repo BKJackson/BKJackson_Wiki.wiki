@@ -26,3 +26,7 @@ Usage:
 [Optimization of Scientific Code with Cython: Ising Model](http://jakevdp.github.io/blog/2017/12/11/live-coding-cython-ising-model/) - Jake VDP, Dec. 2017  
 [Numba vs. Cython](http://jakevdp.github.io/blog/2012/08/24/numba-vs-cython/) - Jake VDP, Aug. 2012   
 [Numba vs. Cython: Take 2](http://jakevdp.github.io/blog/2013/06/15/numba-vs-cython-take-2/) - Jake VDP, June 2013     
+
+
+#### JIT - Just-in-time compilation  
+[LLVM Compiler Infrastructure](http://llvm.org)    
