@@ -2,13 +2,13 @@
 * What it is: Reducing the number of explicit for-loops in your code  
 [Losing you Loops: Fast Numerical Computing with NumPy](https://www.youtube.com/watch?v=EEUXKG97YRw)    
 
-
+```
     def func_python(N):  
         d = 0.0  
         for i in range(N):  
             d += (i % 3 - 1) * i  
         return d  
-
+```
 
 Usage:  
 
