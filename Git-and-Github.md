@@ -1,8 +1,8 @@
+![gitdataflow](https://github.com/BKJackson/BKJackson_Wiki/blob/master/gitgraphic.png)
+
 #### Git Subpages
 * [The Gitflow Workflow](https://github.com/BKJackson/BKJackson_Wiki/wiki/Conda-and-Anaconda)  
 
-
-![gitdataflow](https://github.com/BKJackson/BKJackson_Wiki/blob/master/gitgraphic.png)
 
 #### Formatting Git logs
 Simple output:  
