@@ -1,7 +1,8 @@
 ![gitdataflow](https://github.com/BKJackson/BKJackson_Wiki/blob/master/gitgraphic.png)
 
 #### Git Subpages
-* [The Gitflow Workflow](https://github.com/BKJackson/BKJackson_Wiki/wiki/Conda-and-Anaconda)  
+* [Git Best Practices](https://github.com/BKJackson/BKJackson_Wiki/wiki/Git-Best-Practices)  
+* [The Gitflow Workflow](https://github.com/BKJackson/BKJackson_Wiki/wiki/Conda-and-Anaconda)    
 
 
 #### Formatting Git logs
@@ -57,11 +58,6 @@ Simple output:
 #### Delete a local branch  
 
     git branch -d the_local_branch  
-
-#### Git Best Practices   
-[5 Git Workflow Best Practices You've Got To Use [2018]](https://raygun.com/blog/git-workflow/)  
-[How Git best practices saved me hours of rework](https://medium.freecodecamp.org/how-git-best-practices-saved-me-hours-of-rework-cf227bad9a50)  
-[Commit Often, Perfect Later, Publish Once: Git Best Practices](https://sethrobertson.github.io/GitBestPractices/)  
 
 #### Git Tips  
 [Git tip: How to "merge" specific files from another branch](https://jasonrudolph.com/blog/2009/02/25/git-tip-how-to-merge-specific-files-from-another-branch/)  
