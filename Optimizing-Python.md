@@ -10,7 +10,7 @@
 ### Jupyter Notebooks  
 * [Profiling and Timing Code](https://jakevdp.github.io/PythonDataScienceHandbook/01.07-timing-and-profiling.html)  
 * [Boost Your Jupyter Notebook Productivity](https://towardsdatascience.com/jupyter-notebook-hints-1f26b08429ad)  
-
+* [Favorite iPython Notebook Tricks](https://www.quora.com/What-are-your-favorite-tricks-for-IPython-Notebook)    
 
 #### Vectorization  
 * What it is: Reducing the number of explicit for-loops in your code  
