@@ -31,6 +31,16 @@ Usage:
 
     %timeit func_python(10000)
 
+#### Using line_profiler 
+Example:  
+```
+    import line_profiler
+    lp = line_profiler.LineProfiler()
+    lp.add_function(some_useless_slow_function)
+    lp.runctx('some_useless_slow_function()', locals=locals(), globals=globals())
+    lp.print_stats()
+
+```
 
 
 #### Cython  
