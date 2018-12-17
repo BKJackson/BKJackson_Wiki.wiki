@@ -5,6 +5,7 @@
 
 ### Optimizing .py Files  
 * [Profiling and reducing memory consumption in Python](https://vknight.org/unpeudemath/python/2016/09/26/Profiling-and-reducing-memory-consumption-in-python.html)  
+* [Faster Python Programs - Measure, don't Guess](https://www.python-academy.com/download/europython2017/profiling.pdf)  
 
 ### Jupyter Notebooks  
 * [Profiling and Timing Code](https://jakevdp.github.io/PythonDataScienceHandbook/01.07-timing-and-profiling.html)  
