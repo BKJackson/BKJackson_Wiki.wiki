@@ -17,8 +17,7 @@
 [Losing your Loops: Fast Numerical Computing with NumPy](https://www.youtube.com/watch?v=EEUXKG97YRw)    
 
 
-#### Using %timeit 
-Example:  
+#### Using %timeit  
 ```
     def func_python(N):  
         d = 0.0  
@@ -31,8 +30,7 @@ Usage:
 
     %timeit func_python(10000)
 
-#### Using line_profiler 
-Example:  
+#### Using line_profiler   
 ```
     import line_profiler
     lp = line_profiler.LineProfiler()
