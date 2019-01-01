@@ -18,5 +18,5 @@ For new customers, use Fork
 
 
 #### Git Workflows for Jupyter Notebooks  
-[Earth Analytics Bootcamp - Git/Github.com Workflow For Version Control](https://www.earthdatascience.org/courses/earth-analytics-bootcamp/git-github-version-control/)
+[Earth Analytics Bootcamp - Git/Github.com Workflow For Version Control](https://www.earthdatascience.org/courses/earth-analytics-bootcamp/git-github-version-control/)  
 [Earth Analytics Bootcamp - Git/Github.com For Collaboration](https://www.earthdatascience.org/courses/earth-analytics-bootcamp/git-github-collaboration/)    
