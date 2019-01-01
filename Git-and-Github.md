@@ -23,7 +23,6 @@ Simple output:
 
     git checkout -- <filename>  
 
-
 #### Fetch any new work that has been pushed to the server since you last cloned or fetched  
 
     git fetch origin  
@@ -58,6 +57,18 @@ Simple output:
 #### Delete a local branch  
 
     git branch -d the_local_branch  
+
+
+#### Configure Git Settings on your computer  
+
+    git config --global user.name "Your UserName"  
+    git config --global user.email "yourname@email.com"  
+
+#### Check config settings on your machine  
+
+    git config user.name  
+    git config user.email  
+
 
 #### Git Tips  
 [Git tip: How to "merge" specific files from another branch](https://jasonrudolph.com/blog/2009/02/25/git-tip-how-to-merge-specific-files-from-another-branch/)  
