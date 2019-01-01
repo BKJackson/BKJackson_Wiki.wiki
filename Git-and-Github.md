@@ -70,7 +70,7 @@ Simple output:
     git config user.email  
 
 
-#### Git add - placed modified versions to a staging area  
+#### Git add - placed modified versions to staging   
 
     # Add a single file  
     git add my_notebook.ipynb  
