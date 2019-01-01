@@ -70,6 +70,18 @@ Simple output:
     git config user.email  
 
 
+#### Git add - placed modified versions to a staging area  
+
+    # Add a single file  
+    git add my_notebook.ipynb  
+
+    # Add all changed files, reviewing changed files first  
+    git status     
+    git add .  
+
+
+
+
 #### Git Tips  
 [Git tip: How to "merge" specific files from another branch](https://jasonrudolph.com/blog/2009/02/25/git-tip-how-to-merge-specific-files-from-another-branch/)  
 
