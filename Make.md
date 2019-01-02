@@ -12,3 +12,23 @@ Make tracks the dependencies between the files it creates and the files used to 
 
 There are now many build tools available, all of which are based on the same concepts as Make.
 
+#### Sample Makefile, called Makefile, that calls a Python script  
+
+    # Count words.  # comment  
+    isles.dat : books/isles.txt    # target : dependencies  
+            python countwords.py books/isles.txt isles.dat  # action. Important: Use tab not spaces!  
+
+Then call with  
+    $ make  
+
+If we see  
+
+    Makefile:3: *** missing separator. Stop.   
+
+then we have used a space instead of a TAB character to indent one of our actions.
+
+#### Build a Makefile with another name, use -f flag:    
+
+    $ make -f MyOtherMakefile  
+
+
