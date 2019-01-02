@@ -114,14 +114,15 @@ Simple output:
 [Github - Bootcamp](https://help.github.com/categories/54/articles )<br>
 [Learn GitHub.com](http://learn.github.com)   
 
-#### Tutorials  
+#### Tutorials & Courses   
 [MIT Git Intro](http://fab.cba.mit.edu/classes/MAS.863/doc/tutorials/version_control/index.html) Dhruv Jain   
 [Version Control with Git](http://swcarpentry.github.io/git-novice/) From Software Carpentry (~3 hour lesson plan)     
 [A git Primer](https://danielmiessler.com/study/git/) Daniel Miessler    
 [Updating Git on Mac OS X](https://modulesunraveled.com/installing-git/updating-git-if-you-have-only-version-comes-xcode-or-command-line-developer-tools)   
 [git-it](https://github.com/BKJackson/git-it) A workshop for learning Git and GitHub. Based on this guide [Git-it](http://jlord.us/git-it/).   
 [Version Control Best Practices](https://www.git-tower.com/learn/git/ebook/en/command-line/appendix/best-practices)  
-[Get the Most Out of Git: 7 Best Practices for Budding Developers](https://yeti.co/blog/get-the-most-out-of-git-7-best-practices-for-budding-developers/)    
+[Get the Most Out of Git: 7 Best Practices for Budding Developers](https://yeti.co/blog/get-the-most-out-of-git-7-best-practices-for-budding-developers/)      
+[Software Carpentry: Version Control with Git](http://swcarpentry.github.io/git-novice/)  
 
 #### Books
 [Pro Git, by Scott Chacon](http://git-scm.com/book)  
