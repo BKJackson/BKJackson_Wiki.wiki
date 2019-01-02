@@ -84,7 +84,7 @@ The complete Makefile should look like this (also after summary table exercise):
 
     # Generate summary table.  
     results.txt : isles.dat abyss.dat last.dat  
-                python testzipf.py abyss.dat isles.dat last.dat > results.txt  
+        	python testzipf.py abyss.dat isles.dat last.dat > results.txt  
     
     # Count words.
     .PHONY : dats
@@ -99,4 +99,3 @@ The complete Makefile should look like this (also after summary table exercise):
     .PHONY : clean
     clean :
 	        rm -f *.dat
-
