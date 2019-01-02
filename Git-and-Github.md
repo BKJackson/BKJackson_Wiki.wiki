@@ -12,6 +12,11 @@ Simple output:
     git log --pretty=format:"%h - %an, %ar : %s"
 
 
+Find version ID with git log and checkout old version:   
+
+    git log index.html  
+    git checkout <version ID> index.html  
+
 #### Cloning an existing git repository
 
     git clone <url>  
