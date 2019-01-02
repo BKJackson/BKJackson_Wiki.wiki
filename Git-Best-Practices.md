@@ -20,3 +20,7 @@ For new customers, use Fork
 #### Git Workflows for Jupyter Notebooks  
 [Earth Analytics Bootcamp - Git/Github.com Workflow For Version Control](https://www.earthdatascience.org/courses/earth-analytics-bootcamp/git-github-version-control/)  
 [Earth Analytics Bootcamp - Git/Github.com For Collaboration](https://www.earthdatascience.org/courses/earth-analytics-bootcamp/git-github-collaboration/)    
+
+
+#### Exploring Version History with Git  
+[Software Carpentry - Exploring Git History](http://swcarpentry.github.io/git-novice/05-history/) - Explains HEAD and how to use it, restoring old versions of files, etc.     
