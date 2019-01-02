@@ -80,8 +80,12 @@ Usage: For example, let us recreate our data files, create a directory called cl
     $ mkdir clean  
     $ make clean  
 
-The complete Makefile should look like this:  
+The complete Makefile should look like this (also after summary table exercise):  
 
+    # Generate summary table.  
+    results.txt : isles.dat abyss.dat last.dat  
+                python testzipf.py abyss.dat isles.dat last.dat > results.txt  
+    
     # Count words.
     .PHONY : dats
     dats : isles.dat abyss.dat
