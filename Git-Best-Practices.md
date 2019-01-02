@@ -24,3 +24,6 @@ For new customers, use Fork
 
 #### Exploring Version History with Git  
 [Software Carpentry - Exploring Git History](http://swcarpentry.github.io/git-novice/05-history/) - Explains HEAD and how to use it, restoring old versions of files, etc.     
+
+#### Courses  
+[Software Carpentry: Version Control with Git](http://swcarpentry.github.io/git-novice/)  
