@@ -3,6 +3,7 @@
 #### Git Subpages
 * [Git Best Practices](https://github.com/BKJackson/BKJackson_Wiki/wiki/Git-Best-Practices)  
 * [The Gitflow Workflow](https://github.com/BKJackson/BKJackson_Wiki/wiki/Gitflow-Workflow)    
+* [Version Control for Designers - Notes](https://github.com/BKJackson/BKJackson_Wiki/wiki/Version-Control-for-Designers-%7C-Notes)
 
 
 #### Formatting Git logs
