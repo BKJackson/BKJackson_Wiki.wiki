@@ -6,8 +6,8 @@
 * [Version Control for Designers - Notes](https://github.com/BKJackson/BKJackson_Wiki/wiki/Version-Control-for-Designers-%7C-Notes)
 
 
-#### Formatting Git logs
-Simple output:  
+#### Git logs
+Formatting Git logs with simple output:  
 
     git log --pretty=format:"%h - %an, %ar : %s"
 
@@ -17,11 +17,13 @@ Find version ID with git log and checkout old version:
     git log index.html  
     git checkout <version ID> index.html  
 
-#### Cloning an existing git repository
+#### Cloning 
+
+Clone an existing git repository:
 
     git clone <url>  
 
-#### Clone a single branch from a remote git repository   
+Clone a single branch from a remote git repository:   
 
     git clone -b <my-branch> --single-branch git@<remote-repo>    
 
