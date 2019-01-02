@@ -81,7 +81,7 @@ Check config settings on your machine:
     git config user.email  
 
 
-#### Git add - placed modified versions to staging   
+#### Git add - places modified versions to staging   
 
     # Add a single file  
     git add my_notebook.ipynb  
