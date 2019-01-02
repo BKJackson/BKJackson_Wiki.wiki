@@ -32,8 +32,11 @@ Check output with
 
     $ head -5 isles.dat  
 
-#### To build a Makefile with a different name, use -f flag:    
+#### To build a Makefile with a different name (.mk suffix is optional), use -f flag:    
 
-    $ make -f MyOtherMakefile  
+    $ make -f MyOtherMakefile.mk    
 
+#### Incremental builds: Make checks timestamps  
+When Make is asked to build a target, it checks the 'last modification time' of both the target and its dependencies.  If any dependency has been updated since the target, then the actions are re-run to update the target. Using this approach, Make knows to only rebuild the files that, either directly or indirectly, depend on the file that changed. This is called an *incremental build*.  
 
+ 
