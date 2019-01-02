@@ -26,3 +26,6 @@ For new customers, use Fork
 [Software Carpentry - Exploring Git History](http://swcarpentry.github.io/git-novice/05-history/) - Explains HEAD and how to use it, restoring old versions of files, etc.     
 
 
+#### General (non-Git) Development to Production Best Practices  
+[The Twelve-Factor App](https://12factor.net/dev-prod-parity) - Main idea: Keep development, staging, and production as similar as possible   
+ 
