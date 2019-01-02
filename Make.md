@@ -1,3 +1,7 @@
+#### Tips   
+[The 3 Musketeers: How Make, Docker and Compose enable us to release many times a day](https://amaysim.engineering/the-3-musketeers-how-make-docker-and-compose-enable-us-to-release-many-times-a-day-e92ca816ef17)    
+
+
 Source: [Software Carpentry: Automation and Make](http://swcarpentry.github.io/make-novice/)  
 
 Make is a tool which can run commands to read files, process these files in some way, and write out the processed files. For example, in software development, Make is used to compile source code into executable programs or libraries, but Make can also be used to:
@@ -110,4 +114,3 @@ Example:
 
     results.txt : isles.dat abyss.dat last.dat  
             python testzipf.py $^ > $@   
-
