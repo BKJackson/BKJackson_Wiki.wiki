@@ -99,3 +99,15 @@ The complete Makefile should look like this (also after summary table exercise):
     .PHONY : clean
     clean :
 	        rm -f *.dat
+
+
+#### Automatic Variables  
+* Use $@ to refer to the target of the current rule.  
+* Use $^ to refer to the dependencies of the current rule.  
+* Use $< to refer to the first dependency of the current rule.  
+
+Example:  
+
+    results.txt : isles.dat abyss.dat last.dat  
+            python testzipf.py $^ > $@   
+
