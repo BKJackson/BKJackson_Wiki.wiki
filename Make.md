@@ -14,6 +14,7 @@ There are now many build tools available, all of which are based on the same con
 
 #### Sample Makefile, called Makefile, that calls a Python script  
 
+    # The lines below constitute a single rule.  
     # Count words.  # comment  
     isles.dat : books/isles.txt    # target : dependencies  
             python countwords.py books/isles.txt isles.dat  # action. Use tab not spaces!  
@@ -39,4 +40,16 @@ Check output with
 #### Incremental builds: Make checks timestamps  
 When Make is asked to build a target, it checks the 'last modification time' of both the target and its dependencies.  If any dependency has been updated since the target, then the actions are re-run to update the target. Using this approach, Make knows to only rebuild the files that, either directly or indirectly, depend on the file that changed. This is called an *incremental build*.  
 
- 
+#### Calling additional rules in a Makefile   
+If we add another rule to the existing Makefile, we need to explicitly call it to run it.  
+
+    # Second rule in our Makefile  
+    abyss.dat : books/abyss.txt  
+            python countwords.py books/abyss.txt abyss.dat  
+
+We call this explicitly with the command  
+
+    $ make abyss.dat  
+
+
+  
