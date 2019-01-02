@@ -28,4 +28,4 @@ For new customers, use Fork
 
 #### General (non-Git) Development to Production Best Practices  
 [The Twelve-Factor App](https://12factor.net) - Main idea: Keep development, staging, and production as similar as possible   
- 
+[Build, release, run](https://12factor.net/build-release-run) - Strictly separate build and run stages     
