@@ -52,4 +52,13 @@ We call this explicitly with the command
     $ make abyss.dat  
 
 
-  
+#### How to make Make run all of the rules  
+Create a .PHONY target:  
+
+    .PHONY : dats  
+    dats : isles.dat abyss.dat  
+
+This is an example of a rule that has dependencies that are targets of other rules. When Make runs, it will check to see if the dependencies exist and, if not, will see if rules are available that will create these. If such rules exist it will invoke these first, otherwise Make will raise an error.  
+
+
+
