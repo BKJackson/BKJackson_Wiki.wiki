@@ -60,5 +60,8 @@ Create a .PHONY target:
 
 This is an example of a rule that has dependencies that are targets of other rules. When Make runs, it will check to see if the dependencies exist and, if not, will see if rules are available that will create these. If such rules exist it will invoke these first, otherwise Make will raise an error.  
 
+#### Dependency rebuilding order is arbitrary!  
+You should not assume that the dependencies will be built in the order in which they are listed in the Makefile.   
 
+ 
 
