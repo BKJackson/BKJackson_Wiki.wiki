@@ -27,5 +27,5 @@ For new customers, use Fork
 
 
 #### General (non-Git) Development to Production Best Practices  
-[The Twelve-Factor App](https://12factor.net/dev-prod-parity) - Main idea: Keep development, staging, and production as similar as possible   
+[The Twelve-Factor App](https://12factor.net) - Main idea: Keep development, staging, and production as similar as possible   
  
