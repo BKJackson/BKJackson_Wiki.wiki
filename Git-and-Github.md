@@ -69,12 +69,13 @@ Clone a single branch from a remote git repository:
     git branch -d the_local_branch  
 
 
-#### Configure Git Settings on your computer  
+#### Git Config  
+Configure Git Settings on your computer:  
 
     git config --global user.name "Your UserName"  
     git config --global user.email "yourname@email.com"  
 
-#### Check config settings on your machine  
+Check config settings on your machine:  
 
     git config user.name  
     git config user.email  
