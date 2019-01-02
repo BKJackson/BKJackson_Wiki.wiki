@@ -27,17 +27,19 @@ Clone a single branch from a remote git repository:
 
     git clone -b <my-branch> --single-branch git@<remote-repo>    
 
-#### Reverting uncommitted changes to a file  
-
-    git checkout -- <filename>  
 
 #### Fetch any new work that has been pushed to the server since you last cloned or fetched  
 
     git fetch origin  
 
+
 #### Create new branch on local machine and switch to this branch  
 
     git checkout -b [name_of_new_branch]
+
+#### Reverting uncommitted changes to a file (before git add)   
+
+    git checkout -- <filename>  
 
 
 #### Push NEW local branch to remote  
@@ -87,6 +89,9 @@ Clone a single branch from a remote git repository:
     git status     
     git add .  
 
+#### Find out who last changed a file  
+
+    git blame <filename>  
 
 
 
