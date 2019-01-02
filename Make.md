@@ -28,7 +28,7 @@ If we see
 
 then we have used a space instead of a TAB character to indent one of our actions.
 
-#### Build a Makefile with another name, use -f flag:    
+#### To build a Makefile with a different name, use -f flag:    
 
     $ make -f MyOtherMakefile  
 
