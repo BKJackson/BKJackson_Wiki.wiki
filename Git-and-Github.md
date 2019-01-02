@@ -2,7 +2,7 @@
 
 #### Git Subpages
 * [Git Best Practices](https://github.com/BKJackson/BKJackson_Wiki/wiki/Git-Best-Practices)  
-* [The Gitflow Workflow](https://github.com/BKJackson/BKJackson_Wiki/wiki/Conda-and-Anaconda)    
+* [The Gitflow Workflow](https://github.com/BKJackson/BKJackson_Wiki/wiki/Gitflow-Workflow)    
 
 
 #### Formatting Git logs
