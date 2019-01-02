@@ -103,7 +103,7 @@ The complete Makefile should look like this (also after summary table exercise):
 
 #### Automatic Variables  
 * Use $@ to refer to the target of the current rule.  
-* Use $^ to refer to the dependencies of the current rule.  
+* Use $^ to refer to all of the dependencies of the current rule.  
 * Use $< to refer to the first dependency of the current rule.  
 
 Example:  
