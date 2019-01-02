@@ -16,9 +16,10 @@ There are now many build tools available, all of which are based on the same con
 
     # Count words.  # comment  
     isles.dat : books/isles.txt    # target : dependencies  
-            python countwords.py books/isles.txt isles.dat  # action. Important: Use tab not spaces!  
+            python countwords.py books/isles.txt isles.dat  # action. Use tab not spaces!  
 
 Then call with  
+
     $ make  
 
 If we see  
