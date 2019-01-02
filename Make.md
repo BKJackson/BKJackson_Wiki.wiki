@@ -26,7 +26,11 @@ If we see
 
     Makefile:3: *** missing separator. Stop.   
 
-then we have used a space instead of a TAB character to indent one of our actions.
+then we have used a space instead of a TAB character to indent one of our actions.  
+
+Check output with  
+
+    $ head -5 isles.dat  
 
 #### To build a Makefile with a different name, use -f flag:    
 
