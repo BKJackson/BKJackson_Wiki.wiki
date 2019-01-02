@@ -63,5 +63,36 @@ This is an example of a rule that has dependencies that are targets of other rul
 #### Dependency rebuilding order is arbitrary!  
 You should not assume that the dependencies will be built in the order in which they are listed in the Makefile.   
 
- 
+#### Removing our output files and recreating them  
+Create a rule called 'clean': 
+
+    clean :   
+            rm -f *.dat   
+
+Call this with 
+
+    $ make clean  
+
+
+Usage: For example, let us recreate our data files, create a directory called clean, then run Make:  
+
+    $ make isles.dat abyss.dat  
+    $ mkdir clean  
+    $ make clean  
+
+The complete Makefile should look like this:  
+
+    # Count words.
+    .PHONY : dats
+    dats : isles.dat abyss.dat
+    
+    isles.dat : books/isles.txt
+        	python countwords.py books/isles.txt isles.dat
+
+    abyss.dat : books/abyss.txt
+        	python countwords.py books/abyss.txt abyss.dat
+    
+    .PHONY : clean
+    clean :
+	        rm -f *.dat
 
