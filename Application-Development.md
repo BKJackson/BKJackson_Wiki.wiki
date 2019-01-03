@@ -6,6 +6,10 @@
 [The 3 Musketeers: How Make, Docker and Compose enable us to release many times a day](https://amaysim.engineering/the-3-musketeers-how-make-docker-and-compose-enable-us-to-release-many-times-a-day-e92ca816ef17) - Feb. 1, 2018  
 
 
+### Continuous Integration and Continuous Delivery (CI/CD)  
+[5 common pitfalls of CI/CD—and how to avoid them](https://www.infoworld.com/article/3113680/ci-cd/5-common-pitfalls-of-cicd-and-how-to-avoid-them.html) - Mar. 28, 2018  
+ 
+
 ### [The Twelve-Factor App](https://12factor.net) - Notes    
   
 In the modern era, software is commonly delivered as a service: called web apps, or software-as-a-service. The twelve-factor app is a methodology for building software-as-a-service apps that:  
