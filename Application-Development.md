@@ -7,6 +7,8 @@
 
 ### Combining build-deploy tools  
 [Configuring Kubernetes Docker Deployments With Makefiles and Envsubst](https://blog.zikes.me/post/config-k8s-with-make/) - Useful for a project that requires frequent Docker builds & pushes to a Kubernetes cluster.  
+[Rewriting our deploy tooling: from Makefile to Bash and back again](https://medium.com/redbubble/rewriting-our-deploy-tooling-from-makefile-to-bash-and-back-again-4edeab5b0afa) - GNU Make as part of deployment tooling for a Kubernetes clusters in staging and production AWS accounts.  
+
 
 ### Does this need to be automated now? - The Automation Checklist  
 When you ask, “Does this need to be automated now?” run through the following checklist:  
