@@ -57,6 +57,7 @@ What we have now is a Makefile with the targets based on the life cycle of our s
 #### Additional Resources  
 * [3 Musketeers Hello World Example](https://3musketeers.io/docs/get-started/)  
 * [3 Musketeers - Cookiecutter Echo](https://github.com/3musketeersio/cookiecutter-musketeers-echo) - A very simple Cookiecutter template to show the 3 Musketeers in action.  
+* [3 Musketeers Docker Cookiecutter containerized with automatic updates](https://gitlab.com/flemay/docker-cookiecutter)  
 
 
 Source: https://amaysim.engineering/the-3-musketeers-how-make-docker-and-compose-enable-us-to-release-many-times-a-day-e92ca816ef17  
