@@ -3,9 +3,17 @@
 
 
 
+### The Twelve-Factor App   
 [The Twelve-Factor App](https://12factor.net)  
 
-#### [Port binding](https://12factor.net/port-binding) - Export services via port binding  
+#### [VII. Port binding](https://12factor.net/port-binding) - Export services via port binding  
 In a local development environment, the developer visits a service URL like http://localhost:5000/ to access the service exported by their app. In deployment, a routing layer handles routing requests from a public-facing hostname to the port-bound web processes.  
 
 Note also that the port-binding approach means that one app can become the backing service for another app, by providing the URL to the backing app as a resource handle in the config for the consuming app.
+
+#### [VIII. Concurrency] - Scale out via the process model  
+In the twelve-factor app, processes are a first class citizen. Processes in the twelve-factor app take strong cues from the [unix process model](https://adam.herokuapp.com/past/2011/5/9/applying_the_unix_process_model_to_web_apps/) for running service daemons. Using this model, the developer can architect their app to handle diverse workloads by assigning each type of work to a process type. For example, HTTP requests may be handled by a web process, and long-running background tasks handled by a worker process.  
+
+The process model truly shines when it comes time to scale out. The share-nothing, horizontally partitionable nature of twelve-factor app processes means that adding more concurrency is a simple and reliable operation. The array of process types and number of processes of each type is known as the process formation.  
+
+
