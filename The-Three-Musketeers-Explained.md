@@ -64,5 +64,11 @@ _deploy:
 
 What we have now is a Makefile with the targets based on the life cycle of our simple application forming a pipeline. Each of the stages relies on Docker and Compose to be executed. This means the pipeline can be tested and executed on Windows, Linux, and MacOS. In other words, it is run the same way whether it is local or on a CI/CD server.  
 
+### Environment variables and the .env file  
+Development following the twelve-factor app uses the environment variables to configure their application.  
+
+Often there are many environment variables and having them in a .env file becomes handy. Docker and Compose do use environment variables file to pass the variables to the containers.  
+
+* [3 Musketeers Environment variables & .env file Doc](https://3musketeers.io/docs/environment-variables/)    
 
 Source: https://amaysim.engineering/the-3-musketeers-how-make-docker-and-compose-enable-us-to-release-many-times-a-day-e92ca816ef17  
