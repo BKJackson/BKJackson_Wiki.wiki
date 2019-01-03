@@ -59,4 +59,14 @@ The scheduler parcels out workloads to nodes so that they’re balanced across r
 #### Kubernetes controller manager  
 The controller manager ensures the state of the system—applications, workloads, etc.—matches the desired state defined in `Etcd`’s configuration settings.  
 
+#### Kubernetes Helm    
+Helm is something like a package manager for Kubernetes (like Pip for Python).  Helm provides a definition mechanism, a “chart,” that describes how a given piece of software can be run as a group of containers inside Kubernetes.  
+
+You can create your own Helm charts from scratch, and you might have to if you’re building a custom app to be deployed internally. But if you’re using a popular application that has a common deployment pattern, there is a good chance someone has already composed a Helm chart for it and published it by way of the [Kubeapps.com directory](https://kubeapps.com).  
+
+#### Kubernetes volumes  
+Many common kinds of storage, from Amazon EBS volumes to plain old NFS shares, can be accessed via Kubernetes storage drivers, called volumes. Normally, volumes are bound to a specific pod, but a volume subtype called a “**[Persistent Volume](https://kubernetes.io/docs/concepts/storage/persistent-volumes/)**” can be used for data that needs to live on independently of any pod.  
+
+
+
   
