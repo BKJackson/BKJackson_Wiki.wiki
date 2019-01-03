@@ -47,7 +47,9 @@ deploy: $(ARTIFACT_NAME)
     docker-compose run --rm serverless make _deploy 
 _deploy:
     rm -fr .serverless sls deploy -v  
-```
+```  
+
+What we have now is a Makefile with the targets based on the life cycle of our simple application forming a pipeline. Each of the stages relies on Docker and Compose to be executed. This means the pipeline can be tested and executed on Windows, Linux, and MacOS. In other words, it is run the same way whether it is local or on a CI/CD server.  
 
 
 Source: https://amaysim.engineering/the-3-musketeers-how-make-docker-and-compose-enable-us-to-release-many-times-a-day-e92ca816ef17  
