@@ -23,7 +23,7 @@ It is common for each of these stages to have dependencies. Test and build may r
   
 From a CI/CD perspective, each stage can be executed on a different agent, and therefore, it is important to check the presence of the dependencies before executing the tasks.  
 
-For example, our simple application has few Go dependencies defined in Gopkg.toml that are needed for testing and building. Thus Makefile has a target deps which follows a specific pattern: it calls the Compose service golang to execute the target _depsGo inside a Docker container.  
+For example, our simple application has few Go dependencies defined in Gopkg.toml that are needed for testing and building. Thus Makefile has a target deps which follows a specific pattern: it calls the Compose service golang to execute the target `_depsGo` inside a Docker container.  
 
 `_depsGo` installs the required packages using the Go dependency management tool dep. It also makes an artifact `$(GOLANG_DEPS_ARTIFACT)` as a zip file for dependencies to be passed along through the stages. This step is quite useful as it acts as a cache and means subsequent CI/CD agents don’t need to re-install the packages again when testing and building.  
 
