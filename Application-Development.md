@@ -15,6 +15,16 @@ Continuous delivery (CD) is the process of continuously creating releasable arti
 Thus, CI/CD is a process for continuous development, testing, and delivery of new code. Some companies like Facebook and Netflix use CI/CD to complete 10 or more releases per week. Other companies struggle to hit that pace because they succumb to one or more of five pitfalls:  
 [5 common pitfalls of CI/CD—and how to avoid them](https://www.infoworld.com/article/3113680/ci-cd/5-common-pitfalls-of-cicd-and-how-to-avoid-them.html) - Mar. 28, 2018  
  
+### Automation Checklist  
+When you ask, “Does this need to be automated now?” run through the following checklist:  
+1. How frequently is the process or scenario repeated?  
+2. How long is the process?  
+3. What people and resource dependencies are involved in the process? Are they causing delays in CI/CD?  
+4. Is the process error-prone if it is not automated?  
+5. What is the urgency in getting the process automated?  
+
+Using this checklist, you can prioritize the steps in a CI/CD implementation. First and foremost, automate the process for compiling code. Ideally, you will integrate code multiple times per day (1). Manually, the process takes a few minutes to a couple of hours (2). That stalls output until the compiler finishes the task (3). It is also susceptible to human error (4), and because CI/CD is a pipe dream without automated integration, this is urgent (5). [Source](https://www.infoworld.com/article/3113680/ci-cd/5-common-pitfalls-of-cicd-and-how-to-avoid-them.html)   
+
 
 ### [The Twelve-Factor App](https://12factor.net) - Notes    
   
