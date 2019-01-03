@@ -3,6 +3,16 @@
 * [Automation and Make](https://github.com/BKJackson/BKJackson_Wiki/wiki/Make)  
 * [The Three Musketeers Explained](https://github.com/BKJackson/BKJackson_Wiki/wiki/The-Three-Musketeers)  
 
+### Does this need to be automated now? - The Automation Checklist  
+When you ask, “Does this need to be automated now?” run through the following checklist:  
+1. How frequently is the process or scenario repeated?  
+2. How long is the process?  
+3. What people and resource dependencies are involved in the process? Are they causing delays in CI/CD?  
+4. Is the process error-prone if it is not automated?  
+5. What is the urgency in getting the process automated?  
+
+Using this checklist, you can prioritize the steps in a CI/CD implementation. First and foremost, automate the process for compiling code. Ideally, you will integrate code multiple times per day (1). Manually, the process takes a few minutes to a couple of hours (2). That stalls output until the compiler finishes the task (3). It is also susceptible to human error (4), and because CI/CD is a pipe dream without automated integration, this is urgent (5). [Source](https://www.infoworld.com/article/3113680/ci-cd/5-common-pitfalls-of-cicd-and-how-to-avoid-them.html)   
+
 ### Continuous Integration (CI)   
 Continuous integration (CI) is a process in which developers and testers collaboratively validate new code. Traditionally, developers wrote code and integrated it once a month for testing. That was inefficient—a mistake in code from four weeks ago could force the developers to revise code written one week ago. To overcome that problem, CI depends on automation to integrate and test code continuously. Scrum teams using CI commit code daily at the very least, while a majority of them commit code for every change introduced. [Source](https://www.infoworld.com/article/3113680/ci-cd/5-common-pitfalls-of-cicd-and-how-to-avoid-them.html)     
 
@@ -36,13 +46,4 @@ Thus, CI/CD is a process for continuous development, testing, and delivery of ne
  
 Companies like Netflix can complete integration, testing, and delivery in a matter of two to three hours. They established a system that passes code from hand to hand without indecision and discussion.  
 
-### Does this need to be automated now? - The Automation Checklist  
-When you ask, “Does this need to be automated now?” run through the following checklist:  
-1. How frequently is the process or scenario repeated?  
-2. How long is the process?  
-3. What people and resource dependencies are involved in the process? Are they causing delays in CI/CD?  
-4. Is the process error-prone if it is not automated?  
-5. What is the urgency in getting the process automated?  
-
-Using this checklist, you can prioritize the steps in a CI/CD implementation. First and foremost, automate the process for compiling code. Ideally, you will integrate code multiple times per day (1). Manually, the process takes a few minutes to a couple of hours (2). That stalls output until the compiler finishes the task (3). It is also susceptible to human error (4), and because CI/CD is a pipe dream without automated integration, this is urgent (5). [Source](https://www.infoworld.com/article/3113680/ci-cd/5-common-pitfalls-of-cicd-and-how-to-avoid-them.html)   
 
