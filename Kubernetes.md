@@ -6,6 +6,8 @@
 #### On the Need for Container Orchestration  
 Containers are so lightweight and flexible, they have given rise to new application architectures. The new approach is to package the different services that constitute an application into separate containers, and to deploy those containers across a cluster of physical or virtual machines. This gives rise to the need for **container orchestration—a tool that automates the deployment, management, scaling, networking, and availability of container-based applications.**  
 
+It’s important to keep in mind that none of the low-level mechanisms used by containers, like Docker itself, are replaced by Kubernetes. Rather, Kubernetes provides a larger set of abstractions for using them for the sake of keeping apps running at scale.  
+
 #### What Kubernetes does for containers  
 It provides high-level abstractions for managing groups of containers that allow Kubernetes users to focus on how they want applications to run, rather than worrying about specific implementation details. The behaviors they need are decoupled from the components that provide them.  
 
@@ -25,3 +27,36 @@ Kubernetes handles many other fiddly details of container-based apps. Getting co
 * **Do all this in most any environment.**    
 Kubernetes isn’t tied to a specific cloud environment or technology. It can run wherever there is support for containers, which means public clouds, private stacks, virtual and physical hardware, and a single developer’s laptop are all places for Kubernetes to play. Kubernetes clusters can also run on any mix of the above. This even includes mixes of Windows and Linux systems.  
 
+#### Kubernetes cluster  
+The highest-level Kubernetes abstraction, the cluster, refers to the group of machines running Kubernetes (itself a clustered application) and the containers managed by it.  
+
+#### Kubernetes master   
+A Kubernetes cluster must have a master, the system that commands and controls all the other Kubernetes machines in the cluster. A highly available Kubernetes cluster replicates the master’s facilities across multiple machines. But only one master at a time runs the job scheduler and controller-manager.  
+
+#### Kubernetes nodes   
+Each cluster contains Kubernetes nodes. Nodes might be physical machines or VMs. Again, the idea is abstraction: whatever the app is running on, Kubernetes handles deployment on that substrate. It is also possible to ensure that certain containers run only on VMs or only on bare metal.  
+
+#### Kubernetes pods  
+Nodes run pods, the most basic Kubernetes objects that can be created or managed. Each pod represents a single instance of an application or running process in Kubernetes, and consists of one or more containers. Kubernetes starts, stops, and replicates all containers in a pod as a group.  
+
+Pods keep the user’s attention on the application, rather than on the containers themselves. Details about how Kubernetes needs to be configured, from the state of pods on up, is kept in `Etcd`, a distributed key-value store.  
+
+Pods are created and destroyed on nodes as needed to conform to the desired state specified by the user in the pod definition.  
+
+#### Kubernetes controller  
+Kubernetes provides an abstraction called a controller for dealing with the logistics of how pods are spun up, rolled out, and spun down. Controllers come in a few different flavors depending on the kind of application being managed.   
+
+For instance, the recently introduced “StatefulSet” controller is used to deal with applications that need persistent state. Another kind of controller, the deployment, is used to scale an app up or down, update an app to a new version, or roll back an app to a known-good version if there’s a problem.  
+
+#### Kubernetes service   
+A service describes how a given group of pods (or other Kubernetes objects) can be accessed via the network.  
+
+As the Kubernetes documentation puts it, the pods that constitute the back end of an application might change, but the front end shouldn’t have to know about that or track it. Services make this possible.  
+
+#### Kubernetes scheduler  
+The scheduler parcels out workloads to nodes so that they’re balanced across resources and so that deployments meet the requirements of the application definitions.  
+
+#### Kubernetes controller manager  
+The controller manager ensures the state of the system—applications, workloads, etc.—matches the desired state defined in `Etcd`’s configuration settings.  
+
+  
