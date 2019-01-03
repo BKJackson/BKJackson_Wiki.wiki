@@ -14,5 +14,5 @@ Note also that the port-binding approach means that one app can become the backi
 #### [VIII. Concurrency](https://12factor.net/concurrency) - Scale out via the process model  
 In the twelve-factor app, processes are a first class citizen. Processes in the twelve-factor app take strong cues from the [unix process model](https://adam.herokuapp.com/past/2011/5/9/applying_the_unix_process_model_to_web_apps/) for running service daemons. Using this model, the developer can architect their app to handle diverse workloads by assigning each type of work to a *process type*. For example, HTTP requests may be handled by a *web process*, and long-running background tasks handled by a *worker process*.  
 
-The process model truly shines when it comes time to scale out. The share-nothing, horizontally partitionable nature of twelve-factor app processes means that adding more concurrency is a simple and reliable operation. The array of process types and number of processes of each type is known as the process formation.  
+The process model truly shines when it comes time to scale out. The share-nothing, horizontally partitionable nature of twelve-factor app processes means that adding more concurrency is a simple and reliable operation. The array of process types and number of processes of each type is known as the *process formation*.  
 
