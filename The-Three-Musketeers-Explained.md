@@ -19,6 +19,8 @@ It leverages Make as an _orchestration tool_ to test, build, run, and deploy app
 #### Docker  
 Docker is the most important musketeer of the three. I’ve always loved Docker since I started learning it years ago. It changed the way I perceived software development: testing, building, running, and deploying can all be done inside a lightweight Docker container — which can be run on different operating system.  
 
+* [Install Docker Community Edition](https://docs.docker.com/install/)  
+
 #### Docker Compose  
 Docker Compose, or simply Compose, manages Docker containers in a very neat way. It allows multiple Docker commands to be written as a single one, which allows our Makefile to be a lot cleaner and easier to maintain. Testing also often involves container dependencies, such as a database, which is an area where Compose really shines. No need to create the database container and link it to your application code container manually — Compose takes care of this for you.  
 
