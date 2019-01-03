@@ -1,4 +1,5 @@
 #### Additional Resources  
+* [About the 3 Musketeers](https://3musketeers.io/docs/about/)  
 * [3 Musketeers Hello World Example](https://3musketeers.io/docs/get-started/)  
 * [3 Musketeers - Cookiecutter Echo](https://github.com/3musketeersio/cookiecutter-musketeers-echo) - A very simple Cookiecutter template to show the 3 Musketeers in action.  
 * [3 Musketeers Docker Cookiecutter containerized with automatic updates](https://gitlab.com/flemay/docker-cookiecutter) - Example of pipelines with GitLab and Docker Hub uses 3 Musketeers to be tested, built, and deployed.      
