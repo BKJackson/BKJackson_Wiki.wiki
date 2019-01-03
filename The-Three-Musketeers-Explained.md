@@ -16,6 +16,7 @@ Docker Compose, or simply Compose, manages Docker containers in a very neat way.
 
 #### Make  
 * [3 Musketeers Make Docs](https://3musketeers.io/docs/make/)  
+
 Make is a cross-platform build tool to test and build software and it is used as an interface between the CI/CD server and the application code. A single Makefile per application defines and encapsulates all the steps for testing, building, and deploying that application. Of course other tools like rake or ant can be used to achieve the same goal, but having Makefile pre-installed in many OS distributions makes it a convenient choice.  
 
 The Makefile contains targets that reflect the application’s life cycle like test, build, and deploy.  
