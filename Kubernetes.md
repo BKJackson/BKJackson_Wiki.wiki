@@ -59,6 +59,8 @@ The scheduler parcels out workloads to nodes so that they’re balanced across r
 #### Kubernetes controller manager  
 The controller manager ensures the state of the system—applications, workloads, etc.—matches the desired state defined in `Etcd`’s configuration settings.  
 
+`Etcd` must be configured to use SSL/TLS when sending information including secrets between nodes, rather than in plaintext.  
+
 #### Kubernetes Helm    
 Helm is something like a package manager for Kubernetes (like Pip for Python).  Helm provides a definition mechanism, a “chart,” that describes how a given piece of software can be run as a group of containers inside Kubernetes.  
 
@@ -66,6 +68,12 @@ You can create your own Helm charts from scratch, and you might have to if you�
 
 #### Kubernetes volumes  
 Many common kinds of storage, from Amazon EBS volumes to plain old NFS shares, can be accessed via Kubernetes storage drivers, called volumes. Normally, volumes are bound to a specific pod, but a volume subtype called a “**[Persistent Volume](https://kubernetes.io/docs/concepts/storage/persistent-volumes/)**” can be used for data that needs to live on independently of any pod.  
+
+#### Kubernetes federation  
+Kubernetes provides a set of primitives, collectively known as [federation](https://kubernetes.io/docs/concepts/cluster-administration/federation/), for keeping multiple clusters in sync with each other across multiple regions and clouds.  
+
+For instance, a given app deployment can be kept consistent between multiple clusters, and different clusters can share service discovery so that a back end resource can be accessed from any cluster. Federation can also be used to create highly available or fault-tolerant Kubernetes deployments, whether or not you’re spanning multiple cloud environments.  
+
 
 
 
