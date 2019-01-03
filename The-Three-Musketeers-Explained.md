@@ -17,6 +17,22 @@ Docker Compose, or simply Compose, manages Docker containers in a very neat way.
 #### Make  
 Make is a cross-platform build tool to test and build software and it is used as an interface between the CI/CD server and the application code. A single Makefile per application defines and encapsulates all the steps for testing, building, and deploying that application. Of course other tools like rake or ant can be used to achieve the same goal, but having Makefile pre-installed in many OS distributions makes it a convenient choice.  
 
+The Makefile contains targets that reflect the application’s life cycle like test, build, and deploy.  
+
+It is common for each of these stages to have dependencies. Test and build may require development packages, whereas deploy may need the application as a build artifact prior deploying.  
+  
+From a CI/CD perspective, each stage can be executed on a different agent, and therefore, it is important to check the presence of the dependencies before executing the tasks.  
+
+For example, our simple application has few Go dependencies defined in Gopkg.toml that are needed for testing and building. Thus Makefile has a target deps which follows a specific pattern: it calls the Compose service golang to execute the target _depsGo inside a Docker container.  
+
+`_depsGo` installs the required packages using the Go dependency management tool dep. It also makes an artifact `$(GOLANG_DEPS_ARTIFACT)` as a zip file for dependencies to be passed along through the stages. This step is quite useful as it acts as a cache and means subsequent CI/CD agents don’t need to re-install the packages again when testing and building.  
+
+```
+deps:
+    docker-compose run --rm golang make _depsGo 
+_depsGo:
+    dep ensure zip -rq $(GOLANG_DEPS_ARTIFACT) $(GOLANG_DEPS_DIR)/
+```
 
 
 Source: https://amaysim.engineering/the-3-musketeers-how-make-docker-and-compose-enable-us-to-release-many-times-a-day-e92ca816ef17  
