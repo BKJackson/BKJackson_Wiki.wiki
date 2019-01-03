@@ -5,6 +5,9 @@
 * [Docker Notes](https://github.com/BKJackson/BKJackson_Wiki/wiki/Docker)  
 * [Kubernetes](https://github.com/BKJackson/BKJackson_Wiki/wiki/Kubernetes)  
 
+### Combining build-deploy tools  
+[Configuring Kubernetes Docker Deployments With Makefiles and Envsubst](https://blog.zikes.me/post/config-k8s-with-make/) - Useful for a project that requires frequent Docker builds & pushes to a Kubernetes cluster.  
+
 ### Does this need to be automated now? - The Automation Checklist  
 When you ask, “Does this need to be automated now?” run through the following checklist:  
 1. How frequently is the process or scenario repeated?  
