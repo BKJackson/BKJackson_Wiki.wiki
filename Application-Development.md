@@ -2,6 +2,9 @@
 * [Automation and Make](https://github.com/BKJackson/BKJackson_Wiki/wiki/Make)  
 
 
+### Continuous Deployment  
+[The 3 Musketeers: How Make, Docker and Compose enable us to release many times a day](https://amaysim.engineering/the-3-musketeers-how-make-docker-and-compose-enable-us-to-release-many-times-a-day-e92ca816ef17) - Feb. 1, 2018  
+
 
 ### [The Twelve-Factor App](https://12factor.net) - Notes    
   
