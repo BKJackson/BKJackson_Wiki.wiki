@@ -12,6 +12,7 @@ Continuous delivery (CD) is the process of continuously creating releasable arti
 
 
 ### Continuous Integration and Continuous Delivery (CI/CD)  
+Thus, CI/CD is a process for continuous development, testing, and delivery of new code. Some companies like Facebook and Netflix use CI/CD to complete 10 or more releases per week. Other companies struggle to hit that pace because they succumb to one or more of five pitfalls:  
 [5 common pitfalls of CI/CD—and how to avoid them](https://www.infoworld.com/article/3113680/ci-cd/5-common-pitfalls-of-cicd-and-how-to-avoid-them.html) - Mar. 28, 2018  
  
 
