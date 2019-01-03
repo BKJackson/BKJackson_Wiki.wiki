@@ -25,6 +25,7 @@ Docker is the most important musketeer of the three. I’ve always loved Docker 
 Docker Compose, or simply Compose, manages Docker containers in a very neat way. It allows multiple Docker commands to be written as a single one, which allows our Makefile to be a lot cleaner and easier to maintain. Testing also often involves container dependencies, such as a database, which is an area where Compose really shines. No need to create the database container and link it to your application code container manually — Compose takes care of this for you.  
 
 * [Install Docker Compose](https://docs.docker.com/compose/install/)  
+* [flemay/docker-musketeers](https://github.com/flemay/docker-musketeers) -  A lightweight Docker image with Docker, Compose, make, zip, git, curl, and Cookiecutter  
 
 #### Make  
 Make is a cross-platform build tool to test and build software and it is used as an interface between the CI/CD server and the application code. A single Makefile per application defines and encapsulates all the steps for testing, building, and deploying that application. Of course other tools like rake or ant can be used to achieve the same goal, but having Makefile pre-installed in many OS distributions makes it a convenient choice.  
