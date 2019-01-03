@@ -32,6 +32,21 @@ deps:
     docker-compose run --rm golang make _depsGo 
 _depsGo:
     dep ensure zip -rq $(GOLANG_DEPS_ARTIFACT) $(GOLANG_DEPS_DIR)/
+
+test: $(GOLANG_DEPS_DIR) 
+    docker-compose run --rm golang make _test 
+_test:
+    go test -v
+
+build: $(GOLANG_DEPS_DIR)
+    docker-compose run --rm golang make _build 
+_build:
+    GOOS=linux go build -o bin/main zip -r $(PACKAGE).zip bin
+
+deploy: $(ARTIFACT_NAME)
+    docker-compose run --rm serverless make _deploy 
+_deploy:
+    rm -fr .serverless sls deploy -v  
 ```
 
 
