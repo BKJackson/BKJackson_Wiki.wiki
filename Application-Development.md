@@ -18,3 +18,5 @@ The process model truly shines when it comes time to scale out. The share-nothin
 
 Twelve-factor app processes should never daemonize or write PID files. Instead, rely on the operating system’s process manager (such as systemd, a distributed process manager on a cloud platform, or a tool like Foreman in development) to manage output streams, respond to crashed processes, and handle user-initiated restarts and shutdowns.  
 
+#### [IX. Disposability](https://12factor.net/disposability) - Maximize robustness with fast startup and graceful shutdown   
+The twelve-factor app’s processes are disposable, meaning they can be started or stopped at a moment’s notice. This facilitates fast elastic scaling, rapid deployment of code or config changes, and robustness of production deploys.  
