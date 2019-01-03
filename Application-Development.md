@@ -20,3 +20,12 @@ Twelve-factor app processes should never daemonize or write PID files. Instead, 
 
 #### [IX. Disposability](https://12factor.net/disposability) - Maximize robustness with fast startup and graceful shutdown   
 The twelve-factor app’s processes are disposable, meaning they can be started or stopped at a moment’s notice. This facilitates fast elastic scaling, rapid deployment of code or config changes, and robustness of production deploys.  
+
+Processes should also be robust against sudden death, in the case of a failure in the underlying hardware. While this is a much less common occurrence than a graceful shutdown with SIGTERM, it can still happen. A recommended approach is use of a robust queueing backend, such as Beanstalkd, that returns jobs to the queue when clients disconnect or time out. Either way, a twelve-factor app is architected to handle unexpected, non-graceful terminations. Crash-only design takes this concept to its logical conclusion.  
+
+#### [X. Dev/prod parity](https://12factor.net/dev-prod-parity) - Keep development, staging, and production as similar as possible (across time, personnel, and tools)  
+The twelve-factor app is designed for continuous deployment by keeping the gap between development and production small.  
+* Make the time gap small: a developer may write code and have it deployed hours or even just minutes later.  
+* Make the personnel gap small: developers who wrote code are closely involved in deploying it and watching its behavior in production.  
+* Make the tools gap small: keep development and production as similar as possible.  
+
