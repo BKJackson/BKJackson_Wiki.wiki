@@ -71,4 +71,4 @@ Often there are many environment variables and having them in a .env file become
 
 * [3 Musketeers Environment variables & .env file Doc](https://3musketeers.io/docs/environment-variables/)    
 
-Source: https://amaysim.engineering/the-3-musketeers-how-make-docker-and-compose-enable-us-to-release-many-times-a-day-e92ca816ef17  
+Source: [The 3 Musketeers: How Make, Docker and Compose enable us to release many times a day](https://amaysim.engineering/the-3-musketeers-how-make-docker-and-compose-enable-us-to-release-many-times-a-day-e92ca816ef17)  
