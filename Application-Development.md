@@ -2,7 +2,8 @@
 * [The Twelve-Factor App Notes](https://github.com/BKJackson/BKJackson_Wiki/wiki/The-Twelve-Factor-App)
 * [Automation and Make](https://github.com/BKJackson/BKJackson_Wiki/wiki/Make)  
 * [The Three Musketeers Explained](https://github.com/BKJackson/BKJackson_Wiki/wiki/The-Three-Musketeers) - Docker, Docker Compose, and Make   
-* [Docker Wiki]()  
+* [Docker Notes](https://github.com/BKJackson/BKJackson_Wiki/wiki/Docker)  
+* [Kubernetes]()  
 
 ### Does this need to be automated now? - The Automation Checklist  
 When you ask, “Does this need to be automated now?” run through the following checklist:  
@@ -46,5 +47,4 @@ Thus, CI/CD is a process for continuous development, testing, and delivery of ne
 5. Balancing the frequency of running continuous integration jobs and resource utilization   
  
 Companies like Netflix can complete integration, testing, and delivery in a matter of two to three hours. They established a system that passes code from hand to hand without indecision and discussion.  
-
 
