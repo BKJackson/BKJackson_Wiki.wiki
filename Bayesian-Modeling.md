@@ -1,5 +1,5 @@
 #### Standard Probability Axioms   
-Range
+Range  
 $0 ≤ Pr(x) ≤ 1$ 
 
 
