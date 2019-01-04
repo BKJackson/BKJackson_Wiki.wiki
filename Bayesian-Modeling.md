@@ -1,7 +1,7 @@
 #### Standard Probability Axioms   
 Range:  0 ≤ Pr(x) ≤ 1   
 Always true propositions: Pr(x) = 1  
-Always false propositions: Pr(x) = 0
+Always false propositions: Pr(x) = 0  
 Union: Pr(x U y) = Pr(x) + Pr(y) - Pr(x & y)
 
 
