@@ -12,6 +12,18 @@ Our choice of language tends to lead to two important commitments
 
 [Source](https://www.cl.cam.ac.uk/teaching/0910/ArtIntII/notes1-10-small.pdf)  
 
+#### Situation Calculus  
+Situation calculus uses a function:  
+
+    Result(action, situation)   
+
+to denote the new situation arising as a result of performing the specified action in the specified situation. 
+
+    Result(Grab, S1) = S2  
+    Result(Turn(left), S2) = S3
+    Result(Shoot, S3) = S4 
+    Result(Forward, S4) = S5 
+
 
 #### Resources   
 [Symbolic Knowledge Representation](https://www.cl.cam.ac.uk/teaching/0910/ArtIntII/notes1-10-small.pdf) - Lecture notes, Sean Holden, U. Cambridge  
