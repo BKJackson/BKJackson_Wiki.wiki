@@ -13,6 +13,8 @@
 #### Sample Code, Python Notebooks    
 [K-Armed Bandit Problem](https://github.com/CloneMindTechnology/RL/blob/master/K-Armed%20Bandit%20Problem.ipynb) From Vitali Mueller tutorial above.  
 
+#### Courses   
+[CMU 15-887A: AI Planning, Execution, and Learning](http://www.cs.cmu.edu/~reids/planning/notes.html) - Lecture notes, Taught by Reid Simmons & Manuela Veloso       
       
 
 #### Books
