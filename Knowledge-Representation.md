@@ -47,11 +47,33 @@ Actions:
 Goals:  
 * typically a desired end state  
 * e.g., finding the gold  
+* are conjunctions of literals where variables are assumed existentially quantified  
 
 Once a goal is defined, there are at least three ways to achieve it:  
 * inference: ask the knowledge base for a sequence of actions to reach the goal (Computational complexity!)  
 * search: best first search. This requires us to change the knowledge base into operators and a state representation  
-* planning  
+* planning: finds a sequence of actions that makes the goal true when performed    
+
+States:  
+* are conjunctions of ground literals with no functions  
+
+
+#### Using heuristics in planning  
+* Example: h = number of unsatisfied preconditions - number satisfied by the start state  
+* This can lead to under- or overestimates, particularly if actions can affect one another    
+
+
+#### Planning graphs  
+* They apply only when it is possible to work entirely using propositional representations of plans.  
+* Easy to construct  
+* Can be used to compute more sensible heuristics  
+
+Constructing a planning graph in levels:  
+* level 0 corresponds to the start state  
+* at each level we keep approximate track of all things (states) that could be true at the corresponding time  
+* at each level we keep approximate track of what actions could be applicable at the corresponding time  
+
+The approximation is due to the fact that not all conflicts between actions are tracked.   
 
 
 
