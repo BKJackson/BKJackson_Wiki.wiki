@@ -12,4 +12,8 @@ Our choice of language tends to lead to two important commitments
 
 [Source](https://www.cl.cam.ac.uk/teaching/0910/ArtIntII/notes1-10-small.pdf)  
 
+
+#### Resources   
+[Symbolic Knowledge Representation](https://www.cl.cam.ac.uk/teaching/0910/ArtIntII/notes1-10-small.pdf) - Lecture notes, Sean Holden, U. Cambridge  
+
   
