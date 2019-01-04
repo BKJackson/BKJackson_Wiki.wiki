@@ -144,5 +144,27 @@ To see more real-world examples of makefiles, see my [World Atlas](https://githu
     counties.zip:
         curl -o counties.zip 'http://www2.census.gov/geo/tiger/GENZ2010/gz_2010_us_050_00_20m.zip'    
 
+If it works, you should see a downloaded counties.zip file in the directory   
+
+The second rule for creating the shapefile now has a prerequisite: the zip archive.   
+
+    gz_2010_us_050_00_20m.shp: counties.zip  
+        unzip counties.zip   
+        touch gz_2010_us_050_00_20m.shp    
+
+This rule also has two commands. First, unzip expands the zip archive, producing the desired shapefile and its related files. Second, touch sets the modification date of the shapefile to the current time.  
+
+Lastly to convert to TopoJSON, a rule with one command and one prerequisite:   
+
+    counties.json: gz_2010_us_050_00_20m.shp   
+        topojson -o counties.json -- counties=gz_2010_us_050_00_20m.shp   
+
+With these three rules together in a makefile (which you can download), make counties.json will perform the necessary steps to produce a U.S. Counties TopoJSON file from scratch.  
+
+You can get a lot fancier with your makefiles; for example, pattern rules and automatic variables are useful for generic rules that generate multiple files. But even without these fancy features, hopefully you now have a sense of how Make can capture file-based workflows.   
+
+
+
+
 
 
