@@ -131,7 +131,7 @@ Example:
             python testzipf.py $^ > $@   
 
 
-#### Make and external databases  
+#### Make and external (SQL) databases  
 One limitation of this approach is that intermediate data (the data made available from one stage to the next) can't be stored in an external database. This is because make relies on the existence and age of files to know what needs to be recomputed, and database tables don't always map to individual files stored in predictable locations. You can get around this by using an embedded database like SQLite and storing the database file within the data directory, as long as you create the database in one stage and restrict yourself to read-only access afterwards. [Source](http://blog.kaggle.com/2012/10/15/make-for-data-scientists/)   
 
 #### Make and Git   
