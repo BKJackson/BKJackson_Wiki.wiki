@@ -1,10 +1,11 @@
+Make was developed to handle the building of complex pieces of software composed of many source files that need to be compiled or run in a particular order.
+
 #### Articles  
 [The 3 Musketeers: How Make, Docker and Compose enable us to release many times a day](https://amaysim.engineering/the-3-musketeers-how-make-docker-and-compose-enable-us-to-release-many-times-a-day-e92ca816ef17)    
 [Using Make to Automate Machine Learning Workflows - Part 1](https://towardsdatascience.com/structure-and-automated-workflow-for-a-machine-learning-project-2fa30d661c1e)    
 [Using Make to Automate Machine Learning Workflows - Part 2](https://towardsdatascience.com/structure-and-automated-workflow-for-a-machine-learning-project-part-2-b5b420625102) - Includes Jupyter notebooks   
 [Make for Data Scientists](http://blog.kaggle.com/2012/10/15/make-for-data-scientists/) - Paul Butler, Oct. 15, 2012  
 [GNU Make for Reproducible Data Analysis](http://zmjones.com/make/)  
-
 
 Source: [Software Carpentry: Automation and Make](http://swcarpentry.github.io/make-novice/)  
 
