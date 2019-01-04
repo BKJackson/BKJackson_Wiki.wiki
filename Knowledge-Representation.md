@@ -29,7 +29,29 @@ Given that an action results in a new situation, we then specify the properties 
 
 **effect axioms** - describe the way the world changes  
 **frame axioms** - describe the way the world stays the same  
+**planning systems** - allow us to reason efficiently when actions change only a small part of the world  
+**successor-state axioms** - combine effect and frame axioms to describe the new state of the world. One successor-state axiom is needed for each predicate that can change over time.  
 
+#### Deducing properties of the world  
+**causal rules** - some properties of the world will produce percepts. Systems reasoning with such rules are known as **model-based** reasoning systems.     
+**diagnostic rules** - infer properties of the world from percepts, comprise diagnostic reasoning systems.    
+  
+Example: Medical diagnosis can be done based on symptoms or based on a model of disease.   
+
+#### Separate facts about goals from facts about actions   
+Actions:  
+* can be ranked  
+* e.g., great, good, medium, risky, deadly  
+* this produces an action-value system  
+
+Goals:  
+* typically a desired end state  
+* e.g., finding the gold  
+
+Once a goal is defined, there are at least three ways to achieve it:  
+* inference: ask the knowledge base for a sequence of actions to reach the goal (Computational complexity!)  
+* search: best first search. This requires us to change the knowledge base into operators and a state representation  
+* planning  
 
 
 
