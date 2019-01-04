@@ -74,7 +74,25 @@ Constructing a planning graph in levels:
 * at each level we keep approximate track of what actions could be applicable at the corresponding time  
 
 The approximation is due to the fact that not all conflicts between actions are tracked.   
+* Mutual exclusion links track pairs of actions that could not occur together and if the effect of an action negates the precondition of another.  
 
+#### GraphPlan algorithm  
+```
+Start at level 0;
+while(true)
+{
+  if (all goal propositions appear in the current level AND no pair has a mutex link)
+  { 
+    attempt to extract a plan;
+    if (a solution is obtained)
+      return the solution;
+    else if (graph indicates there is no solution)
+      return fail;
+    else 
+      expand the graph to the next level;
+  }
+}
+```
 
 
 #### Resources   
