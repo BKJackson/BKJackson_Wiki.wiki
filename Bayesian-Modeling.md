@@ -1,6 +1,7 @@
 #### Standard Probability Axioms   
 Range  
-    $0 ≤ Pr(x) ≤ 1$ 
+
+$0 ≤ Pr(x) ≤ 1$ 
 
 
 
