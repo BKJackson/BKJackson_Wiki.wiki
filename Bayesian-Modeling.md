@@ -15,6 +15,8 @@
 
 #### Courses
 [Information Theory, Pattern Recognition, and Neural Networks](http://videolectures.net/course_information_theory_pattern_recognition/) David MacKay, University of Cambridge    
+[Uncertainty I: Probability as Degree of Belief](https://www.cl.cam.ac.uk/teaching/0910/ArtIntII/notes2-10-small.pdf) - Lecture notes, Sean Holden, U. Cambridge     
+
 
 #### Videos
 [Solving Challenging Non-linear Regression Problems by Manipulating a Gaussian Distribution](http://videolectures.net/mlss09uk_rasmussen_gp/?q=gaussian%20process) Carl Rasmussen, U. Cambridge. (2009) 25 min lecture. Includes Bayesian inference.  
