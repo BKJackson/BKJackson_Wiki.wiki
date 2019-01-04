@@ -3,6 +3,11 @@
 pip install cookiecutter   
 ```
 
+#### Starting a new project   
+```
+cookiecutter https://github.com/drivendata/cookiecutter-data-science   
+```
+
 
 
 #### Docs   
