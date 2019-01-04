@@ -1,5 +1,7 @@
 Make was developed to handle the building of complex pieces of software composed of many source files that need to be compiled or run in a particular order.
 
+make is a tool designed to manage dependencies in a build process. [Source](http://matt.might.net/articles/intro-to-make/)  
+
 #### Articles  
 [GNU make Man pages](http://www.gnu.org/software/make/manual/make.html)  
 [The 3 Musketeers: How Make, Docker and Compose enable us to release many times a day](https://amaysim.engineering/the-3-musketeers-how-make-docker-and-compose-enable-us-to-release-many-times-a-day-e92ca816ef17)    
@@ -12,6 +14,8 @@ Make was developed to handle the building of complex pieces of software composed
  
 
 Source: [Software Carpentry: Automation and Make](http://swcarpentry.github.io/make-novice/)  
+
+### What is make? 
 
 Make is a tool which can run commands to read files, process these files in some way, and write out the processed files. For example, in software development, Make is used to compile source code into executable programs or libraries, but Make can also be used to:
 
@@ -165,7 +169,6 @@ Lastly to convert to TopoJSON, a rule with one command and one prerequisite:
 With these three rules together in a makefile (which you can download), make counties.json will perform the necessary steps to produce a U.S. Counties TopoJSON file from scratch.  
 
 You can get a lot fancier with your makefiles; for example, pattern rules and automatic variables are useful for generic rules that generate multiple files. But even without these fancy features, hopefully you now have a sense of how Make can capture file-based workflows. [Source](https://bost.ocks.org/mike/make/)     
-
 
 
 
