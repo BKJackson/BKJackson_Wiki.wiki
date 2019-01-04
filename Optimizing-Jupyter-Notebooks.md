@@ -9,6 +9,7 @@
 [Netflix Tech Blog](https://medium.com/netflix-techblog)   
 [Beyond Interactive: Notebook Innovation at Netflix](https://medium.com/netflix-techblog/notebook-innovation-591ee3221233)  
 [Part 2: Scheduling Notebooks at Netflix](https://medium.com/netflix-techblog/scheduling-notebooks-348e6c14cfd6)      
+[Scaling Time Series Data Storage — Part II](https://medium.com/netflix-techblog/scaling-time-series-data-storage-part-ii-d67939655586)  
 
 
 #### Force jupyter to reload modules   
