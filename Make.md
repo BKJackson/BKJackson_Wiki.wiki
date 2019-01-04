@@ -11,7 +11,7 @@ make is a tool designed to manage dependencies in a build process. [Source](http
 [Make for Data Scientists](http://blog.kaggle.com/2012/10/15/make-for-data-scientists/) - Paul Butler, Oct. 15, 2012  
 [GNU Make for Reproducible Data Analysis](http://zmjones.com/make/)  
 [Why Use Make](https://bost.ocks.org/mike/make/) - Mike Bostock, Feb, 23, 2013   
-
+[Book: Managing Project with GNU Make, 3rd Edition](https://www.oreilly.com/openbook/make3/book/index.csp) - O'Reilly Open Book  
  
 
 Source: [Software Carpentry: Automation and Make](http://swcarpentry.github.io/make-novice/)  
@@ -170,5 +170,4 @@ Lastly to convert to TopoJSON, a rule with one command and one prerequisite:
 With these three rules together in a makefile (which you can download), make counties.json will perform the necessary steps to produce a U.S. Counties TopoJSON file from scratch.  
 
 You can get a lot fancier with your makefiles; for example, pattern rules and automatic variables are useful for generic rules that generate multiple files. But even without these fancy features, hopefully you now have a sense of how Make can capture file-based workflows. [Source](https://bost.ocks.org/mike/make/)     
-
 
