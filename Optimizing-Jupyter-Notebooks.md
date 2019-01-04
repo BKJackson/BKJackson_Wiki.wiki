@@ -4,6 +4,13 @@
 * [Boost Your Jupyter Notebook Productivity](https://towardsdatascience.com/jupyter-notebook-hints-1f26b08429ad)  
 * [Favorite iPython Notebook Tricks](https://www.quora.com/What-are-your-favorite-tricks-for-IPython-Notebook)    
 
+
+#### Netflix Notebook Pipeline   
+[Netflix Tech Blog](https://medium.com/netflix-techblog)   
+[Beyond Interactive: Notebook Innovation at Netflix](https://medium.com/netflix-techblog/notebook-innovation-591ee3221233)  
+[Part 2: Scheduling Notebooks at Netflix](https://medium.com/netflix-techblog/scheduling-notebooks-348e6c14cfd6)      
+
+
 #### Force jupyter to reload modules   
 
     %load_ext autoreload  
