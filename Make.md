@@ -1,6 +1,7 @@
 Make was developed to handle the building of complex pieces of software composed of many source files that need to be compiled or run in a particular order.
 
 #### Articles  
+[GNU make Man pages](http://www.gnu.org/software/make/manual/make.html)  
 [The 3 Musketeers: How Make, Docker and Compose enable us to release many times a day](https://amaysim.engineering/the-3-musketeers-how-make-docker-and-compose-enable-us-to-release-many-times-a-day-e92ca816ef17)    
 [Using Make to Automate Machine Learning Workflows - Part 1](https://towardsdatascience.com/structure-and-automated-workflow-for-a-machine-learning-project-2fa30d661c1e)    
 [Using Make to Automate Machine Learning Workflows - Part 2](https://towardsdatascience.com/structure-and-automated-workflow-for-a-machine-learning-project-part-2-b5b420625102) - Includes Jupyter notebooks   
@@ -8,6 +9,7 @@ Make was developed to handle the building of complex pieces of software composed
 [GNU Make for Reproducible Data Analysis](http://zmjones.com/make/)  
 [Why Use Make](https://bost.ocks.org/mike/make/) - Mike Bostock, Feb, 23, 2013   
 
+ 
 
 Source: [Software Carpentry: Automation and Make](http://swcarpentry.github.io/make-novice/)  
 
@@ -163,7 +165,6 @@ Lastly to convert to TopoJSON, a rule with one command and one prerequisite:
 With these three rules together in a makefile (which you can download), make counties.json will perform the necessary steps to produce a U.S. Counties TopoJSON file from scratch.  
 
 You can get a lot fancier with your makefiles; for example, pattern rules and automatic variables are useful for generic rules that generate multiple files. But even without these fancy features, hopefully you now have a sense of how Make can capture file-based workflows. [Source](https://bost.ocks.org/mike/make/)     
-
 
 
 
