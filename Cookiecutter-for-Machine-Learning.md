@@ -1,3 +1,8 @@
+#### Getting started   
+```
+pip install cookiecutter   
+```
+
 
 
 #### Docs   
