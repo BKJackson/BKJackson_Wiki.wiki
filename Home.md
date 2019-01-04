@@ -28,3 +28,4 @@
 
 15. [Application Development](https://github.com/BKJackson/BKJackson_Wiki/wiki/Application-Development)
   
+16. [Cookiecutter for Machine Learning](https://github.com/BKJackson/BKJackson_Wiki/wiki/Cookiecutter-for-Machine-Learning)   
