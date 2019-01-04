@@ -14,7 +14,8 @@
 [K-Armed Bandit Problem](https://github.com/CloneMindTechnology/RL/blob/master/K-Armed%20Bandit%20Problem.ipynb) From Vitali Mueller tutorial above.  
 
 #### Courses   
-[CMU 15-887A: AI Planning, Execution, and Learning](http://www.cs.cmu.edu/~reids/planning/notes.html) - Lecture notes, Taught by Reid Simmons & Manuela Veloso, Fall 2001         
+[CMU 15-887A: AI Planning, Execution, and Learning](http://www.cs.cmu.edu/~reids/planning/notes.html) - Lecture notes, Taught by Reid Simmons & Manuela Veloso, Fall 2001    
+[Artificial Intelligence II](https://www.cl.cam.ac.uk/teaching/0910/ArtIntII/) - Lecture notes, Taught by Sean Holden, U. Cambridge (RL in notes in [part 5](https://www.cl.cam.ac.uk/teaching/0910/ArtIntII/notes4-10-small.pdf), other content also useful)       
       
 
 #### Books
