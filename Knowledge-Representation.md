@@ -24,6 +24,14 @@ to denote the new situation arising as a result of performing the specified acti
     Result(Shoot, S3) = S4 
     Result(Forward, S4) = S5 
 
+#### Effects of actions  
+Given that an action results in a new situation, we then specify the properties of the new situation.  
+
+**effect axioms** - describe the way the world changes  
+**frame axioms** - describe the way the world stays the same  
+
+
+
 
 #### Resources   
 [Symbolic Knowledge Representation](https://www.cl.cam.ac.uk/teaching/0910/ArtIntII/notes1-10-small.pdf) - Lecture notes, Sean Holden, U. Cambridge  
