@@ -9,7 +9,11 @@ Union: Pr(x V y) = Pr(x) + Pr(y) - Pr(x, y)
 - Whereas the probabilistic approach looks at the probability of X, we instead look at the probability that the available evidence supports X.  
 
 #### Expected Utility and Utility Functions   
-A **utility function** U(s) measure the desirability of a state.  
+We wish to choose an action by maximizing expected utility.  
+
+A **utility function** U(s) measures the desirability of a state.  
+
+If we can express a probability distribution for the states resulting from alternative actions, then we can act in order to maximize expected utility.  
 
 
 #### Articles or Tutorials
