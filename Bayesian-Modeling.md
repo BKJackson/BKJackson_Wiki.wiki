@@ -8,6 +8,9 @@ Union: Pr(x V y) = Pr(x) + Pr(y) - Pr(x, y)
 - attempts to distinguish between uncertainty and ignorance  
 - Whereas the probabilistic approach looks at the probability of X, we instead look at the probability that the available evidence supports X.  
 
+#### Expected Utility and Utility Functions   
+A **utility function** U(s) measure the desirability of a state.  
+
 
 #### Articles or Tutorials
 [Bayesian Modeling in Python](https://github.com/markdregan/Bayesian-Modelling-in-Python) A collection of examples focusing on the [PyMC3](https://github.com/pymc-devs/pymc3) module using Markov Chain Monte Carlo fitting algorithms.  
