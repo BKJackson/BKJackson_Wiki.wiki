@@ -32,7 +32,7 @@ If we can express a probability distribution for the states resulting from alter
 [Probabilistic Soft Logic](http://psl.umiacs.umd.edu/index.php) A machine learning framework for developing probabilistic models. PSL models are easy and fast: you can define them using a straightforward logical syntax and solve them with fast convex optimization. PSL has produced state-of-the-art results in many areas spanning natural language processing, social-network analysis, and computer vision. 
 
 #### Courses
-[Information Theory, Pattern Recognition, and Neural Networks](http://videolectures.net/course_information_theory_pattern_recognition/) David MacKay, University of Cambridge    
+[Information Theory, Pattern Recognition, and Neural Networks](http://videolectures.net/course_information_theory_pattern_recognition/) David MacKay, U. Cambridge    
 [Uncertainty I: Probability as Degree of Belief](https://www.cl.cam.ac.uk/teaching/0910/ArtIntII/notes2-10-small.pdf) - Lecture notes, Sean Holden, U. Cambridge     
 [Uncertainty V: Probabilistic reasoning through time](https://www.cl.cam.ac.uk/teaching/0910/ArtIntII/HMM-notes.pdf) - Lecture notes, Sean Holden, U. Cambridge. Covers Viterbi algorithm and HMM.       
 
