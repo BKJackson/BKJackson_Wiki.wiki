@@ -20,6 +20,7 @@ A fundamental idea throughout the AI courses has been that an agent should keep 
 * The environment's state changes over time.  
 * The knowledge of how the state changes may be uncertain.  
 * The agent's perception of the state of the environment may be uncertain.  
+
 For all the usual reasons related to uncertainty, we need to move beyond logic, situation calculus, etc.  
 
 
