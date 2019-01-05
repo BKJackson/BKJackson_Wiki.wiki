@@ -4,7 +4,9 @@ Always true propositions: Pr(x) = 1
 Always false propositions: Pr(x) = 0  
 Union: Pr(x V y) = Pr(x) + Pr(y) - Pr(x, y)
 
-
+#### Dempster-Shafer theory   
+- attempts to distinguish between uncertainty and ignorance  
+- Whereas the probabilistic approach looks at the probability of X, we instead look at the probability that the available evidence supports X.  
 
 
 #### Articles or Tutorials
