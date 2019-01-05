@@ -16,7 +16,8 @@ A **utility function** U(s) measures the desirability of a state.
 If we can express a probability distribution for the states resulting from alternative actions, then we can act in order to maximize expected utility.  
 
 #### Probabilistic reasoning through time  
-A fundamental idea throughout the AI courses has been that an agent should keep track of the state of the environment's state changes over time.  
+A fundamental idea throughout the AI courses has been that an agent should keep track of the state of the environment: 
+* The environment's state changes over time.  
 * The knowledge of how the state changes may be uncertain.  
 * The agent's perception of the state of the environment may be uncertain.  
 For all the usual reasons related to uncertainty, we need to move beyond logic, situation calculus, etc.  
