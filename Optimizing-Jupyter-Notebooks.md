@@ -37,3 +37,9 @@ Since notebooks are challenging objects for source control (e.g., diffs of the j
 * **Scheduling notebooks**  
 "Many users construct an entire workflow in a notebook, only to have to copy/paste it into separate files for scheduling when they’re ready to deploy it. By treating notebooks as a logical workflow, we can easily schedule it the same as any other workflow."   
 "We can schedule other types of work through notebooks, too. When a Spark or Presto job executes from the scheduler, the source code is injected into a newly-created notebook and executed. That notebook then becomes an immutable historical record, containing all related artifacts — including source code, parameters, runtime config, execution logs, error messages, and so on. When troubleshooting failures, this offers a quick entry point for investigation, as all relevant information is colocated and the notebook can be launched for interactive debugging."  
+
+#### Papermill - a tool for parameterizing, executing, and analyzing Jupyter Notebooks   
+Papermill lets you:  
+* parameterize notebooks  
+* execute and collect metrics across the notebooks  
+* summarize collections of notebooks  
