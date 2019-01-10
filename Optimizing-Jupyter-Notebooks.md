@@ -30,7 +30,8 @@ Since notebooks are challenging objects for source control (e.g., diffs of the j
 [Source: Cookiecutter Data Science](http://drivendata.github.io/cookiecutter-data-science/)   
 
 #### Most Common Ways of Using Notebooks at Netflix    
-* Data access  
+* **Data access**  
 "From our users’ perspective, notebooks offer a convenient interface for iteratively running code, exploring output, and visualizing data — all from a single cloud-based development environment. We also maintain a Python library that consolidates access to platform APIs. This means users have programmatic access to virtually the entire platform from within a notebook. Because of this combination of versatility, power, and ease of use, we’ve seen rapid organic adoption for all user types across our entire platform."  [Source](https://medium.com/netflix-techblog/notebook-innovation-591ee3221233)
-* Notebook templates  
-* Scheduling notebooks  
+* **Notebook templates**  
+"A parameterized notebook is exactly what it sounds like: a notebook which allows you to specify parameters in your code and accept input values at runtime. This provides an excellent mechanism for users to define notebooks as reusable templates."  
+* **Scheduling notebooks**  
