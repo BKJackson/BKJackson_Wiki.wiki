@@ -39,7 +39,7 @@ Since notebooks are challenging objects for source control (e.g., diffs of the j
 "We can schedule other types of work through notebooks, too. When a Spark or Presto job executes from the scheduler, the source code is injected into a newly-created notebook and executed. That notebook then becomes an immutable historical record, containing all related artifacts — including source code, parameters, runtime config, execution logs, error messages, and so on. When troubleshooting failures, this offers a quick entry point for investigation, as all relevant information is colocated and the notebook can be launched for interactive debugging."  
 
 #### Papermill - a tool for parameterizing, executing, and analyzing Jupyter Notebooks   
-Papermill lets you:  
+[Papermill lets you](https://github.com/nteract/papermill):  
 * parameterize notebooks  
 * execute and collect metrics across the notebooks  
 * summarize collections of notebooks  
