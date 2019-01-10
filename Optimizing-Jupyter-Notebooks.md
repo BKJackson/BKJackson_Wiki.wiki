@@ -29,6 +29,7 @@ Since notebooks are challenging objects for source control (e.g., diffs of the j
 
 [Source: Cookiecutter Data Science](http://drivendata.github.io/cookiecutter-data-science/)   
 
+
 #### Most Common Ways of Using Notebooks at Netflix    
 * **Data access**  
 "From our users’ perspective, notebooks offer a convenient interface for iteratively running code, exploring output, and visualizing data — all from a single cloud-based development environment. We also maintain a Python library that consolidates access to platform APIs. This means users have programmatic access to virtually the entire platform from within a notebook. Because of this combination of versatility, power, and ease of use, we’ve seen rapid organic adoption for all user types across our entire platform."  [Source](https://medium.com/netflix-techblog/notebook-innovation-591ee3221233)
@@ -43,3 +44,13 @@ Since notebooks are challenging objects for source control (e.g., diffs of the j
 * parameterize notebooks  
 * execute and collect metrics across the notebooks  
 * summarize collections of notebooks  
+
+#### Scheduling Notebooks on the Cloud  
+#### How Netflix does it   
+When the user schedules a notebook, the scheduler copies the user’s notebook from Amazon EFS to a common directory on Amazon S3. The notebook on S3 becomes the source of truth for the scheduler, or _source notebook_.  
+
+Each time the scheduler runs a notebook, it instantiates a new notebook from the source notebook. This new notebook is what actually executes and becomes an immutable record of that execution, containing the code, output, and logs from each cell. We refer to this as the _output notebook_.  
+
+#### Commuter for Notebook Collaboration at Netflix    
+Collaboration is fundamental to how we work at Netflix. It came as no surprise then when users started sharing notebook URLs. As this practice grew, we ran into frequent problems with accidental overwrites caused by multiple people concurrently accessing the same notebook . Our users wanted a way to share their active notebook in a read-only state. This led to the creation of [Commuter](https://github.com/nteract/commuter). Behind the scenes, Commuter surfaces the Jupyter APIs for /files and /api/contents to list directories, view file contents, and access file metadata. This means users can safely view notebooks without affecting production jobs or live-running notebooks.  
+
