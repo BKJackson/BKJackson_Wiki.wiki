@@ -9,7 +9,7 @@
 
 #### Netflix Notebook Pipeline   
 [Netflix Tech Blog](https://medium.com/netflix-techblog)   
-[Beyond Interactive: Notebook Innovation at Netflix](https://medium.com/netflix-techblog/notebook-innovation-591ee3221233)  
+[Part 1: Notebook Innovation at Netflix](https://medium.com/netflix-techblog/notebook-innovation-591ee3221233)  
 [Part 2: Scheduling Notebooks at Netflix](https://medium.com/netflix-techblog/scheduling-notebooks-348e6c14cfd6)      
 [Scaling Time Series Data Storage — Part II](https://medium.com/netflix-techblog/scaling-time-series-data-storage-part-ii-d67939655586)  
 [The Evolution of Container Usage at Netflix](https://medium.com/netflix-techblog/the-evolution-of-container-usage-at-netflix-3abfc096781b)  
@@ -29,6 +29,9 @@ Since notebooks are challenging objects for source control (e.g., diffs of the j
 
 [Source: Cookiecutter Data Science](http://drivendata.github.io/cookiecutter-data-science/)   
 
+#### Commuter for Notebook Collaboration at Netflix    
+Collaboration is fundamental to how we work at Netflix. It came as no surprise then when users started sharing notebook URLs. As this practice grew, we ran into frequent problems with accidental overwrites caused by multiple people concurrently accessing the same notebook . Our users wanted a way to share their active notebook in a read-only state. This led to the creation of [Commuter](https://github.com/nteract/commuter). Behind the scenes, Commuter surfaces the Jupyter APIs for /files and /api/contents to list directories, view file contents, and access file metadata. This means users can safely view notebooks without affecting production jobs or live-running notebooks.  
+
 
 #### Most Common Ways of Using Notebooks at Netflix    
 * **Data access**  
@@ -45,12 +48,18 @@ Since notebooks are challenging objects for source control (e.g., diffs of the j
 * execute and collect metrics across the notebooks  
 * summarize collections of notebooks  
 
-#### Scheduling Notebooks on the Cloud  
+### Scheduling Notebooks on the Cloud  
 #### How Netflix does it   
 When the user schedules a notebook, the scheduler copies the user’s notebook from Amazon EFS to a common directory on Amazon S3. The notebook on S3 becomes the source of truth for the scheduler, or _source notebook_.  
 
 Each time the scheduler runs a notebook, it instantiates a new notebook from the source notebook. This new notebook is what actually executes and becomes an immutable record of that execution, containing the code, output, and logs from each cell. We refer to this as the _output notebook_.  
 
-#### Commuter for Notebook Collaboration at Netflix    
-Collaboration is fundamental to how we work at Netflix. It came as no surprise then when users started sharing notebook URLs. As this practice grew, we ran into frequent problems with accidental overwrites caused by multiple people concurrently accessing the same notebook . Our users wanted a way to share their active notebook in a read-only state. This led to the creation of [Commuter](https://github.com/nteract/commuter). Behind the scenes, Commuter surfaces the Jupyter APIs for /files and /api/contents to list directories, view file contents, and access file metadata. This means users can safely view notebooks without affecting production jobs or live-running notebooks.  
+#### Containerization and Notebooks  
+Netflix employs a highly-scalable containerized architecture on AWS. All jobs on the Data Platform run on containers — including queries, pipelines, and notebooks. Naturally, we wanted to abstract away as much of this complexity as possible.  
+
+A container is provisioned when a user launches a notebook server. We provide reasonable defaults for container resources, which works for ~87.3% of execution patterns. When that’s not enough, users can request more resources using a simple interface.  
+
+We also provide a unified execution environment with a prepared container image. The image has common libraries and an array of default kernels preinstalled. Not everything in the image is static — our kernels pull the most recent versions of Spark and the latest cluster configurations for our platform. This reduces the friction and setup time for new notebooks and generally keeps us to a single execution environment.  
+
+Under the hood we’re managing the orchestration and environments with Titus, our Docker container management service. We further wrap that service by managing the user’s particular server configuration and image. The image also includes user security groups and roles, as well as common environment variables for identity within included libraries. This means our users can spend less time on infrastructure and more time on data.  
 
