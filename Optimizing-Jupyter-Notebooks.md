@@ -29,4 +29,7 @@ Since notebooks are challenging objects for source control (e.g., diffs of the j
 
 [Source: Cookiecutter Data Science](http://drivendata.github.io/cookiecutter-data-science/)   
 
- 
+#### Most Common Ways of Using Notebooks  
+* Data access  
+* Notebook templates  
+* Scheduling notebooks  
