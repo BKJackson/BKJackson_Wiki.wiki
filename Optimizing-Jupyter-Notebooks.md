@@ -31,6 +31,6 @@ Since notebooks are challenging objects for source control (e.g., diffs of the j
 
 #### Most Common Ways of Using Notebooks at Netflix    
 * Data access  
-"From our users’ perspective, notebooks offer a convenient interface for iteratively running code, exploring output, and visualizing data — all from a single cloud-based development environment. We also maintain a Python library that consolidates access to platform APIs. This means users have programmatic access to virtually the entire platform from within a notebook. Because of this combination of versatility, power, and ease of use, we’ve seen rapid organic adoption for all user types across our entire platform."  
+"From our users’ perspective, notebooks offer a convenient interface for iteratively running code, exploring output, and visualizing data — all from a single cloud-based development environment. We also maintain a Python library that consolidates access to platform APIs. This means users have programmatic access to virtually the entire platform from within a notebook. Because of this combination of versatility, power, and ease of use, we’ve seen rapid organic adoption for all user types across our entire platform."  [Source](https://medium.com/netflix-techblog/notebook-innovation-591ee3221233)
 * Notebook templates  
 * Scheduling notebooks  
