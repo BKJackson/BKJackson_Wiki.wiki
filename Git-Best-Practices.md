@@ -17,6 +17,7 @@ For new customers, use Fork
 [Commit Often, Perfect Later, Publish Once: Git Best Practices](https://sethrobertson.github.io/GitBestPractices/)  
 [Version control for fun and profit: the tool you didn't know you needed. From personal workflows to open collaboration](https://nbviewer.jupyter.org/github/fperez/reprosw/blob/master/Version%20Control.ipynb)  
 [Pull Request Workflow (Video)](https://knowthecode.io/labs/git-contributing/pull-request-workflow)  
+[A Lighter Pull Request Workflow](https://hackernoon.com/a-lighter-pull-request-workflow-972301e30c5) - Built for speed   
 
 #### Git Workflows for Jupyter Notebooks  
 [Earth Analytics Bootcamp - Git/Github.com Workflow For Version Control](https://www.earthdatascience.org/courses/earth-analytics-bootcamp/git-github-version-control/)  
