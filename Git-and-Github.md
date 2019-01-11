@@ -94,6 +94,9 @@ Check config settings on your machine:
 
     git blame <filename>  
 
+#### Change a filename tracked by git  
+
+    git mv file1.txt file-newname.txt  
 
 
 #### Git Tips  
