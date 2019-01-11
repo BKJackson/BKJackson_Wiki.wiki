@@ -103,7 +103,7 @@ Check config settings on your machine:
 
 #### Git Tips  
 [Git tip: How to "merge" specific files from another branch](https://jasonrudolph.com/blog/2009/02/25/git-tip-how-to-merge-specific-files-from-another-branch/)  
-
+[GitHub Forking Workflow](https://gist.github.com/Chaser324/ce0505fbed06b947d962)  
 
 #### Git Docs & Guides
 [Git Official Docs](https://git-scm.com/doc)  
