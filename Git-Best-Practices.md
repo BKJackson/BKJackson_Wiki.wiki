@@ -15,7 +15,7 @@ For new customers, use Fork
 [5 Git Workflow Best Practices You've Got To Use [2018]](https://raygun.com/blog/git-workflow/)  
 [How Git best practices saved me hours of rework](https://medium.freecodecamp.org/how-git-best-practices-saved-me-hours-of-rework-cf227bad9a50)  
 [Commit Often, Perfect Later, Publish Once: Git Best Practices](https://sethrobertson.github.io/GitBestPractices/)  
-
+[Version control for fun and profit: the tool you didn't know you needed. From personal workflows to open collaboration](https://nbviewer.jupyter.org/github/fperez/reprosw/blob/master/Version%20Control.ipynb)  
 
 #### Git Workflows for Jupyter Notebooks  
 [Earth Analytics Bootcamp - Git/Github.com Workflow For Version Control](https://www.earthdatascience.org/courses/earth-analytics-bootcamp/git-github-version-control/)  
