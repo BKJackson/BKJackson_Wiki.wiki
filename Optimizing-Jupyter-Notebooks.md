@@ -54,6 +54,14 @@ Since Papermill controls its own runtime processes, we don’t need any notebook
 
 With Papermill we can compute runtime parameters and inject them into a notebook, run the notebook, and store the outcomes to our data warehouse. This architecture decouples parameterized notebooks from scheduling, providing flexibility in choosing a scheduler. Thus just about any cron string and/or event consuming tool can enable running the work we’ve setup so far.  
 
+#### Scheduling a notebook with Papermill   
+Example
+```
+papermill s3://etlbucket/jobs/templates/vid_agg.ipynb s3://etlbucket/jobs/outputs/${timestamp}_vid_agg_fr.ipynb -p region_code fr
+```
+[Source](https://medium.com/netflix-techblog/scheduling-notebooks-348e6c14cfd6)  
+
+
 ### Scheduling Notebooks on the Cloud  
 #### How Netflix does it   
 When the user schedules a notebook, the scheduler copies the user’s notebook from Amazon EFS to a common directory on Amazon S3. The notebook on S3 becomes the source of truth for the scheduler, or _source notebook_.  
