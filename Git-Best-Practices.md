@@ -21,6 +21,14 @@ For new customers, use Fork
 [Earth Analytics Bootcamp - Git/Github.com Workflow For Version Control](https://www.earthdatascience.org/courses/earth-analytics-bootcamp/git-github-version-control/)  
 [Earth Analytics Bootcamp - Git/Github.com For Collaboration](https://www.earthdatascience.org/courses/earth-analytics-bootcamp/git-github-collaboration/)    
 
+#### Five Stages of Git  
+Scenarios of increasing sophistication and complexity...   
+1. Local, single-user, linear workflow  
+2. Single local user, branching  
+3. Using remotes as a single user  
+4. Remotes for collaborating in a small team  
+5. Full-contact github: distributed collaboration with large teams  
+
 
 #### Exploring Version History with Git  
 [Software Carpentry - Exploring Git History](http://swcarpentry.github.io/git-novice/05-history/) - Explains HEAD and how to use it, restoring old versions of files, etc.     
