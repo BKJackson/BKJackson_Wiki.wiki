@@ -33,6 +33,8 @@ Clone a single branch from a remote git repository:
     git fetch origin  
 
 
+#### Branching - A branch is a label for the 'current' commit in a sequence of ongoing commits  
+
 #### Create new branch on local machine and switch to this branch  
 
     git checkout -b [name_of_new_branch]
