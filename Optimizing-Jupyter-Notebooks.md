@@ -48,6 +48,8 @@ Collaboration is fundamental to how we work at Netflix. It came as no surprise t
 * execute and collect metrics across the notebooks  
 * summarize collections of notebooks  
 
+Since Papermill controls its own runtime processes, we don’t need any notebook server or other infrastructure to execute against notebook kernels. This eliminates some of the complexities that come with hosted notebook services as we’re executing in a simpler context.  
+
 ### Scheduling Notebooks on the Cloud  
 #### How Netflix does it   
 When the user schedules a notebook, the scheduler copies the user’s notebook from Amazon EFS to a common directory on Amazon S3. The notebook on S3 becomes the source of truth for the scheduler, or _source notebook_.  
@@ -62,4 +64,3 @@ A container is provisioned when a user launches a notebook server. We provide re
 We also provide a unified execution environment with a prepared container image. The image has common libraries and an array of default kernels preinstalled. Not everything in the image is static — our kernels pull the most recent versions of Spark and the latest cluster configurations for our platform. This reduces the friction and setup time for new notebooks and generally keeps us to a single execution environment.  
 
 Under the hood we’re managing the orchestration and environments with Titus, our Docker container management service. We further wrap that service by managing the user’s particular server configuration and image. The image also includes user security groups and roles, as well as common environment variables for identity within included libraries. This means our users can spend less time on infrastructure and more time on data.  
-
