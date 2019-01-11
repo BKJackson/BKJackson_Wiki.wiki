@@ -43,10 +43,6 @@ What this means is that we’re not using notebooks as code libraries and conseq
 * **Short and Simple is Better**: A notebook which generates lots of useful outputs and visuals with a few simple cells is better than a ten page manual. This makes your notebooks more shareable, understandable, and maintainable.  
 
 
-#### Commuter for Notebook Collaboration at Netflix    
-Collaboration is fundamental to how we work at Netflix. It came as no surprise then when users started sharing notebook URLs. As this practice grew, we ran into frequent problems with accidental overwrites caused by multiple people concurrently accessing the same notebook . Our users wanted a way to share their active notebook in a read-only state. This led to the creation of [Commuter](https://github.com/nteract/commuter). Behind the scenes, Commuter surfaces the Jupyter APIs for /files and /api/contents to list directories, view file contents, and access file metadata. This means users can safely view notebooks without affecting production jobs or live-running notebooks.  
-
-
 #### Most Common Ways of Using Notebooks at Netflix    
 * **Data access**  
 "From our users’ perspective, notebooks offer a convenient interface for iteratively running code, exploring output, and visualizing data — all from a single cloud-based development environment. We also maintain a Python library that consolidates access to platform APIs. This means users have programmatic access to virtually the entire platform from within a notebook. Because of this combination of versatility, power, and ease of use, we’ve seen rapid organic adoption for all user types across our entire platform."  [Source](https://medium.com/netflix-techblog/notebook-innovation-591ee3221233)
@@ -88,3 +84,9 @@ A container is provisioned when a user launches a notebook server. We provide re
 We also provide a unified execution environment with a prepared container image. The image has common libraries and an array of default kernels preinstalled. Not everything in the image is static — our kernels pull the most recent versions of Spark and the latest cluster configurations for our platform. This reduces the friction and setup time for new notebooks and generally keeps us to a single execution environment.  
 
 Under the hood we’re managing the orchestration and environments with Titus, our Docker container management service. We further wrap that service by managing the user’s particular server configuration and image. The image also includes user security groups and roles, as well as common environment variables for identity within included libraries. This means our users can spend less time on infrastructure and more time on data.  
+
+#### Commuter for Notebook Collaboration at Netflix    
+Collaboration is fundamental to how we work at Netflix. It came as no surprise then when users started sharing notebook URLs. As this practice grew, we ran into frequent problems with accidental overwrites caused by multiple people concurrently accessing the same notebook . Our users wanted a way to share their active notebook in a read-only state. This led to the creation of [Commuter](https://github.com/nteract/commuter). Behind the scenes, Commuter surfaces the Jupyter APIs for /files and /api/contents to list directories, view file contents, and access file metadata. This means users can safely view notebooks without affecting production jobs or live-running notebooks.  
+
+#### Versioning tools for Notebooks  
+[Jupyter nbdime](https://github.com/jupyter/nbdime) - Tools for diffing and merging of Jupyter notebooks  
