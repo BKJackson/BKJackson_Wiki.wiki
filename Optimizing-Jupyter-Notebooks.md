@@ -6,6 +6,9 @@
 * [Version Control for Jupyter Notebook](https://towardsdatascience.com/version-control-for-jupyter-notebook-3e6cef13392d)  
 * [Jupyter Notebook Best Practices for Data Science](https://www.svds.com/jupyter-notebook-best-practices-for-data-science/)    
 
+### Examples  
+* [A gallery of interesting Jupyter notebooks](https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks#signal-processing)    
+
 
 #### Netflix Notebook Pipeline   
 [Netflix Tech Blog](https://medium.com/netflix-techblog)   
