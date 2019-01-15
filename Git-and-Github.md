@@ -106,6 +106,11 @@ Check config settings on your machine:
 
     git mv file1.txt file-newname.txt  
 
+#### Create a .gitignore file   
+
+    touch .gitignore  
+
+
 
 #### Git Tips  
 [Git tip: How to "merge" specific files from another branch](https://jasonrudolph.com/blog/2009/02/25/git-tip-how-to-merge-specific-files-from-another-branch/)  
