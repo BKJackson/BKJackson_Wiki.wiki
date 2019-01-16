@@ -23,11 +23,11 @@
 
     c = a + b
 
-    timeit -n 10 c = a + tile(b.reshape((-1, 1)), (1, 1000))
+    timeit -n 10 c = a + np.tile(b.reshape((-1, 1)), (1, 1000))
 
     timeit -n 10 c = a + b.reshape((-1, 1))
 
-    array_equal(a + tile(b.reshape((-1, 1)), (1, 1000)), a + b.reshape((-1, 1)))
+    array_equal(a + np.tile(b.reshape((-1, 1)), (1, 1000)), a + b.reshape((-1, 1)))
 
 ```
 
