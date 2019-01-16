@@ -16,6 +16,22 @@
     $id(nmodes, t)  
 ```
 
+#### Broadcasting  
+```
+    a = rand(10000, 1000)
+    b = arange(10000)
+
+    c = a + b
+
+    timeit -n 10 c = a + tile(b.reshape((-1, 1)), (1, 1000))
+
+    timeit -n 10 c = a + b.reshape((-1, 1))
+
+    array_equal(a + tile(b.reshape((-1, 1)), (1, 1000)), a + b.reshape((-1, 1)))
+
+```
+
+
 
 #### Pandas     
 [Useful Pandas Snippets](https://gist.github.com/bsweger/e5817488d161f37dcbd2)  
