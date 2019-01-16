@@ -18,8 +18,8 @@
 
 #### Broadcasting  
 ```
-    a = rand(10000, 1000)
-    b = arange(10000)
+    a = np.random.rand(10000, 1000)
+    b = np.arange(10000)
 
     c = a + b
 
