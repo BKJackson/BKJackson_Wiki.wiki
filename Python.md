@@ -8,6 +8,15 @@
 * [Optimizing Python for Speed & Memory](https://github.com/BKJackson/BKJackson_Wiki/wiki/Optimizing-Python)    
 * [Optimizing Jupyter Notebooks](https://github.com/BKJackson/BKJackson_Wiki/wiki/Optimizing-Jupyter-Notebooks)  
 
+
+#### Lambda functions  
+```
+    id = lambda nmodes, t: int((nmodes * t[0]) + t[1])  
+
+    $id(nmodes, t)  
+```
+
+
 #### Pandas     
 [Useful Pandas Snippets](https://gist.github.com/bsweger/e5817488d161f37dcbd2)  
 
