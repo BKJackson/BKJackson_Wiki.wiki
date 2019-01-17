@@ -81,6 +81,7 @@
 #### Speeding up Python
 [Why Python is Slow: Looking Under the Hood](https://jakevdp.github.io/blog/2014/05/09/why-python-is-slow/)  
 [Speeding up Python with Numba - Examples](http://numba.pydata.org/numba-doc/dev/user/examples.html)  
+[Numpy performance tricks](https://nbviewer.jupyter.org/gist/rossant/4645217)    
 
 #### Testing
 [Improve Your Python: Understanding Unit Testing](http://jeffknupp.com/blog/2013/12/09/improve-your-python-understanding-unit-testing/) By Jeff Knupp.      
