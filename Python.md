@@ -31,6 +31,17 @@
 
 ```
 
+#### Fancy indexing with np.take  
+```
+    b = np.take(a, ind, axis=0)  
+```
+
+#### Compress for boolean indexing   
+```
+    b = np.compress(ind, a, axis=0)
+```
+
+
 
 
 #### Pandas     
