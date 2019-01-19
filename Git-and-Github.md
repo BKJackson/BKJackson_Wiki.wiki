@@ -110,7 +110,7 @@ Check config settings on your machine:
 
     touch .gitignore  
 
-#### Working with submodules  
+#### [Working with submodules](https://github.blog/2016-02-01-working-with-submodules/)  
 ```
     # Add rock as a submmodule of slingshot  
     git submodule add https://github.com/<user>/rock rock  
