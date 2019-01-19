@@ -110,7 +110,14 @@ Check config settings on your machine:
 
     touch .gitignore  
 
+#### Working with submodules  
+```
+    # Add rock as a submmodule of slingshot  
+    git submodule add https://github.com/<user>/rock rock  
 
+    # Download contents of the submodule rock  
+    git submodule update --init --recursive  
+```
 
 #### Git Tips  
 [Git tip: How to "merge" specific files from another branch](https://jasonrudolph.com/blog/2009/02/25/git-tip-how-to-merge-specific-files-from-another-branch/)  
