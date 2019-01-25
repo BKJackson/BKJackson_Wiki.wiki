@@ -48,17 +48,26 @@
 [Useful Pandas Snippets](https://gist.github.com/bsweger/e5817488d161f37dcbd2)  
 [Elegantly Reading Multiple CSVs Into Pandas](https://medium.com/@kadek/elegantly-reading-multiple-csvs-into-pandas-e1a76843b688)  
 
-#### Read multiple files into a Pandas dataframe in one line  
+### Reading multiple files in one line 
+
+#### Using Pandas  
 ```
     import glob
     import pandas as pd
     df = pd.concat([pd.read_csv(f, encoding='latin1') for f in glob.glob('data*.csv'), ignore_index=True])
 ```
 
-#### Read multiple files using dask   
+#### Using dask   
 ```
     import dask.dataframe as dd
     df = dd.read_csv('*.csv')
+```
+
+#### Using os  
+```
+    import os
+    files = os.listdir()
+    # ['data_blah.csv', 'more_data.csv', 'yet_another.csv', 'lots_of_data.csv']
 ```
 
 
