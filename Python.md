@@ -11,34 +11,34 @@
 
 #### Lambda functions  
 ```
-    id = lambda nmodes, t: int((nmodes * t[0]) + t[1])  
+id = lambda nmodes, t: int((nmodes * t[0]) + t[1])  
 
-    $id(nmodes, t)  
+$id(nmodes, t)  
 ```
 
 #### Broadcasting  
 ```
-    a = np.random.rand(10000, 1000)
-    b = np.arange(10000)
+a = np.random.rand(10000, 1000)
+b = np.arange(10000)
 
-    c = a + b
+c = a + b
 
-    timeit -n 10 c = a + np.tile(b.reshape((-1, 1)), (1, 1000))
+timeit -n 10 c = a + np.tile(b.reshape((-1, 1)), (1, 1000))
 
-    timeit -n 10 c = a + b.reshape((-1, 1))
+timeit -n 10 c = a + b.reshape((-1, 1))
 
-    array_equal(a + np.tile(b.reshape((-1, 1)), (1, 1000)), a + b.reshape((-1, 1)))
+array_equal(a + np.tile(b.reshape((-1, 1)), (1, 1000)), a + b.reshape((-1, 1)))
 
 ```
 
 #### Fancy indexing with np.take  
 ```
-    b = np.take(a, ind, axis=0)  
+b = np.take(a, ind, axis=0)  
 ```
 
 #### Compress for boolean indexing   
 ```
-    b = np.compress(ind, a, axis=0)
+b = np.compress(ind, a, axis=0)
 ```
 
 
@@ -52,22 +52,22 @@
 
 #### Using Pandas  
 ```
-    import glob
-    import pandas as pd
-    df = pd.concat([pd.read_csv(f, encoding='latin1') for f in glob.glob('data*.csv'), ignore_index=True])
+import glob
+import pandas as pd
+df = pd.concat([pd.read_csv(f, encoding='latin1') for f in glob.glob('data*.csv'), ignore_index=True])
 ```
 
 #### Using dask   
 ```
-    import dask.dataframe as dd
-    df = dd.read_csv('*.csv')
+import dask.dataframe as dd
+df = dd.read_csv('*.csv')
 ```
 
 #### Using os  
 ```
-    import os
-    files = os.listdir()
-    # ['data_blah.csv', 'more_data.csv', 'yet_another.csv', 'lots_of_data.csv']
+import os
+files = os.listdir()
+# ['data_blah.csv', 'more_data.csv', 'yet_another.csv', 'lots_of_data.csv']
 ```
 
 
