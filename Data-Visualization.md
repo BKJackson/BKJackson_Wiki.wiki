@@ -1,4 +1,22 @@
-Note that many other data vis links are contained in other pages of this wiki. Only now am I creating a dedicated page.  
+#### Animated graph with matplotlib  
+```
+    import numpy as np
+    import matplotlib.pyplot as plt
+    from IPython import display
+    import time
+
+    x = np.arange(0,100)
+    y = np.sin(x)
+    plt.figure()
+
+    for i in np.arange(len(x)):
+        plt.plot(x[0:i],y[0:i])
+        display.clear_output(wait=True)
+        display.display(plt.gcf())
+        time.sleep(0.1)    
+```
+
+
 
 #### Software
 [VTK - The Vizualization Toolkit](http://www.vtk.org) Open source, freely available library written in C++ with several interpretation layers, including Python, Java, and Tcl/Tk. But you have to buy the [books](http://www.kitware.com/products/books.php) to learn how to use it. :(   
