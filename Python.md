@@ -50,9 +50,9 @@
 
 #### Read multiple files into a Pandas dataframe in one line  
 ```
-import glob
-import pandas as pd
-df = pd.concat([pd.read_csv(f, encoding='latin1') for f in glob.glob('data*.csv'), ignore_index=True])
+    import glob
+    import pandas as pd
+    df = pd.concat([pd.read_csv(f, encoding='latin1') for f in glob.glob('data*.csv'), ignore_index=True])
 ```
 
 
