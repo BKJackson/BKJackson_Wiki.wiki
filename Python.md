@@ -46,6 +46,15 @@
 
 #### Pandas     
 [Useful Pandas Snippets](https://gist.github.com/bsweger/e5817488d161f37dcbd2)  
+[](https://medium.com/@kadek/elegantly-reading-multiple-csvs-into-pandas-e1a76843b688)  
+
+#### Read multiple files into a Pandas dataframe in one line  
+```
+import glob
+import pandas as pd
+df = pd.concat([pd.read_csv(f, encoding='latin1') for f in glob.glob('data*.csv'), ignore_index=True])
+```
+
 
 
 #### Learning Programming with Python
