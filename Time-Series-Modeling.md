@@ -1,3 +1,5 @@
 #### Bayesian Approaches  
 [Bayesian Structural Time Series](https://www.datascience.com/blog/decomposition-based-approaches-to-time-series-forecasting) - Proposed by Scott and Varian in 2013, Bayesian structural time series is a powerful set of methods that cover a large class of time series models using the State Space representation of time series and Bayesian statistics.  
  
+[CommPy - Digital Communication with Python](https://github.com/veeresht/CommPy) - Includes turbo decoder      
+[Plotting Trellis Diagrams with CommPy in Python](http://veeresht.info/blog/plotting-trellis-diagrams-commpy.html)    
