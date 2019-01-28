@@ -88,6 +88,10 @@ Check config settings on your machine:
     git config user.name  
     git config user.email  
 
+View remote repositories:  
+
+    git remote -v  
+
 
 #### Git add - places modified versions to staging   
 
