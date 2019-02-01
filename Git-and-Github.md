@@ -50,9 +50,9 @@ Clone a single branch from a remote git repository:
 
 #### Changing a remote's URL   
 
-    git remote set-url git@github.com:USERNAME/REPOSITORY.git  # SSH  
+    git remote set-url origin git@github.com:USERNAME/REPOSITORY.git  # SSH  
 
-    git remote set-url https://github.com/USERNAME/REPOSITORY.git  # HTTPS   
+    git remote set-url origin https://github.com/USERNAME/REPOSITORY.git  # HTTPS   
 
 
 #### Create local branch that tracks remote branch  
