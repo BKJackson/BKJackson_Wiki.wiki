@@ -9,6 +9,10 @@
 ### Examples  
 * [A gallery of interesting Jupyter notebooks](https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks#signal-processing)    
 
+#### Publishing Python Notebooks   
+[Making Publication Ready Python Notebooks](http://blog.juliusschulz.de/blog/ultimate-ipython-notebook)  
+[Hacking my way to a Jupyter notebook powered blog](https://nipunbatra.github.io/blog/2017/Jupyter-powered-blog.html)  
+
 
 #### Netflix Notebook Pipeline   
 [Netflix Tech Blog](https://medium.com/netflix-techblog)   
