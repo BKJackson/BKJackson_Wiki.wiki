@@ -29,6 +29,16 @@
 [What is the difference between pip and conda?](http://stackoverflow.com/questions/20994716/what-is-the-difference-between-pip-and-conda) See also the note on installing python packages from source using conda build.  
 [How to keep track of pip installed packages in an Anaconda (conda) env](http://stackoverflow.com/questions/18640305/how-to-keep-track-of-pip-installed-packages-in-an-anaconda-conda-env?rq=1) See pip installed with conda ~/anaconda/bin/pip.  
 
+#### Record an environment's current package list into requirements.txt  
+
+    pip freeze > requirements.txt  
+
+#### Install packages from requirements.txt  
+
+    pip install -r requirements.txt  
+
+
+
 #### Doing stuff with conda
 [A Sample Python Environment Workflow with Conda](http://stiglerdiet.com/blog/2015/Nov/24/my-python-environment-workflow-with-conda/) A blog article by Tim Hopper.  
 [Building conda packages doc](http://conda.pydata.org/docs/building/meta-yaml.html)  
