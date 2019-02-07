@@ -7,4 +7,5 @@
 [Receiver Operating Characteristic (ROC) with cross validation](https://scikit-learn.org/stable/auto_examples/model_selection/plot_roc_crossval.html#sphx-glr-auto-examples-model-selection-plot-roc-crossval-py)  
 
   
-  
+#### Confusion Matrices  
+[Classification with more than two classes](https://nlp.stanford.edu/IR-book/html/htmledition/classification-with-more-than-two-classes-1.html)  
