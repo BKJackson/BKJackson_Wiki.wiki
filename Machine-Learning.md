@@ -12,7 +12,7 @@
 * [Parallel Programming & GPUs](https://github.com/BKJackson/BKJackson_Wiki/wiki/Parallel-Programming) 
 * [Quantum Computing](https://github.com/BKJackson/BKJackson_Wiki/wiki/Quantum-Computing)    
 * [Reinforcement Learning](https://github.com/BKJackson/BKJackson_Wiki/wiki/Reinforcement-Learning)  
-* [Classification Methods]()  
+* [Classification Methods](https://github.com/BKJackson/BKJackson_Wiki/wiki/Classification-Methods)  
 
 #### Misc Machine Learning Links
 [Classifier calibration](http://fastml.com/classifier-calibration-with-platts-scaling-and-isotonic-regression/)  Useful when a classifier outputs probabilities.  
@@ -50,6 +50,7 @@
 [Foundations of Data Science (Draft, May 2015)](http://www.cs.cornell.edu/jeh/bookMay2015.pdf), by Blum, Hopcroft, and Kannan. Check [here](http://www.cs.cornell.edu/jeh/) for more recent drafts.  
 [Planning Algorithms](http://planning.cs.uiuc.edu) By Steven M. LaValle (2006)   
 [Compilation: The AI Programmer's Bookshelf](http://alumni.media.mit.edu/~jorkin/aibooks.html)   
+[Introduction to Information Retrieval](https://nlp.stanford.edu/IR-book/html/htmledition/irbook.html)  
 
 #### Courses 
 [Berkeley CS188x_1 Artificial Intelligence](https://courses.edx.org/courses/BerkeleyX/CS188x_1/1T2013/info) Semester-long course with materials hosted on edX.   
