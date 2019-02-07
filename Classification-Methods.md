@@ -12,4 +12,4 @@
 
 
 #### Probability Calibration  
-[Classification Probability Calibration](https://scikit-learn.org/stable/modules/calibration.html)  
+[Classification Probability Calibration with Sklearn](https://scikit-learn.org/stable/modules/calibration.html)  
