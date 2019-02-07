@@ -9,3 +9,7 @@
   
 #### Confusion Matrices  
 [Classification with more than two classes](https://nlp.stanford.edu/IR-book/html/htmledition/classification-with-more-than-two-classes-1.html)  
+
+
+#### Probability Calibration  
+[Classification Probability Calibration](https://scikit-learn.org/stable/modules/calibration.html)  
