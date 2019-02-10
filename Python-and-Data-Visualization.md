@@ -24,5 +24,6 @@
     scatter_matrix(data)
     plt.show()  
 
-### Matplotlib colormap normalization
+### Matplotlib colormaps
 [Colormap Normalization](https://matplotlib.org/users/colormapnorms.html)  
+[Defining the midpoint of a colormap in matplotlib](https://stackoverflow.com/questions/7404116/defining-the-midpoint-of-a-colormap-in-matplotlib)  
