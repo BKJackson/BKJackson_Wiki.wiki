@@ -40,6 +40,9 @@
 #### Gradient Descent
 [An overview of gradient descent optimization algorithms](http://sebastianruder.com/optimizing-gradient-descent/) Nice overview by Sebastian Ruder.        
 
+#### Basic Statistics  
+[PennState Statistics 501 Online Course](https://newonlinecourses.science.psu.edu/stat501/node/2/)   
+
 #### Engineering
 [API First for Data Science](http://engineering.pivotal.io/post/api-first-for-data-science/) Pivotal Labs    
 [Non-Mathematical Feature Engineering techniques for Data Science](https://codesachin.wordpress.com/2016/06/25/non-mathematical-feature-engineering-techniques-for-data-science/) The biggest gains usually come from being smart about representing data, rather than using some sort of complex algorithm.   
