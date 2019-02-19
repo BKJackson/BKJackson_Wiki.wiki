@@ -1,4 +1,24 @@
 
+### Snippets  
+
+#### Running notebooks from the command line  
+
+    $ jupyter nbconvert --to notebook --inplace --execute mynotebook.ipynb  
+
+General format (options: LaTeX, PDF, executable script, notebook, and others)
+
+    $ jupyter nbconvert --to FORMAT notebook.ipynb  
+
+    $ jupyter nbconvert --to script mynotebook.ipynb   
+
+
+Default output format is HTML  
+
+    $ jupyter nbconvert notebook.ipynb  
+
+
+
+
 ### Articles   
 * [Profiling and Timing Code](https://jakevdp.github.io/PythonDataScienceHandbook/01.07-timing-and-profiling.html)  
 * [Boost Your Jupyter Notebook Productivity](https://towardsdatascience.com/jupyter-notebook-hints-1f26b08429ad)  
