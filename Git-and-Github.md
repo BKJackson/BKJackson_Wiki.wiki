@@ -92,6 +92,9 @@ View remote repositories:
 
     git remote -v  
 
+Tell Git to use osxkeychain helper using the global credential.helper config:  
+
+    git config --global credential.helper osxkeychain  
 
 #### Git add - places modified versions to staging   
 
