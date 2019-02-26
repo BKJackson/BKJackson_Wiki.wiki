@@ -16,4 +16,4 @@ cookiecutter https://github.com/drivendata/cookiecutter-data-science
 
 #### Repos   
 [drivendata/Cookiecutter-data-science](https://github.com/drivendata/cookiecutter-data-science) - A logical, reasonably standardized, but flexible project structure for doing and sharing data science work.  
-[Cookiecutter Docker Science](https://github.com/docker-science/cookiecutter-docker-science#working-with-docker-container)  
+[Cookiecutter Docker Science](https://github.com/docker-science/cookiecutter-docker-science#working-with-docker-container)  -- [Docker-Science Docs](https://docker-science.github.io)
