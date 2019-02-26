@@ -41,7 +41,8 @@ b = np.take(a, ind, axis=0)
 b = np.compress(ind, a, axis=0)
 ```
 
-
+#### Be Pythonic  
+[Creating an __init__.py file](http://mikegrouchy.com/blog/2012/05/be-pythonic-__init__py.html)  
 
 
 #### Pandas     
