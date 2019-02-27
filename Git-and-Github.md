@@ -67,6 +67,12 @@ Clone a single branch from a remote git repository:
     git checkout development_joe  
     git merge development  
 
+#### Take only select files from one branch to master  
+
+    git checkout master  
+    git checkout development README.md  
+    git commit -m 'Merging updated README.md file'  
+
 #### Push local branch to remote repository  
 
     git push origin development_joe  
