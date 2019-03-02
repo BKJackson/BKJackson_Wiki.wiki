@@ -17,6 +17,9 @@ Default output format is HTML
     $ jupyter nbconvert notebook.ipynb  
 
 
+### Jupyter Docker Stack  
+[Jupyter Data Science Stack + Docker in under 15 minutes](https://towardsdatascience.com/jupyter-notebook-extensions-517fa69d2231)  
+
 
 
 ### Articles   
@@ -29,6 +32,7 @@ Default output format is HTML
 
 ### Examples  
 * [A gallery of interesting Jupyter notebooks](https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks#signal-processing)    
+
 
 #### Publishing Python Notebooks   
 [Making Publication Ready Python Notebooks](http://blog.juliusschulz.de/blog/ultimate-ipython-notebook)  
