@@ -4,6 +4,7 @@
 * [The Three Musketeers Explained](https://github.com/BKJackson/BKJackson_Wiki/wiki/The-Three-Musketeers) - Docker, Docker Compose, and Make   
 * [Docker Notes](https://github.com/BKJackson/BKJackson_Wiki/wiki/Docker)  
 * [Kubernetes](https://github.com/BKJackson/BKJackson_Wiki/wiki/Kubernetes)  
+* [Azure ML Platform](https://github.com/BKJackson/BKJackson_Wiki/wiki/Azure-ML-Platform) 
 
 ### Combining build-deploy tools  
 [Configuring Kubernetes Docker Deployments With Makefiles and Envsubst](https://blog.zikes.me/post/config-k8s-with-make/) - Useful for a project that requires frequent Docker builds & pushes to a Kubernetes cluster.  
