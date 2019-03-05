@@ -1,0 +1,45 @@
+
+
+
+## Using Docker with notebooks and AzureML  
+From NBSETUP.md in the Azure Machine Learning Notebooks module:  
+
+You need to have Docker engine installed locally and running. Open a command line window and type the following command. 
+
+__Note:__ We use version `1.0.10` below as an exmaple, but you can replace that with any available version number you like.
+
+```sh
+# clone the sample repoistory
+git clone https://github.com/Azure/MachineLearningNotebooks.git
+
+# change current directory to the folder 
+# where Dockerfile of the specific SDK version is located.
+cd MachineLearningNotebooks/Dockerfiles/1.0.10
+
+# build a Docker image with the a name (azuremlsdk for example) 
+# and a version number tag (1.0.10 for example).
+# this can take several minutes depending on your computer speed and network bandwidth.
+docker build . -t azuremlsdk:1.0.10
+
+# launch the built Docker container which also automatically starts
+# a Jupyter server instance listening on port 8887 of the host machine
+docker run -it -p 8887:8887 azuremlsdk:1.0.10
+```
+
+Now you can point your browser to http://localhost:8887. We recommend that you start from the `configuration.ipynb` notebook at the root directory.
+
+If you need additional Azure ML SDK components, you can either modify the Docker files before you build the Docker images to add additional steps, or install them through command line in the live container after you build the Docker image. For example:
+
+```sh
+# install dataprep components
+pip install azureml-dataprep
+
+# install the core SDK and automated ml components
+pip install azureml-sdk[automl]
+
+# install the core SDK and model explainability component
+pip install azureml-sdk[explain]
+
+# install the core SDK and experimental components
+pip install azureml-sdk[contrib]
+
