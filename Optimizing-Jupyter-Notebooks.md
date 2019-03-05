@@ -21,6 +21,9 @@ Default output format is HTML
 [Jupyter Data Science Stack + Docker in under 15 minutes](https://towardsdatascience.com/jupyter-notebook-extensions-517fa69d2231)  
 
 
+### Databricks and Jupyter Notebooks  
+[Databricks notebook deployment template](https://github.com/BKJackson/databricks-notebook-deployment-template)   
+
 
 ### Articles   
 * [Profiling and Timing Code](https://jakevdp.github.io/PythonDataScienceHandbook/01.07-timing-and-profiling.html)  
