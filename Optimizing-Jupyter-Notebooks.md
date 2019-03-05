@@ -18,6 +18,7 @@ Default output format is HTML
 
 
 ### Jupyter Docker Stack  
+[Jupyter Docker Stacks](https://jupyter-docker-stacks.readthedocs.io/en/latest/index.html) - Official docs  
 [Jupyter Data Science Stack + Docker in under 15 minutes](https://towardsdatascience.com/jupyter-notebook-extensions-517fa69d2231)  
 
 
