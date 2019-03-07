@@ -17,6 +17,17 @@ Default output format is HTML
     $ jupyter nbconvert notebook.ipynb  
 
 
+#### Reading a README.md file  
+From a new, blank notebook, paste this in the first cell:  
+``` 
+from IPython.display import display, Markdown
+
+with open('README.md', 'r') as fh:
+    content = fh.read()
+
+display(Markdown(content))
+```
+
 ### Jupyter Docker Stack  
 [Jupyter Docker Stacks](https://jupyter-docker-stacks.readthedocs.io/en/latest/index.html) - Official docs  
 [Jupyter Data Science Stack + Docker in under 15 minutes](https://towardsdatascience.com/jupyter-notebook-extensions-517fa69d2231)  
