@@ -30,7 +30,7 @@ display(Markdown(content))
 
 ### Jupyter Docker Stack  
 [Jupyter Docker Stacks](https://jupyter-docker-stacks.readthedocs.io/en/latest/index.html) - Official docs  
-[Jupyter Data Science Stack + Docker in under 15 minutes](https://towardsdatascience.com/jupyter-notebook-extensions-517fa69d2231)  
+[Jupyter Data Science Stack + Docker in under 15 minutes](https://towardsdatascience.com/jupyter-data-science-stack-docker-in-under-15-minutes-19d8f822bd45)  
 
 
 ### Databricks and Jupyter Notebooks  
