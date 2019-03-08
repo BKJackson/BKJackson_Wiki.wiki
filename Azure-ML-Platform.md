@@ -1,4 +1,11 @@
 
+## Azure VMs tips  
+  
+#### Get list of vm sizes available in your region  
+
+    az vm list-skus -o tsv -l westus   
+
+
 
 
 ## Using Docker with notebooks and AzureML  
