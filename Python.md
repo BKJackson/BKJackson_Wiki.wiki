@@ -41,7 +41,7 @@ b = np.take(a, ind, axis=0)
 b = np.compress(ind, a, axis=0)
 ```
 
-#### Formatting print strings    
+#### Formatting print strings and passing variables     
 ```
     print("Spaces %d. tabs %d. lines %d" % (spaces, tabs, lines))  
   
@@ -50,6 +50,9 @@ b = np.compress(ind, a, axis=0)
     d = datetime.date(2004, 9, 8)  
     f"{d} was a {d:%A}, we started the mailing list back then."  
 '2004-09-08 was a Wednesday, we started the mailing list back then.'  
+
+    answer = 42  
+    print(f"The answer is {answer}")  
 ```
 
 #### Be Pythonic  
