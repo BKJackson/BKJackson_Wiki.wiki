@@ -41,6 +41,17 @@ b = np.take(a, ind, axis=0)
 b = np.compress(ind, a, axis=0)
 ```
 
+#### Formatting print strings    
+```
+    print("Spaces %d. tabs %d. lines %d" % (spaces, tabs, lines))  
+  
+    msg = "{0} loves {1}.".format(name, language)  
+  
+    d = datetime.date(2004, 9, 8)  
+    f"{d} was a {d:%A}, we started the mailing list back then."  
+'2004-09-08 was a Wednesday, we started the mailing list back then.'  
+```
+
 #### Be Pythonic  
 [Creating an __init__.py file](http://mikegrouchy.com/blog/2012/05/be-pythonic-__init__py.html)  
 
