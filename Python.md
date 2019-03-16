@@ -55,6 +55,23 @@ answer = 42
 print(f"The answer is {answer}")  
 ```
 
+#### Using finally for exception cleanup  
+```
+try:  
+    fobj = open("hello.txt", "w")  
+    res = 12 / 0  
+except ZeroDivisionError:  
+    print("We have an error in division")  
+finally:  
+    fobj.close()  
+    print("Closing the file object.")  
+
+We have an error in division
+Closing the file object.
+
+```
+
+
 #### Be Pythonic  
 [Creating an __init__.py file](http://mikegrouchy.com/blog/2012/05/be-pythonic-__init__py.html)  
 
