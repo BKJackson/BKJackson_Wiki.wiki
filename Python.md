@@ -43,16 +43,16 @@ b = np.compress(ind, a, axis=0)
 
 #### Formatting print strings and passing variables     
 ```
-    print("Spaces %d. tabs %d. lines %d" % (spaces, tabs, lines))  
+print("Spaces %d. tabs %d. lines %d" % (spaces, tabs, lines))  
   
-    msg = "{0} loves {1}.".format(name, language)  
+msg = "{0} loves {1}.".format(name, language)  
   
-    d = datetime.date(2004, 9, 8)  
-    f"{d} was a {d:%A}, we started the mailing list back then."  
+d = datetime.date(2004, 9, 8)  
+f"{d} was a {d:%A}, we started the mailing list back then."  
 '2004-09-08 was a Wednesday, we started the mailing list back then.'  
 
-    answer = 42  
-    print(f"The answer is {answer}")  
+answer = 42  
+print(f"The answer is {answer}")  
 ```
 
 #### Be Pythonic  
