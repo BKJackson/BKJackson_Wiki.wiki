@@ -1,5 +1,5 @@
 #### Machine Learning Subpages:  
-* [Bayesian Modeling](https://github.com/BKJackson/BKJackson_Wiki/wiki/Bayesian-Modeling)  
+* [Probabilistic Modeling](https://github.com/BKJackson/BKJackson_Wiki/wiki/Bayesian-Modeling)  
 * [Time Series Modeling](https://github.com/BKJackson/BKJackson_Wiki/wiki/Time-Series-Modeling)   
 * [Computer Vision](https://github.com/BKJackson/BKJackson_Wiki/wiki/Computer-Vision)
 * [Databases](https://github.com/BKJackson/BKJackson_Wiki/wiki/Databases)  
