@@ -23,6 +23,8 @@ A fundamental idea throughout the AI courses has been that an agent should keep 
 
 For all the usual reasons related to uncertainty, we need to move beyond logic, situation calculus, etc.  
 
+#### KL and Jensen-Shannon Divergence  
+[From GAN to WGAN](https://lilianweng.github.io/lil-log/2017/08/20/from-GAN-to-WGAN.html) - Generative Adversarial Networks and Wasserstein GANs, includes discussion of KL and JS divergences.  
 
 #### Articles or Tutorials
 [Bayesian Modeling in Python](https://github.com/markdregan/Bayesian-Modelling-in-Python) A collection of examples focusing on the [PyMC3](https://github.com/pymc-devs/pymc3) module using Markov Chain Monte Carlo fitting algorithms.  
