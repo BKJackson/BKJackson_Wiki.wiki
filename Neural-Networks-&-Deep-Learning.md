@@ -1,4 +1,5 @@
 #### Articles, Blogs, etc
+[How to build a simple Neural Network from scratch with Python](https://towardsdatascience.com/how-to-build-a-simple-neural-network-from-scratch-with-python-9f011896d2f3) - without using a framework    
 [MIT Technology Review of Deep Learning (2013)](https://www.technologyreview.com/s/513696/deep-learning/) One of Ten Breakthrough Technologies.    
 [Jeff Dean On Large-Scale Deep Learning At Google](http://highscalability.com/blog/2016/3/16/jeff-dean-on-large-scale-deep-learning-at-google.html)    
 [Drum Sample Variational Autoencoder t-SNE Experiment](https://vimeo.com/155326793) (Video) This shows around 28k "drum samples", mostly one-shot hits, all less than 6 seconds, only the first second is analyzed. They come from a few different sample packs. I run them through two different 512-512 layer variational autoencoders, one with a 2d (position) bottleneck and another with 3d (color) bottleneck. I used librosa to extract the constant-q transform of each sound with 84 bins and 6 time steps making for a 504 element vector per sample. See also [kylemcdonald.net](http://kylemcdonald.net).   
