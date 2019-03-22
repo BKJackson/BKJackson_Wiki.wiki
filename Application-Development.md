@@ -8,7 +8,8 @@
 
 
 ### Articles  
-[Data science productionization: portability](https://towardsdatascience.com/data-science-productionization-portability-f5d1a1f2f45b)    
+[Data science productionization: portability](https://towardsdatascience.com/data-science-productionization-portability-f5d1a1f2f45b) - Portability decreases the time it takes to get value from your code by decreasing the amount of code you have to rewrite when your goals change.
+    
 
 
 ### Combining build-deploy tools  
