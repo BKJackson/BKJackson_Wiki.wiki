@@ -6,6 +6,11 @@
 * [Kubernetes](https://github.com/BKJackson/BKJackson_Wiki/wiki/Kubernetes)  
 * [Azure ML Platform](https://github.com/BKJackson/BKJackson_Wiki/wiki/Azure-ML-Platform) 
 
+
+### Articles  
+[Data science productionization: portability](https://towardsdatascience.com/data-science-productionization-portability-f5d1a1f2f45b)    
+
+
 ### Combining build-deploy tools  
 [Configuring Kubernetes Docker Deployments With Makefiles and Envsubst](https://blog.zikes.me/post/config-k8s-with-make/) - Useful for a project that requires frequent Docker builds & pushes to a Kubernetes cluster.  
 [Rewriting our deploy tooling: from Makefile to Bash and back again](https://medium.com/redbubble/rewriting-our-deploy-tooling-from-makefile-to-bash-and-back-again-4edeab5b0afa) - GNU Make as part of deployment tooling for a Kubernetes clusters in staging and production AWS accounts and testing with dynamic stacks.  
