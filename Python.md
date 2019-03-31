@@ -71,6 +71,18 @@ Closing the file object.
 
 ```
 
+#### While Loops  
+```
+def countdown(n):
+  """Print a countdown from n to 0."""   
+  i = n  
+  while i >= 0:  
+    print i 
+    i -= 1
+
+countdown(5)
+```
+
 
 #### Be Pythonic  
 [Creating an __init__.py file](http://mikegrouchy.com/blog/2012/05/be-pythonic-__init__py.html)  
