@@ -72,6 +72,7 @@ Closing the file object.
 ```
 
 #### While Loops  
+Use while loops when you don't know how many times you will iterate.   
 ```
 def countdown(n):
   """Print a countdown from n to 0."""   
