@@ -1,5 +1,6 @@
 
 
+* [YAML Tutorial: Everything You Need to Get Started in Minutes](https://rollout.io/blog/yaml-tutorial-everything-you-need-get-started/)   
 
 #### Multiple YAML Documents Read by Python   
 * A document starts with three dashes and ends with three periods. The end operator is usually optional.  
@@ -36,8 +37,3 @@ New document:
 one : two
 three : four  
 ```
-
-
-
-## Tutorials  
-* [YAML Tutorial: Everything You Need to Get Started in Minutes](https://rollout.io/blog/yaml-tutorial-everything-you-need-get-started/)  
