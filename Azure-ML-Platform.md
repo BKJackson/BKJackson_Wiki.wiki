@@ -50,3 +50,7 @@ pip install azureml-sdk[explain]
 # install the core SDK and experimental components
 pip install azureml-sdk[contrib]
 
+---
+
+# Azure DevOps CI/CD Git  
+* [Azure DevOps: Add CI/CD Azure Pipelines + GitHub](http://mohamedradwan.com/2019/01/24/azure-devops-add-cicd-azure-pipelines-github/) - Jan. 24, 2019    
