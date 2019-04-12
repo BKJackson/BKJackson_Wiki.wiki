@@ -37,3 +37,6 @@ New document:
 one : two
 three : four  
 ```
+
+
+* [Learn YAML in Y Minutes](https://learnxinyminutes.com/docs/yaml/)  
