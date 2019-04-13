@@ -8,6 +8,26 @@ pip install cookiecutter
 cookiecutter https://github.com/drivendata/cookiecutter-data-science   
 ```
 
+#### Tree for pretty printing file structure  
+
+To install on Mac OSX, use brew:  
+```
+brew install tree
+```
+Create structure of a new project and view with tree:    
+```
+$ mkdir -p hello_flask/{templates,static}  
+$ tree hello_flask
+hello_flask
+├── static
+└── templates
+
+2 directories, 0 files
+```
+
+
+
+
 #### Cookiecutter Data Science Template     
 [Cookiecutter Data Science Docs](http://drivendata.github.io/cookiecutter-data-science/)    
 [drivendata/Cookiecutter-data-science](https://github.com/drivendata/cookiecutter-data-science) - A logical, reasonably standardized, but flexible project structure for doing and sharing data science work.  
