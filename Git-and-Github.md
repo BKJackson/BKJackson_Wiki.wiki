@@ -93,6 +93,8 @@ git request-pull master ./
 
 ```
 
+* [git request-pull docs](https://git-scm.com/docs/git-request-pull)  
+
 #### Push local branch to remote repository  
 
     git push origin development_joe  
