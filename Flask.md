@@ -10,6 +10,9 @@ $ mkdir flaskr
 $ cd flaskr
 $ python3 -m venv flaskrenv
 $ flaskrenv/bin/activate  
+
+# Be sure to install flask in your new environment   
+$ pip install Flask  
 ```
 
 ### Example Flask project layout  
