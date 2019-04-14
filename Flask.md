@@ -3,6 +3,15 @@
 ## Flask docs  
 [Flask](http://flask.pocoo.org) - pocoo.org Flask docs main page  
 
+### Tip: Create a separate virtual environment for each Flask project  
+Python 3 comes bundled with the venv module to create virtual environments.  
+```
+$ mkdir flaskr
+$ cd flaskr
+$ python3 -m venv flaskrenv
+$ flaskrenv/bin/activate  
+```
+
 ### Example Flask project layout  
 ```
 /home/user/Projects/flask-tutorial
