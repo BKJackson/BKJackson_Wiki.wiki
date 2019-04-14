@@ -47,7 +47,7 @@ def shutdown():
 <a href="{{ url_for('shutdown') }}"><button>Shutdown server</button></a>  
 ```
 
-### Application Setup - [Flaskr example](http://flask.pocoo.org/docs/1.0/tutorial/factory/)     
+### Application Setup with SQLite - [Flaskr example](http://flask.pocoo.org/docs/1.0/tutorial/factory/)     
 A Flask application is an instance of the Flask class. Everything about the application, such as configuration and URLs, will be registered with this class.  
 
 The most straightforward way to create a Flask application is to create a global Flask instance directly at the top of your code.  
