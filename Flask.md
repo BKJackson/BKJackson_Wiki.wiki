@@ -1,7 +1,7 @@
 "Flask is an awesome Python web micro-framework" @konukoii  
 
 ## Shutting down a Flask server  
-[How to stop flask application without using ctrl-c
+[How to stop Flask application without using ctrl-c
 ](https://stackoverflow.com/questions/15562446/how-to-stop-flask-application-without-using-ctrl-c)  
 
 
