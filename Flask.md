@@ -1,5 +1,9 @@
 "Flask is an awesome Python web micro-framework" @konukoii  
 
+## Flask docs  
+[Flask](http://flask.pocoo.org) - pocoo.org Flask docs main page  
+
+
 ## Shutting down a Flask server  
 [Shutdown The Simple Server](http://flask.pocoo.org/snippets/67/) - Flask snippets. Note: Use GET not POST     
 [Stackoverflow: How to stop Flask application without using ctrl-c
