@@ -30,7 +30,7 @@
 │   ├── test_db.py
 │   ├── test_auth.py
 │   └── test_blog.py
-├── venv/
+├── flaskrenv/
 ├── setup.py
 └── MANIFEST.in  
 ```
