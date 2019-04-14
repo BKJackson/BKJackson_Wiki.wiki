@@ -79,10 +79,10 @@ This is a little tricky and necessary to learn. The basic syntax is:
 ```
 git request-pull [-p] <start> <url> [<end>]  
 ```   
-* [-p] — Run request-pull without that option will output a summarize of changed files. -p is more verbose and will output all the changes that have been made from the split commit to the end one.  
-* <start> — Is the starting point you want to merge to. Most of the time we will given it the master branch and git will calculate the start commit by it’s own. The start commit is the common ancestor the feature branch splitted from.  
-* <url> — is the repository to compare to. It can be a local repository and it can be a remote one.  
-* <end> — The end point we want to stop comparing to. Usually we won’t state the end commit because we would like to merge all recent changes.  
+* ```-p``` — Run request-pull without that option will output a summarize of changed files. -p is more verbose and will output all the changes that have been made from the split commit to the end one.  
+* ```<start>``` — Is the starting point you want to merge to. Most of the time we will given it the master branch and git will calculate the start commit by it’s own. The start commit is the common ancestor the feature branch splitted from.  
+* ```<url>``` — is the repository to compare to. It can be a local repository and it can be a remote one.  
+* ```<end>``` — The end point we want to stop comparing to. Usually we won’t state the end commit because we would like to merge all recent changes.  
 
 
 #### Push local branch to remote repository  
