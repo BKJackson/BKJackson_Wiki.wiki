@@ -56,7 +56,7 @@ Instead of creating a Flask instance globally, you will create it inside a funct
 
 The __init__.py serves double duty: it will contain the application factory, and it tells Python that the flaskr directory should be treated as a package.
 
-"flaskr/__init__.py"  
+```In flaskr/__init__.py```   
 ```
 import os
 
