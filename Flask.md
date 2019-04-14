@@ -20,7 +20,10 @@ def shutdown():
     shutdown_server()
     return 'Server shutting down...'
 
-# (Optional) In webpage template add a button  
+# --- Usage ---
+# Option 1: Go to /shutdown in the web page path (as in, <host>:<port>/shutdown)
+
+# Option 2: In webpage template add a button  
 <a href="{{ url_for('shutdown') }}"><button>Shutdown server</button></a>  
 ```
 
