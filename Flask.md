@@ -3,8 +3,24 @@
 ## Flask docs  
 [Flask](http://flask.pocoo.org) - pocoo.org Flask docs main page  
 
+### Setting up a Flask server  
+```
+$ pip install Flask  
+$ touch hello.py
+$ open hello.py
 
-## Shutting down a Flask server  
+from flask import Flask
+app = Flask(__name__)
+
+@app.route("/")
+def hello():
+    return "Hello World!"
+
+$ FLASK_APP=hello.py flask run  
+* Running on http://localhost:5000/  
+```  
+
+### Shutting down a Flask server  
 [Shutdown The Simple Server](http://flask.pocoo.org/snippets/67/) - Flask snippets. Note: Use GET not POST     
 [Stackoverflow: How to stop Flask application without using ctrl-c
 ](https://stackoverflow.com/questions/15562446/how-to-stop-flask-application-without-using-ctrl-c)   
