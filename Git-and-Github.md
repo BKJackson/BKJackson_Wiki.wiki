@@ -84,6 +84,14 @@ git request-pull [-p] <start> <url> [<end>]
 * ```<url>``` —  Is the repository to compare to. It can be a local repository and it can be a remote one.  
 * ```<end>``` —  The end point we want to stop comparing to. Usually we won’t state the end commit because we would like to merge all recent changes.  
 
+Steps:  
+```
+git checkout -b <feature_branch>  
+git request-pull master ./
+
+# Run a comparison from feature branch to master.  
+
+```
 
 #### Push local branch to remote repository  
 
