@@ -74,7 +74,7 @@ Clone a single branch from a remote git repository:
     git commit -m 'Merging updated README.md file'  
 
 #### Pull Requests from the command line with request-pull  
-[How to Git PR From The Command Line](https://hackernoon.com/how-to-git-pr-from-the-command-line-a5b204a57ab1)   
+* [How to Git PR From The Command Line](https://hackernoon.com/how-to-git-pr-from-the-command-line-a5b204a57ab1) - Tips from Hackernoon      
 This is a little tricky and necessary to learn. The basic syntax is:  
 ```
 git request-pull [-p] <start> <url> [<end>]  
