@@ -3,7 +3,7 @@
 ## Flask docs  
 [Flask](http://flask.pocoo.org) - pocoo.org Flask docs main page  
 
-### Flask project layout  
+### Example Flask project layout  
 ```
 /home/user/Projects/flask-tutorial
 ├── flaskr/
