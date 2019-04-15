@@ -120,13 +120,13 @@ To enable all development features (including debug mode) you can export the FLA
 $ export FLASK_ENV=development
 $ flask run
 ```
-This does the following things:
-
-it activates the debugger
-it activates the automatic reloader
-it enables the debug mode on the Flask application.
+This does the following things:  
+  
+* it activates the debugger  
+* it activates the automatic reloader  
+* it enables the debug mode on the Flask application.  
 You can also control debug mode separately from the environment by exporting FLASK_DEBUG=1.  
-
+  
 ### Application Setup with SQLite - [Flaskr example](http://flask.pocoo.org/docs/1.0/tutorial/factory/)     
 A Flask application is an instance of the Flask class. Everything about the application, such as configuration and URLs, will be registered with this class.  
 
