@@ -26,6 +26,13 @@ $ flaskrenv/bin/activate
 $ pip install Flask  
 ```
 
+### [Flask dotenv environment variables](http://flask.pocoo.org/docs/1.0/cli/#environment-variables-from-dotenv)     
+Rather than setting FLASK_APP each time you open a new terminal, you can use Flask’s dotenv support to set environment variables automatically.  
+
+If python-dotenv is installed, running the flask command will set environment variables defined in the files .env and .flaskenv. This can be used to avoid having to set FLASK_APP manually every time you open a new terminal, and to set configuration using environment variables similar to how some deployment services work.  
+
+
+
 ### Example Flask project layout  
 ```
 /home/user/Projects/flask-tutorial
