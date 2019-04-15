@@ -173,6 +173,14 @@ def create_app(test_config=None):
     return app
 ```   
 
+### How to generate good secret keys  
+A secret key should be as random as possible. Your operating system has ways to generate pretty random data based on a cryptographic random generator. Use the following command to quickly generate a value for Flask.secret_key (or SECRET_KEY):  
+```
+$ python -c 'import os; print(os.urandom(16))'
+b'_5#y2L"F4Q8z\n\xec]/'
+```
+
+
 ### File uploads with Flask  
 [File uploads - Flask docs](http://flask.pocoo.org/docs/1.0/quickstart/#file-uploads)  
 You can handle uploaded files with Flask easily. Just make sure not to forget to set the enctype="multipart/form-data" attribute on your HTML form, otherwise the browser will not transmit your files at all.  
