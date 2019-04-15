@@ -35,6 +35,8 @@ The big advantage of signals over handlers is that you can safely subscribe to t
 
 [flask.g](http://flask.pocoo.org/docs/1.0/api/#flask.g) - Get to know flask.g.  flask.g is a namespace object that can store data during an application context.  
 
+[Flask Security Considerations](http://flask.pocoo.org/docs/1.0/security/) - Web applications usually face all kinds of security problems and it’s very hard to get everything right. Flask tries to solve a few of these things for you, but there are a couple more you have to take care of yourself.    
+
 ### Flask Deployment Options  
 While lightweight and easy to use, Flask’s built-in server is not suitable for production as it doesn’t scale well. Some of the options available for properly running Flask in production are documented [here](http://flask.pocoo.org/docs/1.0/deploying/#deployment).  
 * [Deploying a Linux Python (Flask) app on Azure](https://docs.microsoft.com/en-us/azure/app-service/containers/how-to-configure-python)   
