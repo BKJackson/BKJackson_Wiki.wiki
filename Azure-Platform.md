@@ -5,8 +5,8 @@
 
     az vm list-skus -o tsv -l westus   
 
-
-
+## Containers  
+Used to run microservices  
 
 ## Using Docker with notebooks and AzureML  
 From NBSETUP.md in the Azure Machine Learning Notebooks module:  
