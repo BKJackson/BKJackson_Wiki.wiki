@@ -8,6 +8,7 @@ While lightweight and easy to use, Flask’s built-in server is not suitable for
 * [Deploying a Linux Python (Flask) app on Azure](https://docs.microsoft.com/en-us/azure/app-service/containers/how-to-configure-python)   
 * [Deploying Flask apps on AWS Elastic Beanstalk](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/create-deploy-python-flask.html)  
 * [Deploying a Python app on Heroku](https://devcenter.heroku.com/articles/getting-started-with-python)  
+* [Setting up Flask applications on PythonAnywhere](https://help.pythonanywhere.com/pages/Flask/)  
 
 ### Tip: Create a separate virtual environment for each Flask project  
 Python 3 comes bundled with the venv module to create virtual environments.  
