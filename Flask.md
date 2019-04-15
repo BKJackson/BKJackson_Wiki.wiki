@@ -304,8 +304,14 @@ $ flask run
 This enables the development environment, including the interactive debugger and reloader, and then starts the server on http://localhost:5000/.  
   
 ### Test coverage - Yeah, tests!  
+You should test as you develop.  
+
 Writing unit tests for your application lets you check that the code you wrote works the way you expect. Flask provides a test client that simulates requests to the application and returns the response data. [docs](http://flask.pocoo.org/docs/1.0/tutorial/tests/)   
 
+Use pytest and coverage to test and measure your code.   
+```
+pip install pytest coverage  
+```
 
 
 ## Tutorials  
