@@ -6,7 +6,7 @@
     az vm list-skus -o tsv -l westus   
 
 ## Containers  
-Used to run microservices  
+* [Containers & Microservices](http://mohamedradwan.com/2018/04/17/containers-the-perfect-solution-for-running-microservices/)  
 
 ## Using Docker with notebooks and AzureML  
 From NBSETUP.md in the Azure Machine Learning Notebooks module:  
@@ -63,4 +63,3 @@ Need two pipelines:
 ### Azure YAML Files   
 Used to customize the Azure build.   
  
-
