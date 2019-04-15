@@ -111,6 +111,22 @@ def shutdown():
 <a href="{{ url_for('shutdown') }}"><button>Shutdown server</button></a>  
 ```
 
+### Debug Mode  
+If you enable debug support the server will reload itself on code changes, and it will also provide you with a helpful debugger if things go wrong.
+
+To enable all development features (including debug mode) you can export the FLASK_ENV environment variable and set it to development before running the server:  
+
+```
+$ export FLASK_ENV=development
+$ flask run
+```
+This does the following things:
+
+it activates the debugger
+it activates the automatic reloader
+it enables the debug mode on the Flask application.
+You can also control debug mode separately from the environment by exporting FLASK_DEBUG=1.  
+
 ### Application Setup with SQLite - [Flaskr example](http://flask.pocoo.org/docs/1.0/tutorial/factory/)     
 A Flask application is an instance of the Flask class. Everything about the application, such as configuration and URLs, will be registered with this class.  
 
