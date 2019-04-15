@@ -13,6 +13,8 @@
 
 [Testing Flask Applications](http://flask.pocoo.org/docs/1.0/testing/) - Something that is untested is broken. Use pytest.      
 
+[Application Error Handling](http://flask.pocoo.org/docs/1.0/errorhandling/) - Applications fail, servers fail. Sooner or later you will see an exception in production. Even if your code is 100% correct, you will still see exceptions from time to time. Why? Because everything else involved will fail. Here are some situations where perfectly fine code can lead to server errors.     
+
 ### Flask Deployment Options  
 While lightweight and easy to use, Flask’s built-in server is not suitable for production as it doesn’t scale well. Some of the options available for properly running Flask in production are documented [here](http://flask.pocoo.org/docs/1.0/deploying/#deployment).  
 * [Deploying a Linux Python (Flask) app on Azure](https://docs.microsoft.com/en-us/azure/app-service/containers/how-to-configure-python)   
