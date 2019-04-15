@@ -53,5 +53,14 @@ pip install azureml-sdk[contrib]
 
 ---
 
-# Azure DevOps CI/CD Git  
+# Azure DevOps CI/CD Git Pipelines    
 * [Azure DevOps: Add CI/CD Azure Pipelines + GitHub](http://mohamedradwan.com/2019/01/24/azure-devops-add-cicd-azure-pipelines-github/) - Jan. 24, 2019    
+
+Need two pipelines:  
+1. Build pipeline - for branches   
+2. Release pipeline - for dev/stage/production environments   
+
+### Azure YAML Files   
+Used to customize the Azure build.   
+ 
+
