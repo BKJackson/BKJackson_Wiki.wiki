@@ -200,7 +200,7 @@ def upload_file():
 ```  
 For more details see the [Uploading Files](http://flask.pocoo.org/docs/1.0/patterns/fileuploads/#uploading-files) patterns section in the Flask docs.  
 
-
+See also, [Flask-Uploads](https://pythonhosted.org/Flask-Uploads/) functions. 
 
 ## Tutorials  
 * [5-Min Tutorial: Prototyping Web-Apps with Flask](http://konukoii.com/blog/2018/02/08/building-simple-webapps-with-flask-javascript/) - Build a small webapp with flask javascript, and AJAX calls   
