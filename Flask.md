@@ -20,7 +20,7 @@ While lightweight and easy to use, Flask’s built-in server is not suitable for
 * [Deploying Flask applications on PythonAnywhere](https://help.pythonanywhere.com/pages/Flask/)  
 
 ### Make the Flask project installable  
-From the Flaskr tutorial [docs](http://flask.pocoo.org/docs/1.0/tutorial/install/): 
+From the Flaskr tutorial [docs](http://flask.pocoo.org/docs/1.0/tutorial/install/):   
 Making your project installable means that you can build a distribution file and install that in another environment, just like you installed Flask in your project’s environment. This makes deploying your project the same as installing any other library, so you’re using all the standard Python tools to manage everything.
 
 
