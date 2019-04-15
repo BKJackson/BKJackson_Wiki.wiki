@@ -317,7 +317,7 @@ To measure the code coverage of your tests, use the coverage command to run pyte
 coverage run -m pytest
 ```
 An HTML report allows you to see which lines were covered in each file:  
-```coverage html```
+```coverage html```  
 This generates files in the htmlcov directory. Open htmlcov/index.html in your browser to see the report.  
 
 
