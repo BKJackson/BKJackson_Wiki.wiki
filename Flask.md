@@ -27,6 +27,8 @@ The big advantage of signals over handlers is that you can safely subscribe to t
 
 [Larger Flask Applications](http://flask.pocoo.org/docs/1.0/patterns/packages/) - For larger applications it’s a good idea to use a package instead of a module.  
 
+[Becoming Big](http://flask.pocoo.org/docs/1.0/becomingbig/#becomingbig) - Scaling your Flask application.   
+
 ### Flask Deployment Options  
 While lightweight and easy to use, Flask’s built-in server is not suitable for production as it doesn’t scale well. Some of the options available for properly running Flask in production are documented [here](http://flask.pocoo.org/docs/1.0/deploying/#deployment).  
 * [Deploying a Linux Python (Flask) app on Azure](https://docs.microsoft.com/en-us/azure/app-service/containers/how-to-configure-python)   
