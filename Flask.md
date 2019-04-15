@@ -29,6 +29,8 @@ The big advantage of signals over handlers is that you can safely subscribe to t
 
 [Becoming Big](http://flask.pocoo.org/docs/1.0/becomingbig/#becomingbig) - Scaling your Flask application.   
 
+[Flask API](http://flask.pocoo.org/docs/1.0/api/) - This part of the documentation covers all the interfaces of Flask. For parts where Flask depends on external libraries, we document the most important right here and provide links to the canonical documentation.  
+
 ### Flask Deployment Options  
 While lightweight and easy to use, Flask’s built-in server is not suitable for production as it doesn’t scale well. Some of the options available for properly running Flask in production are documented [here](http://flask.pocoo.org/docs/1.0/deploying/#deployment).  
 * [Deploying a Linux Python (Flask) app on Azure](https://docs.microsoft.com/en-us/azure/app-service/containers/how-to-configure-python)   
