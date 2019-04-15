@@ -2,7 +2,7 @@
 
 ## Flask docs  
 [Flask](http://flask.pocoo.org) - pocoo.org Flask docs main page  
-[Flask Extensions](http://flask.pocoo.org/docs/1.0/extensions/#extensions)  
+[Flask Extensions](http://flask.pocoo.org/docs/1.0/extensions/#extensions) - Extensions are extra packages that add functionality to a Flask application. For example, an extension might add support for sending email or connecting to a database. Some extensions add entire new frameworks to help build certain types of applications, like a ReST API.    
 
 ### Flask Deployment Options  
 While lightweight and easy to use, Flask’s built-in server is not suitable for production as it doesn’t scale well. Some of the options available for properly running Flask in production are documented [here](http://flask.pocoo.org/docs/1.0/deploying/#deployment).  
