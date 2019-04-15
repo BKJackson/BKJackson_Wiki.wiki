@@ -26,11 +26,18 @@ $ flaskrenv/bin/activate
 $ pip install Flask  
 ```
 
-### [Flask dotenv environment variables](http://flask.pocoo.org/docs/1.0/cli/#environment-variables-from-dotenv)     
+### Flask dotenv environment variables [doc](http://flask.pocoo.org/docs/1.0/cli/#environment-variables-from-dotenv)     
 Rather than setting FLASK_APP each time you open a new terminal, you can use Flask’s dotenv support to set environment variables automatically.  
 
 If python-dotenv is installed, running the flask command will set environment variables defined in the files .env and .flaskenv. This can be used to avoid having to set FLASK_APP manually every time you open a new terminal, and to set configuration using environment variables similar to how some deployment services work.  
 
+### Setting Command (Port) Options  
+Click is configured to load default values for command options from environment variables. The variables use the pattern FLASK_COMMAND_OPTION. For example, to set the port for the run command, instead of flask run --port 8000:  
+```
+export FLASK_RUN_PORT=8000
+flask run
+ * Running on http://127.0.0.1:8000/
+```
 
 
 ### Example Flask project layout  
