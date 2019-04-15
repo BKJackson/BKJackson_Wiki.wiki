@@ -19,6 +19,8 @@
 
 [Flask configuration handling](http://flask.pocoo.org/docs/1.0/config/) - Applications need some kind of configuration. There are different settings you might want to change depending on the application environment like toggling the debug mode, setting the secret key, and other such environment-specific things.  
 
+[Flask Signals](http://flask.pocoo.org/docs/1.0/signals/) - Signals help you decouple applications by sending notifications when actions occur elsewhere in the core framework or another Flask extensions. In short, signals allow certain senders to notify subscribers that something happened.    
+
 ### Flask Deployment Options  
 While lightweight and easy to use, Flask’s built-in server is not suitable for production as it doesn’t scale well. Some of the options available for properly running Flask in production are documented [here](http://flask.pocoo.org/docs/1.0/deploying/#deployment).  
 * [Deploying a Linux Python (Flask) app on Azure](https://docs.microsoft.com/en-us/azure/app-service/containers/how-to-configure-python)   
