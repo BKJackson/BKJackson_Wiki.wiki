@@ -5,8 +5,8 @@
 
 ### Deployment Options  
 While lightweight and easy to use, Flask’s built-in server is not suitable for production as it doesn’t scale well. Some of the options available for properly running Flask in production are documented [here](http://flask.pocoo.org/docs/1.0/deploying/#deployment).  
-* [Deploying Flask apps on Azure](https://docs.microsoft.com/en-us/azure/app-service/containers/how-to-configure-python)   
-
+* [Deploying a Linux Python (Flask) app on Azure](https://docs.microsoft.com/en-us/azure/app-service/containers/how-to-configure-python)   
+* [Deploying Flask apps on AWS Elastic Beanstalk](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/create-deploy-python-flask.html)  
 
 ### Tip: Create a separate virtual environment for each Flask project  
 Python 3 comes bundled with the venv module to create virtual environments.  
