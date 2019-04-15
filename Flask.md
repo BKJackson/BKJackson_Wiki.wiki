@@ -202,5 +202,9 @@ For more details see the [Uploading Files](http://flask.pocoo.org/docs/1.0/patte
 
 See also, [Flask-Uploads](https://pythonhosted.org/Flask-Uploads/) functions. 
 
+If you need to upload huge files, you may want to look into another solution like rsync.
+
+
+
 ## Tutorials  
 * [5-Min Tutorial: Prototyping Web-Apps with Flask](http://konukoii.com/blog/2018/02/08/building-simple-webapps-with-flask-javascript/) - Build a small webapp with flask javascript, and AJAX calls   
