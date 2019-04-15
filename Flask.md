@@ -303,6 +303,10 @@ $ flask run
 ```
 This enables the development environment, including the interactive debugger and reloader, and then starts the server on http://localhost:5000/.  
   
+### Test coverage - Yeah, tests!  
+Writing unit tests for your application lets you check that the code you wrote works the way you expect. Flask provides a test client that simulates requests to the application and returns the response data. [docs](http://flask.pocoo.org/docs/1.0/tutorial/tests/)   
+
+
 
 ## Tutorials  
 * [5-Min Tutorial: Prototyping Web-Apps with Flask](http://konukoii.com/blog/2018/02/08/building-simple-webapps-with-flask-javascript/) - Build a small webapp with flask javascript, and AJAX calls   
