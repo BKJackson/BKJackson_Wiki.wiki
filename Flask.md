@@ -254,6 +254,36 @@ See also, [Flask-Uploads](https://pythonhosted.org/Flask-Uploads/) functions.
 
 If you need to upload huge files, you may want to look into another solution like rsync.
 
+### Define and Access an SQLite Database with Flask  
+The application will use a SQLite database to store users and posts. Python comes with built-in support for SQLite in the sqlite3 module.  
+
+flaskr/db.py:  
+```
+import sqlite3
+
+import click
+from flask import current_app, g
+from flask.cli import with_appcontext
+
+
+def get_db():
+    if 'db' not in g:
+        g.db = sqlite3.connect(
+            current_app.config['DATABASE'],
+            detect_types=sqlite3.PARSE_DECLTYPES
+        )
+        g.db.row_factory = sqlite3.Row
+
+    return g.db
+
+
+def close_db(e=None):
+    db = g.pop('db', None)
+
+    if db is not None:
+        db.close()
+```
+
 ### Running a Flask development server [docs](http://flask.pocoo.org/docs/1.0/server/)  
 Starting with Flask 0.11 there are multiple built-in ways to run a development server. The best one is the flask command line utility but you can also continue using the Flask.run() method.  
 
