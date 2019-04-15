@@ -187,8 +187,18 @@ def upload_file():
         f = request.files['the_file']
         f.save('/var/www/uploads/uploaded_file.txt')
 ```
+If you want to use the filename of the client to store the file on the server, pass it through the secure_filename() function.  
+```
+from flask import request
+from werkzeug.utils import secure_filename
 
-
+@app.route('/upload', methods=['GET', 'POST'])
+def upload_file():
+    if request.method == 'POST':
+        f = request.files['the_file']
+        f.save('/var/www/uploads/' + secure_filename(f.filename))
+```  
+For more details see the [Uploading Files](http://flask.pocoo.org/docs/1.0/patterns/fileuploads/#uploading-files) patterns section in the Flask docs.  
 
 
 
