@@ -312,7 +312,10 @@ Use pytest and coverage to test and measure your code.
 ```
 pip install pytest coverage  
 ```
-
+To measure the code coverage of your tests, use the coverage command to run pytest.  
+```
+coverage run -m pytest
+```
 
 ## Tutorials  
 * [5-Min Tutorial: Prototyping Web-Apps with Flask](http://konukoii.com/blog/2018/02/08/building-simple-webapps-with-flask-javascript/) - Build a small webapp with flask javascript, and AJAX calls   
