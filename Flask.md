@@ -93,6 +93,18 @@ $ FLASK_APP=hello.py flask run
 * Running on http://localhost:5000/  
 ```  
 
+### Opening a [Flask shell](http://flask.pocoo.org/docs/1.0/cli/#open-a-shell)   
+To explore the data in your application, you can start an interactive Python shell with the shell command. An application context will be active, and the app instance will be imported.  
+```
+$ flask shell
+Python 3.6.2 (default, Jul 20 2017, 03:52:27)
+[GCC 7.1.1 20170630] on linux
+App: example
+Instance: /home/user/Projects/hello/instance
+>>>  
+```
+Use shell_context_processor() to add other automatic imports.   
+
 ### Shutting down a Flask server  
 [Shutdown The Simple Server](http://flask.pocoo.org/snippets/67/) - Flask snippets. Note: Use GET not POST     
 [Stackoverflow: How to stop Flask application without using ctrl-c
