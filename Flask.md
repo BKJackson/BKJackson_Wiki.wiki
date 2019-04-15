@@ -5,6 +5,8 @@
   
 [Patterns for Flask](http://flask.pocoo.org/docs/1.0/patterns/) - Lots of patterns for common use cases    
 
+[Streaming Contents](http://flask.pocoo.org/docs/1.0/patterns/streaming/) -  Sometimes you want to send an enormous amount of data to the client, much more than you want to keep in memory. When you are generating the data on the fly though, how do you send that back to the client without the roundtrip to the filesystem? The answer is by using generators and direct responses.  
+
 [Flask Extensions](http://flask.pocoo.org/docs/1.0/extensions/#extensions) - Extensions are extra packages that add functionality to a Flask application. For example, an extension might add support for sending email or connecting to a database. Some extensions add entire new frameworks to help build certain types of applications, like a ReST API.    
   
 [Modular Flask Applications with Blueprints](http://flask.pocoo.org/docs/1.0/blueprints/) - Flask uses a concept of blueprints for making application components and supporting common patterns within an application or across applications. Blueprints can greatly simplify how large applications work and provide a central means for Flask extensions to register operations on applications. A Blueprint object works similarly to a Flask application object, but it is not actually an application. Rather it is a blueprint of how to construct or extend an application.      
