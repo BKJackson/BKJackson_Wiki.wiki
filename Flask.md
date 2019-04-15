@@ -258,7 +258,7 @@ $ export FLASK_APP=my_application
 $ export FLASK_ENV=development
 $ flask run  
 ```
-
+This enables the development environment, including the interactive debugger and reloader, and then starts the server on http://localhost:5000/.  
   
 
 ## Tutorials  
