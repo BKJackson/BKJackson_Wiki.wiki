@@ -249,7 +249,17 @@ See also, [Flask-Uploads](https://pythonhosted.org/Flask-Uploads/) functions.
 
 If you need to upload huge files, you may want to look into another solution like rsync.
 
+### Running a Flask development server [docs](http://flask.pocoo.org/docs/1.0/server/)  
+Starting with Flask 0.11 there are multiple built-in ways to run a development server. The best one is the flask command line utility but you can also continue using the Flask.run() method.  
 
+The flask command line script (Command Line Interface) is strongly recommended for development because it provides a superior reload experience due to how it loads the application.  
+```
+$ export FLASK_APP=my_application
+$ export FLASK_ENV=development
+$ flask run  
+```
+
+  
 
 ## Tutorials  
 * [5-Min Tutorial: Prototyping Web-Apps with Flask](http://konukoii.com/blog/2018/02/08/building-simple-webapps-with-flask-javascript/) - Build a small webapp with flask javascript, and AJAX calls   
