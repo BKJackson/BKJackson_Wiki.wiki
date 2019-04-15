@@ -173,6 +173,24 @@ def create_app(test_config=None):
     return app
 ```   
 
+### File uploads with Flask  
+[File uploads - Flask docs](http://flask.pocoo.org/docs/1.0/quickstart/#file-uploads)  
+You can handle uploaded files with Flask easily. Just make sure not to forget to set the enctype="multipart/form-data" attribute on your HTML form, otherwise the browser will not transmit your files at all.  
+
+Uploaded files are stored in memory or at a temporary location on the filesystem. You can access those files by looking at the files attribute on the request object.  
+```
+from flask import request
+
+@app.route('/upload', methods=['GET', 'POST'])
+def upload_file():
+    if request.method == 'POST':
+        f = request.files['the_file']
+        f.save('/var/www/uploads/uploaded_file.txt')
+```
+
+
+
+
 
 ## Tutorials  
 * [5-Min Tutorial: Prototyping Web-Apps with Flask](http://konukoii.com/blog/2018/02/08/building-simple-webapps-with-flask-javascript/) - Build a small webapp with flask javascript, and AJAX calls   
