@@ -320,6 +320,10 @@ An HTML report allows you to see which lines were covered in each file:
 ```coverage html```  
 This generates files in the htmlcov directory. Open htmlcov/index.html in your browser to see the report.  
 
+### Deploy Flaskr to Production   
+This part of the tutorial assumes you have a server that you want to deploy your application to. It gives an overview of how to create the distribution file and install it. [docs](http://flask.pocoo.org/docs/1.0/tutorial/deploy/)   
+
+
 
 ## Tutorials  
 * [5-Min Tutorial: Prototyping Web-Apps with Flask](http://konukoii.com/blog/2018/02/08/building-simple-webapps-with-flask-javascript/) - Build a small webapp with flask javascript, and AJAX calls   
