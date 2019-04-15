@@ -125,6 +125,7 @@ This does the following things:
 * it activates the debugger  
 * it activates the automatic reloader  
 * it enables the debug mode on the Flask application.  
+
 You can also control debug mode separately from the environment by exporting FLASK_DEBUG=1.  
   
 ### Application Setup with SQLite - [Flaskr example](http://flask.pocoo.org/docs/1.0/tutorial/factory/)     
