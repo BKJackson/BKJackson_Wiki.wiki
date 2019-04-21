@@ -2,6 +2,10 @@
 * [Python Web Development with Flask](https://github.com/BKJackson/BKJackson_Wiki/wiki/Flask)
 
 
+### General Web Tools   
+* [How to Set Up a Local Web Server on Windows, Mac, and Linux](https://www.maketecheasier.com/setup-local-web-server-all-platforms/)   
+
+
 ### Python Web Tools   
 [message_flow](https://github.com/cesium-ml/message_flow) - Experiment using messaging for real-time connection between JS frontend and Python backend. Uses Flask.       
 
