@@ -1,7 +1,6 @@
 #### Python Subpages
 * [Conda and Anaconda](https://github.com/BKJackson/BKJackson_Wiki/wiki/Conda-and-Anaconda)  
 * [Python for Data Analysis](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-for-Data-Analysis)  
-* [Python Web Development with Flask](https://github.com/BKJackson/BKJackson_Wiki/wiki/Flask)  
 * [Python Web Development](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-Tools-for-the-Web)  
 * [Python, NLP, and Working with Text](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python,-NLP,-and-Working-with-Text)
 * [Python and Data Visualization](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-and-Data-Visualization)  
