@@ -11,6 +11,11 @@ Tornado is a Python web framework and asynchronous networking library, originall
 
 * [Tornado docs](https://www.tornadoweb.org/en/stable/)   
 
+Tornado is different from most Python web frameworks. It is not based on WSGI, and it is typically run with only one thread per process. See the User’s guide for more on Tornado’s approach to asynchronous programming.  
+
+The Tornado web framework and HTTP server together offer a full-stack alternative to WSGI. While it is possible to use the Tornado HTTP server as a container for other WSGI frameworks (WSGIContainer), this combination has limitations and to take full advantage of Tornado you will need to use Tornado’s web framework and HTTP server together.  
+  
+
 ### Articles:     
 * [A Pattern for Websockets in Python](http://cesium-ml.org/blog/2016/07/13/a-pattern-for-websockets-in-python/) - This article presents a simple recipe for adding WebSocket support to your Python web server. It works with any WSGI server (Flask, Django, Pylons, etc.), and allows scaling up as demand increases. The full source code is available online at https://github.com/cesium-ml/message_flow.  
   
