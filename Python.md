@@ -7,6 +7,7 @@
 * [Python Interfaces to Other Languages](https://www-uxsup.csx.cam.ac.uk/courses/moved.PythonFortran/f2py.pdf) (e.g., Fortran, C/C++)  
 * [Optimizing Python for Speed & Memory](https://github.com/BKJackson/BKJackson_Wiki/wiki/Optimizing-Python)    
 * [Optimizing Jupyter Notebooks](https://github.com/BKJackson/BKJackson_Wiki/wiki/Optimizing-Jupyter-Notebooks)  
+* [Sending Email with Python](https://github.com/BKJackson/BKJackson_Wiki/wiki/Sending-Email-with-Python)  
 
 
 #### Lambda functions  
