@@ -16,6 +16,13 @@ Tornado is different from most Python web frameworks. It is not based on WSGI, a
 The Tornado web framework and HTTP server together offer a full-stack alternative to WSGI. While it is possible to use the Tornado HTTP server as a container for other WSGI frameworks (WSGIContainer), this combination has limitations and to take full advantage of Tornado you will need to use Tornado’s web framework and HTTP server together.  
   
 
+### Nginx (engine-X)    
+The second most common web server among the top 100,000 websites.   
+
+Nginx also functions well as a reverse proxy to handle requests and pass back responses for Python WSGI servers or even other web servers such as Apache.  
+
+* [About NginX](https://www.fullstackpython.com/nginx.html) - From Full Stack Python     
+
 ### Articles:     
 * [A Pattern for Websockets in Python](http://cesium-ml.org/blog/2016/07/13/a-pattern-for-websockets-in-python/) - This article presents a simple recipe for adding WebSocket support to your Python web server. It works with any WSGI server (Flask, Django, Pylons, etc.), and allows scaling up as demand increases. The full source code is available online at https://github.com/cesium-ml/message_flow.  
   
