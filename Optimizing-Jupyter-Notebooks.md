@@ -28,6 +28,32 @@ with open('README.md', 'r') as fh:
 display(Markdown(content))
 ```
 
+#### Post-Save Hooks   
+Creating the .py and .html files can be done simply and painlessly by editing the config file:
+```
+~/.ipython/profile_nbserver/ipython_notebook_config.py
+```
+and adding the following code:   
+```
+### If you want to auto-save .html and .py versions of your notebook:
+# modified from: https://github.com/ipython/ipython/issues/8009
+import os
+from subprocess import check_call
+
+def post_save(model, os_path, contents_manager):
+    """post-save hook for converting notebooks to .py scripts"""
+    if model['type'] != 'notebook':
+        return # only do this for notebooks
+    d, fname = os.path.split(os_path)
+    check_call(['ipython', 'nbconvert', '--to', 'script', fname], cwd=d)
+    check_call(['ipython', 'nbconvert', '--to', 'html', fname], cwd=d)
+
+c.FileContentsManager.post_save_hook = post_save
+```   
+Now every save to a notebook updates identically-named .py and .html files. Add these in your commits and pull-requests, and you will gain the benefits from each of these file formats.   
+
+
+
 #### Jupyter Runner for multiple parameters and multiple sets of parameters ([docs](https://pythonhosted.org/jupyter_runner/))      
 Notebook execution can happen in parallel with a fixed number of workers.  
 Note: Only compatible with Python 3.5.  
