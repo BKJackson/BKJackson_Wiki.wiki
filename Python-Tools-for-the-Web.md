@@ -19,6 +19,8 @@ The Tornado web framework and HTTP server together offer a full-stack alternativ
 ### Nginx (engine-X)    
 The second most common web server among the top 100,000 websites.   
 
+Nginx is commonly used as a web server to serve static assets such as images, CSS and JavaScript to web browser clients.  
+
 Nginx also functions well as a reverse proxy to handle requests and pass back responses for Python WSGI servers or even other web servers such as Apache.  
 
 * [About NginX](https://www.fullstackpython.com/nginx.html) - From Full Stack Python     
