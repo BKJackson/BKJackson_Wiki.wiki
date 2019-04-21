@@ -29,7 +29,8 @@ display(Markdown(content))
 ```
 
 #### Jupyter Runner for multiple parameters and multiple sets of parameters ([docs](https://pythonhosted.org/jupyter_runner/))      
-Notebook execution can happen in parallel with a fixed number of workers.
+Notebook execution can happen in parallel with a fixed number of workers.  
+Note: Only compatible with Python 3.5.  
 
 ```
 pip install jupyter-runner
