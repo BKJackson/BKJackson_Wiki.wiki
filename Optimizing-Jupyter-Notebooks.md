@@ -28,6 +28,15 @@ with open('README.md', 'r') as fh:
 display(Markdown(content))
 ```
 
+#### Jupyter Runner for multiple parameters and environment variables      
+```
+pip install jupyter-runner
+
+jupyter-run notebookA.ipynb notebookB.ipynb  
+
+ENV_VAR=xxx jupyter-run notebook.ipynb
+```
+
 ### Jupyter Docker Stack  
 [Jupyter Docker Stacks](https://jupyter-docker-stacks.readthedocs.io/en/latest/index.html) - Official docs  
 [Jupyter Data Science Stack + Docker in under 15 minutes](https://towardsdatascience.com/jupyter-data-science-stack-docker-in-under-15-minutes-19d8f822bd45)  
