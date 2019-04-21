@@ -28,7 +28,9 @@ with open('README.md', 'r') as fh:
 display(Markdown(content))
 ```
 
-#### Jupyter Runner for multiple parameters and environment variables ([link](https://pythonhosted.org/jupyter_runner/))      
+#### Jupyter Runner for multiple parameters and multiple sets of parameters ([docs](https://pythonhosted.org/jupyter_runner/))      
+Notebook execution can happen in parallel with a fixed number of workers.
+
 ```
 pip install jupyter-runner
 
