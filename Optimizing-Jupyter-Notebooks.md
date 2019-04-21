@@ -28,7 +28,7 @@ with open('README.md', 'r') as fh:
 display(Markdown(content))
 ```
 
-#### Post-Save Hooks   
+#### Post-Save Hooks [source](http://www.svds.com/jupyter-notebook-best-practices-for-data-science/)   
 Creating the .py and .html files can be done simply and painlessly by editing the config file:
 ```
 ~/.ipython/profile_nbserver/ipython_notebook_config.py
