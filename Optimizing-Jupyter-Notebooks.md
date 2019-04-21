@@ -28,7 +28,7 @@ with open('README.md', 'r') as fh:
 display(Markdown(content))
 ```
 
-#### Jupyter Runner for multiple parameters and environment variables      
+#### Jupyter Runner for multiple parameters and environment variables ([link](https://pythonhosted.org/jupyter_runner/))      
 ```
 pip install jupyter-runner
 
