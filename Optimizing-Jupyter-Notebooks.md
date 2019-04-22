@@ -5,6 +5,8 @@ Project Jupyter created JupyterHub to support many users. The Hub can offer note
 
 A starter [docker image for JupyterHub](https://hub.docker.com/r/jupyterhub/jupyterhub/) gives a baseline deployment of JupyterHub using Docker. [ref](https://github.com/jupyterhub/jupyterhub)  
 
+JupyterHub also provides a REST API for administration of the Hub and its users.   
+
 ### Snippets  
 
 #### Running notebooks from the command line  
