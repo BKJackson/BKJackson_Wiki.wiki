@@ -62,6 +62,9 @@ Clone a single branch from a remote git repository:
 
     git checkout --track origin/development    
 
+#### See which branches are tracking which remote branches  
+
+    git branch -vv   
 
 #### Take new commits from group `development` branch and add them to personal `development_joe` branch  
 
