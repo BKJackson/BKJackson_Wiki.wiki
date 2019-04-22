@@ -43,7 +43,7 @@ Clone a single branch from a remote git repository:
 
     git checkout -- <filename>  
 
-#### Rename your local branch   
+#### Rename your local branch ([More steps](https://multiplestates.wordpress.com/2015/02/05/rename-a-local-and-remote-branch-in-git/))   
 
     git branch -m new-name   
 
