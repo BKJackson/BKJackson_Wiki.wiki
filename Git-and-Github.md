@@ -43,6 +43,9 @@ Clone a single branch from a remote git repository:
 
     git checkout -- <filename>  
 
+#### Rename your local branch   
+
+    git branch -m new-name   
 
 #### Push NEW local branch to remote  
 
