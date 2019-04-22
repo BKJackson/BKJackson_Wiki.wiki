@@ -3,6 +3,7 @@ With [JupyterHub](https://github.com/jupyterhub/jupyterhub) you can create a mul
   
 Project Jupyter created JupyterHub to support many users. The Hub can offer notebook servers to a class of students, a corporate data science workgroup, a scientific research project, or a high performance computing group.  
 
+A starter [docker image for JupyterHub](https://hub.docker.com/r/jupyterhub/jupyterhub/) gives a baseline deployment of JupyterHub using Docker. [ref](https://github.com/jupyterhub/jupyterhub)  
 
 ### Snippets  
 
