@@ -34,6 +34,7 @@ Clone a single branch from a remote git repository:
 
 
 #### Branching - A branch is a label for the 'current' commit in a sequence of ongoing commits  
+[A simple way to clean up your git project branches](https://medium.com/@FlorentDestrema/a-simple-way-to-clean-up-your-git-project-branches-283b87478fbc)  
 
 #### Create new branch on local machine and switch to this branch  
 
