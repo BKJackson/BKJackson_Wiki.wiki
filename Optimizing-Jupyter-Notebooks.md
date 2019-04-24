@@ -9,6 +9,24 @@ JupyterHub also provides a REST API for administration of the Hub and its users.
 
 ### Snippets  
 
+### Papermill [readme link](https://github.com/nteract/papermill)   
+#### Execute Papermill via the Python API   
+```
+import papermill as pm
+
+pm.execute_notebook(
+   'path/to/input.ipynb',
+   'path/to/output.ipynb',
+   parameters = dict(alpha=0.6, ratio=0.1)
+)
+```
+
+#### Execute Papermill via CLI   
+```
+papermill local/input.ipynb s3://bkt/output.ipynb -p alpha 0.6 -p l1_ratio 0.1
+```
+
+### jupyter nbconvert commands  
 #### Running notebooks from the command line  
 
     $ jupyter nbconvert --to notebook --inplace --execute mynotebook.ipynb  
