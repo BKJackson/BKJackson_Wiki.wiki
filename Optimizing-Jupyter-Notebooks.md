@@ -26,6 +26,12 @@ pm.execute_notebook(
 papermill local/input.ipynb s3://bkt/output.ipynb -p alpha 0.6 -p l1_ratio 0.1
 ```
 
+#### Read parameter files from a YAML file with -f  
+```
+papermill local/input.ipynb s3://bkt/output.ipynb -f parameters.yaml
+``` 
+
+
 ### jupyter nbconvert commands  
 #### Running notebooks from the command line  
 
