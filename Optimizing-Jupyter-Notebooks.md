@@ -31,6 +31,12 @@ papermill local/input.ipynb s3://bkt/output.ipynb -p alpha 0.6 -p l1_ratio 0.1
 papermill local/input.ipynb s3://bkt/output.ipynb -f parameters.yaml
 ``` 
 
+#### Tracking notebook cell timing with Papermill
+
+```
+https://papermill.readthedocs.io/en/latest/extending-entry-points.html#ensuring-your-engine-is-found-by-papermill  
+```
+
 
 ### jupyter nbconvert commands  
 #### Running notebooks from the command line  
