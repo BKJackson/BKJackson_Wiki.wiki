@@ -27,7 +27,7 @@ First, create a signature file from fib1.f by running
 $ python -m numpy.f2py fib1.f -m fib2 -h fib1.pyf  
 ```  
 Flags:  
--h <filename> : Writes signatures of the fortran routines to file <filename> (fib1.pyf) and exits. You can then edit <filename> and use it instead of <fortran files>.  If <filename>==stdout then the signatures are printed to stdout.  
+-h <filename> : Writes signatures of the fortran routines to file <filename> (.pyf files) and exits. You can then edit <filename> and use it instead of <fortran files>.  If <filename>==stdout then the signatures are printed to stdout.  
 
 Second, edit the fib1.pyf file, saved as fib2.pyf. (See [docs](https://docs.scipy.org/doc/numpy/f2py/getting-started.html).)  
 
