@@ -3,17 +3,31 @@
 [F2PY Users Guide and Reference Manual](https://docs.scipy.org/doc/numpy/f2py/)   
 [Three ways to wrap Fortran or C functions to Python](https://docs.scipy.org/doc/numpy/f2py/getting-started.html)   
 
-### To see numpy.f2py help doc and flag definitions run this (without arguments)    
+#### To see numpy.f2py help doc and flag definitions run this (without arguments)    
 ```
 $ python -m numpy.f2py
 ```
 
 
-### The quick way 
+#### The quick way 
 The quickest way to wrap the Fortran subroutine FIB to Python is to run   
 ```
 $ python -m numpy.f2py -c fib1.f -m fib1  
 ```  
 Flags:  
--c <fortranfilename>: Compiles fortran files and build extension files  
--m <modulename> : Name of the output module  
+-c <fortranfilename>: Compiles fortran files and build extension files (fib1.cpython-36m-darwin.so)   
+-m <modulename> : Name of the output module (fib1.pyf)   
+
+
+#### The smart way   
+```
+$ python -m numpy.f2py fib1.f -m fib2 -h fib1.pyf  
+```  
+Flags:  
+-h <filename> : Writes signatures of the fortran routines to file <filename> (fib1.pyf) and exits. You can then edit <filename> and use it instead of <fortran files>.  If <filename>==stdout then the signatures are printed to stdout.  
+
+
+#### Flags for choosing fortran compilers (only effective with -c flag)     
+--help-fcompiler : List available Fortran compilers and exit  
+--f77exec= : Specify the path to the F77 compiler   
+--f90exec= : Specify the path to the F90 compiler
