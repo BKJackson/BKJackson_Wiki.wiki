@@ -20,6 +20,8 @@ Flags:
 
 
 #### The smart way  
+When to use this method: Suitable for wrapping (e.g. third party) Fortran codes for which modifications to their source codes are not desirable nor even possible.  
+
 First, create a signature file from fib1.f by running   
 ```
 $ python -m numpy.f2py fib1.f -m fib2 -h fib1.pyf  
@@ -31,6 +33,9 @@ Second, edit the fib1.pyf file, saved as fib2.pyf. (See [docs](https://docs.scip
 
 Then compile    
 python -m numpy.f2py -c fib2.pyf fib1.f  
+
+#### The quick and smart way  
+
 
 
 #### Flags for choosing fortran compilers (only effective with -c flag)     
