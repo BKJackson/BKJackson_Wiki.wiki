@@ -35,9 +35,11 @@ Then compile
 python -m numpy.f2py -c fib2.pyf fib1.f  
 
 #### The quick and smart way  
+When to use this method:   If editing Fortran codes is acceptable, then the generation of an intermediate signature file can be skipped in most cases. Namely, F2PY specific attributes can be inserted directly to Fortran source codes using the so-called F2PY directive. A F2PY directive defines special comment lines (starting with Cf2py, for example) which are ignored by Fortran compilers but F2PY interprets them as normal lines. (See [docs](https://docs.scipy.org/doc/numpy/f2py/getting-started.html).)     
 
-
-
+```
+python -m numpy.f2py -c -m fib3 fib3.f
+```
 #### Flags for choosing fortran compilers (only effective with -c flag)     
 --help-fcompiler : List available Fortran compilers and exit  
 --f77exec= : Specify the path to the F77 compiler   
