@@ -1,5 +1,5 @@
 
-## Downloading fortran   
+## Downloading Fortran   
 [Binaries available for gfortran - GCC Wiki](https://gcc.gnu.org/wiki/GFortranBinaries)  
 [Homebrew Custom GCC and Cross Compilers Docs](https://docs.brew.sh/Custom-GCC-and-cross-compilers#custom-gcc-and-cross-compilers)      
 
