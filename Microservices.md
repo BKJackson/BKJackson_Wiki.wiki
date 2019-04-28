@@ -8,6 +8,10 @@
 
 "Modern APIs (RESTful, cached, and secured) can act as a facade for legacy SOAP services and monolithic applications, and securely expose new microservices for consumption. A microservice behind an API can be cleanly replaced without disruption to the applications that rely on the API. Mobile and web app developers can continue to consume an enterprise’s legacy services and be unconcerned with the heterogeneous environment behind the APIs or to any transition from monolith app to microservices."  
 
+#### Apigee Edge - From Google Cloud   
+Apigee Edge is a full lifecycle API management platform that helps you manage the entire API lifecycle from design through iteration and helps you control the complexity of microservices.   
+
+
 # The Netflix API  
 [Engineering Trade-Offs and The Netflix API Re-Architecture](https://medium.com/netflix-techblog/engineering-trade-offs-and-the-netflix-api-re-architecture-64f122b277dd) - How Netflix transitioned from a monolith to a microservices architecture (in 2016!)    
 
