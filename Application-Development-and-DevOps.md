@@ -12,6 +12,7 @@
 
 
 ### Articles  
+[The Relationship Between Microservices, Docker and Kubernetes](https://thecustomizewindows.com/2019/04/what-is-the-relationship-between-microservices-docker-and-kubernetes/)  
 [What does it mean to “productionize” data science?](https://towardsdatascience.com/what-does-it-mean-to-productionize-data-science-82e2e78f044c) - If we drop awesome technology into a sloppy system, the technology won’t do anything but let us look sexy as we fail.  
 [Data science productionization: portability](https://towardsdatascience.com/data-science-productionization-portability-f5d1a1f2f45b) - Portability decreases the time it takes to get value from your code by decreasing the amount of code you have to rewrite when your goals change.
     
