@@ -1,7 +1,9 @@
 
 
 ## Articles / Tutorials   
-[A short guide on using f2py to call Fortran subroutines from Python](https://notmatthancock.github.io/2017/02/10/calling-fortran-from-python.html)  
+[A short guide on using f2py to call Fortran subroutines from Python](https://notmatthancock.github.io/2017/02/10/calling-fortran-from-python.html)   
+[Fortran to Python Interface Generator with an Application to Aerospace Engineering](https://pdfs.semanticscholar.org/4f81/467379ac84176a50d7f4e85b0e7e24869067.pdf) - uses f2py     
+
 
 ## Downloading Fortran   
 [Binaries available for gfortran - GCC Wiki](https://gcc.gnu.org/wiki/GFortranBinaries)  
