@@ -2,7 +2,8 @@
 
 ## Articles / Tutorials   
 [A short guide on using f2py to call Fortran subroutines from Python](https://notmatthancock.github.io/2017/02/10/calling-fortran-from-python.html)   
-[Fortran to Python Interface Generator with an Application to Aerospace Engineering](https://pdfs.semanticscholar.org/4f81/467379ac84176a50d7f4e85b0e7e24869067.pdf) - uses f2py     
+[Fortran to Python Interface Generator with an Application to Aerospace Engineering](https://pdfs.semanticscholar.org/4f81/467379ac84176a50d7f4e85b0e7e24869067.pdf) - uses f2py    
+[Integrating Fortran with PyNE](https://pyne.io/devsguide/fortran.html) - a Spatial Solver, uses the CMAKE build system to create the f2py interface (specifies CMAKELISTS.TXT files)     
 
 
 ## Downloading Fortran   
@@ -66,4 +67,3 @@ Wrappers created with f2py enable the following operations:
  – Fortran 77 common block variables   
  – Fortran 90/95 module variables   
 • Call Python functions from Fortran    
-
