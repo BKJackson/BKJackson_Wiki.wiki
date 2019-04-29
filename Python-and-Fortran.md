@@ -1,4 +1,8 @@
 
+
+## Articles / Tutorials   
+[A short guide on using f2py to call Fortran subroutines from Python](https://notmatthancock.github.io/2017/02/10/calling-fortran-from-python.html)  
+
 ## Downloading Fortran   
 [Binaries available for gfortran - GCC Wiki](https://gcc.gnu.org/wiki/GFortranBinaries)  
 [Homebrew Custom GCC and Cross Compilers Docs](https://docs.brew.sh/Custom-GCC-and-cross-compilers#custom-gcc-and-cross-compilers) - Use this to download to Mac OSX       
