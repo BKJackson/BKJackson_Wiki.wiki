@@ -94,7 +94,7 @@ csv_list = glob.glob('/some/path/**/*.csv', recursive=True)
 
 
 #### Be Pythonic  
-[Creating an __init__.py file](http://mikegrouchy.com/blog/2012/05/be-pythonic-__init__py.html)  
+[Creating an ```__init__.py``` file](http://mikegrouchy.com/blog/2012/05/be-pythonic-__init__py.html)  
 
 
 #### Pandas     
