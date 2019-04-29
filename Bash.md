@@ -1,5 +1,7 @@
 #### Bash Tutorials (#!/bin/bash)
-[Learn Bash in Y Minutes](https://learnxinyminutes.com/docs/bash/)  
+[Learn Bash in Y Minutes](https://learnxinyminutes.com/docs/bash/)   
+[How to Create and Use Bash Scripts](https://www.taniarascia.com/how-to-create-and-use-bash-scripts/)  
+
 
 #### Bash Conditionals
 To compare strings use: =, !=, <, >  
