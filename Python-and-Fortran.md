@@ -55,3 +55,12 @@ python -m numpy.f2py -c -m fib3 fib3.f
 --help-fcompiler : List available Fortran compilers and exit  
 --f77exec= : Specify the path to the F77 compiler   
 --f90exec= : Specify the path to the F90 compiler
+
+
+#### Notes from [Fortran to Python Interface Generator with an Application to Aerospace Engineering](https://pdfs.semanticscholar.org/4f81/467379ac84176a50d7f4e85b0e7e24869067.pdf) - uses f2py   
+Wrappers created with f2py enable the following operations:   
+• Call Fortran routines from Python – Fortran 77/90/95 routines  
+– Fortran 90/95 module routines • Access Fortran data from Python  
+– Fortran 77 common block variables – Fortran 90/95 module variables  
+• Call Python functions from Fortran  
+
