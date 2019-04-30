@@ -18,6 +18,9 @@
 [Data science productionization: portability](https://towardsdatascience.com/data-science-productionization-portability-f5d1a1f2f45b) - Portability decreases the time it takes to get value from your code by decreasing the amount of code you have to rewrite when your goals change.  
 [Google Cloud Continuous Delivery Platform](https://cloud.google.com/solutions/continuous-delivery/) - End-to-end automation from source to production.           
 
+### Why containers are great  
+"Containers are an ideal delivery vehicle for microservices – a software architecture that is becoming increasingly important when building large, distributed systems that need to scale and be resilient." [Source](https://devopsconference.de/blog/docker/docker-vs-virtual-machine-where-are-the-differences/)  
+
 
 ### Combining build-deploy tools  
 [Configuring Kubernetes Docker Deployments With Makefiles and Envsubst](https://blog.zikes.me/post/config-k8s-with-make/) - Useful for a project that requires frequent Docker builds & pushes to a Kubernetes cluster.  
