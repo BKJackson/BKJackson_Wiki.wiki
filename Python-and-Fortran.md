@@ -4,6 +4,7 @@
 [A short guide on using f2py to call Fortran subroutines from Python](https://notmatthancock.github.io/2017/02/10/calling-fortran-from-python.html)   
 [Fortran to Python Interface Generator with an Application to Aerospace Engineering](https://pdfs.semanticscholar.org/4f81/467379ac84176a50d7f4e85b0e7e24869067.pdf) - uses f2py    
 [Integrating Fortran with PyNE](https://pyne.io/devsguide/fortran.html) - a Spatial Solver, uses the CMAKE build system to create the f2py interface (specifies CMAKELISTS.TXT files). PyNE is The Nuclear Engineering Toolkit, a suite of tools to aid in computational nuclear science & engineering.     
+[Compiling multiple modules with f2py](https://notmatthancock.github.io/2017/03/07/multiple-modules-with-f2py.html)  
 
 
 ## Downloading Fortran   
@@ -13,7 +14,9 @@
 ## Notes from Scipy F2PY Users Guide  
 [F2PY Users Guide and Reference Manual](https://docs.scipy.org/doc/numpy/f2py/)   
 [Three ways to wrap Fortran or C functions to Python](https://docs.scipy.org/doc/numpy/f2py/getting-started.html)   
+[Using F2PY](https://docs.scipy.org/doc/numpy/f2py/usage.html)   
 [Using F2PY bindings in Python](https://docs.scipy.org/doc/numpy/f2py/python-usage.html)   
+
 
 #### To see numpy.f2py help doc and flag definitions run this (without arguments)    
 ```
