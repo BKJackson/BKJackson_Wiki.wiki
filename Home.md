@@ -26,6 +26,6 @@
 
 14. PhP  
 
-15. [Application Development](https://github.com/BKJackson/BKJackson_Wiki/wiki/Application-Development)
+15. [Application Development and DevOps](https://github.com/BKJackson/BKJackson_Wiki/wiki/Application-Development-and-DevOps)
   
 16. [Cookiecutter for Machine Learning](https://github.com/BKJackson/BKJackson_Wiki/wiki/Cookiecutter-for-Machine-Learning)   
