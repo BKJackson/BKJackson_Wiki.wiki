@@ -22,7 +22,7 @@
 "Containers are an ideal delivery vehicle for microservices – a software architecture that is becoming increasingly important when building large, distributed systems that need to scale and be resilient." [Source](https://devopsconference.de/blog/docker/docker-vs-virtual-machine-where-are-the-differences/)  
 
 
-### Containers vs. Virtual Machines  
+### Containers vs. Virtual Machines - [Explained by 12 Docker pros](https://devopsconference.de/blog/docker/docker-vs-virtual-machine-where-are-the-differences/)   
 Short one-liner explanation: Containers are processes. Virtual machines are servers.   
 
 
