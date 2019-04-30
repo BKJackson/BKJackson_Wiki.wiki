@@ -16,7 +16,7 @@
 [Three ways to wrap Fortran or C functions to Python](https://docs.scipy.org/doc/numpy/f2py/getting-started.html)   
 [Using F2PY](https://docs.scipy.org/doc/numpy/f2py/usage.html)   
 [Using F2PY bindings in Python](https://docs.scipy.org/doc/numpy/f2py/python-usage.html)   
-
+[Using Python as glue](https://docs.scipy.org/doc/numpy-1.10.0/user/c-info.python-as-glue.html) - SciPy explanation   
 
 #### To see numpy.f2py help doc and flag definitions run this (without arguments)    
 ```
