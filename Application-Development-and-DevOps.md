@@ -2,7 +2,7 @@
 * [The Twelve-Factor App Notes](https://github.com/BKJackson/BKJackson_Wiki/wiki/The-Twelve-Factor-App)
 * [Automation and Make](https://github.com/BKJackson/BKJackson_Wiki/wiki/Make)  
 * [The Three Musketeers Explained](https://github.com/BKJackson/BKJackson_Wiki/wiki/The-Three-Musketeers) - Docker, Docker Compose, and Make   
-* [Docker Notes](https://github.com/BKJackson/BKJackson_Wiki/wiki/Docker)  
+* [Docker Notes](https://github.com/BKJackson/BKJackson_Wiki/wiki/Docker): Includes container best practices   
 * [Kubernetes](https://github.com/BKJackson/BKJackson_Wiki/wiki/Kubernetes)  
 * [Azure Platform](https://github.com/BKJackson/BKJackson_Wiki/wiki/Azure-Platform)  
 * [AWS Platform]()  
