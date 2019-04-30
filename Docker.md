@@ -11,6 +11,7 @@ docker build --no-cache -t helloapp:v2 -f dockerfiles/Dockerfile context
 [Best practices for building containers](https://cloud.google.com/solutions/best-practices-for-building-containers)  
 [Creating a CI/CD pipeline with Azure Pipelines and Google Kubernetes Engine](https://cloud.google.com/solutions/creating-cicd-pipeline-vsts-kubernetes-engine) - In this tutorial, you learn how to use Azure Pipelines (previously called Visual Studio Team Services), Google Kubernetes Engine (GKE), and Container Registry to create a continuous integration/continuous deployment (CI/CD) pipeline. The tutorial uses the ASP.NET MusicStore web application, which is based on ASP.NET Core.     
 [Best practices for building containers](https://cloud.google.com/solutions/best-practices-for-building-containers) - Article from Google Cloud site    
+[Best Practices for Operating Containers](https://cloud.google.com/solutions/best-practices-for-operating-containers)   
 
 #### Docker Containers  
 Containers make it possible to isolate applications into small, lightweight execution environments that share the operating system kernel. Each application and its dependencies use a partitioned segment of the operating system’s resources. Typically measured in megabytes, containers use far fewer resources than virtual machines and start up almost immediately. They can be packed far more densely on the same hardware and spun up and down en masse with far less effort and overhead than VMs.  
