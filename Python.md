@@ -92,11 +92,6 @@ countdown(5)
 csv_list = glob.glob('/some/path/**/*.csv', recursive=True)  
 ```  
 
-
-#### Be Pythonic  
-[Creating an ```__init__.py``` file](http://mikegrouchy.com/blog/2012/05/be-pythonic-__init__py.html)  
-
-
 #### Pandas     
 [Useful Pandas Snippets](https://gist.github.com/bsweger/e5817488d161f37dcbd2)  
 [Elegantly Reading Multiple CSVs Into Pandas](https://medium.com/@kadek/elegantly-reading-multiple-csvs-into-pandas-e1a76843b688)  
@@ -123,6 +118,23 @@ files = os.listdir()
 # ['data_blah.csv', 'more_data.csv', 'yet_another.csv', 'lots_of_data.csv']
 ```
 
+#### Be Pythonic  
+[Creating an ```__init__.py``` file](http://mikegrouchy.com/blog/2012/05/be-pythonic-__init__py.html)  
+
+
+#### Python Module Search Paths  
+If you import a module, let's say "import xyz", the interpreter searches for this module in the following locations and in the order given:
+
+1. The directory of the top-level file, i.e. the file being executed.
+2. The directories of PYTHONPATH, if this global environment variable of your operating system is set.
+3. The standard installation path Linux/Unix e.g. in /usr/lib/python3.5.  
+
+####  Find out where a module is located after it has been imported  
+```
+>>> import numpy
+>>> numpy.__file__
+'/usr/lib/python3/dist-packages/numpy/__init__.py'
+```
 
 #### Decorators   
 [Python Decorators: Syntactic Artificial Sweetener](https://nullprogram.com/blog/2019/03/08/) - From Chris Wellons, Null Program, 3/8/2019  
@@ -155,7 +167,7 @@ files = os.listdir()
 [Intro to OOP in Python 3](https://en.wikibooks.org/wiki/Non-Programmer%27s_Tutorial_for_Python_3/Intro_to_Object_Oriented_Programming_in_Python_3)  
 [Zetcode OOP Python Tutorial](http://zetcode.com/lang/python/oop/)  
 [OOP Python - Tutorials Point](http://www.tutorialspoint.com/python/python_classes_objects.htm)  
-[Python 3 Course: OOP](http://www.python-course.eu/python3_object_oriented_programming.php)   
+[Python 3 Course: OOP](http://www.python-course.eu/python3_object_oriented_programming.php) - python-course.eu, one of the best imho     
 
 #### Speeding up Python
 [Why Python is Slow: Looking Under the Hood](https://jakevdp.github.io/blog/2014/05/09/why-python-is-slow/)  
