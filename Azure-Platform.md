@@ -56,6 +56,9 @@ pip install azureml-sdk[contrib]
 # Azure DevOps CI/CD Git Pipelines    
 * [Azure DevOps: Add CI/CD Azure Pipelines + GitHub](http://mohamedradwan.com/2019/01/24/azure-devops-add-cicd-azure-pipelines-github/) - Jan. 24, 2019    
 
+[Creating a CI/CD pipeline with Azure Pipelines and Google Kubernetes Engine](https://cloud.google.com/solutions/creating-cicd-pipeline-vsts-kubernetes-engine) - In this tutorial, you learn how to use Azure Pipelines (previously called Visual Studio Team Services), Google Kubernetes Engine (GKE), and Container Registry to create a continuous integration/continuous deployment (CI/CD) pipeline. The tutorial uses the ASP.NET MusicStore web application, which is based on ASP.NET Core.     
+
+
 Need two pipelines:  
 1. Build pipeline - for branches   
 2. Release pipeline - for dev/stage/production environments   
