@@ -6,7 +6,7 @@
 * [Kubernetes](https://github.com/BKJackson/BKJackson_Wiki/wiki/Kubernetes)  
 * [Azure Platform](https://github.com/BKJackson/BKJackson_Wiki/wiki/Azure-Platform)  
 * [AWS Platform]()  
-* [Google Cloud Platform]()  
+* [Google Cloud Platform](https://github.com/BKJackson/BKJackson_Wiki/wiki/Google-Cloud-Platform)  
 * [YAML Notes](https://github.com/BKJackson/BKJackson_Wiki/wiki/YAML)  
 * [Flask](https://github.com/BKJackson/BKJackson_Wiki/wiki/Flask)  
 * [Microservices and APIs](https://github.com/BKJackson/BKJackson_Wiki/wiki/Microservices)  
