@@ -5,6 +5,14 @@ mv Dockerfile dockerfiles && mv hello context
 docker build --no-cache -t helloapp:v2 -f dockerfiles/Dockerfile context
 ```
 
+#### Super simple Dockerfile   
+```  
+FROM pip:7.1-apache  
+COPY src/ /var/www/html  
+EXPOSE 80  
+```  
+
+
 [Dockerfile Best Practices](https://docs.docker.com/develop/develop-images/dockerfile_best-practices/)
 [jupyter-repo2docker](https://repo2docker.readthedocs.io/en/latest/) a tool to build, run, and push Docker images from source code repositories that run via a Jupyter server  
 [Docker for Data Science Without the Hassle](https://towardsdatascience.com/docker-without-the-hassle-b98447caedd8) - How to use repo2docker to automatically build Docker images     
