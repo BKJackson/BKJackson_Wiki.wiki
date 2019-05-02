@@ -1,3 +1,6 @@
+#### List Docker containers  
+docker ps
+
 #### Read Dockerfile and hello file from subdirectories
 ```
 mkdir -p dockerfiles context
