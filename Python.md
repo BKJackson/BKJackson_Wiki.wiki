@@ -9,7 +9,7 @@
 * [Optimizing Jupyter Notebooks](https://github.com/BKJackson/BKJackson_Wiki/wiki/Optimizing-Jupyter-Notebooks)  
 * [Productionizing Jupyter Notebooks]()   
 * [Sending Email with Python](https://github.com/BKJackson/BKJackson_Wiki/wiki/Sending-Email-with-Python)  
-* [Python and SQL](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-and-SQL)   
+* [Python and Databases](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-and-Databases)   
 * [Python and Fortran](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-and-Fortran)  
 
 
