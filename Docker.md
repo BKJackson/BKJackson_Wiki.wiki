@@ -69,4 +69,7 @@ The Microservice architecture pattern significantly impacts the relationship bet
 
 #### Articles  
 [What is Docker? Docker containers explained](https://www.infoworld.com/article/3204171/docker/what-is-docker-docker-containers-explained.html) - Sept. 6, 2018  
+
+## Jenkins  
+[How to deploy code into Docker containers automatically using Jenkins](https://www.youtube.com/watch?v=iMPUUROWI84)  
   
