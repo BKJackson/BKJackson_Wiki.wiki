@@ -1,3 +1,6 @@
+### Tutorials & Videos   
+[Jupyter Notebooks and Production Data Science Workflows](https://www.youtube.com/watch?v=gM1XMu3BOps)  
+
 ### JupyterHub   
 With [JupyterHub](https://github.com/jupyterhub/jupyterhub) you can create a multi-user Hub which spawns, manages, and proxies multiple instances of the single-user Jupyter notebook server.  
   
