@@ -5,7 +5,7 @@ mv Dockerfile dockerfiles && mv hello context
 docker build --no-cache -t helloapp:v2 -f dockerfiles/Dockerfile context
 ```
 
-#### Super simple Dockerfile   
+#### Super Simple Docker setup     
 dockerfile: 
 ```  
 FROM pip:7.1-apache  
@@ -18,7 +18,9 @@ index.php:
 $welcome = "Hello World 3";  
 echo $welcome;  
 ?>  
-```
+```  
+
+
 
 
 [Dockerfile Best Practices](https://docs.docker.com/develop/develop-images/dockerfile_best-practices/)
