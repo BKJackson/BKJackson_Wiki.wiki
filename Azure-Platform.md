@@ -1,4 +1,9 @@
 
+## Building and Deploying your Code with Azure Pipelines  
+[Building and Deploying your Code with Azure Pipelines](https://www.youtube.com/watch?v=NuYDAs3kNV8) - Video tutorial, 9 minutes  
+
+
+
 ## Azure VMs tips  
   
 #### Get list of vm sizes available in your region  
