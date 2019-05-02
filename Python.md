@@ -7,6 +7,7 @@
 * [Python Interfaces to Other Languages](https://www-uxsup.csx.cam.ac.uk/courses/moved.PythonFortran/f2py.pdf) (e.g., Fortran, C/C++)  
 * [Optimizing Python for Speed & Memory](https://github.com/BKJackson/BKJackson_Wiki/wiki/Optimizing-Python)    
 * [Optimizing Jupyter Notebooks](https://github.com/BKJackson/BKJackson_Wiki/wiki/Optimizing-Jupyter-Notebooks)  
+* [Productionizing Jupyter Notebooks]()   
 * [Sending Email with Python](https://github.com/BKJackson/BKJackson_Wiki/wiki/Sending-Email-with-Python)  
 * [Python and SQL](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-and-SQL)   
 * [Python and Fortran](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-and-Fortran)  
