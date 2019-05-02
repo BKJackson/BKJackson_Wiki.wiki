@@ -6,11 +6,19 @@ docker build --no-cache -t helloapp:v2 -f dockerfiles/Dockerfile context
 ```
 
 #### Super simple Dockerfile   
+dockerfile: 
 ```  
 FROM pip:7.1-apache  
 COPY src/ /var/www/html  
 EXPOSE 80  
 ```  
+index.php:  
+```
+<?php  
+$welcome = "Hello World 3";  
+echo $welcome;  
+?>  
+```
 
 
 [Dockerfile Best Practices](https://docs.docker.com/develop/develop-images/dockerfile_best-practices/)
