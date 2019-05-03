@@ -26,6 +26,8 @@ echo $welcome;
 ### Docker & Python  
 [Dockerized development environments for Python](https://www.youtube.com/watch?v=99d0O2AitLk) - Niall Byrne  
    
+### Docker Compose  
+Aggregates individual docker containers  
 
 
 ### Articles  
