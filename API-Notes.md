@@ -1,6 +1,13 @@
 ## OpenAPI (swagger)  
-[Swagger](https://swagger.io/docs/)   
 [What Is OpenAPI?](https://swagger.io/docs/specification/about/)   
+OpenAPI Specification (formerly Swagger Specification) is an API description format for REST APIs.  An OpenAPI file allows you to describe your entire API. API specifications can be written in YAML or JSON. The format is easy to learn and readable to both humans and machines.   
+
+[Swagger](https://swagger.io/docs/) 
+Swagger is a set of open-source tools built around the OpenAPI Specification that can help you design, build, document and consume REST APIs.  
+
+**Why Use OpenAPI?**  
+The ability of APIs to describe their own structure is the root of all awesomeness in OpenAPI. Once written, an OpenAPI specification and Swagger tools can drive your API development further in various ways.   
+
 [Implementing a Plugin Architecture in a Python Application](https://alysivji.github.io/simple-plugin-system.html)  
 
 # REST APIs  
