@@ -12,8 +12,15 @@ The ability of APIs to describe their own structure is the root of all awesomene
 
 [OpenAPI File & Multipart Uploads](https://swagger.io/docs/specification/describing-request-body/file-upload/)   
 
+### OpenAPI (formerly SwaggerHub)  
 [SwaggerHub](https://app.swaggerhub.com/help/index)  
+SwaggerHub is an online platform where you can design your REST APIs – be it public APIs, internal private APIs or microservices. The core principle behind SwaggerHub is Design First, Code Later. That is, you start by laying out your API, its resources, operations and data models, and once the design is complete you implement the business logic.  
+  
+API definitions are written in the OpenAPI format (formerly known as Swagger). They are saved in the SwaggerHub cloud and can be synchronized with external systems like GitHub or Amazon API Gateway. You can also collaborate with your team on SwaggerHub, and maintain multiple versions of APIs as it evolves.  
+
  
+
+
 [Implementing a Plugin Architecture in a Python Application](https://alysivji.github.io/simple-plugin-system.html)  
 
 # REST APIs  
