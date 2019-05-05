@@ -1,5 +1,6 @@
 ## OpenAPI (swagger)  
 [Swagger](https://swagger.io/docs/)   
+[What Is OpenAPI?](https://swagger.io/docs/specification/about/)   
 [Implementing a Plugin Architecture in a Python Application](https://alysivji.github.io/simple-plugin-system.html)  
 
 # REST APIs  
