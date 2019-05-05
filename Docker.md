@@ -48,7 +48,7 @@ echo $welcome;
    
 ### Docker Compose  
 Aggregates individual docker containers  
-
+[Docker Compose in 12 Minutes](https://www.youtube.com/watch?v=Qw9zlE3t8Ko) - Simple example, includes flask and flask_restful api examples.    
 
 ### Data Science Workflows Using Docker Containers  
 [Data Science Workflows Using Docker Containers](https://www.youtube.com/watch?v=oO8n3y23b6M) - Talk by Aly Sivji [Github](https://github.com/alysivji/talks/tree/master/data-science-workflows-using-docker-containers)  
