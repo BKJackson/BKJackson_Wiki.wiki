@@ -12,6 +12,7 @@ The ability of APIs to describe their own structure is the root of all awesomene
 
 [OpenAPI File & Multipart Uploads](https://swagger.io/docs/specification/describing-request-body/file-upload/)   
 
+[SwaggerHub](https://app.swaggerhub.com/help/index)  
  
 [Implementing a Plugin Architecture in a Python Application](https://alysivji.github.io/simple-plugin-system.html)  
 
