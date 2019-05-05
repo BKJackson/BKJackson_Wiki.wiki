@@ -46,9 +46,10 @@ echo $welcome;
 ### Docker & Python  
 [Dockerized development environments for Python](https://www.youtube.com/watch?v=99d0O2AitLk) - Niall Byrne  
    
-### Docker Compose  
+### Docker Compose & Swarm   
 Aggregates individual docker containers  
-[Docker Compose in 12 Minutes](https://www.youtube.com/watch?v=Qw9zlE3t8Ko) - Simple example, includes flask and flask_restful api examples.    
+[Docker Compose in 12 Minutes](https://www.youtube.com/watch?v=Qw9zlE3t8Ko) - Simple example, includes flask and flask_restful api examples.   
+[Docker Swarm Mode Walkthrough](https://www.youtube.com/watch?v=KC4Ad1DS8xU)   
 
 ### Data Science Workflows Using Docker Containers  
 [Data Science Workflows Using Docker Containers](https://www.youtube.com/watch?v=oO8n3y23b6M) - Talk by Aly Sivji [Github](https://github.com/alysivji/talks/tree/master/data-science-workflows-using-docker-containers)  
