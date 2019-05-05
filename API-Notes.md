@@ -1,4 +1,11 @@
 ## OpenAPI (swagger)  
+
+#### Basics   
+POST : add new content  
+PUT: update existing content  
+GET: download content  
+DELETE: remove content  
+
 [What Is OpenAPI?](https://swagger.io/docs/specification/about/)   
 OpenAPI Specification (formerly Swagger Specification) is an API description format for REST APIs.  An OpenAPI file allows you to describe your entire API. API specifications can be written in YAML or JSON. The format is easy to learn and readable to both humans and machines.   
 
