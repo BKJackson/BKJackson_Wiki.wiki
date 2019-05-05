@@ -50,6 +50,10 @@ echo $welcome;
 Aggregates individual docker containers  
 
 
+### Data Science Workflows Using Docker Containers  
+[Data Science Workflows Using Docker Containers](https://www.youtube.com/watch?v=oO8n3y23b6M) - Talk by Aly Sivji  
+
+
 ### Articles  
 [Dockerfile Best Practices](https://docs.docker.com/develop/develop-images/dockerfile_best-practices/)
 [jupyter-repo2docker](https://repo2docker.readthedocs.io/en/latest/) a tool to build, run, and push Docker images from source code repositories that run via a Jupyter server  
