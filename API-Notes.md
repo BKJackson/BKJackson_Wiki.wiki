@@ -8,9 +8,11 @@ Swagger is a set of open-source tools built around the OpenAPI Specification tha
 **Why Use OpenAPI?**  
 The ability of APIs to describe their own structure is the root of all awesomeness in OpenAPI. Once written, an OpenAPI specification and Swagger tools can drive your API development further in various ways.   
 
-
 [Basic OpenAPI file structure](https://swagger.io/docs/specification/basic-structure/) - Tip: use YAML    
 
+[OpenAPI File & Multipart Uploads](https://swagger.io/docs/specification/describing-request-body/file-upload/)   
+
+ 
 [Implementing a Plugin Architecture in a Python Application](https://alysivji.github.io/simple-plugin-system.html)  
 
 # REST APIs  
