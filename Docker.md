@@ -74,6 +74,7 @@ dockviz - for visualizing docker containers, useful for showing dependencies
 [dockviz](https://github.com/justone/dockviz) - github page      
 
 
+### About Docker - Docker Intro Notes  
 #### Docker Containers  
 Containers make it possible to isolate applications into small, lightweight execution environments that share the operating system kernel. Each application and its dependencies use a partitioned segment of the operating system’s resources. Typically measured in megabytes, containers use far fewer resources than virtual machines and start up almost immediately. They can be packed far more densely on the same hardware and spun up and down en masse with far less effort and overhead than VMs.  
 
