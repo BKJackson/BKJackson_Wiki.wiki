@@ -14,7 +14,7 @@ BUILD an Image from a Dockerfile
 Birth:  
 RUN (create + start) a container  
 Reproduction:  
-COMMIT (persist) a container to a new image  
+COMMIT (persist changes) a container to a new image  
 Sleep:  
 KILL a running container  
 Wake:  
