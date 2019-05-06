@@ -1,0 +1,8 @@
+
+### Articles  
+[Docker for Data Science Without the Hassle](https://towardsdatascience.com/docker-without-the-hassle-b98447caedd8) - How to use repo2docker to automatically build Docker images     
+
+
+### Data Science Workflows Using Docker Containers  
+[Data Science Workflows Using Docker Containers](https://www.youtube.com/watch?v=oO8n3y23b6M) - Talk by Aly Sivji [Github](https://github.com/alysivji/talks/tree/master/data-science-workflows-using-docker-containers)  
+Related: [Interactive, Web-Based Dashboards in Python](https://alysivji.github.io/reactive-dashboards-with-dash.html)   
