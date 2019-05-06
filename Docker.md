@@ -15,8 +15,12 @@ Extinction:
 RMI a container image (delete image)  
 
 
-#### List Docker containers  
-docker ps
+#### Basic Docker commands  
+Run a container: ```docker run <IMAGE>```  
+Restart a container: ```docker restart <CONTAINER>```  
+List Docker containers: ```docker ps```  
+View container logs: ```docker logs <CONTAINER>```  
+  
 
 #### Read Dockerfile and hello file from subdirectories
 ```
