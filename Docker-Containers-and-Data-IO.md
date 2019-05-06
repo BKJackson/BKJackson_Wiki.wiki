@@ -1,5 +1,6 @@
 
 #### Docker Entrypoint   
+Entrypoint sets the command and parameters that will be executed first when a container is run.  
 [How to use Entrypoint with Docker and Docker Compose](https://medium.com/the-code-review/how-to-use-entrypoint-with-docker-and-docker-compose-1c2062aa17a2)  
 
 #### Mounting directories  
