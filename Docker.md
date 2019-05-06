@@ -4,7 +4,7 @@ Docker Subpages:
 * [Docker Compose](https://github.com/BKJackson/BKJackson_Wiki/wiki/Docker-Compose)  
 * [Docker Swarm]()  
 * [Docker and Kubernetes]()  
-* [Docker Workflows for Data Science](https://github.com/BKJackson/BKJackson_Wiki/wiki/Data-Science-focused-Docker-Workflows)  
+* [Docker Workflows for Data Science](https://github.com/BKJackson/BKJackson_Wiki/wiki/Docker-Workflows-for-Data-Science)  
 * [Docker Containers and Databases]()  
 
 
