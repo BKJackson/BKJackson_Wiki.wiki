@@ -1,10 +1,41 @@
 
-#### Docker Entrypoint   
+## Docker Entrypoint   
 Entrypoint sets the command and parameters that will be executed first when a container is run.  
 Any command line arguments passed to ```docker run <image>``` will be appended to the entrypoint command, and will override all elements specified using ```CMD```. 
 [How to use Entrypoint with Docker and Docker Compose](https://medium.com/the-code-review/how-to-use-entrypoint-with-docker-and-docker-compose-1c2062aa17a2)  
 
-#### Mounting directories  
+### Dockerfile ENTRYPOINT instruction syntax:  
+Use capital letters for ENTRYPOINT.  
+#### If you need shell processing features, use:  
+```
+ENTRYPOINT ["sh", "-c", "echo $HOME"]  
+```  
+
+#### Calling an entrypoint script from Dockerfile  
+```
+COPY ./docker-entrypoint.sh /  
+ENTRYPOINT ["/docker-entrypoint.sh"]  
+CMD ["postgres"]  
+```
+
+### Docker Compose entrypoint (docker-compose.yml)    
+Note: Use lowercase letters.  
+```
+entrypoint: /code/entrypoint.sh  
+```  
+#### entrypoint lists in docker-compose.yml  
+```
+entrypoint:
+    - php
+    - -d
+    - zend_extension=/usr/local/lib/php/xdebug.so
+    - -d
+    - memory_limit=-1
+    - vendor/bin/phpunit  
+```
+
+
+### Mounting directories  
 [Mount host directory with a symbolic link inside in docker container
 ](https://stackoverflow.com/questions/38485607/mount-host-directory-with-a-symbolic-link-inside-in-docker-container#)   
 - In general, symlinks do not work. Use the absolute and exact paths.  
