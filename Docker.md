@@ -31,6 +31,7 @@ Run a container: ```docker run <IMAGE>```
 Restart a container: ```docker restart <CONTAINER>```  
 List Docker containers: ```docker ps```  
 View container logs: ```docker logs <CONTAINER>```  
+Inspect a docker container: ```docker inspect <CONTAINER>```  
   
 
 #### Read Dockerfile and hello file from subdirectories
