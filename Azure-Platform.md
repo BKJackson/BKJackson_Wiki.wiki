@@ -2,6 +2,7 @@
 ## Building and Deploying your Code with Azure Pipelines  
 [Building and Deploying your Code with Azure Pipelines](https://www.youtube.com/watch?v=NuYDAs3kNV8) - Video tutorial, 9 minutes  
 [Pushing docker images to Azure Container Registry](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-get-started-portal#push-image-to-registry)  
+[Using Docker Compose with Azure](https://docs.microsoft.com/en-us/azure/devops/pipelines/languages/docker?view=azure-devops)  
 
 
 ## Azure VMs tips  
