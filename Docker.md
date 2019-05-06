@@ -1,7 +1,7 @@
 Docker Subpages:  
 
 * [Docker Best Practices](https://github.com/BKJackson/BKJackson_Wiki/wiki/Docker-Best-Practices)  
-* [Docker Compose]()  
+* [Docker Compose](https://github.com/BKJackson/BKJackson_Wiki/wiki/Docker-Compose)  
 * [Docker Swarm]()  
 * [Docker and Kubernetes]()  
 * [Docker Workflows for Data Science](https://github.com/BKJackson/BKJackson_Wiki/wiki/Data-Science-focused-Docker-Workflows)  
@@ -61,8 +61,6 @@ echo $welcome;
 [Dockerized development environments for Python](https://www.youtube.com/watch?v=99d0O2AitLk) - Niall Byrne  
    
 ### Docker Compose & Swarm   
-Aggregates individual docker containers  
-[Docker Compose in 12 Minutes](https://www.youtube.com/watch?v=Qw9zlE3t8Ko) - Simple example, includes flask and flask_restful api examples.   
 [Docker Swarm Mode Walkthrough](https://www.youtube.com/watch?v=KC4Ad1DS8xU)   
 
 ### Articles  
