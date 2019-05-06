@@ -2,7 +2,7 @@ Docker Subpages:
 
 * [Docker Best Practices](https://github.com/BKJackson/BKJackson_Wiki/wiki/Docker-Best-Practices)  
 * [Docker Compose](https://github.com/BKJackson/BKJackson_Wiki/wiki/Docker-Compose)  
-* [Docker Swarm]()  
+* [Docker Swarm](https://github.com/BKJackson/BKJackson_Wiki/wiki/Docker-Swarm)  
 * [Docker and Kubernetes]()  
 * [Docker Workflows for Data Science](https://github.com/BKJackson/BKJackson_Wiki/wiki/Docker-Workflows-for-Data-Science)  
 * [Docker Containers: Mounting Volumes and Databases]()  
@@ -57,8 +57,6 @@ echo $welcome;
 ### Docker & Python  
 [Dockerized development environments for Python](https://www.youtube.com/watch?v=99d0O2AitLk) - Niall Byrne  
    
-### Docker Swarm   
-[Docker Swarm Mode Walkthrough](https://www.youtube.com/watch?v=KC4Ad1DS8xU)   
 
 ### Articles  
 [What is Docker? Docker containers explained](https://www.infoworld.com/article/3204171/docker/what-is-docker-docker-containers-explained.html) - Sept. 6, 2018  
