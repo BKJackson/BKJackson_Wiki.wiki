@@ -1,6 +1,7 @@
 
 #### Docker Entrypoint   
 Entrypoint sets the command and parameters that will be executed first when a container is run.  
+Any command line arguments passed to ```docker run <image>``` will be appended to the entrypoint command, and will override all elements specified using ```CMD```. 
 [How to use Entrypoint with Docker and Docker Compose](https://medium.com/the-code-review/how-to-use-entrypoint-with-docker-and-docker-compose-1c2062aa17a2)  
 
 #### Mounting directories  
