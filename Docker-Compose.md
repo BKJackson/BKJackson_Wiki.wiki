@@ -1,3 +1,10 @@
+## How Docker Compose Works  
+1. use yaml files to configure application services (```docker-compose.yaml```)  
+2. can start all the services with a single command (```docker-compose up```)  
+3. can stop all the service with a single command (```docker-compose down```)  
+4. able to scale up the specific services when required.  
+5. works in all environments: production, staging, development, testing, as well as CI workflows  
+
 
 Docker Compose aggregates individual docker containers and can set dependencies.  
 
