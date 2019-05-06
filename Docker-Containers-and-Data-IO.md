@@ -7,6 +7,7 @@ Any command line arguments passed to ```docker run <image>``` will be appended t
 ### Dockerfile ENTRYPOINT instruction syntax:  
 Use capital letters for ENTRYPOINT.  
 #### If you need shell processing features, use:  
+But note that this prevents any CMD or run command line arguments from being used. Also, since sh -c does not pass signals, the executable will not be the container's PID 1 and so will not receive Unix signals such as a SIGTERM from docker stop <container>.  
 ```
 ENTRYPOINT ["sh", "-c", "echo $HOME"]  
 ```  
