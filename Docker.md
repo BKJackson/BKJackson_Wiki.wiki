@@ -54,19 +54,24 @@ echo $welcome;
 ?>  
 ```  
 
-#### dockviz - for visualizing docker containers  
-[dockviz](https://github.com/justone/dockviz) - github page      
-
 ### Docker & Python  
 [Dockerized development environments for Python](https://www.youtube.com/watch?v=99d0O2AitLk) - Niall Byrne  
    
-### Docker Compose & Swarm   
+### Docker Swarm   
 [Docker Swarm Mode Walkthrough](https://www.youtube.com/watch?v=KC4Ad1DS8xU)   
 
 ### Articles  
+[What is Docker? Docker containers explained](https://www.infoworld.com/article/3204171/docker/what-is-docker-docker-containers-explained.html) - Sept. 6, 2018  
+
+### Docker Pipelines and Related Tools  
 [jupyter-repo2docker](https://repo2docker.readthedocs.io/en/latest/) a tool to build, run, and push Docker images from source code repositories that run via a Jupyter server  
 
 [Creating a CI/CD pipeline with Azure Pipelines and Google Kubernetes Engine](https://cloud.google.com/solutions/creating-cicd-pipeline-vsts-kubernetes-engine) - In this tutorial, you learn how to use Azure Pipelines (previously called Visual Studio Team Services), Google Kubernetes Engine (GKE), and Container Registry to create a continuous integration/continuous deployment (CI/CD) pipeline. The tutorial uses the ASP.NET MusicStore web application, which is based on ASP.NET Core.     
+ 
+[How to deploy code into Docker containers automatically using Jenkins](https://www.youtube.com/watch?v=iMPUUROWI84)  
+
+dockviz - for visualizing docker containers, useful for showing dependencies  
+[dockviz](https://github.com/justone/dockviz) - github page      
 
 
 #### Docker Containers  
@@ -112,9 +117,4 @@ That doesn’t mean taking a given application and sticking it into a container 
 #### Containers and databases  
 The Microservice architecture pattern significantly impacts the relationship between the application and the database. Instead of sharing a single database schema with other services, each service has its own database schema. On the one hand, this approach is at odds with the idea of an enterprise-wide data model. Also, it often results in duplication of some data. However, having a database schema per service is essential if you want to benefit from microservices, because it ensures loose coupling. Each of the services has its own database. Moreover, a service can use a type of database that is best suited to its needs, the so-called polyglot persistence architecture. [Source](https://articles.microservices.com/monolithic-vs-microservices-architecture-5c4848858f59)  
 
-#### Articles  
-[What is Docker? Docker containers explained](https://www.infoworld.com/article/3204171/docker/what-is-docker-docker-containers-explained.html) - Sept. 6, 2018  
-
-## Jenkins  
-[How to deploy code into Docker containers automatically using Jenkins](https://www.youtube.com/watch?v=iMPUUROWI84)  
   
