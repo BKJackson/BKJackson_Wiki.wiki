@@ -2,7 +2,7 @@
 
 * [Flask-RESTful Docs](https://flask-restful.readthedocs.io/en/latest/) - Flask-RESTful is an extension for Flask that adds support for quickly building REST APIs. It is a lightweight abstraction that works with your existing ORM/libraries.   
 [Quickstart: A minimal Flask-RESTful API ](https://flask-restful.readthedocs.io/en/latest/quickstart.html)  
-* [Dockerize Your Flask Application](https://medium.com/@tasnuva2606/dockerize-flask-app-4998a378a6aa)   
+* [Dockerize Your Flask Application](https://medium.com/@tasnuva2606/dockerize-flask-app-4998a378a6aa) - Apr 8, 2019   
 
 ## Flask docs  
 [Flask](http://flask.pocoo.org) - pocoo.org Flask docs main page  
