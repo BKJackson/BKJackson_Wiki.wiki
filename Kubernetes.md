@@ -3,6 +3,8 @@
 #### Articles  
 [What is Kubernetes? Container orchestration explained](https://www.infoworld.com/article/3268073/kubernetes/what-is-kubernetes-container-orchestration-explained.html) - How the Kubernetes open source project from Google makes containerized applications astonishingly easy to deploy, scale, and manage (Apr. 4, 2018)   
 [Kubeflow pipelines](https://github.com/kubeflow/pipelines) - Kubeflow is a machine learning (ML) toolkit that is dedicated to making deployments of ML workflows on Kubernetes simple, portable, and scalable.    
+[How to create and deploy a Kubeflow Machine Learning Pipeline (Part 1)](https://towardsdatascience.com/how-to-create-and-deploy-a-kubeflow-machine-learning-pipeline-part-1-efea7a4b650f)   
+
 
 #### On the Need for Container Orchestration  
 Containers are so lightweight and flexible, they have given rise to new application architectures. The new approach is to package the different services that constitute an application into separate containers, and to deploy those containers across a cluster of physical or virtual machines. This gives rise to the need for **container orchestration—a tool that automates the deployment, management, scaling, networking, and availability of container-based applications.**  
