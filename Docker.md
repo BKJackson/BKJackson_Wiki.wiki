@@ -26,6 +26,7 @@ RMI a container image (delete image)
 
 
 #### Basic Docker commands  
+List available images: ```docker images```  
 Run a container: ```docker run <IMAGE>```  
 Restart a container: ```docker restart <CONTAINER>```  
 List Docker containers: ```docker ps```  
