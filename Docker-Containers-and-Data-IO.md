@@ -33,7 +33,12 @@ entrypoint:
     - memory_limit=-1
     - vendor/bin/phpunit  
 ```
+#### override entrypoint instructions at runtime with the --entrypoint flag  
+```
+docker run --entrypoint  
 
+docker-compose run --entrypoint  
+```
 
 ### Mounting directories  
 [Mount host directory with a symbolic link inside in docker container
