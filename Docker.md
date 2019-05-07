@@ -41,6 +41,12 @@ asyncio is used as a foundation for multiple Python asynchronous frameworks that
 
 asyncio is often a perfect fit for IO-bound and high-level structured network code.  
 
+[Developing with asyncio](https://docs.python.org/3/library/asyncio-dev.html) - Tips  
+- Debug Mode - several ways to enable debug mode  
+- Concurrency Multithreading  
+
+   
+
 #### Read Dockerfile and hello file from subdirectories
 ```
 mkdir -p dockerfiles context
