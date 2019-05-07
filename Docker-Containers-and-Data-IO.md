@@ -14,7 +14,8 @@ docker-compose.yml:
 ```  
 .env:  
 ```
-
+WEB_APP_PATH=./this/app
+WEB_DESTINATION_PATH=/app
 ```
 
 ## Docker Entrypoint   
