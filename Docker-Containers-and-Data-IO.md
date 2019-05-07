@@ -2,6 +2,16 @@
 ## Mounting data storage locations
 [Define named volume with host mount in the docker compose file](http://blog.code4hire.com/2018/06/define-named-volume-with-host-mount-in-the-docker-compose-file/) - example of how to specify .env variables in docker-compose.yml files    
 
+#### Example of using .env variables for mounted volumes  
+```
+  web_app_cli:
+    image: code4hire/dev-images:php-7.2-cli
+    hostname: "web_app_cli"
+    working_dir: ${WEB_DESTINATION_PATH}
+    volumes:
+      - ${WEB_APP_PATH}:${WEB_DESTINATION_PATH}
+```  
+
 ## Docker Entrypoint   
 Entrypoint sets the command and parameters that will be executed first when a container is run.  
 Any command line arguments passed to ```docker run <image>``` will be appended to the entrypoint command, and will override all elements specified using ```CMD```. 
