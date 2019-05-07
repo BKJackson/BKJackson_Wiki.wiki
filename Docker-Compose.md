@@ -13,3 +13,4 @@ Docker Compose aggregates individual docker containers and can set dependencies.
 [“What, Why, How” Docker Compose?](https://medium.com/faun/what-why-how-docker-compose-482e8aa021b) - Apr 29, 2019
 "Docker compose is a simple yet powerful tool that is used to run multiple containers as a single service."     
 [Getting Started with Docker Compose (Official Docs)](https://docs.docker.com/compose/gettingstarted/)  
+[Define named volume with host mount in the docker compose file](http://blog.code4hire.com/2018/06/define-named-volume-with-host-mount-in-the-docker-compose-file/) - example of how to specify .env variables in docker-compose.yml files  
