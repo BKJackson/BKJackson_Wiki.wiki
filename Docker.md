@@ -46,6 +46,7 @@ asyncio is often a perfect fit for IO-bound and high-level structured network co
 - Concurrency Multithreading  
 
 [Using asyncio.gather to process things in parallel](https://docs.python.org/3/library/asyncio-task.html#asyncio-example-gather)  
+[Shielding a task from cancellation](https://docs.python.org/3/library/asyncio-task.html#shielding-from-cancellation)  
 
 
 #### Read Dockerfile and hello file from subdirectories
