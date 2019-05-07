@@ -5,6 +5,7 @@
 [Best Practices for Operating Containers](https://cloud.google.com/solutions/best-practices-for-operating-containers)   
 [Best practices for building containers](https://cloud.google.com/solutions/best-practices-for-building-containers)  
 [6 Docker Basics You Should Completely Grasp When Getting Started](https://vsupalov.com/6-docker-basics/) - July 13, 2017     
+[Overcoming Docker's Mutable Image Tags](https://renovatebot.com/blog/docker-mutable-tags)  
 
 #### Notes from [Best practices for building containers](https://cloud.google.com/solutions/best-practices-for-building-containers) - Article from Google Cloud site  
 
