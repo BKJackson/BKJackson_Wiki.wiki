@@ -34,6 +34,9 @@ List Docker containers: ```docker ps```
 View container logs: ```docker logs <CONTAINER>```  
 Inspect a docker container: ```docker inspect <CONTAINER>```  
   
+#### Networking 
+[Networking and Interprocess Communication](https://docs.python.org/3/library/ipc.html) - modules available in the Python standard library    
+
 #### Asynchronous I/O  
 [```asyncio```](https://docs.python.org/3/library/asyncio.html) - A library to write concurrent code using the async/await syntax.  
 
