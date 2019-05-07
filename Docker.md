@@ -34,6 +34,12 @@ List Docker containers: ```docker ps```
 View container logs: ```docker logs <CONTAINER>```  
 Inspect a docker container: ```docker inspect <CONTAINER>```  
   
+#### Asynchronous I/O  
+[```asyncio```](https://docs.python.org/3/library/asyncio.html) - A library to write concurrent code using the async/await syntax.  
+
+asyncio is used as a foundation for multiple Python asynchronous frameworks that provide high-performance network and web-servers, database connection libraries, distributed task queues, etc.  
+
+asyncio is often a perfect fit for IO-bound and high-level structured network code.  
 
 #### Read Dockerfile and hello file from subdirectories
 ```
