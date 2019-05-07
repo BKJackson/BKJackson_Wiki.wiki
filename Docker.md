@@ -45,7 +45,8 @@ asyncio is often a perfect fit for IO-bound and high-level structured network co
 - Debug Mode - several ways to enable debug mode  
 - Concurrency Multithreading  
 
-   
+[Using asyncio.gather to process things in parallel](https://docs.python.org/3/library/asyncio-task.html#asyncio-example-gather)  
+
 
 #### Read Dockerfile and hello file from subdirectories
 ```
