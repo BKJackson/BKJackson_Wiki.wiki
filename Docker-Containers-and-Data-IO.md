@@ -1,4 +1,7 @@
 
+## Mounting data storage locations
+[Define named volume with host mount in the docker compose file](http://blog.code4hire.com/2018/06/define-named-volume-with-host-mount-in-the-docker-compose-file/) - example of how to specify .env variables in docker-compose.yml files    
+
 ## Docker Entrypoint   
 Entrypoint sets the command and parameters that will be executed first when a container is run.  
 Any command line arguments passed to ```docker run <image>``` will be appended to the entrypoint command, and will override all elements specified using ```CMD```. 
