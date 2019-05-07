@@ -49,3 +49,5 @@ docker-compose run --entrypoint
 -v /home/test/:/home/test -v /mnt/mountedfile:/mnt/mountedfile  
 ```
   
+### Shared drives are needed for data outside of /Users   
+If your project is outside of the Users directory (cd ~), then you need to share the drive or location of the Dockerfile and volume you are using. If you get runtime errors indicating an application file is not found, a volume mount is denied, or a service cannot start, try enabling file or drive sharing. Volume mounting requires shared drives for projects that live outside of C:\Users (Windows) or /Users (Mac), and is required for any project on Docker Desktop for Windows that uses Linux containers. For more information, see Shared Drives on Docker Desktop for Windows, File sharing on Docker for Mac, and the general examples on how to Manage data in containers. [Source](https://docs.docker.com/compose/gettingstarted/)  
