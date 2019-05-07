@@ -1,0 +1,1 @@
+[Creating and Using Docker images in development and production](https://vsupalov.com/dockerfile-in-production-docker-image-in-dev/)  
