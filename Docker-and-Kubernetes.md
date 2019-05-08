@@ -1,0 +1,1 @@
+[Using Docker and Kubernetes to Simplify Machine Learning](https://www.youtube.com/watch?v=Vj47UYh2lA0)     
