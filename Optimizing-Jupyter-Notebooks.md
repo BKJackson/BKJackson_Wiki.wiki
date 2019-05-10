@@ -1,3 +1,14 @@
+#### Clear output of notebook from the command line  
+Clear current notebook:  
+```
+jupyter nbconvert --ClearOutputPreprocessor.enabled=True --inplace Notebook.ipynb  
+```  
+Clear other output notebook called NotebookNoOut.ipynb:  
+```  
+jupyter nbconvert --ClearOutputPreprocessor.enabled=True \
+  --to notebook --output=NotebookNoOut Notebook.ipynb
+```   
+
 ### Tutorials & Videos   
 [Jupyter Notebooks and Production Data Science Workflows](https://www.youtube.com/watch?v=gM1XMu3BOps)  
 
