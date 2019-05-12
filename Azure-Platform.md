@@ -5,7 +5,7 @@
 [Using Docker Compose with Azure](https://docs.microsoft.com/en-us/azure/devops/pipelines/languages/docker?view=azure-devops)  
 [Deploy to an Azure Web App for Containers](https://docs.microsoft.com/en-us/azure/devops/pipelines/apps/cd/deploy-docker-webapp?view=azure-devops)  
 [Running a self-hosted agent in Docker](https://docs.microsoft.com/en-us/azure/devops/pipelines/agents/docker?view=azure-devops)   
-[Azure Pipelines agents](https://docs.microsoft.com/en-us/azure/devops/pipelines/agents/agents?view=azure-devops)  
+[Azure Pipelines agents](https://docs.microsoft.com/en-us/azure/devops/pipelines/agents/agents?view=azure-devops) - To build your code or deploy your software using Azure Pipelines you need at least one agent.    
 
 ## Azure VMs tips  
   
