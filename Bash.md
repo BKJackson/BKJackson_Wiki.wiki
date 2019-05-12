@@ -22,6 +22,11 @@ Compound expressions: &&, !!
     # Print list of files with .txt extension
     ls -l | grep "\.txt" 
 
+#### Combining parameters  
+
+    # Find files with .ipynb extension and not .* files (such as the .ipynb_checkpoints)    
+    find . -type f \( -iname "*.ipynb" ! -iname ".*" \)
+
 #### Expansion parameters
 Many types of expansion parameters exist. See "info bash."   
  
