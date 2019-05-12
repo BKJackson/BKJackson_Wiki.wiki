@@ -4,7 +4,7 @@
 [Pushing docker images to Azure Container Registry](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-get-started-portal#push-image-to-registry)  
 [Using Docker Compose with Azure](https://docs.microsoft.com/en-us/azure/devops/pipelines/languages/docker?view=azure-devops)  
 [Deploy to an Azure Web App for Containers](https://docs.microsoft.com/en-us/azure/devops/pipelines/apps/cd/deploy-docker-webapp?view=azure-devops)  
-
+[Running a self-hosted agent in Docker](https://docs.microsoft.com/en-us/azure/devops/pipelines/agents/docker?view=azure-devops)   
 
 ## Azure VMs tips  
   
