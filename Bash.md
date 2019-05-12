@@ -1,7 +1,7 @@
 #### Bash Tutorials (#!/bin/bash)
 [Learn Bash in Y Minutes](https://learnxinyminutes.com/docs/bash/)   
 [How to Create and Use Bash Scripts](https://www.taniarascia.com/how-to-create-and-use-bash-scripts/)  
-
+[Find command exclude ignore examples](https://www.cyberciti.biz/faq/find-command-exclude-ignore-files/)  
 
 #### Bash Conditionals
 To compare strings use: =, !=, <, >  
