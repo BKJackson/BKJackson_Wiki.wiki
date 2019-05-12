@@ -24,7 +24,7 @@ Death:
 RM (delete) a stopped container  
 Extinction:    
 RMI a container image (delete image)  
-
+[How To Remove Docker Containers, Images, Volumes, and Networks](https://linuxize.com/post/how-to-remove-docker-images-containers-volumes-and-networks/)  
 
 #### Basic Docker commands  
 List available images: ```docker images```  
