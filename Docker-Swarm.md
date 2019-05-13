@@ -8,3 +8,7 @@ To deploy an application image when Docker Engine is in swarm mode, you create a
 
 ### Docker swarm nodes  
 [How nodes work in swarm mode](https://docs.docker.com/engine/swarm/how-swarm-mode-works/nodes/)  
+
+Manager nodes: Manager nodes handle cluster management tasks.   
+
+Worker nodes: Worker nodes are also instances of Docker Engine whose sole purpose is to execute containers.   
