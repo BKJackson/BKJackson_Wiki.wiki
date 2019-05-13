@@ -33,6 +33,7 @@ Restart a container: ```docker restart <CONTAINER>```
 List Docker containers: ```docker ps```  
 View container logs: ```docker logs <CONTAINER>```  
 Inspect a docker container: ```docker inspect <CONTAINER>```  
+SSH into a docker container: ```docker exec -it <CONTAINER> /bin/bash```  
   
 #### Execute a command in a Docker container  
 use ```docker ps``` to get the container name  
