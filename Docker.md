@@ -34,6 +34,13 @@ List Docker containers: ```docker ps```
 View container logs: ```docker logs <CONTAINER>```  
 Inspect a docker container: ```docker inspect <CONTAINER>```  
   
+#### Execute a command in a Docker container  
+use ```docker ps``` to get the container name  
+```
+docker exec -it <container name> <command>   
+```  
+
+
 #### YAML tips  
 [Online YAML Parser](http://yaml-online-parser.appspot.com)  
 
