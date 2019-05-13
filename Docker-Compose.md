@@ -1,3 +1,5 @@
+Docker Compose aggregates individual docker containers and can set dependencies.  
+
 ## How Docker Compose Works  
 1. use yaml files to configure application services (```docker-compose.yaml```)  
 2. can start all the services with a single command (```docker-compose up```)  
@@ -5,8 +7,10 @@
 4. able to scale up the specific services when required    
 5. works in all environments: production, staging, development, testing, as well as CI workflows  
 
-
-Docker Compose aggregates individual docker containers and can set dependencies.  
+#### To run a series of commands in a docker container with docker-compose  
+```
+docker-compose run <name in yml> sh -c '<command 1> && <command 2> && <command 3>'  
+``` 
 
 # Tutorials     
 [Docker Compose in 12 Minutes](https://www.youtube.com/watch?v=Qw9zlE3t8Ko) - Simple example, includes flask and flask_restful api examples.   
