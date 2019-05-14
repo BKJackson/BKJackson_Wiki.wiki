@@ -25,3 +25,5 @@ for code in default_exceptions.keys():
   app.register_error_handler(code, json_errorhandler)  
 ```  
 
+### Flask Error Handling Docs  
+[Application Error Handling](http://flask.pocoo.org/docs/1.0/errorhandling/) - Applications fail, servers fail. Sooner or later you will see an exception in production. Even if your code is 100% correct, you will still see exceptions from time to time. Why? Because everything else involved will fail. Here are some situations where perfectly fine code can lead to server errors.     
