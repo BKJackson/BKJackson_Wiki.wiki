@@ -1,0 +1,27 @@
+
+#### Make a function that returns json for an error (instead of the usual HTML)  
+From [PYCON UK 2017: Recipes for Productionising Data Science APIs](https://www.youtube.com/watch?v=CCOC_ka-2v0) -  min 9:26   
+```
+from wekzeug.exceptions import HTTPException  
+
+def json_errorhandler(exception):  
+  if isinstance(exception, HTTPException):  
+    message = exception.description  
+    code = exception.code  
+  else:  
+    message = 'Internal server error'  
+    code = 500  
+  response = jsonify({  
+    'message': message,  
+    'error': True })
+  reponse.status_code = code
+  return response  
+```  
+Then register the function as the error handler:  
+```  
+from werkzeug.exceptions import default_exceptions  
+
+for code in default_exceptions.keys():  
+  app.register_error_handler(code, json_errorhandler)  
+```  
+
