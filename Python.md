@@ -141,6 +141,7 @@ If you import a module, let's say "import xyz", the interpreter searches for thi
 [Python Decorators: Syntactic Artificial Sweetener](https://nullprogram.com/blog/2019/03/08/) - From Chris Wellons, Null Program, 3/8/2019  
 
 #### Learning Programming with Python
+[A primer on *args, **kwargs, decorators for Data Scientists](https://towardsdatascience.com/a-primer-on-args-kwargs-decorators-for-data-scientists-bb8129e756a7)    
 [The Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)  
 [Porting Python 2 code to Python 3](http://www.diveintopython3.net/porting-code-to-python-3-with-2to3.html) Includes handy, easy-to-skim tables with equivalent Python 2 and 3 commands.  
 [Automate the Boring Stuff with Python](https://automatetheboringstuff.com)   
