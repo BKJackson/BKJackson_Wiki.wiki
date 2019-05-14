@@ -1,3 +1,6 @@
+Subpages:  
+* [Flask Error Handling]()
+
 "Flask is an awesome Python web micro-framework" @konukoii  
 
 * [Flask-RESTful Docs](https://flask-restful.readthedocs.io/en/latest/) - Flask-RESTful is an extension for Flask that adds support for quickly building REST APIs. It is a lightweight abstraction that works with your existing ORM/libraries.   
