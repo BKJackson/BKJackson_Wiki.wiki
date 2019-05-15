@@ -3,6 +3,7 @@
 [How to Create and Use Bash Scripts](https://www.taniarascia.com/how-to-create-and-use-bash-scripts/)  
 [Find command exclude ignore examples](https://www.cyberciti.biz/faq/find-command-exclude-ignore-files/)  
 [How to call a shell script from another shell script](https://stackoverflow.com/questions/8352851/how-to-call-shell-script-from-another-shell-script)  
+[Linux Bash exit and Exit Codes](https://www.poftut.com/linux-bash-exit-and-exit-codes/)  
 
 #### Bash Conditionals
 To compare strings use: =, !=, <, >  
