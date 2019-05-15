@@ -161,6 +161,11 @@ Tell Git to use osxkeychain helper using the global credential.helper config:
     git submodule update --init --recursive  
 ```
 
+#### Git Hooks  
+What are Git hooks?   
+Git hooks are scripts that Git executes before or after events such as: commit, push, and receive. Git hooks are a built-in feature - no need to download anything. Git hooks are run locally.  
+[githooks.com](https://githooks.com) - the missing manual    
+
 #### Git Tips  
 [10 Git Commands You Should Know](https://towardsdatascience.com/10-git-commands-you-should-know-df54bea1595c) - Jeff Hale, Feb. 28, 2019  
 [Git tip: How to "merge" specific files from another branch](https://jasonrudolph.com/blog/2009/02/25/git-tip-how-to-merge-specific-files-from-another-branch/)  
