@@ -6,7 +6,10 @@ Subpages:
 ```
 ln -s <target_file> <symlinkname>  
 ```
-
+Remove symlink with unlink:  
+```
+unlink <symlinkname>  
+```
 
 ## Rsync  
 [Transfer files with Rsync](https://alysivji.github.io/rsync-guide.html)   
