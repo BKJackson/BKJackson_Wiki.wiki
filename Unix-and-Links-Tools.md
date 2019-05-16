@@ -2,6 +2,12 @@ Subpages:
 * [Bash](https://github.com/BKJackson/BKJackson_Wiki/wiki/Bash)  
 
 
+#### Symbolic links   
+```
+ln -s <target_file> <symlinkname>  
+```
+
+
 ## Rsync  
 [Transfer files with Rsync](https://alysivji.github.io/rsync-guide.html)   
 [Rsync (Remote Sync): 10 Practical Examples of Rsync Command in Linux](https://www.tecmint.com/rsync-local-remote-file-synchronization-commands/)  
