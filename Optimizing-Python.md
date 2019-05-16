@@ -2,6 +2,7 @@
 * [How to profile memory usage in Python](https://www.pluralsight.com/blog/tutorials/how-to-profile-memory-usage-in-python)  
 * [7 tips to Time Python scripts and control Memory & CPU usage](http://www.marinamele.com/7-tips-to-time-python-scripts-and-control-memory-and-cpu-usage)  
 * [memory_profiler Docs](https://pypi.org/project/memory-profiler/)  
+* [Pytorch vs numpy](https://medium.com/python-pandemonium/how-pytorch-will-replace-numpy-2df48427f56d) - how pytorch will replace numpy  
 
 ### Optimizing .py Files  
 * [Profiling and reducing memory consumption in Python](https://vknight.org/unpeudemath/python/2016/09/26/Profiling-and-reducing-memory-consumption-in-python.html)  
