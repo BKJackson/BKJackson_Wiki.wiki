@@ -13,6 +13,16 @@
 * [Python and Fortran](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-and-Fortran)  
 
 
+#### Accessing Documentation for Python Functions  
+```
+help(pickle.dump)    
+```  
+The ? only works in ipython, not python3:  
+```
+pickle.dump?  
+```
+
+
 #### Lambda functions  
 ```
 id = lambda nmodes, t: int((nmodes * t[0]) + t[1])  
