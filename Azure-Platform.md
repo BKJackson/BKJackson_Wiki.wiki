@@ -1,5 +1,8 @@
 
 ## Building and Deploying your Code with Azure Pipelines  
+[Enabling CI/CD for Machine Learning project with Azure Pipelines(https://www.azuredevopslabs.com/labs/vstsextend/aml/) - by Azure DevOps Labs, May 15, 2019     
+[How to bring your Data Science Project in production](https://towardsdatascience.com/how-to-bring-your-data-science-project-in-production-b36ae4c02b46) - Using Azure Databricks with Spark, Azure Machine Learning Service and Azure DevOps    
+[CI/CD with Azure Machine Learning service](https://docs.microsoft.com/en-us/azure/devops/pipelines/targets/azure-machine-learning?view=azure-devops) - Azure DevOps how-to-guide docs  
 [Building and Deploying your Code with Azure Pipelines](https://www.youtube.com/watch?v=NuYDAs3kNV8) - Video tutorial, 9 minutes  
 [Pushing docker images to Azure Container Registry](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-get-started-portal#push-image-to-registry)  
 [Using Docker Compose with Azure](https://docs.microsoft.com/en-us/azure/devops/pipelines/languages/docker?view=azure-devops)  
