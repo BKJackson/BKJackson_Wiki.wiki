@@ -21,7 +21,10 @@ The ? only works in ipython, not python3:
 ```
 pickle.dump?  
 ```
-
+To view the source code use ??. Does not work with builtin functions or methods, generally because the object is implemented in a language other than Python, such as C.
+```
+somefunction??
+```
 
 #### Lambda functions  
 ```
