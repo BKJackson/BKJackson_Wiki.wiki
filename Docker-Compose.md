@@ -12,6 +12,10 @@ Docker Compose aggregates individual docker containers and can set dependencies.
 docker-compose run <name in yml> sh -c '<command 1> && <command 2> && <command 3>'  
 ``` 
 
+#### YAML / YML tips  
+[PyYAML docs](https://pyyaml.org/wiki/PyYAMLDocumentation) - A YAML parser and emitter for Python.  Docs include tutorials and tips.  
+
+
 # Tutorials     
 [Docker Compose in 12 Minutes](https://www.youtube.com/watch?v=Qw9zlE3t8Ko) - Simple example, includes flask and flask_restful api examples.   
 [“What, Why, How” Docker Compose?](https://medium.com/faun/what-why-how-docker-compose-482e8aa021b) - Apr 29, 2019
