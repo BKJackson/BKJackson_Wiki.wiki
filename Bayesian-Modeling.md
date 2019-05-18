@@ -38,6 +38,10 @@ For all the usual reasons related to uncertainty, we need to move beyond logic, 
 [amidstoolbox for Dynamic Bayesian Networks](http://www.amidsttoolbox.com/documentation/0-6-1/examples-061/dbnetworks-061/): Example code in Java.  See arxiv paper by [Masegosa et al (2017)](https://arxiv.org/pdf/1707.02293.pdf).   
 [GeNIe Modeler](https://support.bayesfusion.com/docs/GeNIe/index.html?da_bns.html) - For creating Bayesian networks   
 
+#### Cholesky decomposition 
+Not positive definite problem:  
+["leading minor not positive definite" in Cholesky decomposition for lnprob calculation](https://github.com/iancze/Starfish/issues/26) - Some tips from a github issue page for Starfish  
+
 #### Probabilistic Soft Logic
 [Probabilistic Soft Logic](http://psl.umiacs.umd.edu/index.php) A machine learning framework for developing probabilistic models. PSL models are easy and fast: you can define them using a straightforward logical syntax and solve them with fast convex optimization. PSL has produced state-of-the-art results in many areas spanning natural language processing, social-network analysis, and computer vision. 
 
