@@ -4,6 +4,10 @@
 * [memory_profiler Docs](https://pypi.org/project/memory-profiler/)  
 * [Pytorch vs numpy](https://medium.com/python-pandemonium/how-pytorch-will-replace-numpy-2df48427f56d) - how pytorch will replace numpy  
 
+
+### Python multithreading the GIL  
+[Has the Python GIL been slain?](https://hackernoon.com/has-the-python-gil-been-slain-9440d28fa93d) - If you want truly concurrent code in CPython, you have to use multiple processes. See code examples in article.   
+
 ### Optimizing .py Files  
 * [Profiling and reducing memory consumption in Python](https://vknight.org/unpeudemath/python/2016/09/26/Profiling-and-reducing-memory-consumption-in-python.html)  
 * [Faster Python Programs - Measure, don't Guess](https://www.python-academy.com/download/europython2017/profiling.pdf)  
