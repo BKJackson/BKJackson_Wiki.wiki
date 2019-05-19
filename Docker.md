@@ -27,6 +27,7 @@ RMI a container image (delete image)
 [How To Remove Docker Containers, Images, Volumes, and Networks](https://linuxize.com/post/how-to-remove-docker-images-containers-volumes-and-networks/)  
 
 #### Basic Docker commands  
+Get help for a docker command: ```docker <COMMAND> --help```  
 List available images: ```docker images```  
 Run a container: ```docker run <IMAGE>```  
 Restart a container: ```docker restart <CONTAINER>```  
@@ -34,6 +35,7 @@ List Docker containers: ```docker ps```
 View container logs: ```docker logs <CONTAINER>```  
 Inspect a docker container: ```docker inspect <CONTAINER>```  
 SSH into a docker container: ```docker exec -it <CONTAINER> /bin/bash```  
+Create a new image from a container's changes: ```docker commit [OPTIONS] <CONTAINER> [REPOSITORY[:TAG]]```  
   
 #### Execute a command in a Docker container  
 use ```docker ps``` to get the container name  
