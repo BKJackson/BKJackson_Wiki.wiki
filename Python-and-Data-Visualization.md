@@ -4,7 +4,8 @@
 [(Way more than) 10 Plotting Libraries](http://www.xavierdupre.fr/app/jupytalk/helpsphinx/notebooks/10_plotting_libraries) Xavier Dupre. Includes python notebook, matplotlib, network maps/plots, ete3 for trees, reportlab for PDF, ggplot, missingno for missing values, bokeh for interactivity, plotly, mpdl3, Azure ML studio, how to wrap a javascript library.  
 [Creative tips and tricks for Matplotlib with examples] (http://www.labri.fr/perso/nrougier/teaching/matplotlib/matplotlib.html) By N. Rougier.  
 
-### ipyleaflet - A Jupyter / Leaflet bridge enabling interactive maps in the Jupyter notebook.  
+### ipyleaflet  
+A Jupyter / Leaflet bridge enabling interactive maps in the Jupyter notebook.  
 [ipyleaflet github](https://github.com/jupyter-widgets/ipyleaflet)
 
 ### Matplotlib
