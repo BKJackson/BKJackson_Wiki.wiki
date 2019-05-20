@@ -12,6 +12,14 @@ Docker Compose aggregates individual docker containers and can set dependencies.
 docker-compose run <name in yml> sh -c '<command 1> && <command 2> && <command 3>'  
 ``` 
 
+#### Docker compose for creating and destroying isolated testing environments  
+```
+$ docker-compose up -d
+$ ./run_tests
+$ docker-compose down  
+```  
+
+
 #### YAML / YML tips  
 [PyYAML docs](https://pyyaml.org/wiki/PyYAMLDocumentation) - A YAML parser and emitter for Python.  Docs include tutorials and tips.  
 
