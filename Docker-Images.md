@@ -1,1 +1,18 @@
+
+### Dockerfile tips   
+#### Installing a module directly from the git repo
+```
+RUN pip install git+git://github.com/Theano/Theano.git --upgrade --no-deps  
+```
+
+#### Installing with apt-get  
+Runs commands that you would type on the CLI on a Linux server.  
+```
+RUN apt-get update && \
+    apt-get install -y --not-install-recommends imagemagic && \
+    apt-get clean && \
+    rm -rf /var/lib/apt/lists/*  
+```  
+
+### Articles
 [Creating and Using Docker images in development and production](https://vsupalov.com/dockerfile-in-production-docker-image-in-dev/)  
