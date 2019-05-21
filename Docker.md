@@ -72,6 +72,15 @@ use ```docker ps``` to get the container name
 docker exec -it <container name> <command>   
 ```  
 
+#### Create a network to allow sharing between multiple containers
+```
+docker network create multiple
+
+# Create mysql container  
+docker run --rm -d --net multiple --name mul_mysql -e MYSQL_ROOT_PASSWORD='root' mysql:5.6
+
+
+```
 
 #### YAML tips  
 [Online YAML Parser](http://yaml-online-parser.appspot.com)  
