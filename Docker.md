@@ -56,8 +56,15 @@ docker run --rm -it -v $(pwd):/src python:3 python
 docker run --rm -it -v $(pwd):/src python:3 /bin/bash  
 ```
 
+#### See any containers running in the background  
+```
+docker container ls  
+```
 
-
+#### Stop a running container  
+```
+docker stop <CONTAINER NAME>  
+```
 
 #### Execute a command in a Docker container  
 use ```docker ps``` to get the container name  
