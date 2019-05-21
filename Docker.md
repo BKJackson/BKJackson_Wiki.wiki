@@ -36,7 +36,25 @@ View container logs: ```docker logs <CONTAINER>```
 Inspect a docker container: ```docker inspect <CONTAINER>```  
 SSH into a docker container: ```docker exec -it <CONTAINER> /bin/bash```  
 Create a new image from a container's changes: ```docker commit [OPTIONS] <CONTAINER> [REPOSITORY[:TAG]]```  
-  
+
+#### Run a file in a Docker container  
+```
+docker run --rm -v $(pwd):/src python:3 python /src/hello.py  
+```  
+
+#### Run python interpreter in a python container  
+```
+docker run --rm -it -v $(pwd):/src python:3 python  
+```
+
+#### Open a shell in the container  
+```
+docker run --rm -it -v $(pwd):/src python:3 /bin/bash  
+```
+
+
+
+
 #### Execute a command in a Docker container  
 use ```docker ps``` to get the container name  
 ```
