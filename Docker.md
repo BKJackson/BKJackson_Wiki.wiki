@@ -39,11 +39,14 @@ Create a new image from a container's changes: ```docker commit [OPTIONS] <CONTA
 
 #### Run a file in a Docker container  
 --rm means to Automatically remove the container when it exits  
+Pulls image from library/python and gives it tag "3" the first time this is executed.   
+-v mounts current working directory to /src.  
 ```
 docker run --rm -v $(pwd):/src python:3 python /src/hello.py  
 ```  
 
 #### Run python interpreter in a python container  
+-it makes it interactive.    
 ```
 docker run --rm -it -v $(pwd):/src python:3 python  
 ```
