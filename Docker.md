@@ -79,7 +79,8 @@ docker network create multiple
 # Create mysql container  
 docker run --rm -d --net multiple --name mul_mysql -e MYSQL_ROOT_PASSWORD='root' mysql:5.6
 
-
+# Create and open a terminal into a node.js container
+docker run --rm -it --net multiple --name mul_node node:8 /bin/bash 
 ```
 
 #### YAML tips  
