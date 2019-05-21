@@ -38,6 +38,7 @@ SSH into a docker container: ```docker exec -it <CONTAINER> /bin/bash```
 Create a new image from a container's changes: ```docker commit [OPTIONS] <CONTAINER> [REPOSITORY[:TAG]]```  
 
 #### Run a file in a Docker container  
+--rm means to Automatically remove the container when it exits  
 ```
 docker run --rm -v $(pwd):/src python:3 python /src/hello.py  
 ```  
