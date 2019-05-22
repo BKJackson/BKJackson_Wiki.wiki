@@ -83,6 +83,26 @@ docker run --rm -d --net multiple --name mul_mysql -e MYSQL_ROOT_PASSWORD='root'
 docker run --rm -it --net multiple --name mul_node node:8 /bin/bash 
 ```
 
+#### Create a network with docker compose  
+```
+version: '3'
+services: 
+  redis: 
+    container_name: exl_redis
+    image: redis:3.2.12
+    volumes:
+      - ./redis:/data
+    restart: always
+  mysql: 
+    container_name: exl_mysql
+    image: mysql:5.6
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+    volumes:
+      - ./mysql:/var/lib/mysql
+    restart: always
+```
+
 #### YAML tips  
 [Online YAML Parser](http://yaml-online-parser.appspot.com)  
 
