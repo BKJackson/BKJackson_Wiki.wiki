@@ -66,7 +66,7 @@ docker container ls
 docker stop <CONTAINER NAME>  
 ```
 
-#### Execute a command in a Docker container  
+#### Execute a command in a running Docker container  
 use ```docker ps``` to get the container name  
 ```
 docker exec -it <container name> <command>   
