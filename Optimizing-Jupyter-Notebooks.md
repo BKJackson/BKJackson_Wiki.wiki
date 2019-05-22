@@ -9,6 +9,11 @@ jupyter nbconvert --ClearOutputPreprocessor.enabled=True \
   --to notebook --output=NotebookNoOut Notebook.ipynb
 ```   
 
+#### Create default nbconvert config file  
+```
+jupyter nbconvert --generate-config
+```
+
 ### Tutorials & Videos   
 [Jupyter Notebooks and Production Data Science Workflows](https://www.youtube.com/watch?v=gM1XMu3BOps)  
 
