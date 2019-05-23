@@ -66,6 +66,11 @@ docker run --rm -it -v $(pwd):/src python:3 /bin/bash
 docker container ls  
 ```
 
+#### Execute an http request to a container URL  
+```
+curl http://127.0.0.1:1313
+```
+
 #### Stop a running container  
 ```
 docker stop <CONTAINER NAME>  
