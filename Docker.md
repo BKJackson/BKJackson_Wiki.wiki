@@ -45,6 +45,11 @@ Pulls image from library/python and gives it tag "3" the first time this is exec
 docker run --rm -v $(pwd):/src python:3 python /src/hello.py  
 ```  
 
+#### Start using a json config file 
+```
+docker-compose -f docker-compose.json up
+```
+
 #### Run python interpreter in a python container  
 -it makes it interactive.    
 ```
