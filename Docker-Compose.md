@@ -7,6 +7,11 @@ Docker Compose aggregates individual docker containers and can set dependencies.
 4. able to scale up the specific services when required    
 5. works in all environments: production, staging, development, testing, as well as CI workflows  
 
+#### View docker-compose.yml config for active container network  
+```
+docker-compose config  
+```
+
 #### To run a series of commands in a docker container with docker-compose  
 ```
 docker-compose run <name in yml> sh -c '<command 1> && <command 2> && <command 3>'  
