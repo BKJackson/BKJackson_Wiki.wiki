@@ -165,6 +165,7 @@ echo $welcome;
    
 
 ### Articles  
+[A Beginner Friendly Intro to Docker Containers, VMs, and Docker](https://www.freecodecamp.org/news/a-beginner-friendly-introduction-to-containers-vms-and-docker-79a9e3e119b/) - 3/4/2016    
 [What is Docker? Docker containers explained](https://www.infoworld.com/article/3204171/docker/what-is-docker-docker-containers-explained.html) - Sept. 6, 2018  
 [2 ways to SSH into a Docker container](https://linoxide.com/linux-how-to/ssh-docker-container/)  
 
