@@ -1,3 +1,5 @@
+#### Testing articles   
+[Don't let other people break your toys](https://github.com/drivendata/data-science-is-software/blob/master/notebooks/lectures/4.0-testing.ipynb) - from Data Science is Software   
 
 ## Pytest  
 [pytest](https://docs.pytest.org/en/latest/) - Helps you write better programs. The pytest framework makes it easy to write small tests, yet scales to support complex functional testing for applications and libraries.   
