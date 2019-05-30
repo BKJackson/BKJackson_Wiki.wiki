@@ -17,7 +17,7 @@
 #### Packaging and importing your local python modules  
 Three steps: 
 ```
-* put th e.py file in a separate folder  
+* put the .py file in a separate folder  
 * add an empty __init__.py file to the folder  
 * add that folder to the Python path with sys.path.append  
 ```
