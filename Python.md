@@ -17,6 +17,8 @@
 #### Setting and getting environment variables  
 Use the dotenv package, which allows you to easily store these variables in a file that is not in source control (as long as you keep the line .env in your .gitignore file!). You can then reference these variables as environment variables in your application with   
 ```os.environ.get('VARIABLE_NAME')```.
+View .env with  
+```print(open(os.path.join(PROJ_ROOT, '.env')).read())```  
 
 #### Packaging and importing your local python modules  
 Three steps: 
