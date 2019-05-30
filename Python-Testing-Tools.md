@@ -14,5 +14,15 @@ To run an existing unittest-style test suite using pytest, type:
 pytest tests
 ```  
 
+## Code Coverage  
+What are those tests getting up to? Sometimes you think you wrote test cases that cover anything that might be interesting. But, sometimes you're wrong.  
+
+coverage.py is an amazing tool for seeing what code gets executed when you run your test suite. You can run these commands to generate a code coverage report:  
+```
+coverage run --source src -m pytest
+coverage html
+coverage report
+```
+
 ## tox 
 [Pytest & tox good practices](https://docs.pytest.org/en/latest/goodpractices.html#tox)
