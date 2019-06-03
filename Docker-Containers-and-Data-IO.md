@@ -31,6 +31,8 @@ print(os.environ['PATH'])
 
 
 ## Mounting Azure blob store and SQL databases    
+[Install PowerShell (various versions)](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell?view=powershell-6#powershell-core)  
+
 #### Mount Azure blob store  
 [Mount an Azure file share in Azure Container Instances](https://docs.microsoft.com/en-us/azure/container-instances/container-instances-volume-azure-files) - Official Azure docs Nov. 2018  
 [Mounting Azure File Share As Volumes In Azure Containers - Step By Step Demo](https://www.c-sharpcorner.com/article/mounting-azure-file-share-as-volumes-in-azure-containers-step-by-step-demo/) - July 2018  
