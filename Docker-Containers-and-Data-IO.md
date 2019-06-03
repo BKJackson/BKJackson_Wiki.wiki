@@ -18,6 +18,18 @@ WEB_APP_PATH=./web/application
 WEB_DESTINATION_PATH=/application
 ```
 
+#### Articles on setting your environment variables  
+[How to set environment variables for your web apps (for SECRET_KEY etc)](https://help.pythonanywhere.com/pages/environment-variables-for-web-apps/)  
+
+#### Access all environment variables  
+```
+import os  
+print(os.environ)  
+print(os.environ['HOME'])  
+print(os.environ['PATH'])  
+```
+
+
 ## Mounting Azure blob store and SQL databases --- Azure docs and articles  
 #### Mount Azure blob store  
 [Mount an Azure file share in Azure Container Instances](https://docs.microsoft.com/en-us/azure/container-instances/container-instances-volume-azure-files) - Official Azure docs Nov. 2018  
