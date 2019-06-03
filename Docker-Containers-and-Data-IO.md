@@ -40,6 +40,8 @@ print(os.environ['PATH'])
 [Tutorial: Deploy a multi-container group using a Resource Manager template](https://docs.microsoft.com/en-us/azure/container-instances/container-instances-multi-container-group) - 4/2019  
 [Tutorial: Deploy a multi-container group using a YAML file](https://docs.microsoft.com/en-us/azure/container-instances/container-instances-multi-container-yaml) - 4/2019  
 
+[Azure File Storage as a Docker Plugin](https://jmaitrehenry.ca/2018/03/11/azure-file-storage-as-a-docker-plugin/)  
+
 [Docker Cloudstor for Azure persistent data volumes](https://docs.docker.com/docker-for-azure/persistent-data-volumes/) - Cloudstor is a modern volume plugin built by Docker. It comes pre-installed and pre-configured in Docker Swarms deployed on Docker for Azure.  
 
 #### Mount Azure SQL database  
