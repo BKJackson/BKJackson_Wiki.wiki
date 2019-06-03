@@ -30,13 +30,15 @@ print(os.environ['PATH'])
 ```
 
 
-## Mounting Azure blob store and SQL databases --- Azure docs and articles  
+## Mounting Azure blob store and SQL databases    
 #### Mount Azure blob store  
 [Mount an Azure file share in Azure Container Instances](https://docs.microsoft.com/en-us/azure/container-instances/container-instances-volume-azure-files) - Official Azure docs Nov. 2018  
 [Mounting Azure File Share As Volumes In Azure Containers - Step By Step Demo](https://www.c-sharpcorner.com/article/mounting-azure-file-share-as-volumes-in-azure-containers-step-by-step-demo/) - July 2018  
 [Docker Volume Driver for Azure File Storage](https://github.com/Azure/azurefile-dockervolumedriver) - 3 yrs old and deprecated, but has the early raw bits  
 [Tutorial: Deploy a multi-container group using a Resource Manager template](https://docs.microsoft.com/en-us/azure/container-instances/container-instances-multi-container-group) - 4/2019  
 [Tutorial: Deploy a multi-container group using a YAML file](https://docs.microsoft.com/en-us/azure/container-instances/container-instances-multi-container-yaml) - 4/2019  
+
+[Docker Cloudstor for Azure persistent data volumes](https://docs.docker.com/docker-for-azure/persistent-data-volumes/) - Cloudstor is a modern volume plugin built by Docker. It comes pre-installed and pre-configured in Docker Swarms deployed on Docker for Azure.  
 
 #### Mount Azure SQL database  
 [Quickstart: Run SQL Server container images with Docker](https://docs.microsoft.com/en-us/sql/linux/quickstart-install-connect-docker?view=sql-server-2017&pivots=cs1-bash) - 5/13/2019, In this quickstart, you use Docker to pull and run the SQL Server 2017 container image, mssql-server-linux. Then connect with sqlcmd to create your first database and run queries.    
