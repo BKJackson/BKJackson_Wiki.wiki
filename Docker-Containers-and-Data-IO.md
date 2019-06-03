@@ -18,10 +18,13 @@ WEB_APP_PATH=./web/application
 WEB_DESTINATION_PATH=/application
 ```
 
-#### Azure articles  
+#### Azure docs and articles  
 [Mount an Azure file share in Azure Container Instances](https://docs.microsoft.com/en-us/azure/container-instances/container-instances-volume-azure-files) - Official Azure docs Nov. 2018  
 [Mounting Azure File Share As Volumes In Azure Containers - Step By Step Demo](https://www.c-sharpcorner.com/article/mounting-azure-file-share-as-volumes-in-azure-containers-step-by-step-demo/) - July 2018  
 [Docker Volume Driver for Azure File Storage](https://github.com/Azure/azurefile-dockervolumedriver) - 3 yrs old and deprecated, but has the early raw bits  
+[Tutorial: Deploy a multi-container group using a Resource Manager template](https://docs.microsoft.com/en-us/azure/container-instances/container-instances-multi-container-group) - 4/2019  
+[Tutorial: Deploy a multi-container group using a YAML file](https://docs.microsoft.com/en-us/azure/container-instances/container-instances-multi-container-yaml) - 4/2019  
+
 
 ## Docker Entrypoint   
 Entrypoint sets the command and parameters that will be executed first when a container is run.  
