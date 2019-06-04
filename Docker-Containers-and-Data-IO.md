@@ -40,7 +40,10 @@ print(os.environ['PATH'])
 [Tutorial: Deploy a multi-container group using a Resource Manager template](https://docs.microsoft.com/en-us/azure/container-instances/container-instances-multi-container-group) - 4/2019  
 [Tutorial: Deploy a multi-container group using a YAML file](https://docs.microsoft.com/en-us/azure/container-instances/container-instances-multi-container-yaml) - 4/2019  
 [Configuring Azure Blob Storage for Integrated Docker Registry](https://docs.okd.io/1.5/install_config/storage_examples/azure_blob_docker_registry_example.html)  
+
+#### Connecting to Azure storage emulator  
 [Azure Storage emulator for development and testing](https://docs.microsoft.com/en-us/azure/storage/common/storage-use-emulator) - 8/9/2018   
+[Connecting to Azure Storage Emulator in a Docker container from another container?](https://stackoverflow.com/questions/49268916/connecting-to-azure-storage-emulator-in-a-docker-container-from-another-containe?rq=1) - StackOverflow question - unanswered btw   
 
 #### Azure File - Note: Azure Files are not Azure Blobs!    
 [Azure File Storage as a Docker Plugin](https://jmaitrehenry.ca/2018/03/11/azure-file-storage-as-a-docker-plugin/) Azure File is a Docker Volume Driver which uses Azure File Storage to mount file shares on the cloud to Docker containers as volumes. It uses network file sharing (SMB/CIFS protocols) capabilities of Azure File Storage.   
