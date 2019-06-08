@@ -31,3 +31,5 @@
 16. [Cookiecutter for Machine Learning](https://github.com/BKJackson/BKJackson_Wiki/wiki/Cookiecutter-for-Machine-Learning)   
 
 17. [Unix and Linux](https://github.com/BKJackson/BKJackson_Wiki/wiki/Unix-and-Links-Tools)   
+
+18. [Dask]()    
