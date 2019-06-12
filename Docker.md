@@ -40,6 +40,7 @@ View container logs: ```docker logs <CONTAINER>```
 Inspect a docker container: ```docker inspect <CONTAINER>```  
 SSH into a docker container: ```docker exec -it <CONTAINER> /bin/bash```  
 Create a new image from a container's changes: ```docker commit [OPTIONS] <CONTAINER> [REPOSITORY[:TAG]]```  
+Get info about existing Docker installation: ```docker info```  
 
 #### Run a file in a Docker container  
 --rm means to Automatically remove the container when it exits  
