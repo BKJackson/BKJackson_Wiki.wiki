@@ -194,6 +194,7 @@ If you import a module, let's say "import xyz", the interpreter searches for thi
 [Python Decorators](http://www.scipy-lectures.org/advanced/advanced_python/#decorators)  
 
 #### Python Packages, Projects, and Open Source
+[Current State of Python Packaging - 2019](https://stefanoborini.com/current-status-of-python-packaging/) - April 26, 2019  
 [How To Package Your Python Code](https://python-packaging.readthedocs.org/en/latest/) Hello, world! level tutorial.    
 [Python Boilerplate Template](https://pypi.python.org/pypi/python_boilerplate_template)   
 [Open Sourcing a Python Project the Right Way](https://jeffknupp.com/blog/2013/08/16/open-sourcing-a-python-project-the-right-way/) Jeff Knupp  
