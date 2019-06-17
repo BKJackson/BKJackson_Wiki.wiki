@@ -168,6 +168,7 @@ Git hooks are scripts that Git executes before or after events such as: commit, 
 [Autohook](https://github.com/nkantar/Autohook) - Autohook is a very, very small Git hook manager with focus on automation.   
 
 #### Git Tips  
+[A collection of useful .gitignore templates](https://github.com/github/gitignore)    
 [10 Git Commands You Should Know](https://towardsdatascience.com/10-git-commands-you-should-know-df54bea1595c) - Jeff Hale, Feb. 28, 2019  
 [Git tip: How to "merge" specific files from another branch](https://jasonrudolph.com/blog/2009/02/25/git-tip-how-to-merge-specific-files-from-another-branch/)  
 [GitHub Forking Workflow](https://gist.github.com/Chaser324/ce0505fbed06b947d962)  
@@ -195,6 +196,7 @@ Git hooks are scripts that Git executes before or after events such as: commit, 
 [Learn GitHub.com](http://learn.github.com)   
 
 #### Tutorials & Courses   
+[Introduction to Git and GitHub for Python Developers](https://realpython.com/python-git-github-intro/#gitignore)  
 [MIT Git Intro](http://fab.cba.mit.edu/classes/MAS.863/doc/tutorials/version_control/index.html) Dhruv Jain   
 [Version Control with Git](http://swcarpentry.github.io/git-novice/) From Software Carpentry (~3 hour lesson plan)     
 [A git Primer](https://danielmiessler.com/study/git/) Daniel Miessler    
