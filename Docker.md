@@ -167,9 +167,12 @@ echo $welcome;
    
 
 ### Articles  
+
+#### Docker Tutorials and Training
 [A Beginner Friendly Intro to Docker Containers, VMs, and Docker](https://www.freecodecamp.org/news/a-beginner-friendly-introduction-to-containers-vms-and-docker-79a9e3e119b/) - 3/4/2016    
 [What is Docker? Docker containers explained](https://www.infoworld.com/article/3204171/docker/what-is-docker-docker-containers-explained.html) - Sept. 6, 2018  
 [2 ways to SSH into a Docker container](https://linoxide.com/linux-how-to/ssh-docker-container/)  
+[Training: Play with Docker](https://training.play-with-docker.com) - an online "classroom" for learning docker    
 
 ### Docker Pipelines and Related Tools  
 [DevTools](http://phase2.github.io/devtools/) - Easy containerized development environments based on Docker      
