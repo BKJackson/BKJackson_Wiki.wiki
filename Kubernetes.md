@@ -6,6 +6,7 @@
 [How to create and deploy a Kubeflow Machine Learning Pipeline (Part 1)](https://towardsdatascience.com/how-to-create-and-deploy-a-kubeflow-machine-learning-pipeline-part-1-efea7a4b650f)   
 
 #### Kubernetes horror stories  
+[Kubernetes fails: 3 ways to kill your clusters](https://techbeacon.com/enterprise-it/kubernetes-fails-3-ways-kill-your-clusters) - 5/6/2019     
 [Kubernetes Failure Stories](https://srcco.de/posts/kubernetes-failure-stories.html) - 1/20/2019  
 [101 Ways to Crash Your Cluster](https://www.youtube.com/watch?v=xZO9nx6GBu0) - Nordstrom, 12/15/2017  
 
