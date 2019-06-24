@@ -1,3 +1,6 @@
+### Helpful image tools    
+[dive](https://github.com/wagoodman/dive) - A tool for exploring a docker image, layer contents, and discovering ways to shrink your Docker image size.  
+
 
 ### Dockerfile tips   
 #### Installing a module directly from the git repo
