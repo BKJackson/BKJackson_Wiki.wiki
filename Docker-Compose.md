@@ -34,6 +34,10 @@ $ ./run_tests
 $ docker-compose down  
 ```  
 
+#### Docker command to deploy in production with your docker-compose file  
+```
+docker stack deploy --compose-file docker-compose.yml --with-registry-auth my-stack-name  
+```
 
 #### YAML / YML tips  
 [PyYAML docs](https://pyyaml.org/wiki/PyYAMLDocumentation) - A YAML parser and emitter for Python.  Docs include tutorials and tips.  
