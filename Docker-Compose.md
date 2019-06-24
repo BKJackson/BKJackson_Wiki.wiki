@@ -20,6 +20,7 @@ Alternatively, you can create an override file called docker-compose.override.ym
 ```
 docker-compose up  
 ```
+[Source](https://medium.com/softonic-eng/docker-compose-from-development-to-production-88000124a57c)  
 
 #### To run a series of commands in a docker container with docker-compose  
 ```
