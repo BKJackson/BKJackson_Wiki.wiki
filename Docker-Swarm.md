@@ -14,3 +14,6 @@ Manager nodes handle cluster management tasks.
 
 #### Worker nodes:   
 Worker nodes are also instances of Docker Engine whose sole purpose is to execute containers.   
+
+#### Articles  
+[Create Cluster using docker swarm](https://medium.com/tech-tajawal/create-cluster-using-docker-swarm-94d7b2a10c43) - July 29, 2018 
