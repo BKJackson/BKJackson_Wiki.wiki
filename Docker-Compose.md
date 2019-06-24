@@ -54,4 +54,4 @@ docker stack deploy --compose-file docker-compose.yml --with-registry-auth my-st
 "Docker compose is a simple yet powerful tool that is used to run multiple containers as a single service."     
 [Getting Started with Docker Compose (Official Docs)](https://docs.docker.com/compose/gettingstarted/)  
 [Define named volume with host mount in the docker compose file](http://blog.code4hire.com/2018/06/define-named-volume-with-host-mount-in-the-docker-compose-file/) - example of how to specify .env variables in docker-compose.yml files  
-[Using Docker Compose to Run Your Applications](https://medium.com/rate-engineering/using-docker-containers-to-run-a-distributed-application-locally-eeabd360bca3)  
+[Using Docker Compose to Run Your Applications](https://medium.com/rate-engineering/using-docker-containers-to-run-a-distributed-application-locally-eeabd360bca3) - Oct 16,2018  
