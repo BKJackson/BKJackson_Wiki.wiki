@@ -41,7 +41,10 @@ docker stack deploy --compose-file docker-compose.yml --with-registry-auth my-st
 
 #### YAML / YML tips  
 [PyYAML docs](https://pyyaml.org/wiki/PyYAMLDocumentation) - A YAML parser and emitter for Python.  Docs include tutorials and tips.  
+
+#### Docker compose for dev to prod environments  
 [Docker Compose from dev to prod](https://medium.com/softonic-eng/docker-compose-from-development-to-production-88000124a57c) - Good tips   
+[Configure Docker project for different environments using Docker Compose 3](https://medium.com/vteam/configure-docker-project-for-different-environments-using-docker-compose-3-bfbef37d951c) - Sep 6, 2018   
 
 # Tutorials     
 [Docker Compose in 12 Minutes](https://www.youtube.com/watch?v=Qw9zlE3t8Ko) - Simple example, includes flask and flask_restful api examples.   
