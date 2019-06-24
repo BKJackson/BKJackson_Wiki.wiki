@@ -12,6 +12,15 @@ Docker Compose aggregates individual docker containers and can set dependencies.
 docker-compose config  
 ```
 
+#### Override original docker-compose.yml with a second one  
+```
+docker-compose -f docker-compose.yml -f docker-compose.second.yml up  
+```
+Alternatively, you can create an override file called docker-compose.override.yml and just type  
+```
+docker-compose up  
+```
+
 #### To run a series of commands in a docker container with docker-compose  
 ```
 docker-compose run <name in yml> sh -c '<command 1> && <command 2> && <command 3>'  
