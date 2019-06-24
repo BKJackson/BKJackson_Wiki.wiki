@@ -28,7 +28,8 @@ RMI a container image (delete image)
 [How To Remove Docker Containers, Images, Volumes, and Networks](https://linuxize.com/post/how-to-remove-docker-images-containers-volumes-and-networks/)  
 
 #### Docker cheatsheet  
-[Docker Cheat Sheet](https://www.docker.com/sites/default/files/Docker_CheatSheet_08.09.2016_0.pdf)  
+[Docker Cheat Sheet](https://www.docker.com/sites/default/files/Docker_CheatSheet_08.09.2016_0.pdf) - Aug 9, 2016    
+[Docker Commands — The Ultimate Cheat Sheet](https://hackernoon.com/docker-commands-the-ultimate-cheat-sheet-994ac78e2888) - Aug 21, 2018  
 
 #### Basic Docker commands  
 Get help for a docker command: ```docker <COMMAND> --help```  
