@@ -6,6 +6,8 @@ Docker Compose aggregates individual docker containers and can set dependencies.
 3. can stop all the service with a single command (```docker-compose down```)  
 4. able to scale up the specific services when required    
 5. works in all environments: production, staging, development, testing, as well as CI workflows  
+5a. Use environment variables from shell or .env file  
+5b. Merge multiple Compose files into one, e.g., base config in one file and a deployment-specific config in other files.  
 
 #### View docker-compose.yml config for active container network  
 ```
