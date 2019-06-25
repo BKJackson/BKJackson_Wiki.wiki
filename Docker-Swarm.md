@@ -5,6 +5,7 @@ To deploy an application image when Docker Engine is in swarm mode, you create a
 
 [Docker Swarm Mode Walkthrough](https://www.youtube.com/watch?v=KC4Ad1DS8xU)  
 
+[Create Cluster using docker swarm](https://medium.com/tech-tajawal/create-cluster-using-docker-swarm-94d7b2a10c43) - In only two minutes.  
 
 ### Docker swarm nodes  
 [How nodes work in swarm mode](https://docs.docker.com/engine/swarm/how-swarm-mode-works/nodes/)  
