@@ -2,6 +2,12 @@
 [dive](https://github.com/wagoodman/dive) - A tool for exploring a docker image, layer contents, and discovering ways to shrink your Docker image size.  
 
 
+#### Building a Docker image with a tag  
+```
+docker build -t jupyter/scipy-notebook/wp:1.0.1 
+```
+
+
 ### Dockerfile tips   
 #### Installing a module directly from the git repo
 ```
