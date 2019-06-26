@@ -4,3 +4,4 @@
 ](https://unix.stackexchange.com/questions/114061/extract-data-from-a-file-and-place-in-different-files-based-on-one-column-value)   
 
 [Data Science at the Command Line](https://www.datascienceatthecommandline.com) - Jeroen Janssens, 2019 (book)  
+[Docker image](https://hub.docker.com/r/datascienceworkshops/data-science-at-the-command-line) - Docker image for the above book  
