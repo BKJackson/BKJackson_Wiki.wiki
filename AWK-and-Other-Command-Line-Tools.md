@@ -11,6 +11,6 @@
 
 xml2json
 
-jq
+[jq](https://stedolan.github.io/jq/) - jq is a lightweight and flexible command-line JSON processor   
 
 json2csv
