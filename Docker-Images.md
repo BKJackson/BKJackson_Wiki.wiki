@@ -14,6 +14,11 @@ docker build -t jupyter/scipy-notebook/wp:1.0.1
 RUN pip install git+git://github.com/Theano/Theano.git --upgrade --no-deps  
 ```
 
+#### Copy file from host computer into docker container   
+```
+ADD run_jupyter.sh /ds/run_jupyter.sh  
+``` 
+
 #### Installing with apt-get  
 Runs commands that you would type on the CLI on a Linux server.  
 ```
