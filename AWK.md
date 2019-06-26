@@ -2,3 +2,5 @@
 
 [Extract data from a file and place in different files based on one column value
 ](https://unix.stackexchange.com/questions/114061/extract-data-from-a-file-and-place-in-different-files-based-on-one-column-value)   
+
+[Data Science at the Command Line](https://www.datascienceatthecommandline.com)  
