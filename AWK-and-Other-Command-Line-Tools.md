@@ -6,6 +6,7 @@
 #### Janssens books and cli tools  
 [Data Science at the Command Line](https://www.datascienceatthecommandline.com) - Jeroen Janssens, 2019 (book)  
 [Docker image](https://hub.docker.com/r/datascienceworkshops/data-science-at-the-command-line) - Docker image for the above book  
+[Data Science at the Command Line Github](https://github.com/jeroenjanssens/data-science-at-the-command-line/tree/master/tools)  
 [7 Command-Line Tools for Data Science](https://www.datascienceworkshops.com/blog/seven-command-line-tools-for-data-science/)  
 
 xml2json
