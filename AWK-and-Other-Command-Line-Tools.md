@@ -14,3 +14,5 @@ xml2json
 [jq](https://stedolan.github.io/jq/) - jq is a lightweight and flexible command-line JSON processor   
 
 json2csv
+
+[A “full-stack” data science project](https://towardsdatascience.com/a-full-stack-data-science-project-part-1-9f73a997dc4d)  
