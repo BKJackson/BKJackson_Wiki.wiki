@@ -3,12 +3,13 @@
 [Extract data from a file and place in different files based on one column value
 ](https://unix.stackexchange.com/questions/114061/extract-data-from-a-file-and-place-in-different-files-based-on-one-column-value)   
 
+#### Janssens books and cli tools  
 [Data Science at the Command Line](https://www.datascienceatthecommandline.com) - Jeroen Janssens, 2019 (book)  
 [Docker image](https://hub.docker.com/r/datascienceworkshops/data-science-at-the-command-line) - Docker image for the above book  
+[7 Command-Line Tools for Data Science](https://www.datascienceworkshops.com/blog/seven-command-line-tools-for-data-science/)  
 
 xml2json
 
 jq
 
 json2csv
-
