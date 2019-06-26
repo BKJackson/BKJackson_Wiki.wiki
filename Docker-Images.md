@@ -30,5 +30,11 @@ RUN apt-get update && \
     rm -rf /var/lib/apt/lists/*  
 ```  
 
+#### Identifying the file to run inside the container when it runs  
+```
+CMD ["./run_jupyter.sh"]  
+```
+
+
 ### Articles
 [Creating and Using Docker images in development and production](https://vsupalov.com/dockerfile-in-production-docker-image-in-dev/)  
