@@ -177,7 +177,11 @@ echo $welcome;
 
 ### Docker & Python  
 [Dockerized development environments for Python](https://www.youtube.com/watch?v=99d0O2AitLk) - Niall Byrne  
-   
+
+
+### Docker for Data Science  
+[Docker for Data Scientists](https://towardsdatascience.com/docker-for-data-scientists-5732501f0ba4)     
+[How Docker Can Help You Become A More Effective Data Scientist](https://towardsdatascience.com/how-docker-can-help-you-become-a-more-effective-data-scientist-7fc048ef91d5)  
 
 ### Articles  
 
