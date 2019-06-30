@@ -44,6 +44,16 @@ SSH into a docker container: ```docker exec -it <CONTAINER> /bin/bash```
 Create a new image from a container's changes: ```docker commit [OPTIONS] <CONTAINER> [NEW_IMAGE_NAME[:TAG]]```  
 Get info about existing Docker installation: ```docker info```  
 
+#### Save a docker image  
+```
+docker save ubuntu > ubuntu_save.tar  
+```
+
+#### Export a docker container
+```
+docker export ubuntu > ubuntu_export.tar  
+```
+
 #### Run a file in a Docker container  
 --rm means to Automatically remove the container when it exits  
 Pulls image from library/python and gives it tag "3" the first time this is executed.   
