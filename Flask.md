@@ -364,3 +364,4 @@ This part of the tutorial assumes you have a server that you want to deploy your
 ## Tutorials  
 * [A Gentle Introduction to Flask](https://pymbook.readthedocs.io/en/latest/flask.html) - PYMbook  
 * [5-Min Tutorial: Prototyping Web-Apps with Flask](http://konukoii.com/blog/2018/02/08/building-simple-webapps-with-flask-javascript/) - Build a small webapp with flask javascript, and AJAX calls   
+[Learn Flask](https://www.tutorialspoint.com/flask/index.htm) - Long guide from TutorialsPoint  
