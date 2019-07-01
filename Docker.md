@@ -28,7 +28,7 @@ RMI a container image (delete image)
 [How To Remove Docker Containers, Images, Volumes, and Networks](https://linuxize.com/post/how-to-remove-docker-images-containers-volumes-and-networks/)  
 [Docker Tutorial 4: Exporting Container and Saving Image](https://medium.com/@sh.tsang/docker-tutorial-4-exporting-container-and-saving-image-c3a7d792cfb6)  
 
-![Docker flow](https://github.com/BKJackson/BKJackson_Wiki/blob/master/dockerflow.png)
+![Docker flow](https://github.com/BKJackson/BKJackson_Wiki/blob/master/dockerflow.png)  
 [Docker flow](https://medium.com/@sh.tsang/docker-tutorial-4-exporting-container-and-saving-image-c3a7d792cfb6)  
 
 #### Docker cheatsheet  
