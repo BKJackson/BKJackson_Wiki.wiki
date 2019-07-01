@@ -29,6 +29,7 @@ RMI a container image (delete image)
 [Docker Tutorial 4: Exporting Container and Saving Image](https://medium.com/@sh.tsang/docker-tutorial-4-exporting-container-and-saving-image-c3a7d792cfb6)  
 
 ![Docker flow](https://github.com/BKJackson/BKJackson_Wiki/blob/master/dockerflow.png)
+[Docker flow](https://medium.com/@sh.tsang/docker-tutorial-4-exporting-container-and-saving-image-c3a7d792cfb6)  
 
 #### Docker cheatsheet  
 [Docker Cheat Sheet](https://www.docker.com/sites/default/files/Docker_CheatSheet_08.09.2016_0.pdf) - Aug 9, 2016    
