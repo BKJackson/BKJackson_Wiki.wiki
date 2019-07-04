@@ -13,6 +13,7 @@
 * [Python and Fortran](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-and-Fortran)  
 * [Python Unit Testing Tools](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-Testing-Tools)  
 * [Python Application Layouts and Packaging](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-Application-Layouts-and-Packaging)  
+* [Pandas](https://github.com/BKJackson/BKJackson_Wiki/wiki/Pandas)
 
 
 #### Setting and getting environment variables  
@@ -115,9 +116,6 @@ countdown(5)
 csv_list = glob.glob('/some/path/**/*.csv', recursive=True)  
 ```  
 
-#### Pandas     
-[Useful Pandas Snippets](https://gist.github.com/bsweger/e5817488d161f37dcbd2)  
-[Elegantly Reading Multiple CSVs Into Pandas](https://medium.com/@kadek/elegantly-reading-multiple-csvs-into-pandas-e1a76843b688)  
 
 ### Reading multiple files in one line 
 
