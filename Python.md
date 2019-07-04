@@ -21,25 +21,6 @@ Use the dotenv package, which allows you to easily store these variables in a fi
 View .env with  
 ```print(open(os.path.join(PROJ_ROOT, '.env')).read())```  
 
-#### Packaging and importing your local python modules  
-Three steps: 
-```
-* put the .py file in a separate folder  
-* add an empty __init__.py file to the folder  
-* add that folder to the Python path with sys.path.append  
-```
-Example usage:  
-```
-# add local python functions
-import sys
-
-# add the 'src' directory as one where we can import modules
-src_dir = os.path.join(PROJ_ROOT, "src")
-sys.path.append(src_dir)
-
-# import my method from the source code
-from features.build_features import remove_invalid_data 
-```
 
 #### Accessing Documentation for Python Functions  
 ```
@@ -160,26 +141,10 @@ files = os.listdir()
 # ['data_blah.csv', 'more_data.csv', 'yet_another.csv', 'lots_of_data.csv']
 ```
 
-#### Be Pythonic  
-[Creating an ```__init__.py``` file](http://mikegrouchy.com/blog/2012/05/be-pythonic-__init__py.html)  
-
-
-#### Python Module Search Paths  
-If you import a module, let's say "import xyz", the interpreter searches for this module in the following locations and in the order given:
-
-1. The directory of the top-level file, i.e. the file being executed.
-2. The directories of PYTHONPATH, if this global environment variable of your operating system is set.
-3. The standard installation path Linux/Unix e.g. in /usr/lib/python3.5.  
-
-####  Find out where a module is located after it has been imported  
-```
->>> import numpy
->>> numpy.__file__
-'/usr/lib/python3/dist-packages/numpy/__init__.py'
-```
 
 #### Decorators   
 [Python Decorators: Syntactic Artificial Sweetener](https://nullprogram.com/blog/2019/03/08/) - From Chris Wellons, Null Program, 3/8/2019  
+
 
 #### Learning Programming with Python
 [A primer on *args, **kwargs, decorators for Data Scientists](https://towardsdatascience.com/a-primer-on-args-kwargs-decorators-for-data-scientists-bb8129e756a7)    
@@ -194,16 +159,6 @@ If you import a module, let's say "import xyz", the interpreter searches for thi
 [Awesome Python](https://github.com/vinta/awesome-python) A curated list of awesome Python frameworks, libraries, software and resources.  
 [Python Decorators](http://www.scipy-lectures.org/advanced/advanced_python/#decorators)  
 
-#### Python Packages, Projects, and Open Source
-[Current State of Python Packaging - 2019](https://stefanoborini.com/current-status-of-python-packaging/) - April 26, 2019  
-[How To Package Your Python Code](https://python-packaging.readthedocs.org/en/latest/) Hello, world! level tutorial.    
-[Python Boilerplate Template](https://pypi.python.org/pypi/python_boilerplate_template)   
-[Open Sourcing a Python Project the Right Way](https://jeffknupp.com/blog/2013/08/16/open-sourcing-a-python-project-the-right-way/) Jeff Knupp  
-[A Python Project Skeleton](http://learnpythonthehardway.org/book/ex46.html) From Learn Python the Hard Way (book)  
-[Structuring Your Python Project](http://docs.python-guide.org/en/latest/writing/structure/) From The Hitchhiker's Guide to Python (book)             
-[A Sample Python Repo](https://github.com/kennethreitz/samplemod) Kenneth Reitz    
-[Modules & Packaging Tutorial](https://people.duke.edu/~ccc14/sta-663/ModulesAndPackaging.html) From Computational Statistics in Python (Duke)    
-[The easy (and nice) way to do CLI apps in Python](https://medium.com/@trstringer/the-easy-and-nice-way-to-do-cli-apps-in-python-5d9964dc950d#.7fs6srcsb) T. Stringer, 2016     
 
 #### OOP in Python  
 [Python Practice Book](http://anandology.com/python-practice-book/index.html) Lean, simple book. Includes OOP and functional programming.  
