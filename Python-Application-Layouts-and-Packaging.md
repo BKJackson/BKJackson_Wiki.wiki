@@ -1,13 +1,13 @@
 
-## Python Applications  
+### Python Applications  
 [Python Application Layouts: A Reference](https://realpython.com/python-application-layouts/) - Includes simple Python CLI app, as well as Django and Flask apps      
 
 
-## Python Packages (pip install)  
+### Python Packages (pip install)  
 
 
 
-## Python Modules  
+### Python Modules  
 #### Tips for ```__init__.py``` files   
 [Creating an ```__init__.py``` file](http://mikegrouchy.com/blog/2012/05/be-pythonic-__init__py.html)  
 
