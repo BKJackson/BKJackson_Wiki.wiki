@@ -1,14 +1,14 @@
 
-#### Pandas     
+#### Pandas tips    
 [Useful Pandas Snippets](https://gist.github.com/bsweger/e5817488d161f37dcbd2)  
 [Elegantly Reading Multiple CSVs Into Pandas](https://medium.com/@kadek/elegantly-reading-multiple-csvs-into-pandas-e1a76843b688)  
 
-### Reading multiple files in one line using Pandas 
+#### Reading multiple files in one line using Pandas 
 ```
 import glob
 import pandas as pd
 df = pd.concat([pd.read_csv(f, encoding='latin1') for f in glob.glob('data*.csv'), ignore_index=True])
 ```
 
-## Combining data frames  
+#### Combining data frames  
 [Tutorial: Concatenation (Combining Data Tables) with Pandas and Python](https://www.dataquest.io/blog/pandas-concatenation-tutorial/)  
