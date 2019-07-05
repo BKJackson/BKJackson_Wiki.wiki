@@ -57,6 +57,11 @@ docker save ubuntu > ubuntu_save.tar
 docker export ubuntu > ubuntu_export.tar  
 ```
 
+#### grep trick to grab info from ifconfig  
+```
+$ ifconfig | grep "inet addr:"  
+```
+
 #### Run a file in a Docker container  
 --rm means to Automatically remove the container when it exits  
 Pulls image from library/python and gives it tag "3" the first time this is executed.   
