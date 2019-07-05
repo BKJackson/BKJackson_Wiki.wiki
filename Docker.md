@@ -198,10 +198,12 @@ echo $welcome;
 [How Docker Can Help You Become A More Effective Data Scientist](https://towardsdatascience.com/how-docker-can-help-you-become-a-more-effective-data-scientist-7fc048ef91d5)  
 [Building Python Data Science Container using Docker](https://hackernoon.com/building-python-data-science-container-using-docker-c8e346295669)  
 
-
 ### Articles  
+#### Cool things to do with docker  
 [Five cool (and impractical) things to do with Docker](https://blog.ssdnodes.com/blog/5-cool-things-docker/)  
 [Remote Linux desktop on your Docker VPS with SSH and VNC](https://blog.ssdnodes.com/blog/remote-linux-desktop-vps-ssh-vnc/)    
+[Awesome Docker Github](https://github.com/veggiemonk/awesome-docker)  
+
 
 #### Docker Tutorials and Training
 [A Beginner Friendly Intro to Docker Containers, VMs, and Docker](https://www.freecodecamp.org/news/a-beginner-friendly-introduction-to-containers-vms-and-docker-79a9e3e119b/) - 3/4/2016    
