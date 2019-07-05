@@ -200,6 +200,7 @@ echo $welcome;
 
 
 ### Articles  
+[Five cool (and impractical) things to do with Docker](https://blog.ssdnodes.com/blog/5-cool-things-docker/)  
 
 #### Docker Tutorials and Training
 [A Beginner Friendly Intro to Docker Containers, VMs, and Docker](https://www.freecodecamp.org/news/a-beginner-friendly-introduction-to-containers-vms-and-docker-79a9e3e119b/) - 3/4/2016    
