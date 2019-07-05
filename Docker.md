@@ -203,7 +203,7 @@ echo $welcome;
 [Five cool (and impractical) things to do with Docker](https://blog.ssdnodes.com/blog/5-cool-things-docker/)  
 [Remote Linux desktop on your Docker VPS with SSH and VNC](https://blog.ssdnodes.com/blog/remote-linux-desktop-vps-ssh-vnc/)    
 [Awesome Docker Github](https://github.com/veggiemonk/awesome-docker)  
-
+[Docker Desktop: Your Desktop over ssh running inside of a Docker container](https://blog.docker.com/2013/07/docker-desktop-your-desktop-over-ssh-running-inside-of-a-docker-container/)  
 
 #### Docker Tutorials and Training
 [A Beginner Friendly Intro to Docker Containers, VMs, and Docker](https://www.freecodecamp.org/news/a-beginner-friendly-introduction-to-containers-vms-and-docker-79a9e3e119b/) - 3/4/2016    
