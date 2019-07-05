@@ -210,6 +210,7 @@ echo $welcome;
 [What is Docker? Docker containers explained](https://www.infoworld.com/article/3204171/docker/what-is-docker-docker-containers-explained.html) - Sept. 6, 2018  
 [2 ways to SSH into a Docker container](https://linoxide.com/linux-how-to/ssh-docker-container/)  
 [Training: Play with Docker](https://training.play-with-docker.com) - an online "classroom" for learning docker    
+[Deploying and scaling applications with Docker, Swarm, and a tiny bit of Python magic - PyCon 2016](https://www.youtube.com/watch?v=GpHMTR7P2Ms)   
 
 ### Docker Pipelines and Related Tools  
 [DevTools](http://phase2.github.io/devtools/) - Easy containerized development environments based on Docker      
