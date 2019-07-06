@@ -41,6 +41,8 @@ $ docker-compose down
 docker stack deploy --compose-file docker-compose.yml --with-registry-auth my-stack-name  
 ```
 
+[Dealing with linked containers dependency in docker-compose](http://brunorocha.org/python/dealing-with-linked-containers-dependency-in-docker-compose.html)  
+
 #### YAML / YML tips  
 [PyYAML docs](https://pyyaml.org/wiki/PyYAMLDocumentation) - A YAML parser and emitter for Python.  Docs include tutorials and tips.  
 
