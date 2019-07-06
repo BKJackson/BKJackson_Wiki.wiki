@@ -1,13 +1,13 @@
 
 
 ### Articles  
-[Dockerfile Best Practices](https://docs.docker.com/develop/develop-images/dockerfile_best-practices/)  
+[Dockerfile Best Practices](https://docs.docker.com/develop/develop-images/dockerfile_best-practices/) - Docker docs  
 [Best Practices for Operating Containers](https://cloud.google.com/solutions/best-practices-for-operating-containers)   
 [Best practices for building containers](https://cloud.google.com/solutions/best-practices-for-building-containers)  
 [6 Docker Basics You Should Completely Grasp When Getting Started](https://vsupalov.com/6-docker-basics/) - July 13, 2017     
 [Overcoming Docker's Mutable Image Tags](https://renovatebot.com/blog/docker-mutable-tags)  
 [A New, Better Way to Automatically Update Docker Containers](https://medium.com/better-programming/automatically-update-docker-containers-f2ccc79f4313) - Oct 21, 2018, 4 min read    
-
+[Intro Guide to Dockerfile Best Practices](https://blog.docker.com/2019/07/intro-guide-to-dockerfile-best-practices/) - Docker blog  
 
 #### Notes from [Best practices for building containers](https://cloud.google.com/solutions/best-practices-for-building-containers) - Article from Google Cloud site  
 
