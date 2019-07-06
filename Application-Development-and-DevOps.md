@@ -16,7 +16,10 @@
 [The Relationship Between Microservices, Docker and Kubernetes](https://thecustomizewindows.com/2019/04/what-is-the-relationship-between-microservices-docker-and-kubernetes/)  
 [What does it mean to “productionize” data science?](https://towardsdatascience.com/what-does-it-mean-to-productionize-data-science-82e2e78f044c) - If we drop awesome technology into a sloppy system, the technology won’t do anything but let us look sexy as we fail.  
 [Data science productionization: portability](https://towardsdatascience.com/data-science-productionization-portability-f5d1a1f2f45b) - Portability decreases the time it takes to get value from your code by decreasing the amount of code you have to rewrite when your goals change.  
-[Google Cloud Continuous Delivery Platform](https://cloud.google.com/solutions/continuous-delivery/) - End-to-end automation from source to production.           
+[Google Cloud Continuous Delivery Platform](https://cloud.google.com/solutions/continuous-delivery/) - End-to-end automation from source to production.     
+
+### Licenses      
+[Choosealicense.com](https://choosealicense.com)  
 
 ### Why containers are great  
 "Containers are an ideal delivery vehicle for microservices – a software architecture that is becoming increasingly important when building large, distributed systems that need to scale and be resilient." [Source](https://devopsconference.de/blog/docker/docker-vs-virtual-machine-where-are-the-differences/)  
