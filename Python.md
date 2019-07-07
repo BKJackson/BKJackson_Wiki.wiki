@@ -167,6 +167,10 @@ files = os.listdir()
 [Python Decorators](http://www.scipy-lectures.org/advanced/advanced_python/#decorators)  
 
 
+#### Click  
+[Writing Python Command-Line Tools With Click](https://dbader.org/blog/python-commandline-tools-with-click) - Part 1   
+[Mastering Click: Writing Advanced Python Command-Line Apps](https://dbader.org/blog/mastering-click-advanced-python-command-line-apps) - Part 2   
+
 #### OOP in Python  
 [Python Practice Book](http://anandology.com/python-practice-book/index.html) Lean, simple book. Includes OOP and functional programming.  
 [Improve Your Python: Python Classes and Object Oriented Programming](https://jeffknupp.com/blog/2014/06/18/improve-your-python-python-classes-and-object-oriented-programming/) Good summary in one webpage.  By Jeff Knupp.   
