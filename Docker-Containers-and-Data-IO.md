@@ -3,6 +3,12 @@
 [Define named volume with host mount in the docker compose file](http://blog.code4hire.com/2018/06/define-named-volume-with-host-mount-in-the-docker-compose-file/) - example of how to specify .env variables in docker-compose.yml files    
 [Customize your MySQL Database in Docker](https://medium.com/better-programming/customize-your-mysql-database-in-docker-723ffd59d8fb) - Creating Docker images and using bind mounts to customize your MySQL database, Mar 30, 2018     
 
+#### Copy a file from a running container to the host  
+Can use containerId or containername  
+```
+docker cp <containerId>:/file/path/within/container /host/path/target  
+```  
+
 #### Example of using .env variables for mounted volumes  
 docker-compose.yml:  
 ```
