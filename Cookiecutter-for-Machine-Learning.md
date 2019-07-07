@@ -32,6 +32,7 @@ hello_flask
 #### Cookiecutter Data Science Template     
 [Cookiecutter Data Science Docs](http://drivendata.github.io/cookiecutter-data-science/)    
 [drivendata/Cookiecutter-data-science](https://github.com/drivendata/cookiecutter-data-science) - A logical, reasonably standardized, but flexible project structure for doing and sharing data science work.  
+[Cookiecutter Data Science — Organize your Projects — Atom and Jupyter](https://medium.com/@rrfd/cookiecutter-data-science-organize-your-projects-atom-and-jupyter-2be7862f487e) - DeFilippi, Sep. 2018    
 
 #### Cookiecutter and Docker  
 [Torus: A Toolkit For Docker-First Data Science](https://medium.com/manifold-ai/torus-a-toolkit-for-docker-first-data-science-bddcb4c97b52)  
