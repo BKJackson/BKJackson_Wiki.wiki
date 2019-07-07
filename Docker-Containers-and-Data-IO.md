@@ -38,6 +38,8 @@ WEB_DESTINATION_PATH=/application
 
 #### Articles on setting your environment variables  
 [How to set environment variables for your web apps (for SECRET_KEY etc)](https://help.pythonanywhere.com/pages/environment-variables-for-web-apps/)  
+[Add a volume to an existing docker container](https://stackoverflow.com/questions/28302178/how-can-i-add-a-volume-to-an-existing-docker-container?noredirect=1&lq=1)  
+
 
 #### Access all environment variables  
 ```
