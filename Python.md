@@ -36,6 +36,15 @@ To view the source code use ??. Does not work with builtin functions or methods,
 somefunction??
 ```
 
+#### Access a web API and print the json output to the console  
+```
+# print_user_agent.py
+import requests
+
+json = requests.get('http://httpbin.org/user-agent').json()
+print(json['user-agent'])  
+```   
+
 #### Lambda functions  
 ```
 id = lambda nmodes, t: int((nmodes * t[0]) + t[1])  
