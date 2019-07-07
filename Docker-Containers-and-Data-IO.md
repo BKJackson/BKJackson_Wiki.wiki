@@ -9,6 +9,17 @@ Can use containerId or containername
 docker cp <containerId>:/file/path/within/container /host/path/target  
 ```  
 
+#### Copy files from a host to the running container  
+Single file:  
+```
+docker cp foo.txt mycontainer:/foo.txt  
+```  
+Multiple files  
+```
+docker cp src/. mycontainer:/target  
+```
+
+
 #### Example of using .env variables for mounted volumes  
 docker-compose.yml:  
 ```
