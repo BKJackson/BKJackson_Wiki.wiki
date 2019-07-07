@@ -25,11 +25,6 @@ hello_flask
 2 directories, 0 files
 ```
 
-#### Click   
-[Click Home](https://click.palletsprojects.com/en/7.x/)  
-[Click API Docs](https://click.palletsprojects.com/en/7.x/api/) - for argument passing     
-   
-
 #### Cookiecutter Data Science Template     
 [Cookiecutter Data Science Docs](http://drivendata.github.io/cookiecutter-data-science/)    
 [drivendata/Cookiecutter-data-science](https://github.com/drivendata/cookiecutter-data-science) - A logical, reasonably standardized, but flexible project structure for doing and sharing data science work.  
@@ -41,3 +36,13 @@ hello_flask
 [Cookiecutter Docker Science](https://github.com/docker-science/cookiecutter-docker-science#working-with-docker-container)  -- [Docker-Science Docs](https://docker-science.github.io)
 [Slideshow about Cookiecutter Docker Science](https://speakerdeck.com/takahiko03/cookiecutter-template-for-data-scientists-working-in-docker-containers)  
 [Manifold AI - Docker Cookiecutter Data Science](https://github.com/manifoldai/docker-cookiecutter-data-science)  
+
+
+#### Click   
+[Click Home](https://click.palletsprojects.com/en/7.x/)  
+[Click API Docs](https://click.palletsprojects.com/en/7.x/api/) - for argument passing     
+   
+#### Workflow managers  
+Recommended for managing and automating everything in a project.  
+[Make]() - find a good link
+[Snakemake](https://snakemake.readthedocs.io/en/latest/) - The Snakemake workflow management system is a tool to create reproducible and scalable data analyses. Workflows are described via a human readable, Python based language. They can be seamlessly scaled to server, cluster, grid and cloud environments, without the need to modify the workflow definition. Finally, Snakemake workflows can entail a description of required software, which will be automatically deployed to any execution environment.   
