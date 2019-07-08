@@ -3,15 +3,12 @@
 [Python Application Layouts: A Reference](https://realpython.com/python-application-layouts/) - Includes simple Python CLI app, as well as Django and Flask apps      
 
 
-### Python Packages (pip install)  
-
-
 
 ### Python Modules  
 #### Tips for ```__init__.py``` files   
 [Creating an ```__init__.py``` file](http://mikegrouchy.com/blog/2012/05/be-pythonic-__init__py.html)  
 [What's ```__init__``` for me?](https://towardsdatascience.com/whats-init-for-me-d70a312da583) - Designing for Python package import patterns, Jan 8, 2019  
-[Making a Python Package](https://python-packaging-tutorial.readthedocs.io/en/latest/setup_py.html) - from [The Joy of Packaging](https://python-packaging-tutorial.readthedocs.io/en/latest/index.html), a Scipy 2018 Tutorial      
+[Making a Python Package](https://python-packaging-tutorial.readthedocs.io/en/latest/setup_py.html) - from [The Joy of Packaging](https://python-packaging-tutorial.readthedocs.io/en/latest/index.html), a Scipy 2018 Tutorial on packaging from start to finish for both PyPI and conda        
 
 #### Packaging and importing your local python modules  
 Three steps: 
