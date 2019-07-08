@@ -11,6 +11,7 @@
 #### Tips for ```__init__.py``` files   
 [Creating an ```__init__.py``` file](http://mikegrouchy.com/blog/2012/05/be-pythonic-__init__py.html)  
 [What's ```__init__``` for me?](https://towardsdatascience.com/whats-init-for-me-d70a312da583) - Designing for Python package import patterns, Jan 8, 2019  
+[Making a Python Package](https://python-packaging-tutorial.readthedocs.io/en/latest/setup_py.html) - from [The Joy of Packaging](https://python-packaging-tutorial.readthedocs.io/en/latest/index.html), a Scipy 2018 Tutorial      
 
 #### Packaging and importing your local python modules  
 Three steps: 
@@ -58,4 +59,3 @@ If you import a module, let's say "import xyz", the interpreter searches for thi
 [A Sample Python Repo](https://github.com/kennethreitz/samplemod) Kenneth Reitz    
 [Modules & Packaging Tutorial](https://people.duke.edu/~ccc14/sta-663/ModulesAndPackaging.html) From Computational Statistics in Python (Duke)    
 [The easy (and nice) way to do CLI apps in Python](https://medium.com/@trstringer/the-easy-and-nice-way-to-do-cli-apps-in-python-5d9964dc950d#.7fs6srcsb) T. Stringer, 2016     
-
