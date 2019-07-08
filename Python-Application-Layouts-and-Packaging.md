@@ -11,6 +11,8 @@
 [Making a Python Package](https://python-packaging-tutorial.readthedocs.io/en/latest/setup_py.html) - from [The Joy of Packaging](https://python-packaging-tutorial.readthedocs.io/en/latest/index.html), a Scipy 2018 Tutorial on packaging from start to finish for both PyPI and conda        
 [Overview of Python Packaging](https://python-packaging-tutorial.readthedocs.io/en/latest/overview.html#overview) - Great overview, covers source and binary packaging     
 
+The code in the ```__init__.py``` file will be run automatically when the package is imported.  So the import statement will run the code in ```mypackage/__init__.py```. 
+
 #### Packaging and importing your local python modules  
 Three steps: 
 ```
@@ -46,8 +48,21 @@ If you import a module, let's say "import xyz", the interpreter searches for thi
 '/usr/lib/python3/dist-packages/numpy/__init__.py'
 ```
 
+#### Packages vs. Modules  
+Module:
+A python module is a single namespace, usually corresponding to a single file, with a collection of values:  
+- functions  
+- constants  
+- class definitions  
+- really any old value  
+
+Packages:  
+A package is essentially a module, except that it can have other modules (and even other packages) inside of it. A package usually corresponds to a directory with a ```__init__.py``` file in it.   
+
+
+
 #### Source vs. Binary Packages  
-Source: 
+Source:  
 A source package is all the source code required to build the package.  
 Package managers (like pip) can automatically build your package from source.  
 But: 
