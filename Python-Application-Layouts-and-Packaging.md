@@ -46,6 +46,21 @@ If you import a module, let's say "import xyz", the interpreter searches for thi
 '/usr/lib/python3/dist-packages/numpy/__init__.py'
 ```
 
+#### Source vs. Binary Packages  
+Source: 
+A source package is all the source code required to build the package.  
+Package managers (like pip) can automatically build your package from source.  
+But: 
+- Your system needs the correct tools installed, compilers, build tools, etc.  
+- You need to have the dependencies available.  
+
+Binary:  
+A collection of code all ready to run. 
+- Everything is already compiled and ready to go. 
+But: 
+- It's likely to be platform dependent.   
+- May require dependencies to be installed.  
+
 
 #### Articles on Python Packages, Projects, and Open Source
 [Current State of Python Packaging - 2019](https://stefanoborini.com/current-status-of-python-packaging/) - April 26, 2019  
