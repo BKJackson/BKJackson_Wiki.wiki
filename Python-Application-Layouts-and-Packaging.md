@@ -60,7 +60,7 @@ A collection of code all ready to run.
 But: 
 - It's likely to be platform dependent.   
 - May require dependencies to be installed.  
-
+[Package overview](https://python-packaging-tutorial.readthedocs.io/en/latest/overview.html#overview)
 
 #### Articles on Python Packages, Projects, and Open Source
 [Current State of Python Packaging - 2019](https://stefanoborini.com/current-status-of-python-packaging/) - April 26, 2019  
