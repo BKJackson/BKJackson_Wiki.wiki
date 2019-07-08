@@ -5,7 +5,9 @@
 
 
 ### Python Modules  
+[Official Python docs on Modules](https://docs.python.org/3/tutorial/modules.html)  
 [List Modules, Search Paths, Loaded Modules with pydoc](http://xahlee.info/python/standard_modules.html)  
+
 
 #### Tips for ```__init__.py``` files   
 [Creating an ```__init__.py``` file](http://mikegrouchy.com/blog/2012/05/be-pythonic-__init__py.html)  
