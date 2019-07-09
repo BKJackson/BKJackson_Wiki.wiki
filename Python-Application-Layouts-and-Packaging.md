@@ -5,7 +5,6 @@
 [Python Application Layouts: A Reference](https://realpython.com/python-application-layouts/) - Includes simple Python CLI app, as well as Django and Flask apps      
 
 
-
 ### Python Modules  
 [Official Python docs on Modules](https://docs.python.org/3/tutorial/modules.html)  
 [List Modules, Search Paths, Loaded Modules with pydoc](http://xahlee.info/python/standard_modules.html)  
@@ -116,6 +115,9 @@ But:
 
 ### pip - The Python Package Installer  
 [pip official docs](https://pip.readthedocs.io/en/stable/)  
+
+#### Scipy 2018 Packing Tutorial  
+[How to build python packages and distribute them in a central repository](https://python-packaging-tutorial.readthedocs.io/en/latest/uploading_pypi.html#tutorial)  
 
 
 #### Articles on Python Packages, Projects, and Open Source
