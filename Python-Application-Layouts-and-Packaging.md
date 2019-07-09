@@ -68,6 +68,7 @@ A package is essentially a module, except that it can have other modules (and ev
 [Python Packaging Tutorial: The setup.py file](https://python-packaging-tutorial.readthedocs.io/en/latest/setup_py.html#the-setup-py-file)  
 [Running setup.py](https://python-packaging-tutorial.readthedocs.io/en/latest/setup_py.html#running-setup-py)  
 [capitalize setup example](https://github.com/python-packaging-tutorial/python-packaging-tutorial/tree/master/setup_example)  
+[setup.py vs requirements.txt](https://caremad.io/posts/2013/07/setup-vs-requirement/)- requirements.txt is bad for packaging python code    
 
 #### Where to put your custom code  
 [Where to put your custom code?](http://pythonchb.github.io/PythonTopics/where_to_put_your_code.html#tl-dr) - A suggestion for how to manage your personal library of python functions you might use for scripting, data analysis, etc. Make a personal python package.  
