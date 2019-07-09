@@ -73,6 +73,10 @@ A package is essentially a module, except that it can have other modules (and ev
 #### Libraries vs. applications  
 "While a library tends to want to have wide open ended version specifiers an application wants very specific dependencies. It may not have mattered up front what version of requests was installed but you want the same version to install in production as you developed and tested with locally."  
 Source: [setup.py vs requirements.txt](https://caremad.io/posts/2013/07/setup-vs-requirement/)
+setup.py - abstract dependencies  
+requirements.txt - concrete dependencies  
+How to sync setup.py and requirements.txt:   
+
 
 #### Where to put your custom code  
 [Where to put your custom code?](http://pythonchb.github.io/PythonTopics/where_to_put_your_code.html#tl-dr) - A suggestion for how to manage your personal library of python functions you might use for scripting, data analysis, etc. Make a personal python package.  
