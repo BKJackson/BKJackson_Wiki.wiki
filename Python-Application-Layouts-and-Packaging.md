@@ -121,7 +121,8 @@ But:
 [How to build python packages and distribute them in a central repository](https://python-packaging-tutorial.readthedocs.io/en/latest/uploading_pypi.html#tutorial)  
 Note: It is highly recommended to create a dedicated environment before developing or building your distribution.  
 [Publishing to PyPI with twine](https://python-packaging-tutorial.readthedocs.io/en/latest/uploading_pypi.html#publishing-to-pypi)  
-  
+[Setting up continuous integration with CircleCI](https://github.com/python-packaging-tutorial/hello-pypi/tree/master-with-ci)    
+
 #### Articles on Python Packages, Projects, and Open Source
 [Current State of Python Packaging - 2019](https://stefanoborini.com/current-status-of-python-packaging/) - April 26, 2019  
 [How To Package Your Python Code](https://python-packaging.readthedocs.org/en/latest/) Hello, world! level tutorial.    
