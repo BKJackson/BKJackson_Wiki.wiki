@@ -111,16 +111,22 @@ But:
 
 ### Native Binary Packages & Scientific Computing    
 [SciPy 2018 Packaging Tutorial: Binaries and Dependencies](https://python-packaging-tutorial.readthedocs.io/en/latest/binaries_dependencies.html)   
+
+#### Advantage of native binaries over CPython  
 Greater performance is achieved with native binaries over CPython because:  
 1. Tasks are compiled down to minimal processor operations, as opposed to high level programming language instructions that must be interpreted  
 2. Parallel computing is not impared by CPython’s Global Interpreter Lock (GIL)  
 3. Memory can be managed explicitly and deterministically  
 
+#### Why C?  
 Many existing scientific codes are written in programming languages other than Python. It is necessary to re-use these libraries since:  
 * Resources are not available to re-implement work that is sometimes the result of multiple decades of effort from multiple researchers.  
 * The scientific endeavor is built on the practice of reproducing and building on the top of the efforts of our predecessors.  
 
 The lingua franca of computing is the C programming language because most operating systems themselves are written in C.  
+
+#### Build host artifacts  
+These are files required on the host system performing the build. This includes header files, *.h files, which define the C program symbols, i.e. variable and function names, for the native binary with which we want to integrate. This also usually includes the native binaries themselves, i.e. the executable or shared library. An important exception to this rule is libpython, which we do not need on some platforms due to weak linking rules.
 
 ### Python Packaging Authority docs  
 [Python Packaging User Guide](https://packaging.python.org)  
