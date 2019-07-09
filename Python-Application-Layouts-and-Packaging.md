@@ -76,7 +76,13 @@ Source: [setup.py vs requirements.txt](https://caremad.io/posts/2013/07/setup-vs
 setup.py - abstract dependencies  
 requirements.txt - concrete dependencies  
 How to sync setup.py and requirements.txt:   
+Given a directory with a setup.py inside of it you can write a requirements file that looks like:
+```
+--index-url https://pypi.python.org/simple/
 
+-e .  
+```  
+Now your pip install -r requirements.txt will work just as before. It will first install the library located at the file path . and then move on to its abstract dependencies, combining them with its --index-url option and turning them into concrete dependencies and installing them. [Source](https://caremad.io/posts/2013/07/setup-vs-requirement/)  
 
 #### Where to put your custom code  
 [Where to put your custom code?](http://pythonchb.github.io/PythonTopics/where_to_put_your_code.html#tl-dr) - A suggestion for how to manage your personal library of python functions you might use for scripting, data analysis, etc. Make a personal python package.  
