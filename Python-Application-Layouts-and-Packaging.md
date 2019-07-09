@@ -126,7 +126,10 @@ Many existing scientific codes are written in programming languages other than P
 The lingua franca of computing is the C programming language because most operating systems themselves are written in C.  
 
 #### Build host artifacts  
-These are files required on the host system performing the build. This includes header files, *.h files, which define the C program symbols, i.e. variable and function names, for the native binary with which we want to integrate. This also usually includes the native binaries themselves, i.e. the executable or shared library. An important exception to this rule is libpython, which we do not need on some platforms due to weak linking rules.
+These are files required on the host system performing the build. This includes header files, *.h files, which define the C program symbols, i.e. variable and function names, for the native binary with which we want to integrate. This also usually includes the native binaries themselves, i.e. the executable or shared library. An important exception to this rule is libpython, which we do not need on some platforms due to weak linking rules.  
+
+#### Target system artifacts  
+These are artifacts intended to be run on the target system, typically the shared library C-extension.  
 
 ### Python Packaging Authority docs  
 [Python Packaging User Guide](https://packaging.python.org)  
