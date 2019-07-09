@@ -100,6 +100,9 @@ But:
 [How To Package Your Python Code](https://python-packaging.readthedocs.io/en/latest/)  
 [A sample Python project](https://github.com/pypa/sampleproject) - Github  
 
+#### Setuptools  
+[Setuptools docs](https://setuptools.readthedocs.io/en/latest/)  
+
 #### Articles on Python Packages, Projects, and Open Source
 [Current State of Python Packaging - 2019](https://stefanoborini.com/current-status-of-python-packaging/) - April 26, 2019  
 [How To Package Your Python Code](https://python-packaging.readthedocs.org/en/latest/) Hello, world! level tutorial.    
