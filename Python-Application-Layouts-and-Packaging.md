@@ -69,6 +69,7 @@ A package is essentially a module, except that it can have other modules (and ev
 [Running setup.py](https://python-packaging-tutorial.readthedocs.io/en/latest/setup_py.html#running-setup-py)  
 [capitalize setup example](https://github.com/python-packaging-tutorial/python-packaging-tutorial/tree/master/setup_example)  
 [setup.py vs requirements.txt](https://caremad.io/posts/2013/07/setup-vs-requirement/)- requirements.txt is bad for packaging python code    
+[Configuring setup() using setup.cfg files](https://setuptools.readthedocs.io/en/latest/setuptools.html#configuring-setup-using-setup-cfg-files)  
 
 #### Libraries vs. applications  
 "While a library tends to want to have wide open ended version specifiers an application wants very specific dependencies. It may not have mattered up front what version of requests was installed but you want the same version to install in production as you developed and tested with locally."  
