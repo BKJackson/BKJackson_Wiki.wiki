@@ -1,5 +1,5 @@
 ![](https://github.com/BKJackson/BKJackson_Wiki/blob/master/python-package-life-cycle.png)  
-[Source](https://python-packaging-tutorial.readthedocs.io/en/latest/uploading_pypi.html)
+[Python Package Lifecycle](https://python-packaging-tutorial.readthedocs.io/en/latest/uploading_pypi.html)  
 
 ### Python Applications  
 [Python Application Layouts: A Reference](https://realpython.com/python-application-layouts/) - Includes simple Python CLI app, as well as Django and Flask apps      
