@@ -52,7 +52,7 @@ If you import a module, let's say "import xyz", the interpreter searches for thi
 '/usr/lib/python3/dist-packages/numpy/__init__.py'
 ```
 
-#### Packages vs. Modules  
+### Packages vs. Modules  
 Module:
 A python module is a single namespace, usually corresponding to a single file, with a collection of values:  
 - functions  
@@ -63,15 +63,16 @@ A python module is a single namespace, usually corresponding to a single file, w
 Packages:  
 A package is essentially a module, except that it can have other modules (and even other packages) inside of it. A package usually corresponds to a directory with a ```__init__.py``` file in it.   
 
-### How to setup setup.py  
+### Setuptools and how to setup setup.py  
 [THE setup.py explainer on github](https://github.com/pypa/sampleproject/blob/master/setup.py)  
 [Python Packaging Tutorial: The setup.py file](https://python-packaging-tutorial.readthedocs.io/en/latest/setup_py.html#the-setup-py-file)  
 [Running setup.py](https://python-packaging-tutorial.readthedocs.io/en/latest/setup_py.html#running-setup-py)  
 [capitalize setup example](https://github.com/python-packaging-tutorial/python-packaging-tutorial/tree/master/setup_example)  
 [setup.py vs requirements.txt](https://caremad.io/posts/2013/07/setup-vs-requirement/)- requirements.txt is bad for packaging python code    
-[Configuring setup() using setup.cfg files](https://setuptools.readthedocs.io/en/latest/setuptools.html#configuring-setup-using-setup-cfg-files)  
+[Configuring setup() using setup.cfg files](https://setuptools.readthedocs.io/en/latest/setuptools.html#configuring-setup-using-setup-cfg-files)   
+[Setuptools docs](https://setuptools.readthedocs.io/en/latest/)  
 
-#### Libraries vs. applications  
+### Libraries vs. applications  
 "While a library tends to want to have wide open ended version specifiers an application wants very specific dependencies. It may not have mattered up front what version of requests was installed but you want the same version to install in production as you developed and tested with locally."  
 Source: [setup.py vs requirements.txt](https://caremad.io/posts/2013/07/setup-vs-requirement/)
 setup.py - abstract dependencies  
@@ -85,11 +86,11 @@ Given a directory with a setup.py inside of it you can write a requirements file
 ```  
 Now your pip install -r requirements.txt will work just as before. It will first install the library located at the file path . and then move on to its abstract dependencies, combining them with its --index-url option and turning them into concrete dependencies and installing them. [Source](https://caremad.io/posts/2013/07/setup-vs-requirement/)  
 
-#### Where to put your custom code  
+### Where to put your custom code  
 [Where to put your custom code?](http://pythonchb.github.io/PythonTopics/where_to_put_your_code.html#tl-dr) - A suggestion for how to manage your personal library of python functions you might use for scripting, data analysis, etc. Make a personal python package.  
 
 
-#### Source vs. Binary Packages  
+### Source vs. Binary Packages  
 Source:  
 A source package is all the source code required to build the package.  
 Package managers (like pip) can automatically build your package from source.  
@@ -105,14 +106,12 @@ But:
 - May require dependencies to be installed.  
 [Package overview](https://python-packaging-tutorial.readthedocs.io/en/latest/overview.html#overview)
 
-#### Python Packaging Authority docs  
+### Python Packaging Authority docs  
 [Python Packaging User Guide](https://packaging.python.org)  
 [Python Packaging Authority](https://www.pypa.io/en/latest/) - The Python Packaging Authority (PyPA) is a working group that maintains many of the relevant projects in Python packaging. 
 [How To Package Your Python Code](https://python-packaging.readthedocs.io/en/latest/)  
 [A sample Python project](https://github.com/pypa/sampleproject) - Github  
 
-#### Setuptools  
-[Setuptools docs](https://setuptools.readthedocs.io/en/latest/)  
 
 #### Articles on Python Packages, Projects, and Open Source
 [Current State of Python Packaging - 2019](https://stefanoborini.com/current-status-of-python-packaging/) - April 26, 2019  
