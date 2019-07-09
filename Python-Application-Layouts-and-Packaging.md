@@ -66,6 +66,10 @@ A package is essentially a module, except that it can have other modules (and ev
 #### How to setup setup.py  
 [THE setup.py explainer on github](https://github.com/pypa/sampleproject/blob/master/setup.py)  
 
+#### Where to put your custom code  
+[Where to put your custom code?](http://pythonchb.github.io/PythonTopics/where_to_put_your_code.html#tl-dr) - A suggestion for how to manage your personal library of python functions you might use for scripting, data analysis, etc. Make a personal python package.  
+
+
 #### Source vs. Binary Packages  
 Source:  
 A source package is all the source code required to build the package.  
