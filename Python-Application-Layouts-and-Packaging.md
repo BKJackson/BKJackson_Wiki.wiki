@@ -112,6 +112,9 @@ But:
 [How To Package Your Python Code](https://python-packaging.readthedocs.io/en/latest/)  
 [A sample Python project](https://github.com/pypa/sampleproject) - Github  
 
+### pip - The Python Package Installer  
+[pip official docs](https://pip.readthedocs.io/en/stable/)  
+
 
 #### Articles on Python Packages, Projects, and Open Source
 [Current State of Python Packaging - 2019](https://stefanoborini.com/current-status-of-python-packaging/) - April 26, 2019  
