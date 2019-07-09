@@ -104,8 +104,10 @@ A collection of code all ready to run.
 - Everything is already compiled and ready to go. 
 But: 
 - It's likely to be platform dependent.   
-- May require dependencies to be installed.  
+- May require dependencies to be installed.    
+
 [Package overview](https://python-packaging-tutorial.readthedocs.io/en/latest/overview.html#overview)
+[PEP 427 -- The Wheel Binary Package Format 1.0](https://www.python.org/dev/peps/pep-0427/)  
 
 ### Python Packaging Authority docs  
 [Python Packaging User Guide](https://packaging.python.org)  
