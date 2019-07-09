@@ -131,6 +131,12 @@ These are files required on the host system performing the build. This includes 
 #### Target system artifacts  
 These are artifacts intended to be run on the target system, typically the shared library C-extension.  
 
+#### Host - Target cross-compiling  
+When the build host system is different from the target system, we are cross-compiling.  
+
+For example, when we are building a Linux Python package on macOS is cross-compiling. In this case macOS is the host system and Linux is the target system.  
+
+
 ### Python Packaging Authority docs  
 [Python Packaging User Guide](https://packaging.python.org)  
 [Python Packaging Authority](https://www.pypa.io/en/latest/) - The Python Packaging Authority (PyPA) is a working group that maintains many of the relevant projects in Python packaging. 
