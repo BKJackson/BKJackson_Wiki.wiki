@@ -116,8 +116,9 @@ But:
 [A sample Python project](https://github.com/pypa/sampleproject) - Github  
 
 ### pip - The Python Package Installer  
-[pip official docs](https://pip.readthedocs.io/en/stable/)  
-
+[pip Official docs home](https://pip.readthedocs.io/en/stable/)  
+[pip User Guide](https://pip.readthedocs.io/en/stable/user_guide/)  
+[Installing from local packages with pip](https://pip.readthedocs.io/en/stable/user_guide/#installing-from-local-packages)  
 
 #### Scipy 2018 Packing Tutorial  
 [How to build python packages and distribute them in a central repository](https://python-packaging-tutorial.readthedocs.io/en/latest/uploading_pypi.html#tutorial)  
