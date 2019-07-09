@@ -1,4 +1,4 @@
-![https://github.com/BKJackson/BKJackson_Wiki/blob/master/python-package-life-cycle.png](python-package-life-cycle.png)  
+![](https://github.com/BKJackson/BKJackson_Wiki/blob/master/python-package-life-cycle.png)  
 [Source](https://python-packaging-tutorial.readthedocs.io/en/latest/uploading_pypi.html)
 
 ### Python Applications  
