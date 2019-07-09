@@ -63,7 +63,8 @@ A python module is a single namespace, usually corresponding to a single file, w
 Packages:  
 A package is essentially a module, except that it can have other modules (and even other packages) inside of it. A package usually corresponds to a directory with a ```__init__.py``` file in it.   
 
-
+#### How to setup setup.py  
+[THE setup.py explainer on github](https://github.com/pypa/sampleproject/blob/master/setup.py)  
 
 #### Source vs. Binary Packages  
 Source:  
