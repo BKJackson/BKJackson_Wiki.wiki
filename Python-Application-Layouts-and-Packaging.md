@@ -85,6 +85,7 @@ But:
 [Python Packaging User Guide](https://packaging.python.org)  
 [Python Packaging Authority](https://www.pypa.io/en/latest/) - The Python Packaging Authority (PyPA) is a working group that maintains many of the relevant projects in Python packaging. 
 [How To Package Your Python Code](https://python-packaging.readthedocs.io/en/latest/)  
+[A sample Python project](https://github.com/pypa/sampleproject) - Github  
 
 #### Articles on Python Packages, Projects, and Open Source
 [Current State of Python Packaging - 2019](https://stefanoborini.com/current-status-of-python-packaging/) - April 26, 2019  
