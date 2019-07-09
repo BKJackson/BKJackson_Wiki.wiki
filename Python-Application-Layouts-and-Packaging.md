@@ -81,6 +81,10 @@ But:
 - May require dependencies to be installed.  
 [Package overview](https://python-packaging-tutorial.readthedocs.io/en/latest/overview.html#overview)
 
+#### Python Packaging Authority docs  
+[Python Packaging User Guide](https://packaging.python.org)  
+[Python Packaging Authority](https://www.pypa.io/en/latest/) - The Python Packaging Authority (PyPA) is a working group that maintains many of the relevant projects in Python packaging. 
+
 #### Articles on Python Packages, Projects, and Open Source
 [Current State of Python Packaging - 2019](https://stefanoborini.com/current-status-of-python-packaging/) - April 26, 2019  
 [How To Package Your Python Code](https://python-packaging.readthedocs.org/en/latest/) Hello, world! level tutorial.    
@@ -91,4 +95,4 @@ But:
 [A Sample Python Repo](https://github.com/kennethreitz/samplemod) Kenneth Reitz    
 [Modules & Packaging Tutorial](https://people.duke.edu/~ccc14/sta-663/ModulesAndPackaging.html) From Computational Statistics in Python (Duke)    
 [The easy (and nice) way to do CLI apps in Python](https://medium.com/@trstringer/the-easy-and-nice-way-to-do-cli-apps-in-python-5d9964dc950d#.7fs6srcsb) T. Stringer, 2016     
-[Python Packaging Authority](https://www.pypa.io/en/latest/) - The Python Packaging Authority (PyPA) is a working group that maintains many of the relevant projects in Python packaging.  
+ 
