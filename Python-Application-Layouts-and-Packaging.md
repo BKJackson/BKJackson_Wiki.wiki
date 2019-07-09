@@ -63,9 +63,11 @@ A python module is a single namespace, usually corresponding to a single file, w
 Packages:  
 A package is essentially a module, except that it can have other modules (and even other packages) inside of it. A package usually corresponds to a directory with a ```__init__.py``` file in it.   
 
-#### How to setup setup.py  
+### How to setup setup.py  
 [THE setup.py explainer on github](https://github.com/pypa/sampleproject/blob/master/setup.py)  
 [Python Packaging Tutorial: The setup.py file](https://python-packaging-tutorial.readthedocs.io/en/latest/setup_py.html#the-setup-py-file)  
+[Running setup.py](https://python-packaging-tutorial.readthedocs.io/en/latest/setup_py.html#running-setup-py)  
+
 
 #### Where to put your custom code  
 [Where to put your custom code?](http://pythonchb.github.io/PythonTopics/where_to_put_your_code.html#tl-dr) - A suggestion for how to manage your personal library of python functions you might use for scripting, data analysis, etc. Make a personal python package.  
