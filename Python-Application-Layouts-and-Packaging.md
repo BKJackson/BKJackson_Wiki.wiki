@@ -109,6 +109,13 @@ But:
 [Package overview](https://python-packaging-tutorial.readthedocs.io/en/latest/overview.html#overview)
 [PEP 427 -- The Wheel Binary Package Format 1.0](https://www.python.org/dev/peps/pep-0427/)  
 
+### Native Binary Packages  
+[SciPy 2018 Packaging Tutorial: Binaries and Dependencies](https://python-packaging-tutorial.readthedocs.io/en/latest/binaries_dependencies.html)   
+Greater performance is achieved with native binaries over CPython because:  
+1. Tasks are compiled down to minimal processor operations, as opposed to high level programming language instructions that must be interpreted  
+2. Parallel computing is not impared by CPython’s Global Interpreter Lock (GIL)  
+3. Memory can be managed explicitly and deterministically  
+
 ### Python Packaging Authority docs  
 [Python Packaging User Guide](https://packaging.python.org)  
 [Python Packaging Authority](https://www.pypa.io/en/latest/) - The Python Packaging Authority (PyPA) is a working group that maintains many of the relevant projects in Python packaging. 
