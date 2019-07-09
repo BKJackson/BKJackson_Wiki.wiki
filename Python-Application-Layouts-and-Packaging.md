@@ -109,12 +109,18 @@ But:
 [Package overview](https://python-packaging-tutorial.readthedocs.io/en/latest/overview.html#overview)
 [PEP 427 -- The Wheel Binary Package Format 1.0](https://www.python.org/dev/peps/pep-0427/)  
 
-### Native Binary Packages  
+### Native Binary Packages & Scientific Computing    
 [SciPy 2018 Packaging Tutorial: Binaries and Dependencies](https://python-packaging-tutorial.readthedocs.io/en/latest/binaries_dependencies.html)   
 Greater performance is achieved with native binaries over CPython because:  
 1. Tasks are compiled down to minimal processor operations, as opposed to high level programming language instructions that must be interpreted  
 2. Parallel computing is not impared by CPython’s Global Interpreter Lock (GIL)  
 3. Memory can be managed explicitly and deterministically  
+
+Many existing scientific codes are written in programming languages other than Python. It is necessary to re-use these libraries since:  
+* Resources are not available to re-implement work that is sometimes the result of multiple decades of effort from multiple researchers.  
+* The scientific endeavor is built on the practice of reproducing and building on the top of the efforts of our predecessors.  
+
+The lingua franca of computing is the C programming language because most operating systems themselves are written in C.  
 
 ### Python Packaging Authority docs  
 [Python Packaging User Guide](https://packaging.python.org)  
