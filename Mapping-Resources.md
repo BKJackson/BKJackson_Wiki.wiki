@@ -57,6 +57,7 @@ Note: PySAL ships with Anaconda and Enthought Canopy.
 [PySAL github](https://github.com/pysal/pysal)  
 [PySAL Python Notebook Examples & Tutorials](https://github.com/pysal/notebooks)  
 [Reading and writing shapefiles with PySAL](http://nbviewer.jupyter.org/github/pysal/notebooks/blob/master/notebooks/PySAL_io.ipynb) Python notebook tutorial.   
+[Iris](https://scitools.org.uk/iris/docs/latest/installing.html) - A powerful, format-agnostic, community-driven Python library for analysing and visualising Earth science data.  
 
 ### GDAL/OGR
 [GDAL/OGR in Python (OSGEO)](https://trac.osgeo.org/gdal/wiki/GdalOgrInPython)  This Python package and extensions are a number of tools for programming and manipulating the GDAL Geospatial Data Abstraction Library. Actually, it is two libraries -- GDAL for manipulating geospatial raster data and OGR for manipulating geospatial vector data.  
