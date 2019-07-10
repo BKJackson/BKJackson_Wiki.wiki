@@ -18,6 +18,8 @@ A problem which may have more than one solution, or in which the solutions depen
 [Robert Herrmann's Computer Programs in Seismology](http://www.eas.slu.edu/eqc/eqccps.html)   
 [How to acquire earthquake waveforms from data centers](http://www.eas.slu.edu/eqc/eqc_cps/TUTORIAL/DATASOURCES/index.html) Specifically SEED volumes.  
 [Tutorial for regional moment tensor inversion](http://www.eas.slu.edu/eqc/eqc_cps/TUTORIAL/RMT/index.html)    
+[Geopandas Lightning Talk](https://gist.github.com/jorisvandenbossche/7b30ed43366a85af8626)  
+
 
 Python tutorials by Thomas Lecocq (see more on his blog):
 - [Seismicity Map and Rate using Basemap and Pandas](http://www.geophysique.be/2013/02/12/seismicity-map-and-rate-using-basemap-and-pandas/) Imagine we want to plot a map of the seismic activity in NW-Europe and, at the same time, count the number events per month.    
@@ -32,6 +34,7 @@ Python tutorials by Thomas Lecocq (see more on his blog):
 [seismo-live.org](http://seismo-live.org) Python notebooks for seismology   
 [xarray](http://xarray.pydata.org/en/stable/index.html) Python package that aims to bring the labeled data power of pandas to the physical sciences, by providing N-dimensional variants of the core pandas data structures.  
 [GIS in Python](http://www.data-analysis-in-python.org/t_gis.html)  
+[Geographic Data Science](http://darribas.org/gds15/)  
 
 ### Working with well log data
 [LASReader](http://scipy.github.io/old-wiki/pages/Cookbook/LASReader) This cookbook example contains a module that implements a reader for a LAS (Log ASCII Standard) well log file (LAS 2.0). See the [Canadian Well Logging Society page](http://www.cwls.org/las/) about this format for more information.  
