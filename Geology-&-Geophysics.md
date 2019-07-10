@@ -34,7 +34,7 @@ Python tutorials by Thomas Lecocq (see more on his blog):
 [seismo-live.org](http://seismo-live.org) Python notebooks for seismology   
 [xarray](http://xarray.pydata.org/en/stable/index.html) Python package that aims to bring the labeled data power of pandas to the physical sciences, by providing N-dimensional variants of the core pandas data structures.  
 [GIS in Python](http://www.data-analysis-in-python.org/t_gis.html)  
-[Geographic Data Science](http://darribas.org/gds15/)  
+[Geographic Data Science](http://darribas.org/gds15/) - Course taught by Dani Arribas-Bel, Fall 2015, U. Liverpool    
 
 ### Working with well log data
 [LASReader](http://scipy.github.io/old-wiki/pages/Cookbook/LASReader) This cookbook example contains a module that implements a reader for a LAS (Log ASCII Standard) well log file (LAS 2.0). See the [Canadian Well Logging Society page](http://www.cwls.org/las/) about this format for more information.  
