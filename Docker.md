@@ -212,6 +212,9 @@ echo $welcome;
 ?>  
 ```  
 
+### Networking  
+[chisel](https://github.com/jpillora/chisel) - A fast TCP tunnel over HTTP  
+
 ### Docker & Python  
 [Dockerized development environments for Python](https://www.youtube.com/watch?v=99d0O2AitLk) - Niall Byrne  
 
