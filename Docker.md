@@ -214,6 +214,7 @@ echo $welcome;
 
 ### Networking  
 [chisel](https://github.com/jpillora/chisel) - A fast TCP tunnel over HTTP  
+Chisel is a fast TCP tunnel, transported over HTTP, secured via SSH. Single executable including both client and server. Written in Go (golang). Chisel is mainly useful for passing through firewalls, though it can also be used to provide a secure endpoint into your network. Chisel is very similar to crowbar though achieves much higher performance.  
 
 ### Docker & Python  
 [Dockerized development environments for Python](https://www.youtube.com/watch?v=99d0O2AitLk) - Niall Byrne  
