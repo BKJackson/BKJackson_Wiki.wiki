@@ -1,6 +1,6 @@
 
 ## Networking on Docker Desktop for Mac  
-[Access host (not vm) from inside container](https://forums.docker.com/t/access-host-not-vm-from-inside-container/11747/38) - very long thread of discussions including Docker developers    
+[Access host (not vm) from inside container](https://forums.docker.com/t/access-host-not-vm-from-inside-container/11747/38) - very long thread of discussions including Docker staff     
 
 
 ## Articles  
