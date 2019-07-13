@@ -11,6 +11,8 @@
 
 
 #### Tips for ```__init__.py``` files   
+The command ```import mypackage``` runs the code in ```mypackage/__init__.py```.  
+
 [Creating an ```__init__.py``` file](http://mikegrouchy.com/blog/2012/05/be-pythonic-__init__py.html)  
 [What's ```__init__``` for me?](https://towardsdatascience.com/whats-init-for-me-d70a312da583) - Designing for Python package import patterns, Jan 8, 2019  
 [Making a Python Package](https://python-packaging-tutorial.readthedocs.io/en/latest/setup_py.html) - from [The Joy of Packaging](https://python-packaging-tutorial.readthedocs.io/en/latest/index.html), a Scipy 2018 Tutorial on packaging from start to finish for both PyPI and conda        
