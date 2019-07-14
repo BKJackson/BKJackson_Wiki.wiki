@@ -13,8 +13,12 @@ Docker Subpages:
 #### Docker Container Lifecycle  
 Conception:  
 BUILD an Image from a Dockerfile  
+Add source code:  
+COPY local files into the new image  
 Birth:  
 RUN (create + start) a container  
+ENTRYPOINT specifies a default command to run  
+CMD provides the default arguments when starting a container from the image  
 Reproduction:  
 COMMIT (persist changes) a container to a new image  
 Sleep:  
