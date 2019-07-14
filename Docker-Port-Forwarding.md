@@ -12,3 +12,7 @@ By default, a container is not accessible by other containers, nor from the outs
 A common scenario for private servers, is when you want to run a web app under a subdomain. An example would be a Flask application which listens on port 5000 of the container, and Docker is told to expose it on 127.0.0.1:9010 on the server. This means only local apps can access it.  
 
 At the same time, Nginx is installed on the host. It listens on the public port 80 for any incomming requests, and takes care of serving files or acting as a reverse proxy, based on the domain. So if a request for the domain of the app hits the server, Nginx makes sure that it is passed to 127.0.0.1:9010, and the container receives it on port 5000 and takes over from there. The containerized application does not really care about anything apart from its port 5000. It only gets the requests which are meant for it, which is a nice separation of concerns.  
+
+## Nginx (part of F5 since May 9, 2019)  
+[Installing Nginx in Mac OS X Maverick with Homebrew](https://coderwall.com/p/dgwwuq/installing-nginx-in-mac-os-x-maverick-with-homebrew)  
+[Setting up a Nginx web server on macOS](https://www.sylvaindurand.org/setting-up-a-nginx-web-server-on-macos/)   
