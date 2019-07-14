@@ -43,6 +43,9 @@ docker stack deploy --compose-file docker-compose.yml --with-registry-auth my-st
 
 [Dealing with linked containers dependency in docker-compose](http://brunorocha.org/python/dealing-with-linked-containers-dependency-in-docker-compose.html)  
 
+## Docker compose environment setup (.env) 
+[Using Docker Compose for Development Environment Dependencies](https://vsupalov.com/flask-docker-compose-development-dependencies/)  
+
 #### YAML / YML tips  
 [PyYAML docs](https://pyyaml.org/wiki/PyYAMLDocumentation) - A YAML parser and emitter for Python.  Docs include tutorials and tips.  
 
