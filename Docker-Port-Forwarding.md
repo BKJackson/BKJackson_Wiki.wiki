@@ -16,4 +16,8 @@ At the same time, Nginx is installed on the host. It listens on the public port 
 ## Nginx (part of F5 since May 9, 2019)  
 [Installing Nginx in Mac OS X Maverick with Homebrew](https://coderwall.com/p/dgwwuq/installing-nginx-in-mac-os-x-maverick-with-homebrew)  
 [Setting up a Nginx web server on macOS](https://www.sylvaindurand.org/setting-up-a-nginx-web-server-on-macos/)   
+
+
+## TLS 1.0 and 1.1 Disabled Oct. 17, 2018 due to security vulnerability  
 [What is TLS and why does it matter to Apple (and you)?](https://www.applemust.com/what-is-tls-and-why-does-it-matter-to-apple-and-you/) - Oct. 17, 2018  
+[Impact of disabled TLS 1.0 and 1.1 connections on Mac users](https://warwick.ac.uk/services/its/servicessupport/web/sign-on/help/tls1-eol/mac/)  
