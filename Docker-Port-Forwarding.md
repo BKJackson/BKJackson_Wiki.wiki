@@ -21,3 +21,4 @@ At the same time, Nginx is installed on the host. It listens on the public port 
 ## TLS 1.0 and 1.1 Disabled Oct. 17, 2018 due to security vulnerability  
 [What is TLS and why does it matter to Apple (and you)?](https://www.applemust.com/what-is-tls-and-why-does-it-matter-to-apple-and-you/) - Oct. 17, 2018  
 [Impact of disabled TLS 1.0 and 1.1 connections on Mac users](https://warwick.ac.uk/services/its/servicessupport/web/sign-on/help/tls1-eol/mac/)  
+[OS X El Capitan (10.11) Security updates](https://en.wikipedia.org/wiki/OS_X_El_Capitan#System_Integrity_Protection) - There were a bunch of security updates beginning in the middle of 2016     
