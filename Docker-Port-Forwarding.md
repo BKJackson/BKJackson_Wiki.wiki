@@ -10,6 +10,10 @@ $ docker run --detach --publish=80:80 --name=webserver nginx
 [Networking features in Docker Desktop for Mac](https://docs.docker.com/docker-for-mac/networking/#per-container-ip-addressing-is-not-possible) - Includes VPN Passthrough and Port Mapping    
 [Networking using the host network - Docker docs](https://docs.docker.com/network/network-tutorial-host/)  
 
+## General  
+[Docker host and bridged networking](https://technology.amis.nl/2018/08/18/docker-host-and-bridged-networking-running-library-httpd-on-different-ports/) - Running library/httpd on different ports (Aug. 18, 2018)  
+[Networking Docker Containers](https://codeburst.io/networking-docker-containers-c4f48339a0df) - Oct. 21, 2018    
+
 ## Articles  
 [6 Docker Basics You Should Completely Grasp When Getting Started](https://vsupalov.com/6-docker-basics/)    
 By default, a container is not accessible by other containers, nor from the outside world. However, you can tell Docker to expose a container port to a port of the host machine (either the 127.0.0.1 interface or an external one).  
