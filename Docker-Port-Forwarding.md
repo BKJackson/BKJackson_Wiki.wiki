@@ -12,7 +12,7 @@ $ docker run --detach --publish=80:80 --name=webserver nginx
 
 ## General  
 [Docker host and bridged networking](https://technology.amis.nl/2018/08/18/docker-host-and-bridged-networking-running-library-httpd-on-different-ports/) - Running library/httpd on different ports (Aug. 18, 2018)  
-[Networking Docker Containers](https://codeburst.io/networking-docker-containers-c4f48339a0df) - Oct. 21, 2018    
+[Networking Docker Containers](https://codeburst.io/networking-docker-containers-c4f48339a0df) - Oct. 21, 2018, Good article! In this blog post, we will learn Docker networking concepts. Such as overlay networks, Docker swarm, embedded DNS servers, routing mesh etc.      
 
 ## Articles  
 [6 Docker Basics You Should Completely Grasp When Getting Started](https://vsupalov.com/6-docker-basics/)    
