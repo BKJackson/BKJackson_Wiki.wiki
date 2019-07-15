@@ -8,6 +8,7 @@ $ docker run --detach --publish=80:80 --name=webserver nginx
 [qoomon/docker-host](https://hub.docker.com/r/qoomon/docker-host) - Docker image to forward all traffic to the docker host. See also [qoomon/docker-host github](https://github.com/qoomon/docker-host)    
 [Docker-compose cheatsheet](https://github.com/qoomon/cheatsheets/blob/master/docker-compose.md)  
 [Networking features in Docker Desktop for Mac](https://docs.docker.com/docker-for-mac/networking/#per-container-ip-addressing-is-not-possible) - Includes VPN Passthrough and Port Mapping    
+[Networking using the host network - Docker docs](https://docs.docker.com/network/network-tutorial-host/)  
 
 ## Articles  
 [6 Docker Basics You Should Completely Grasp When Getting Started](https://vsupalov.com/6-docker-basics/)    
