@@ -2,7 +2,27 @@ Subpages
 
 
 
-## Interactivity in Notebooks
-
-### ipywidget articles  
+## ipywidgets 
 [Interactive Controls in Jupyter Notebooks](https://towardsdatascience.com/interactive-controls-for-jupyter-notebooks-f5c94829aee6) - Covers ipywidgets     
+
+#### install with pip  
+```
+pip install ipywidgets  
+```  
+
+#### activate widgets for Jupyter Notebooks
+```
+jupyter nbextension enable --py widgetsnbextension  
+```  
+
+#### use with JupyterLab  
+```
+jupyter labextension install @jupyter-widgets/jupyterlab-manager  
+```  
+
+#### Import the ipywidgets library  
+```
+import ipywidgets as widgets
+from ipywidgets import interact, interact_manual  
+```  
+
