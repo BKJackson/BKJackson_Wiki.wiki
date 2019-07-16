@@ -18,6 +18,9 @@
 [Data science productionization: portability](https://towardsdatascience.com/data-science-productionization-portability-f5d1a1f2f45b) - Portability decreases the time it takes to get value from your code by decreasing the amount of code you have to rewrite when your goals change.  
 [Google Cloud Continuous Delivery Platform](https://cloud.google.com/solutions/continuous-delivery/) - End-to-end automation from source to production.     
 
+### DevOps and Data Science/Machine Learning  
+[DeepOps: Accountability and reproducibility in deep learning through DeepOps](https://venturebeat.com/2019/07/10/accountability-and-reproducibility-in-deep-learning-through-deepops/)
+
 ### Licenses      
 [Choosealicense.com](https://choosealicense.com)  
 
