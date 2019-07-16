@@ -26,10 +26,28 @@ import ipywidgets as widgets
 from ipywidgets import interact, interact_manual  
 ```  
 
-#### Applying the interact widget  
+## Applying the interact widget  
+#### Create drop-down menu for columns and a slider for variable x  
 ```
 @interact
 def show_articles_more_than(column='claps', x=5000):  
     return df.loc[df[column] > x]  
 ```  
 
+#### Create drop-down menu for quickly looking at images in a directory  
+```
+import os
+from IPython.display import Image
+@interact
+def show_images(file=os.listdir('images/')):
+    display(Image(fdir+file))  
+```
+
+#### Do some math between two columns selected from drop-down menus  
+Calculate correlation:  
+```
+@interact
+def correlations(column1=list(df.select_dtypes('number').columns),
+                 column2=list(df.select_dtypes('number').columns)):
+    print(f"Correlation: {df[column1].corr(df[column2])}")  
+```  
