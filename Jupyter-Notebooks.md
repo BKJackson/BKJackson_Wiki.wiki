@@ -26,3 +26,10 @@ import ipywidgets as widgets
 from ipywidgets import interact, interact_manual  
 ```  
 
+#### Applying the interact widget  
+```
+@interact
+def show_articles_more_than(column='claps', x=5000):  
+    return df.loc[df[column] > x]  
+```  
+
