@@ -16,7 +16,6 @@
 * What it is: Reducing the number of explicit for-loops in your code  
 [Losing your Loops: Fast Numerical Computing with NumPy](https://www.youtube.com/watch?v=EEUXKG97YRw)    
 
-
 #### Using %timeit  
 ```
     def func_python(N):  
@@ -41,12 +40,15 @@ Usage:
 ```
 
 
-#### Cython  
+## Cython  
 [Optimization of Scientific Code with Cython: Ising Model](http://jakevdp.github.io/blog/2017/12/11/live-coding-cython-ising-model/) - Jake VDP, Dec. 2017  
 [Cython Tutorials](https://cython.readthedocs.io/en/latest/src/tutorial/) - Official Cython documentation   
 [Numba vs. Cython](http://jakevdp.github.io/blog/2012/08/24/numba-vs-cython/) - Jake VDP, Aug. 2012   
 [Numba vs. Cython: Take 2](http://jakevdp.github.io/blog/2013/06/15/numba-vs-cython-take-2/) - Jake VDP, June 2013     
 
 
-#### JIT - Just-in-time compilation  
+## Numba  
+[5 Minute Guide to Numba](http://numba.pydata.org/numba-doc/latest/user/5minguide.html)   
+
+## JIT - Just-in-time compilation  
 [LLVM Compiler Infrastructure](http://llvm.org)    
