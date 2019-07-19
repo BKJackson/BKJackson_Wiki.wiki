@@ -4,10 +4,6 @@
 * [memory_profiler Docs](https://pypi.org/project/memory-profiler/)  
 * [Pytorch vs numpy](https://medium.com/python-pandemonium/how-pytorch-will-replace-numpy-2df48427f56d) - how pytorch will replace numpy  
 
-
-### Python multithreading the GIL  
-[Has the Python GIL been slain?](https://hackernoon.com/has-the-python-gil-been-slain-9440d28fa93d) - If you want truly concurrent code in CPython, you have to use multiple processes. See code examples in article.   
-
 ### Optimizing .py Files  
 * [Profiling and reducing memory consumption in Python](https://vknight.org/unpeudemath/python/2016/09/26/Profiling-and-reducing-memory-consumption-in-python.html)  
 * [Faster Python Programs - Measure, don't Guess](https://www.python-academy.com/download/europython2017/profiling.pdf)  
@@ -42,6 +38,11 @@ Usage:
 [Vaex docs](https://vaex.readthedocs.io/en/latest/index.html)  
 [Vaex: Out of Core Dataframes for Python and Fast Visualization](https://towardsdatascience.com/vaex-out-of-core-dataframes-for-python-and-fast-visualization-12c102db044a)  
 
+## Numba  
+[5 Minute Guide to Numba](http://numba.pydata.org/numba-doc/latest/user/5minguide.html)   
+
+## JIT - Just-in-time compilation  
+[LLVM Compiler Infrastructure](http://llvm.org)    
 
 ## Cython  
 [Optimization of Scientific Code with Cython: Ising Model](http://jakevdp.github.io/blog/2017/12/11/live-coding-cython-ising-model/) - Jake VDP, Dec. 2017  
@@ -49,9 +50,6 @@ Usage:
 [Numba vs. Cython](http://jakevdp.github.io/blog/2012/08/24/numba-vs-cython/) - Jake VDP, Aug. 2012   
 [Numba vs. Cython: Take 2](http://jakevdp.github.io/blog/2013/06/15/numba-vs-cython-take-2/) - Jake VDP, June 2013     
 
+### Python multithreading the GIL  
+[Has the Python GIL been slain?](https://hackernoon.com/has-the-python-gil-been-slain-9440d28fa93d) - If you want truly concurrent code in CPython, you have to use multiple processes. See code examples in article.   
 
-## Numba  
-[5 Minute Guide to Numba](http://numba.pydata.org/numba-doc/latest/user/5minguide.html)   
-
-## JIT - Just-in-time compilation  
-[LLVM Compiler Infrastructure](http://llvm.org)    
