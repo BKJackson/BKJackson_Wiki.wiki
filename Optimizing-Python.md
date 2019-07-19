@@ -38,6 +38,9 @@ Usage:
     lp.print_stats()
 
 ```
+## Vaex  
+[Vaex docs](https://vaex.readthedocs.io/en/latest/index.html)  
+[Vaex: Out of Core Dataframes for Python and Fast Visualization](https://towardsdatascience.com/vaex-out-of-core-dataframes-for-python-and-fast-visualization-12c102db044a)  
 
 
 ## Cython  
