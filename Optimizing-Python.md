@@ -37,6 +37,7 @@ Usage:
 ## Vaex  
 [Vaex docs](https://vaex.readthedocs.io/en/latest/index.html)  
 [Vaex: Out of Core Dataframes for Python and Fast Visualization](https://towardsdatascience.com/vaex-out-of-core-dataframes-for-python-and-fast-visualization-12c102db044a)  
+[Vaex: A DataFrame with super strings](https://towardsdatascience.com/vaex-a-dataframe-with-super-strings-789b92e8d861)  
 
 ## Numba  
 [5 Minute Guide to Numba](http://numba.pydata.org/numba-doc/latest/user/5minguide.html)   
@@ -52,4 +53,3 @@ Usage:
 
 ### Python multithreading the GIL  
 [Has the Python GIL been slain?](https://hackernoon.com/has-the-python-gil-been-slain-9440d28fa93d) - If you want truly concurrent code in CPython, you have to use multiple processes. See code examples in article.   
-
