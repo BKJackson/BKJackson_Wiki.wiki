@@ -121,6 +121,10 @@ import xarray.ufuncs as xu
 xu.sin(rechunked)  
 ```
 
+#### Access Dask array directly  
+```
+ds.temperature.data  
+```
 
 
 
