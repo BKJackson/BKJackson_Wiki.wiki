@@ -33,5 +33,32 @@ assert saved_ds.equals(ds)
 df = ds.to_dataframe()  
 ```
 
+#### Reading and writing data with xarray and Dask  
+```
+# Open one file with chunking    
+ds = xr.open_dataset('example-data.nc', chunks={'time': 10})  
+
+# Open multiple files, automatically concatenate and merge data set into a single Dask array    
+xr.open_mfdataset('my/files/*.nc')
+```
+  
+#### Print a Dask array     
+```
+In [3]: ds.temperature
+Out[3]: 
+<xarray.DataArray 'temperature' (time: 365, latitude: 180, longitude: 360)>
+dask.array<shape=(365, 180, 360), dtype=float64, chunksize=(10, 180, 360)>
+Coordinates:
+  * time       (time) datetime64[ns] 2015-01-01 2015-01-02 ... 2015-12-31
+  * longitude  (longitude) int64 0 1 2 3 4 5 6 7 ... 353 354 355 356 357 358 359
+  * latitude   (latitude) float64 89.5 88.5 87.5 86.5 ... -87.5 -88.5 -89.5
+```
+
+#### Write a Dask array that's too big to fit into memory  
+```
+ds.to_netcdf('manipulated-example-data.nc')  
+```
+
+
 [xray + dask: out-of-core, labeled arrays in Python](http://stephanhoyer.com/2015/06/11/xray-dask-out-of-core-labeled-arrays/) - Dask is a new Python library that extends NumPy to out-of-core datasets by blocking arrays into small chunks and executing on those chunks in parallel. It allows xray to easily process large data and also simultaneously make use of all of our CPU resources.    
 [Parallel computing with xarray and Dask](http://xarray.pydata.org/en/stable/dask.html)   
