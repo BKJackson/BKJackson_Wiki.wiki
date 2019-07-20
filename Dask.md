@@ -16,19 +16,21 @@ result = t2m_range.load()
 ## xarray and Dask 
 (xarray used to be called xray)  
 
+Nearly all existing xarray methods (including those for indexing, computation, concatenating and grouped operations) have been extended to work automatically with Dask arrays. When you load data as a Dask array in an xarray data structure, almost all xarray operations will keep it as a Dask array; when this is not possible, they will raise an exception rather than unexpectedly loading data into memory. Converting a Dask array into memory generally requires an explicit conversion step. One notable exception is indexing operations: to enable label based indexing, xarray will automatically load coordinate labels into memory.  
+
 #### Data selection with xarray  
 ```
 ds.sel(time='2014-12-11').max(['latitude', 'longitude'])  
 ```
 
-#### Serialize xarray data to and from disk  
+#### Serialize Dask data to and from disk  
 ```
 ds.to_netcdf('my-dataset_.nc')
 saved_ds = xray.open_dataset('my-dataset_.nc')
 assert saved_ds.equals(ds)  
 ```  
 
-#### Pass xarray data to a Pandas dataframe  
+#### Pass Dask data to a Pandas dataframe  
 ```
 df = ds.to_dataframe()  
 ```
@@ -77,6 +79,13 @@ In [7]: with ProgressBar():
 [####################################### ] | 98% Completed |  1.3s
 [########################################] | 100% Completed |  1.4s
 ``` 
+
+#### Convert a dataset to a Dask DataFrame   
+```
+df = ds.to_dask_dataframe()  
+```
+Dask DataFrames do not support multi-indexes so the coordinate variables from the dataset are included as columns in the Dask DataFrame.  
+
 
 
 [xray + dask: out-of-core, labeled arrays in Python](http://stephanhoyer.com/2015/06/11/xray-dask-out-of-core-labeled-arrays/) - Dask is a new Python library that extends NumPy to out-of-core datasets by blocking arrays into small chunks and executing on those chunks in parallel. It allows xray to easily process large data and also simultaneously make use of all of our CPU resources.    
