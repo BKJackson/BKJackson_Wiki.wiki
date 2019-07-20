@@ -86,7 +86,7 @@ df = ds.to_dask_dataframe()
 ```
 Dask DataFrames do not support multi-indexes so the coordinate variables from the dataset are included as columns in the Dask DataFrame.  
 
-#### Conver an xarray data structure from lazy Dask arrays into in-memory NumPy arrays  
+#### Convert an xarray data structure from lazy Dask arrays into in-memory NumPy arrays  
 ```
 ds.load()  
 
