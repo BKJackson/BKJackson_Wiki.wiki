@@ -1,7 +1,8 @@
 * [Bokeh Page](https://github.com/BKJackson/BKJackson_Wiki/wiki/Bokeh)  
 
 ### HoloViz  
-[HoloViz Talk](http://holoviz.org/talks/index.html) - Ovrewview of HoloViz, interact with your data at every step in your workflow, including deployment. Includes Panel, HoloViews, GeoViews, Bokeh, Datashader, and Param      
+[HoloViz Overview Talk](http://holoviz.org/talks/index.html) - Ovrewview of HoloViz, interact with your data at every step in your workflow, including deployment. Includes Panel, HoloViews, GeoViews, Bokeh, Datashader, and Param      
+[HoloViz Tutorial](http://holoviz.org/tutorial/index.html)  
 
 ### ipyleaflet  
 A Jupyter / Leaflet bridge enabling interactive maps in the Jupyter notebook.  
@@ -34,5 +35,4 @@ A Jupyter / Leaflet bridge enabling interactive maps in the Jupyter notebook.
 #### Articles   
 [(Way more than) 10 Plotting Libraries](http://www.xavierdupre.fr/app/jupytalk/helpsphinx/notebooks/10_plotting_libraries) Xavier Dupre. Includes python notebook, matplotlib, network maps/plots, ete3 for trees, reportlab for PDF, ggplot, missingno for missing values, bokeh for interactivity, plotly, mpdl3, Azure ML studio, how to wrap a javascript library.  
 [Creative tips and tricks for Matplotlib with examples] (http://www.labri.fr/perso/nrougier/teaching/matplotlib/matplotlib.html) By N. Rougier.  
-
 
