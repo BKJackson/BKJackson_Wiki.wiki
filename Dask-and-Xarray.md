@@ -157,3 +157,4 @@ bn.bench_detailed("move_median", fraction_nan=0.3)
 [xshape](https://xshape.readthedocs.io/en/latest/) - Tools for working with shapefiles, topographies, and polygons in xarray  
 [xarray-simlab](https://xarray-simlab.readthedocs.io/en/latest/index.html) - xarray-simlab provides a framework for easily building custom computational models from a set of modular components (i.e., Python classes), called processes.  
 [xsimlab example for Landscape Evolution Modeling](https://nbviewer.jupyter.org/github/benbovy/xarray-simlab/blob/master/doc/examples/landscape-evolution-model.ipynb) - Also uses Holoviews   
+[xESMF: Universal Regridder for Geospatial Data](https://xesmf.readthedocs.io/en/latest/#)  
