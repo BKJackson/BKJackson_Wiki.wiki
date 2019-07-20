@@ -162,3 +162,4 @@ bn.bench_detailed("move_median", fraction_nan=0.3)
 [Elm - Ensemble Learning Models](https://ensemble-learning-models.readthedocs.io/en/latest/about.html) - Ensemble Learning Models (elm) is a set of tools for creating multiple unsupervised and supervised machine learning models and training them in parallel on datasets too large to fit into the RAM of a single machine, with a focus on applications in climate science, GIS, and satellite imagery. Elm draws from Dask, Sklearn, and xarray.    
 [MetPy](https://unidata.github.io/MetPy/dev/index.html) - MetPy is a collection of tools in Python for reading, visualizing, and performing calculations with weather data.  
 [EarthML](http://earthml.pyviz.org) - Machine learning and visualization in Python for Earth science  
+[GrebCut](https://earthsim.pyviz.org/topics/GrabCut.html) - The GrabCut algorithm provides a way to annotate an image using polygons or lines to demark the foreground and background.   
