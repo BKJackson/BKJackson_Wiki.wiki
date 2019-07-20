@@ -1,8 +1,7 @@
 * [Bokeh Page](https://github.com/BKJackson/BKJackson_Wiki/wiki/Bokeh)  
 
-#### Articles   
-[(Way more than) 10 Plotting Libraries](http://www.xavierdupre.fr/app/jupytalk/helpsphinx/notebooks/10_plotting_libraries) Xavier Dupre. Includes python notebook, matplotlib, network maps/plots, ete3 for trees, reportlab for PDF, ggplot, missingno for missing values, bokeh for interactivity, plotly, mpdl3, Azure ML studio, how to wrap a javascript library.  
-[Creative tips and tricks for Matplotlib with examples] (http://www.labri.fr/perso/nrougier/teaching/matplotlib/matplotlib.html) By N. Rougier.  
+### HoloViz  
+[HoloViz Talk](http://holoviz.org/talks/index.html) - Ovrewview of HoloViz, interact with your data at every step in your workflow, including deployment    
 
 ### ipyleaflet  
 A Jupyter / Leaflet bridge enabling interactive maps in the Jupyter notebook.  
@@ -31,3 +30,9 @@ A Jupyter / Leaflet bridge enabling interactive maps in the Jupyter notebook.
 ### Matplotlib colormaps
 [Colormap Normalization](https://matplotlib.org/users/colormapnorms.html)  
 [Defining the midpoint of a colormap in matplotlib](https://stackoverflow.com/questions/7404116/defining-the-midpoint-of-a-colormap-in-matplotlib)  
+
+#### Articles   
+[(Way more than) 10 Plotting Libraries](http://www.xavierdupre.fr/app/jupytalk/helpsphinx/notebooks/10_plotting_libraries) Xavier Dupre. Includes python notebook, matplotlib, network maps/plots, ete3 for trees, reportlab for PDF, ggplot, missingno for missing values, bokeh for interactivity, plotly, mpdl3, Azure ML studio, how to wrap a javascript library.  
+[Creative tips and tricks for Matplotlib with examples] (http://www.labri.fr/perso/nrougier/teaching/matplotlib/matplotlib.html) By N. Rougier.  
+
+
