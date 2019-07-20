@@ -126,6 +126,20 @@ xu.sin(rechunked)
 ds.temperature.data  
 ```
 
+## [Automatic parallelization with xarray and Dask](http://xarray.pydata.org/en/stable/dask.html#automatic-parallelization)   
+Use with [bottleneck](https://github.com/kwgoodman/bottleneck) - a collection of fast NumPy array functions written in C  
+```
+import numpy as np
+import bottleneck as bn
+
+a = np.array([1, 2, np.nan, 4, 5])
+
+# Find nanmean  
+bn.nanmean(a)
+
+# Find moving window mean  
+bn.move_mean(a, window=2, min_count=1)  
+```
 
 
 [xray + dask: out-of-core, labeled arrays in Python](http://stephanhoyer.com/2015/06/11/xray-dask-out-of-core-labeled-arrays/) - Dask is a new Python library that extends NumPy to out-of-core datasets by blocking arrays into small chunks and executing on those chunks in parallel. It allows xray to easily process large data and also simultaneously make use of all of our CPU resources.    
