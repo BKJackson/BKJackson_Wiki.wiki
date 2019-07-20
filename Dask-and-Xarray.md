@@ -153,4 +153,5 @@ bn.bench_detailed("move_median", fraction_nan=0.3)
 
 
 ## Xarray related projects 
-[Xarray geoscience projects](http://xarray.pydata.org/en/stable/related-projects.html#geosciences)
+[Xarray geoscience projects](http://xarray.pydata.org/en/stable/related-projects.html#geosciences)  
+[xshape](https://xshape.readthedocs.io/en/latest/) - Tools for working with shapefiles, topographies, and polygons in xarray  
