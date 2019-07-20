@@ -87,11 +87,41 @@ df = ds.to_dask_dataframe()
 Dask DataFrames do not support multi-indexes so the coordinate variables from the dataset are included as columns in the Dask DataFrame.  
 
 #### Convert an xarray data structure from lazy Dask arrays into in-memory NumPy arrays  
+Multiple methods:  
 ```
 ds.load()  
 
-ds.temperature.values  
+ds.temperature.values
+
+np.asarray(ds.temperature)    
 ```
+
+#### Load Dask data into memory, keeping the arrays as Dask arrays  
+This is particularly useful when using a distributed cluster because the data will be loaded into distributed memory across your machines and be much faster to use than reading repeatedly from disk. Warning that on a single machine this operation will try to load all of your data into memory. You should make sure that your dataset is not larger than available memory.  
+```
+# Load all of the data  
+ds = ds.persist()  
+```  
+
+
+#### Convert xarray data to Dask array with chunking   
+```
+rechunked = ds.chunk({'latitude': 100, 'longitude': 100})  
+```
+
+#### View size of existing chunks on an array  
+```
+rechunked.chunks
+```
+
+#### Apply NumPy ufuncs (like np.sin) to xarray objects that store lazy Dask arrays  
+```
+import xarray.ufuncs as xu 
+
+xu.sin(rechunked)  
+```
+
+
 
 
 [xray + dask: out-of-core, labeled arrays in Python](http://stephanhoyer.com/2015/06/11/xray-dask-out-of-core-labeled-arrays/) - Dask is a new Python library that extends NumPy to out-of-core datasets by blocking arrays into small chunks and executing on those chunks in parallel. It allows xray to easily process large data and also simultaneously make use of all of our CPU resources.    
