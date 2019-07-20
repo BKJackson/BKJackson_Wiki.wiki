@@ -150,3 +150,7 @@ bn.bench_detailed("move_median", fraction_nan=0.3)
 
 [xray + dask: out-of-core, labeled arrays in Python](http://stephanhoyer.com/2015/06/11/xray-dask-out-of-core-labeled-arrays/) - Dask is a new Python library that extends NumPy to out-of-core datasets by blocking arrays into small chunks and executing on those chunks in parallel. It allows xray to easily process large data and also simultaneously make use of all of our CPU resources.    
 [Parallel computing with xarray and Dask](http://xarray.pydata.org/en/stable/dask.html)   
+
+
+## Xarray related projects 
+[Xarray geoscience projects](http://xarray.pydata.org/en/stable/related-projects.html#geosciences)
