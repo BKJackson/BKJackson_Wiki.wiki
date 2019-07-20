@@ -1,7 +1,7 @@
 * [Bokeh Page](https://github.com/BKJackson/BKJackson_Wiki/wiki/Bokeh)  
 
 ### HoloViz  
-[HoloViz Talk](http://holoviz.org/talks/index.html) - Ovrewview of HoloViz, interact with your data at every step in your workflow, including deployment    
+[HoloViz Talk](http://holoviz.org/talks/index.html) - Ovrewview of HoloViz, interact with your data at every step in your workflow, including deployment. Includes Panel, HoloViews, GeoViews, Bokeh, Datashader, and Param      
 
 ### ipyleaflet  
 A Jupyter / Leaflet bridge enabling interactive maps in the Jupyter notebook.  
