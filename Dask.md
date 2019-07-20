@@ -2,7 +2,7 @@
 #### Split-apply-combine operations with Dask  
 ```
 ds_by_season = ds.groupby('time.season').mean('time')
-t2m_range = abs(ds_by_season.sel(season='JJA') - ds_by_sesason.sel(season='DJF')).t2m  
+t2m_range = abs(ds_by_season.sel(season='JJA') - ds_by_season.sel(season='DJF')).t2m  
 result = t2m_range.load()  
 ```  
 
