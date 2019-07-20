@@ -127,7 +127,10 @@ ds.temperature.data
 ```
 
 ## [Automatic parallelization with xarray and Dask](http://xarray.pydata.org/en/stable/dask.html#automatic-parallelization)   
+
+#### Bottleneck  
 Use with [bottleneck](https://github.com/kwgoodman/bottleneck) - a collection of fast NumPy array functions written in C  
+Only arrays with data type (dtype) int32, int64, float32, and float64 are accelerated. 
 ```
 import numpy as np
 import bottleneck as bn
@@ -139,6 +142,9 @@ bn.nanmean(a)
 
 # Find moving window mean  
 bn.move_mean(a, window=2, min_count=1)  
+
+# Benchmark bottleneck against numpy  
+bn.bench_detailed("move_median", fraction_nan=0.3)
 ```
 
 
