@@ -59,6 +59,25 @@ Coordinates:
 ds.to_netcdf('manipulated-example-data.nc')  
 ```
 
+#### Using Dask delayed objects to view a progress bar  
+```
+In [5]: from dask.diagnostics import ProgressBar
+
+# or distributed.progress when using the distributed scheduler
+In [6]: delayed_obj = ds.to_netcdf('manipulated-example-data.nc', compute=False)
+
+In [7]: with ProgressBar():
+   ...:     results = delayed_obj.compute()
+   ...: 
+
+[                                        ] | 0% Completed |  0.0s
+[#                                       ] | 3% Completed |  0.2s
+[################                        ] | 40% Completed |  0.3s
+[############################            ] | 72% Completed |  0.4s
+[####################################### ] | 98% Completed |  1.3s
+[########################################] | 100% Completed |  1.4s
+``` 
+
 
 [xray + dask: out-of-core, labeled arrays in Python](http://stephanhoyer.com/2015/06/11/xray-dask-out-of-core-labeled-arrays/) - Dask is a new Python library that extends NumPy to out-of-core datasets by blocking arrays into small chunks and executing on those chunks in parallel. It allows xray to easily process large data and also simultaneously make use of all of our CPU resources.    
 [Parallel computing with xarray and Dask](http://xarray.pydata.org/en/stable/dask.html)   
