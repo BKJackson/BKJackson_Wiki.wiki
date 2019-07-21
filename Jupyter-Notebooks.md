@@ -1,7 +1,7 @@
 Subpages:  
 * [Optimizing Jupyter Notebooks](https://github.com/BKJackson/BKJackson_Wiki/wiki/Optimizing-Jupyter-Notebooks)  
 * [Productionizing Jupyter Notebooks](https://github.com/BKJackson/BKJackson_Wiki/wiki/Productionizing-Jupyter-Notebooks)  
-* [Jupyter Notebook nbconvert](https://github.com/BKJackson/BKJackson_Wiki/wiki/Jupyter-nbconvert)
+* [Jupyter Notebook nbconvert](https://github.com/BKJackson/BKJackson_Wiki/wiki/Jupyter-Notebook-nbconvert)
 * [Notebook Innovation at Netflix](https://github.com/BKJackson/BKJackson_Wiki/wiki/Jupyter-Notebook-Innovation-at-Netflix)  
 
 
