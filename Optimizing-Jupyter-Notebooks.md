@@ -1,3 +1,5 @@
+
+
 #### Clear output of notebook from the command line  
 Clear current notebook:  
 ```
