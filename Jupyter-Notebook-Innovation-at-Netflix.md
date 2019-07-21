@@ -8,10 +8,6 @@
 [Meson: Workflow Orchestration for Netflix Recommendations](https://medium.com/netflix-techblog/meson-workflow-orchestration-for-netflix-recommendations-fc932625c1d9)  
 
 
-#### Force jupyter to reload modules   
-
-    %load_ext autoreload  
-    %autoreload 2      
 
 #### Two steps for using notebooks effectively  
 Since notebooks are challenging objects for source control (e.g., diffs of the json are often not human-readable and merging is near impossible), we recommended not collaborating directly with others on Jupyter notebooks. There are two steps we recommend for using notebooks effectively:  
