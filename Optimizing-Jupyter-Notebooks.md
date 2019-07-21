@@ -4,21 +4,7 @@
     %load_ext autoreload  
     %autoreload 2      
 
-#### Clear output of notebook from the command line  
-Clear current notebook:  
-```
-jupyter nbconvert --ClearOutputPreprocessor.enabled=True --inplace Notebook.ipynb  
-```  
-Clear other output notebook called NotebookNoOut.ipynb:  
-```  
-jupyter nbconvert --ClearOutputPreprocessor.enabled=True \
-  --to notebook --output=NotebookNoOut Notebook.ipynb
-```   
 
-#### Create default nbconvert config file  
-```
-jupyter nbconvert --generate-config
-```
 
 ### Tutorials & Videos   
 [Jupyter Notebooks and Production Data Science Workflows](https://www.youtube.com/watch?v=gM1XMu3BOps)  
@@ -62,25 +48,7 @@ papermill local/input.ipynb s3://bkt/output.ipynb -f parameters.yaml
 https://papermill.readthedocs.io/en/latest/extending-entry-points.html#ensuring-your-engine-is-found-by-papermill  
 ```
 
-
-### jupyter nbconvert commands  
-#### Running notebooks from the command line  
-
-    $ jupyter nbconvert --to notebook --inplace --execute mynotebook.ipynb  
-
-General format (options: LaTeX, PDF, executable script, notebook, and others)
-
-    $ jupyter nbconvert --to FORMAT notebook.ipynb  
-
-    $ jupyter nbconvert --to script mynotebook.ipynb   
-
-
-Default output format is HTML  
-
-    $ jupyter nbconvert notebook.ipynb  
-
-
-#### Reading a README.md file  
+#### Reading a README.md file with a Jupyter notebook    
 From a new, blank notebook, paste this in the first cell:  
 ``` 
 from IPython.display import display, Markdown
@@ -114,7 +82,6 @@ def post_save(model, os_path, contents_manager):
 c.FileContentsManager.post_save_hook = post_save
 ```   
 Now every save to a notebook updates identically-named .py and .html files. Add these in your commits and pull-requests, and you will gain the benefits from each of these file formats.   
-
 
 
 #### Jupyter Runner for multiple parameters and multiple sets of parameters ([docs](https://pythonhosted.org/jupyter_runner/))      
