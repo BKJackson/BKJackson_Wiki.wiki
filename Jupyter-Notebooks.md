@@ -1,5 +1,7 @@
-Subpages
-
+Subpages:  
+* [Optimizing Jupyter Notebooks](https://github.com/BKJackson/BKJackson_Wiki/wiki/Optimizing-Jupyter-Notebooks)  
+* [Productionizing Jupyter Notebooks](https://github.com/BKJackson/BKJackson_Wiki/wiki/Productionizing-Jupyter-Notebooks)  
+* [Jupyter Notebook Innovation at Netflix](https://github.com/BKJackson/BKJackson_Wiki/wiki/Jupyter-Notebook-Innovation-at-Netflix)  
 
 
 ## ipywidgets 
