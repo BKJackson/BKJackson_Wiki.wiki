@@ -4,6 +4,7 @@
 [HoloViz Overview Talk](http://holoviz.org/talks/index.html) - Overview of HoloViz, interact with your data at every step in your workflow, including deployment. Includes Panel, HoloViews, GeoViews, Bokeh, Datashader, and Param      
 [HoloViz Tutorial](http://holoviz.org/tutorial/index.html)  
 [Renewable Power Forecast Generation with Dask & Visualization with Bokeh](https://www.youtube.com/watch?v=tYGcicSruck&list=PLYx7XA2nY5GcDQblpQ_M1V3PQPoLWiDAC&index=89&pbjreload=10) - SciPy2019    
+[GrabCut](https://earthsim.pyviz.org/topics/GrabCut.html) - The GrabCut algorithm provides a way to annotate an image using polygons or lines to demark the foreground and background. The algorithm estimates the color distribution of the target object and that of the background using a Gaussian mixture model. This is used to construct a Markov random field over the pixel labels, with an energy function that prefers connected regions having the same label, and running a graph cut based optimization to infer their values. This procedure is repeated until convergence, resulting in an image mask denoting the foreground and background.  
 
 
 ### ipyleaflet  
