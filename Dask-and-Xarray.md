@@ -36,6 +36,7 @@ df = ds.to_dataframe()
 ```
 
 #### Reading and writing data with xarray and Dask  
+This assumes NetCDF data.  
 ```
 # Open one file with chunking    
 ds = xr.open_dataset('example-data.nc', chunks={'time': 10})  
