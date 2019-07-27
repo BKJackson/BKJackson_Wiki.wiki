@@ -40,7 +40,7 @@ Collecting results:
 $ python -m cProfile -o step0.prof myscript.py  
 
 # Notebook:  
-%%prun -D step.prof  
+%%prun -D step0.prof  
 ```
 Looking at results:  
 ```
