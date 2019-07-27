@@ -45,7 +45,7 @@ $ python -m cProfile -o step0.prof myscript.py
 Looking at results:  
 ```
 # CLI:  
-python -m pstats step0.prof
+$ python -m pstats step0.prof
 
 # Web browser:
 snakeviz step0.prof  
