@@ -1,7 +1,7 @@
-#### Testing articles   
+## Testing articles   
 [Don't let other people break your toys](https://github.com/drivendata/data-science-is-software/blob/master/notebooks/lectures/4.0-testing.ipynb) - from Data Science is Software   
 
-#### Where to put tests  
+## Where to put tests  
 [Where to put tests](http://pythonchb.github.io/PythonTopics/where_to_put_tests.html)  
 If your package and test code are small and self contained, put the tests in with the package.  
 If the tests are large or complex, or require reading/writing files, or significant sample data, put your tests outside the package.  
