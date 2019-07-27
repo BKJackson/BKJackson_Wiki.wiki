@@ -33,5 +33,25 @@ coverage html
 coverage report
 ```
 
+## Profiling  
+Collecting results:
+```
+# CLI:  
+$ python -m cProfile -o step0.prof myscript.py  
+
+# Notebook:  
+%%prun -D step.prof  
+```
+Looking at results:  
+```
+# CLI:  
+python -m pstats step0.prof
+
+# Web browser:
+snakeviz step0.prof  
+```
+Also useful: line_profiler  
+
+
 ## tox 
 [Pytest & tox good practices](https://docs.pytest.org/en/latest/goodpractices.html#tox)
