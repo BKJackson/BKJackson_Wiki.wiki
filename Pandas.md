@@ -25,6 +25,12 @@ def categorify(df, keys):
         cat_map = {cat: i for i, cat in enumerate(set(df[key]))}
         df[key] = df[key].apply(lambda x: cat_map[x])
 ```  
+Example usage: 
+```
+df = pd.read_csv('../data/iris.csv')
+lib.categorify(df, 'species')
+df.plot.scatter('sepal_width', 'sepal_length', c='species', colormap='viridis')  
+```
 
 
 #### Pandas tips    
