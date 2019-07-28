@@ -54,3 +54,6 @@ def correlations(column1=list(df.select_dtypes('number').columns),
                  column2=list(df.select_dtypes('number').columns)):
     print(f"Correlation: {df[column1].corr(df[column2])}")  
 ```  
+
+## RISE - Reveal.js - Jupyter/IPython Slideshow Extension   
+[RISE Docs](https://rise.readthedocs.io/en/maint-5.5/) - With RISE, a Jupyter notebook extension, you can instantly turn your jupyter notebook into a live reveal.js-based presentation.  
