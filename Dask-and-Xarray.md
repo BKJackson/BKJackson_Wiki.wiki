@@ -1,13 +1,5 @@
 
 
-
-#### Split-apply-combine operations with Dask  
-```
-ds_by_season = ds.groupby('time.season').mean('time')
-t2m_range = abs(ds_by_season.sel(season='JJA') - ds_by_season.sel(season='DJF')).t2m  
-result = t2m_range.load()  
-```  
-
 ## xarray and Dask 
 (xarray used to be called xray)  
 
