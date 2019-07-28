@@ -13,6 +13,20 @@ import pandas as pd
 df = pd.concat([pd.read_csv(f, encoding='latin1') for f in glob.glob('data*.csv'), ignore_index=True])
 ```
 
+#### Plotting categories with pandas Categorical  
+```
+from pandas import Categorical
+
+def categorify(df, keys):
+    if isinstance(keys, str):
+        keys = (keys, )
+    
+    for key in keys:
+        cat_map = {cat: i for i, cat in enumerate(set(df[key]))}
+        df[key] = df[key].apply(lambda x: cat_map[x])
+```  
+
+
 #### Pandas tips    
 [Useful Pandas Snippets](https://gist.github.com/bsweger/e5817488d161f37dcbd2)  
 [Elegantly Reading Multiple CSVs Into Pandas](https://medium.com/@kadek/elegantly-reading-multiple-csvs-into-pandas-e1a76843b688)  
