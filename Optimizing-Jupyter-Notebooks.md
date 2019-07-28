@@ -8,7 +8,7 @@
 ```
 %load_ext autoreload
 %autoreload 1
-%aimport lib  
+%aimport mymodule  
 ```
 
 
