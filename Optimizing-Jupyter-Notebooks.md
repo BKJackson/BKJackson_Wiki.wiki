@@ -11,6 +11,23 @@
 %aimport mymodule  
 ```
 
+#### Enable large plots in jupyter lab with [sidecar](https://github.com/jupyter-widgets/jupyterlab-sidecar)      
+Install:   
+```
+pip install sidecar
+jupyter labextension install @jupyter-widgets/jupyterlab-manager
+jupyter labextension install @jupyter-widgets/jupyterlab-sidecar
+```
+Usage:   
+```
+from sidecar import Sidecar
+from ipywidgets import IntSlider
+
+sc = Sidecar(title='Sidecar Output')
+sl = IntSlider(description='Some slider')
+with sc:
+    display(sl)  
+```
 
 
 ### Tutorials & Videos   
@@ -137,4 +154,3 @@ Since notebooks are challenging objects for source control (e.g., diffs of the j
 2. Refactor the good parts. Don't write code to do the same task in multiple notebooks. If it's a data preprocessing task, put it in the pipeline at src/data/make_dataset.py and load data from data/interim. If it's useful utility code, refactor it to src.  
 
 [Source: Cookiecutter Data Science](http://drivendata.github.io/cookiecutter-data-science/)   
-
