@@ -37,5 +37,8 @@ df.plot.scatter('sepal_width', 'sepal_length', c='species', colormap='viridis')
 [Useful Pandas Snippets](https://gist.github.com/bsweger/e5817488d161f37dcbd2)  
 [Elegantly Reading Multiple CSVs Into Pandas](https://medium.com/@kadek/elegantly-reading-multiple-csvs-into-pandas-e1a76843b688)  
 
+#### Pandas memory usage  
+[df.memory_useage()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.memory_usage.html) - Return the memory usage of each column in bytes.   
+
 #### Combining data frames  
 [Tutorial: Concatenation (Combining Data Tables) with Pandas and Python](https://www.dataquest.io/blog/pandas-concatenation-tutorial/)  
