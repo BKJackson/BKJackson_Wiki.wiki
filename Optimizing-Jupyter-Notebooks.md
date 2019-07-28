@@ -4,6 +4,13 @@
     %load_ext autoreload  
     %autoreload 2      
 
+#### Only reload a particular module  
+```
+%load_ext autoreload
+%autoreload 1
+%aimport lib  
+```
+
 
 
 ### Tutorials & Videos   
