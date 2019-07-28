@@ -1,6 +1,13 @@
+#### Split-apply-combine operations with Dask  
+```
+ds_by_season = ds.groupby('time.season').mean('time')
+t2m_range = abs(ds_by_season.sel(season='JJA') - ds_by_season.sel(season='DJF')).t2m  
+result = t2m_range.load()  
+```  
 
 
-#### Manifold AI Series on Dask  
+
+## Manifold AI Series on Dask  
 [Using Dask in Machine Learning: Best Practices](https://www.manifold.ai/blog/dask-for-machine-learning) - Jason Carpenter, 1/31/2019, ManifoldAI       
 
 
