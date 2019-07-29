@@ -2,6 +2,7 @@
 ## Mounting data storage locations
 [Define named volume with host mount in the docker compose file](http://blog.code4hire.com/2018/06/define-named-volume-with-host-mount-in-the-docker-compose-file/) - example of how to specify .env variables in docker-compose.yml files    
 [Customize your MySQL Database in Docker](https://medium.com/better-programming/customize-your-mysql-database-in-docker-723ffd59d8fb) - Creating Docker images and using bind mounts to customize your MySQL database, Mar 30, 2018     
+[Creating and mounting a data volume container](https://docs.docker.com/v17.03/engine/tutorials/dockervolumes/#creating-and-mounting-a-data-volume-container)  
 
 #### Copy a file from a running container to the host  
 Can use containerId or containername  
