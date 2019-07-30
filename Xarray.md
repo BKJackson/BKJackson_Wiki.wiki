@@ -28,6 +28,10 @@ x.mean(dim='time')
 x - x.mean(dim='time)  
 ```  
 
+## Xarray Datasets   
+xarray.Dataset is xarray’s multi-dimensional equivalent of a DataFrame. It is a dict-like container of labeled arrays (DataArray objects) with aligned dimensions. It is designed as an **in-memory** representation of the data model from the netCDF file format.  
+
+
 ## Xarray metadata  
 Xarray draws a firm line between 
 1. Labels that the library understands: ```dims``` and ```coords```  
