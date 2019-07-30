@@ -12,8 +12,29 @@ x.mean(dim='time')
 x - x.mean(dim='time)  
 ```  
 
+#### Convert from xarray to Pandas  
+Need to specify dtype conversion:  
+```
+arr = xr.DataArray([1, 2, 3])  
+
+pd.Series({'x': arr[0], 'mean': arr.mean(), 'std': arr.std()}, dtype=float)
+
+# Returns: 
+x       1.000000
+mean    2.000000
+std     0.816497
+dtype: float64
+
+# Alternatively, use the item method or float constructor   
+pd.Series({'x': arr[0].item(), 'mean': float(arr.mean())}) 
+
+# Returns:    
+x       1.0
+mean    2.0
+dtype: float64 
+```
+
 
 ## When to use Pandas instead of xarray   
 From [xarray docs](http://xarray.pydata.org/en/stable/faq.html):  
 That said, you should only bother with xarray if some aspect of data is fundamentally multi-dimensional. If your data is unstructured or one-dimensional, pandas is usually the right choice: it has better performance for common operations such as groupby and you’ll find far more usage examples online.  
-
