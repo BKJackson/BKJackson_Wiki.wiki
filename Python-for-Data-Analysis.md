@@ -13,3 +13,6 @@
 [Streamparse](https://github.com/Parsely/streamparse) Lets you run Python code against real-time streams of data with Apache Storm.  
 [PySpark Python Programming Guide](https://spark.apache.org/docs/0.9.0/python-programming-guide.html)  
 [Spark Programming Guide](https://spark.apache.org/docs/0.9.0/scala-programming-guide.html)  
+
+#### Python and categorical data  
+[Handling Categorical Data in Python](https://www.datacamp.com/community/tutorials/categorical-data)   
