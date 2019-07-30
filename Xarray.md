@@ -12,6 +12,13 @@ x.mean(dim='time')
 x - x.mean(dim='time)  
 ```  
 
+## Xarray metadata  
+Xarray draws a firm line between 
+1. Labels that the library understands: ```dims``` and ```coords```  
+2. Labels for users and user code: ```attrs```
+
+This also means that ```attrs``` are not automatically propagated through most operations unless explicitly flagged.   
+
 ## Xarray and Pandas  
 
 #### Convert from xarray to Pandas  
