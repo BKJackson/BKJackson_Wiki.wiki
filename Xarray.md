@@ -6,6 +6,11 @@ locs = ['IA', 'IL', 'IN']
 times = pd.date_range('2000-01-01', periods=4)  
 foo = xr.DataArray(data, coords=[times, locs], dims=['time', 'space'])   
 ```
+Specifying coordinates and dimensions as tuples:  
+```
+xr.DataArray(data, coords=[('time', times), ('space', locs)])
+```
+
 If only data is passed to DataArray(), coordinates and dimensions will be filled with default values  
 ```
 foo_default = xr.DataArray(data)
