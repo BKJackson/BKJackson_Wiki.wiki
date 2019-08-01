@@ -10,7 +10,7 @@
 [Intro Guide to Dockerfile Best Practices](https://blog.docker.com/2019/07/intro-guide-to-dockerfile-best-practices/) - Docker blog  
 
 #### Docker workflows   
-[Automate Your Dev Workflow with Docker](https://blog.codeship.com/automate-your-dev-workflow-with-docker/) -   
+[Automate Your Dev Workflow with Docker](https://blog.codeship.com/automate-your-dev-workflow-with-docker/) - Covers importance of consistent environments.    
 
 #### Notes from [Best practices for building containers](https://cloud.google.com/solutions/best-practices-for-building-containers) - Article from Google Cloud site  
 
