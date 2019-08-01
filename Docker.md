@@ -53,6 +53,13 @@ SSH into a docker container: ```docker exec -it <CONTAINER> /bin/bash```
 Create a new image from a container's changes: ```docker commit [OPTIONS] <CONTAINER> [NEW_IMAGE_NAME[:TAG]]```  
 Get info about existing Docker installation: ```docker info```  
 
+#### Copy source code to the Docker image  
+```
+RUN mkdir -p /usr/src/app  
+COPY . /usr/src/app 
+WORKDIR /usr/src/app  
+```  
+
 #### Save a docker image  
 ```
 docker save ubuntu > ubuntu_save.tar  
