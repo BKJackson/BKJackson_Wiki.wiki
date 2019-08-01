@@ -53,6 +53,7 @@ docker stack deploy --compose-file docker-compose.yml --with-registry-auth my-st
 [Docker Compose from dev to prod](https://medium.com/softonic-eng/docker-compose-from-development-to-production-88000124a57c) - Good tips   
 [Configure Docker project for different environments using Docker Compose 3](https://medium.com/vteam/configure-docker-project-for-different-environments-using-docker-compose-3-bfbef37d951c) - Sep 6, 2018   
 [Use Compose in production](https://docs.docker.com/compose/production/) - Official Docker docs  
+[Efficient development with Docker and docker-compose](https://hackernoon.com/efficient-development-with-docker-and-docker-compose-e354b4d24831) - July 31, 2017  
 
 # Tutorials     
 [Docker Compose in 12 Minutes](https://www.youtube.com/watch?v=Qw9zlE3t8Ko) - Simple example, includes flask and flask_restful api examples.   
