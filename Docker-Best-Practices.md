@@ -9,6 +9,9 @@
 [A New, Better Way to Automatically Update Docker Containers](https://medium.com/better-programming/automatically-update-docker-containers-f2ccc79f4313) - Oct 21, 2018, 4 min read    
 [Intro Guide to Dockerfile Best Practices](https://blog.docker.com/2019/07/intro-guide-to-dockerfile-best-practices/) - Docker blog  
 
+#### Docker workflows   
+[Automate Your Dev Workflow with Docker](https://blog.codeship.com/automate-your-dev-workflow-with-docker/) -   
+
 #### Notes from [Best practices for building containers](https://cloud.google.com/solutions/best-practices-for-building-containers) - Article from Google Cloud site  
 
 * **Package a single app per container**   
