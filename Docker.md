@@ -13,6 +13,9 @@ Docker Subpages:
 #### Best guides  
 [Official Docker Getting Started Guide](https://docs.docker.com/get-started/) - Covers 6 steps for scaling your app and deploying your app to production  
 
+#### Automation  
+[How to Set up Automated Docker image builds](https://docs.docker.com/docker-hub/builds/)  
+
 #### Docker Container Lifecycle  
 Conception:  
 BUILD an Image from a Dockerfile    
@@ -53,12 +56,20 @@ SSH into a docker container: ```docker exec -it <CONTAINER> /bin/bash```
 Create a new image from a container's changes: ```docker commit [OPTIONS] <CONTAINER> [NEW_IMAGE_NAME[:TAG]]```  
 Get info about existing Docker installation: ```docker info```  
 
-#### Copy source code to the Docker image  
+#### Copy source code to the Docker image in the Dockerfile   
 ```
 RUN mkdir -p /usr/src/app  
 COPY . /usr/src/app 
 WORKDIR /usr/src/app  
 ```  
+
+#### Dockerfile run command  
+The command to be running by default when the container is launched: 
+```
+CMD ["ruby", "app.rb"]
+```
+
+
 
 #### Save a docker image  
 ```
