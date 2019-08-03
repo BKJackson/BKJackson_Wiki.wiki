@@ -1,6 +1,8 @@
 
 [Machine Learning at the Network Edge: A Survey](https://arxiv.org/pdf/1908.00080.pdf) - This survey describes major research efforts where machine learning has been deployed at the edge of computer networks. July 31, 2019     
 
+[MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications](https://arxiv.org/pdf/1704.04861.pdf) - We present a class of efficient models called MobileNets for mobile and embedded vision applications. MobileNets are based on a streamlined architecture that uses depth- wise separable convolutions to build light weight deep neural networks. Apr 17, 2017     
+
 [Edge Machine Learning at Microsoft Research India](https://github.com/Microsoft/EdgeML) - This repository provides code for machine learning algorithms for edge devices developed at Microsoft Research India.  
 
 [Distributed Deep Neural Networks over the Cloud, the Edge and End Devices](https://github.com/kunglab/ddnn) - We propose distributed deep neural networks (DDNNs) over distributed computing hierarchies, consisting of the cloud, the edge (fog) and end devices. While being able to accommodate inference of a deep neural network (DNN) in the cloud, a DDNN also allows fast and localized inference using shallow portions of the neural network at the edge and end devices.   
