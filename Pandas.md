@@ -1,5 +1,19 @@
 
 
+#### Flatten json file into a Pandas dataframe  
+From [Flatten Nested JSON in Pandas](https://www.kaggle.com/jboysen/quick-tutorial-flatten-nested-json-in-pandas/data)  
+```
+import json 
+import pandas as pd 
+from pandas.io.json import json_normalize  
+
+with open('../input/raw_nyc_phil.json') as f:
+    d = json.load(f)
+
+nycphil = json_normalize(d['programs'])  
+```
+
+
 #### Setting time based index  
 ```
 data['date'] = data.date.astype('datetime64[ns]')
