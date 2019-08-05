@@ -26,6 +26,11 @@ For all the usual reasons related to uncertainty, we need to move beyond logic, 
 #### KL and Jensen-Shannon Divergence  
 [From GAN to WGAN](https://lilianweng.github.io/lil-log/2017/08/20/from-GAN-to-WGAN.html) - Generative Adversarial Networks and Wasserstein GANs, includes discussion of KL and JS divergences.  
 
+#### Bayesian Changepoint Detection  
+[Bayesian Changepoint Detection with PyMC3](https://cscherrer.github.io/post/bayesian-changepoint/) - Chad Scherrer, Feb 25, 2018  
+[Changepoint Detection. Part I - A Frequentist Approach](http://www.claudiobellei.com/2016/11/15/changepoint-frequentist/) - Nov 15, 2016  
+[Changepoint Detection. Part II - A Bayesian Approach](http://www.claudiobellei.com/2017/01/25/changepoint-bayesian/) - Jan 25, 2017  
+
 #### Articles or Tutorials
 [Bayesian Modeling in Python](https://github.com/markdregan/Bayesian-Modelling-in-Python) A collection of examples focusing on the [PyMC3](https://github.com/pymc-devs/pymc3) module using Markov Chain Monte Carlo fitting algorithms.  
 [Bayesian machine learning](http://fastml.com/bayesian-machine-learning) An introduction.  Also good discussion on Latent Dirichlet Allocation.  
