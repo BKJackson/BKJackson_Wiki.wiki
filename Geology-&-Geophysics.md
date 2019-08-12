@@ -1,6 +1,7 @@
 ### Geology & Geophysics Subpages
 * [Mapping Resources](https://github.com/BKJackson/BKJackson_Wiki/wiki/Mapping-Resources)    
 * [G&G Data](https://github.com/BKJackson/BKJackson_Wiki/wiki/Geology-&-Geophysics-Data)  
+* [Oil & Gas Resources]()  
 
 ### Ill-posed problem
 A problem which may have more than one solution, or in which the solutions depend discontinuously upon the initial data. Also known as improperly posed problem. Many geophysics problems are ill-posed.    
