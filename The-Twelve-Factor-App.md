@@ -1,3 +1,7 @@
+### Anti-agile  
+[Why some developers at strong companies like Google consider Agile development to be nonsense](https://www.quora.com/Why-do-some-developers-at-strong-companies-like-Google-consider-Agile-development-to-be-nonsense) - Great answer from former Google Engineer Director   
+
+
 ### [The Twelve-Factor App](https://12factor.net) - Notes    
   
 In the modern era, software is commonly delivered as a service: called web apps, or software-as-a-service. The twelve-factor app is a methodology for building software-as-a-service apps that:  
