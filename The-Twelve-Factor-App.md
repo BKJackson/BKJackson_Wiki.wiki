@@ -1,6 +1,7 @@
 ### Anti-agile  
 [Why some developers at strong companies like Google consider Agile development to be nonsense](https://www.quora.com/Why-do-some-developers-at-strong-companies-like-Google-consider-Agile-development-to-be-nonsense) - Great answer from former Google Engineer Director   
-
+[How to Detect Agile Bullshit](https://www.scrumexpert.com/knowledge/how-to-detect-agile-bullshit/)   
+[Manifesto for Half-Arsed Agile Software Development](http://www.halfarsedagilemanifesto.org)  
 
 ### [The Twelve-Factor App](https://12factor.net) - Notes    
   
