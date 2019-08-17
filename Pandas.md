@@ -36,6 +36,11 @@ Get index type
 type(df.index)  
 ```
 
+#### Scatter plot to see how to measurements correlate over time  
+```
+plt.scatter(df['1880':'1900'][['GCAG']], df['1880':'1900'][['GISTEMP']])  
+```
+
 #### Reading multiple files in one line using Pandas 
 ```
 import glob
