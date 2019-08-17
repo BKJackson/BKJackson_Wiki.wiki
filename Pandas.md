@@ -31,6 +31,10 @@ Another way:
 df.index = pd.to_datetime(df.index)  
 ```  
 
+Get index type  
+```
+type(df.index)  
+```
 
 #### Reading multiple files in one line using Pandas 
 ```
