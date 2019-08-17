@@ -27,6 +27,14 @@ import pandas as pd
 df = pd.concat([pd.read_csv(f, encoding='latin1') for f in glob.glob('data*.csv'), ignore_index=True])
 ```
 
+## Pandas Visualization  
+
+#### Quick and easy plot of first 100 samples of a column
+```
+df.Mean[:100].plot()  
+```  
+
+
 #### Plotting categories with pandas Categorical  
 ```
 from pandas import Categorical
@@ -45,6 +53,7 @@ df = pd.read_csv('../data/iris.csv')
 lib.categorify(df, 'species')
 df.plot.scatter('sepal_width', 'sepal_length', c='species', colormap='viridis')  
 ```
+
 
 
 #### Pandas tips    
