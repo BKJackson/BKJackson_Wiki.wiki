@@ -2,6 +2,9 @@
 [Signal denoising using RNNs in PyTorch](https://nipunbatra.github.io/blog/2018/denoising.html)  
 
 
+#### PyFlux  
+[PyFlux docs](https://pyflux.readthedocs.io/en/latest/index.html) - a library for time series analysis and prediction.  
+
 #### Bayesian Approaches  
 [Bayesian Structural Time Series](https://www.datascience.com/blog/decomposition-based-approaches-to-time-series-forecasting) - Proposed by Scott and Varian in 2013, Bayesian structural time series is a powerful set of methods that cover a large class of time series models using the State Space representation of time series and Bayesian statistics.  
  
