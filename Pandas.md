@@ -13,6 +13,11 @@ with open('../input/raw_nyc_phil.json') as f:
 nycphil = json_normalize(d['programs'])  
 ```
 
+#### Reorganize a dataframe where time is the index, column names correspond to a categorical column, and mean values are a column of their own  
+```
+df = df.pivot(index='Date', columns='Source', values='Mean')  
+```  
+
 
 #### Setting time based index  
 ```
