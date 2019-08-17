@@ -50,6 +50,10 @@ df = pd.concat([pd.read_csv(f, encoding='latin1') for f in glob.glob('data*.csv'
 df.Mean[:100].plot()  
 ```  
 
+#### Plot two columns within a time index range  
+```
+plt.plot(df['1880':'1950'][['GCAG', 'GISTEMP']])  
+```  
 
 #### Plotting categories with pandas Categorical  
 ```
