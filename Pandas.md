@@ -19,11 +19,18 @@ df = df.pivot(index='Date', columns='Source', values='Mean')
 ```  
 
 
-#### Setting time based index  
+#### Setting time-based index  
+One way:   
 ```
 data['date'] = data.date.astype('datetime64[ns]')
 data = data.set_index('date')
 ```
+
+Another way:     
+```
+df.index = pd.to_datetime(df.index)  
+```  
+
 
 #### Reading multiple files in one line using Pandas 
 ```
