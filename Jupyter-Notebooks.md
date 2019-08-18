@@ -60,3 +60,4 @@ def correlations(column1=list(df.select_dtypes('number').columns),
 
 #### Cool notebook resources  
 [Awesome Jupyter](https://github.com/markusschanta/awesome-jupyter) - A curated list of awesome Jupyter projects, libraries and resources.   
+[QGrid](https://github.com/quantopian/qgrid) - An interactive grid for sorting, filtering, and editing DataFrames in Jupyter notebooks  
