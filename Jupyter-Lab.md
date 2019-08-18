@@ -2,7 +2,8 @@
 ## Jupyter Lab Official Docs  
 [Starting JupyterLab](https://jupyterlab.readthedocs.io/en/stable/getting_started/starting.html)   
 
-
+## Jupyter Lab Extensions  
+[JupyterLab Variable Inspector](https://github.com/lckr/jupyterlab-variableInspector)   
 
 ## Jupyter Lab and Docker  
 [Main Docs: Jupyter Docker Stacks](https://jupyter-docker-stacks.readthedocs.io/en/latest/index.html)  
