@@ -9,7 +9,7 @@
 [StatsModels Module Index](https://www.statsmodels.org/stable/py-modindex.html)  
 
 #### Sequence learning  
-[hmmlearn](https://github.com/hmmlearn/hmmlearn) - set of algorithms for unsupervised learning and inference of Hidden Markov Models
+[hmmlearn](https://github.com/hmmlearn/hmmlearn) - set of algorithms for unsupervised learning and inference of Hidden Markov Models  
 [seqlearn](https://github.com/larsmans/seqlearn) - sequence classification toolkit for Python, for supervised learning of HMMs and similar models    
 
 
