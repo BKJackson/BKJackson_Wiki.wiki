@@ -57,3 +57,6 @@ def correlations(column1=list(df.select_dtypes('number').columns),
 
 ## RISE - Reveal.js - Jupyter/IPython Slideshow Extension   
 [RISE Docs](https://rise.readthedocs.io/en/maint-5.5/) - With RISE, a Jupyter notebook extension, you can instantly turn your jupyter notebook into a live reveal.js-based presentation.  
+
+#### Cool notebook resources  
+[Awesome Jupyter](https://github.com/markusschanta/awesome-jupyter) - A curated list of awesome Jupyter projects, libraries and resources.   
