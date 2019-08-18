@@ -8,6 +8,11 @@
 #### StatsModels - statistics in Python
 [StatsModels Module Index](https://www.statsmodels.org/stable/py-modindex.html)  
 
+#### Sequence learning  
+[hmmlearn](https://github.com/hmmlearn/hmmlearn) - set of algorithms for unsupervised learning and inference of Hidden Markov Models
+[seqlearn](https://github.com/larsmans/seqlearn) - sequence classification toolkit for Python, for supervised learning of HMMs and similar models    
+
+
 #### Bayesian Approaches  
 [Bayesian Structural Time Series](https://www.datascience.com/blog/decomposition-based-approaches-to-time-series-forecasting) - Proposed by Scott and Varian in 2013, Bayesian structural time series is a powerful set of methods that cover a large class of time series models using the State Space representation of time series and Bayesian statistics.  
  
