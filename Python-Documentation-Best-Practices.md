@@ -1,6 +1,7 @@
 
 ## Sphinx  
 [First Steps with Sphinx](https://www.sphinx-doc.org/en/1.5/tutorial.html)  
+[Sphinx Syntax](https://pythonhosted.org/an_example_pypi_project/sphinx.html)  
 
 ## Example docstrings  
 [Example NumPy Style Python Docstrings](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_numpy.html)  
