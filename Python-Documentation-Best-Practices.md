@@ -2,6 +2,10 @@
 ## Sphinx  
 [First Steps with Sphinx](https://www.sphinx-doc.org/en/1.5/tutorial.html)  
 
+## Example docstrings  
+[Example NumPy Style Python Docstrings](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_numpy.html)  
+
+
 ```
 def random_number_generator(arg1, arg2):
     """
