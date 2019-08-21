@@ -6,6 +6,7 @@
 [Example NumPy Style Python Docstrings](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_numpy.html)  
 
 
+#### Example from Hitchhiker's Guide [link](https://docs.python-guide.org/writing/documentation/)  
 ```
 def random_number_generator(arg1, arg2):
     """
