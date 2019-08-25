@@ -84,3 +84,4 @@ Companies like Netflix can complete integration, testing, and delivery in a matt
 #### Technical debt  
 [What is technical debt and what should you do about it?](https://www.parkersoftware.com/blog/what-is-technical-debt-and-what-should-you-do-about-it/)  
 [Software project estimation: handling the dreaded ‘how long will it take?’](https://www.parkersoftware.com/blog/software-project-estimation-handling-the-dreaded-how-long-will-it-take/)   
+[A programmer’s work is never done](https://medium.com/swlh/a-programmers-work-is-never-done-7e77e0e3c82a)   
