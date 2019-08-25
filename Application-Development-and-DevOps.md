@@ -79,3 +79,8 @@ Thus, CI/CD is a process for continuous development, testing, and delivery of ne
 5. Balancing the frequency of running continuous integration jobs and resource utilization   
  
 Companies like Netflix can complete integration, testing, and delivery in a matter of two to three hours. They established a system that passes code from hand to hand without indecision and discussion.  
+
+
+#### Technical debt  
+[What is technical debt and what should you do about it?](https://www.parkersoftware.com/blog/what-is-technical-debt-and-what-should-you-do-about-it/)  
+[Software project estimation: handling the dreaded ‘how long will it take?’](https://www.parkersoftware.com/blog/software-project-estimation-handling-the-dreaded-how-long-will-it-take/)   
