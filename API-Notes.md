@@ -35,3 +35,4 @@ API definitions are written in the OpenAPI format (formerly known as Swagger). T
 # REST APIs  
 [Guiding Principles of REST](https://restfulapi.net)  
 [REST API Tutorial: REST Resource Naming Guide](https://restfulapi.net/resource-naming/)   
+[Flask-RESTful](https://flask-restful.readthedocs.io) - an extension for Flask that adds support for quickly building REST APIs. It is a lightweight abstraction that works with your existing ORM/libraries. Flask-RESTful encourages best practices with minimal setup. If you are familiar with Flask, Flask-RESTful should be easy to pick up.  
