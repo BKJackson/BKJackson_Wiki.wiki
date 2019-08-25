@@ -86,3 +86,4 @@ Companies like Netflix can complete integration, testing, and delivery in a matt
 [Software project estimation: handling the dreaded ‘how long will it take?’](https://www.parkersoftware.com/blog/software-project-estimation-handling-the-dreaded-how-long-will-it-take/)   
 [A programmer’s work is never done](https://medium.com/swlh/a-programmers-work-is-never-done-7e77e0e3c82a)   
 [Why Can't We Tell When Software is Done?](https://www.promptworks.com/blog/why-cant-we-tell-when-software-is-done)  
+[Software is never finished, only released](https://hackernoon.com/software-is-never-finished-only-released-a026222176f7)  
