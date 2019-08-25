@@ -18,9 +18,12 @@ nycphil = json_normalize(d['programs'])
 df = df.pivot(index='Date', columns='Source', values='Mean')  
 ```  
 
-#### Set a dataframe column to categorical type   
+#### Set a dataframe column to categorical type and then get summary stats for other columns      
 ```
 iris['species'] = iris['species'].astype('category')  
+
+values = ['count', 'min', 'max', 'mean', 'std']
+iris.groupby(by='species').agg(values)  
 ```
 
 #### Setting time-based index  
