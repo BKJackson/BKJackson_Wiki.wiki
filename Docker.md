@@ -17,25 +17,34 @@ Docker Subpages:
 [How to Set up Automated Docker image builds](https://docs.docker.com/docker-hub/builds/)  
 
 #### Docker Container Lifecycle  
-Conception:  
+**Conception:**  
 BUILD an Image from a Dockerfile    
 COPY local files into the new image  
 ENTRYPOINT specifies a default command to run  
 CMD provides the default arguments when starting a container from the image  
-Birth:  
+
+**Birth:**  
 RUN (create + start) a container  
-Reproduction:  
+
+**Reproduction:**    
 COMMIT (persist changes) a container to a new image  
-Sleep:  
+
+**Sleep:**   
 KILL a running container  
-Wake:  
+
+**Wake:**   
 START a stopped container  
-Death:  
+
+**Death:**   
 RM (delete) a stopped container  
-Extinction:    
+
+**Extinction:**    
 RMI a container image (delete image)  
 [How To Remove Docker Containers, Images, Volumes, and Networks](https://linuxize.com/post/how-to-remove-docker-images-containers-volumes-and-networks/)  
+
+**Immortality:**   
 [Docker Tutorial 4: Exporting Container and Saving Image](https://medium.com/@sh.tsang/docker-tutorial-4-exporting-container-and-saving-image-c3a7d792cfb6)  
+
 
 ![Docker flow](https://github.com/BKJackson/BKJackson_Wiki/blob/master/dockerflow.png)  
 [Docker flow](https://medium.com/@sh.tsang/docker-tutorial-4-exporting-container-and-saving-image-c3a7d792cfb6)  
