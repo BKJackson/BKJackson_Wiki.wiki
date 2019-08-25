@@ -272,6 +272,7 @@ Chisel is a fast TCP tunnel, transported over HTTP, secured via SSH. Single exec
 [2 ways to SSH into a Docker container](https://linoxide.com/linux-how-to/ssh-docker-container/)  
 [Training: Play with Docker](https://training.play-with-docker.com) - an online "classroom" for learning docker    
 [Deploying and scaling applications with Docker, Swarm, and a tiny bit of Python magic - PyCon 2016](https://www.youtube.com/watch?v=GpHMTR7P2Ms)   
+[Data Science Workflows using Docker Containers](https://www.youtube.com/watch?v=oO8n3y23b6M) - Tutorial video by Aly Sivji, See github: [http://bit.ly/docker-for-data-science](http://bit.ly/docker-for-data-science)     
 
 ### Docker Pipelines and Related Tools  
 [DevTools](http://phase2.github.io/devtools/) - Easy containerized development environments based on Docker      
