@@ -18,6 +18,10 @@ nycphil = json_normalize(d['programs'])
 df = df.pivot(index='Date', columns='Source', values='Mean')  
 ```  
 
+#### Set a dataframe column to categorical type   
+```
+iris['species'] = iris['species'].astype('category')  
+```
 
 #### Setting time-based index  
 One way:   
