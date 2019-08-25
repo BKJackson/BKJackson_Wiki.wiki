@@ -82,7 +82,7 @@ Companies like Netflix can complete integration, testing, and delivery in a matt
 
 
 #### Software Doneness and Technical debt
-[DOD Working Document: Software is Never Done:
+[DoD Working Document: Software is Never Done:
 Refactoring the Acquisition Code for Competitive Advantage](https://media.defense.gov/2019/Mar/14/2002101480/-1/-1/0/DIB-SWAP_STUDY_REPORT[DRAFT],_LAST%20MODIFIED_13MAR2019.PDF)   
 [What is technical debt and what should you do about it?](https://www.parkersoftware.com/blog/what-is-technical-debt-and-what-should-you-do-about-it/)  
 [Software project estimation: handling the dreaded ‘how long will it take?’](https://www.parkersoftware.com/blog/software-project-estimation-handling-the-dreaded-how-long-will-it-take/)   
