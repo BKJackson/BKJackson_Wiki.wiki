@@ -46,3 +46,7 @@
     show(p)
 
 ![bokeh_shadedtimeseries](https://github.com/BKJackson/BKJackson_Wiki/blob/master/bokeh_shadedtimeseries.png)  
+
+
+## HoloViz  
+[Data Visualization with Python HoloViz: Plotting](https://towardsdatascience.com/data-visualization-with-python-holoviz-plotting-4848e905f2c0) - Ernest Kim, Aug 25, 2019  
