@@ -45,4 +45,4 @@ def post_save(model, os_path, contents_manager):
 
 c.FileContentsManager.post_save_hook = post_save
 ```
-More great tips and tricks by Jonathan Whitmore at his [github](https://github.com/jbwhit).  
+More great tips and tricks by Jonathan Whitmore at his [github](https://github.com/jbwhit) and his [gists](https://gist.github.com/jbwhit).   
