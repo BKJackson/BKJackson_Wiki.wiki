@@ -1,3 +1,6 @@
+## Azure for Data Science 
+[Team Data Science Process for Developer Operations](https://docs.microsoft.com/en-us/azure/machine-learning/team-data-science-process/team-data-science-process-for-devops) - High-level table with lots of links to more references and Azure features/products   
+
 
 ## Building and Deploying your Code with Azure Pipelines  
 [Enabling CI/CD for Machine Learning project with Azure Pipelines](https://www.azuredevopslabs.com/labs/vstsextend/aml/) - by Azure DevOps Labs, May 15, 2019     
