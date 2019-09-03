@@ -12,6 +12,10 @@
 * [Microservices and APIs](https://github.com/BKJackson/BKJackson_Wiki/wiki/Microservices)  
 
 
+### Tutorials  
+[Enabling CI/CD for Machine Learning project with Azure Pipelines](https://www.azuredevopslabs.com/labs/vstsextend/aml/) - Great lab with exercises on how to create a CI/CD pipeline for ML/AI projects in Azure, Last updated Aug 21, 2019    
+
+
 ### Articles  
 [The Relationship Between Microservices, Docker and Kubernetes](https://thecustomizewindows.com/2019/04/what-is-the-relationship-between-microservices-docker-and-kubernetes/)  
 [What does it mean to “productionize” data science?](https://towardsdatascience.com/what-does-it-mean-to-productionize-data-science-82e2e78f044c) - If we drop awesome technology into a sloppy system, the technology won’t do anything but let us look sexy as we fail.  
