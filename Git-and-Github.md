@@ -74,6 +74,10 @@ Clone a single branch from a remote git repository:
     git checkout development_joe  
     git merge development  
 
+#### Cancel a git merge  
+
+    git merge --abort  
+
 #### Take only select files from one branch to master  
 
     git checkout master  
