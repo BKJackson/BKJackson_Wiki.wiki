@@ -1,7 +1,8 @@
 ## Azure for Data Science 
 [Team Data Science Process for Developer Operations](https://docs.microsoft.com/en-us/azure/machine-learning/team-data-science-process/team-data-science-process-for-devops) - High-level table with lots of links to more references and Azure features/products   
 [A Data Science Microsoft Project Template You Can Use in Your Solutions](https://buckwoody.wordpress.com/2017/08/17/a-data-science-microsoft-project-template-you-can-use-in-your-solutions/) - Blog post by Buck Woody 
-[The Keys to an Effective Data Science Project – Part 1: The Team Data Science Process](https://buckwoody.wordpress.com/2017/04/14/the-team-data-science-process/) - Blog post by Buck Woody, starts out with the same Havard CS data science workflow chart in my pres. 
+[The Keys to an Effective Data Science Project – Part 1: The Team Data Science Process](https://buckwoody.wordpress.com/2017/04/14/the-team-data-science-process/) - Blog post by Buck Woody, starts out with the same Havard CS data science workflow chart in my pres.  
+[Individual Contributor tasks for a data science team](https://github.com/Azure/Microsoft-TDSP/blob/master/Docs/project-ic-tasks.md) - 
 
 
 ## Building and Deploying your Code with Azure Pipelines  
