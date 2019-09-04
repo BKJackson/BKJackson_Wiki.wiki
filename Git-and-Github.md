@@ -5,6 +5,7 @@
 * [The Gitflow Workflow](https://github.com/BKJackson/BKJackson_Wiki/wiki/Gitflow-Workflow)    
 * [Version Control for Designers - Notes](https://github.com/BKJackson/BKJackson_Wiki/wiki/Version-Control-for-Designers-%7C-Notes)
 * [Git Hooks](https://github.com/BKJackson/BKJackson_Wiki/wiki/Git-Hooks)  
+* [How to prune unwanted git branches](https://gist.github.com/zkiraly/c378a1a43d8be9c9a8f9)  
 
 #### Git logs
 Formatting Git logs with simple output:  
