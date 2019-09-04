@@ -6,6 +6,7 @@
 * [Version Control for Designers - Notes](https://github.com/BKJackson/BKJackson_Wiki/wiki/Version-Control-for-Designers-%7C-Notes)
 * [Git Hooks](https://github.com/BKJackson/BKJackson_Wiki/wiki/Git-Hooks)  
 * [How to prune unwanted git branches](https://gist.github.com/zkiraly/c378a1a43d8be9c9a8f9)  
+* [Archiving Old Branches](http://www.aaronwest.net/blog/index.cfm/2011/6/7/Git-Workflows-Archiving-Old-Branches)  
 
 #### Git logs
 Formatting Git logs with simple output:  
