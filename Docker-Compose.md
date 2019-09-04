@@ -25,6 +25,13 @@ services:
     environment:
       MYSQL_ROOT_PASSWORD: password  
 ```  
+Enter the container with bash:  
+```docker-compose exec --user root db /bin/bash```  
+Enter the MySQL shell:  
+```docker-compose exec --user root db mysql -u root -p```  
+When prompted enter ```password``` as the password.  
+Create a database:   
+```CREATE DATABASE mydatabase;```  
 
 #### View docker-compose.yml config for active container network  
 ```
