@@ -9,6 +9,22 @@ Docker Compose aggregates individual docker containers and can set dependencies.
 5a. Use environment variables from shell or .env file  
 5b. Merge multiple Compose files into one, e.g., base config in one file and a deployment-specific config in other files.  
 
+#### Docker compose database setup  
+```
+version: '3'
+
+services: 
+  db:
+    image: mysql:latest
+    volumes:
+      - "./data:/var/lib/mysql"
+    restart: always
+    ports:
+      - 3306:3306
+    environment:
+      MYSQL_ROOT_PASSWORD: password  
+```  
+
 #### View docker-compose.yml config for active container network  
 ```
 docker-compose config  
