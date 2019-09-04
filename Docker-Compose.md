@@ -10,6 +10,7 @@ Docker Compose aggregates individual docker containers and can set dependencies.
 5b. Merge multiple Compose files into one, e.g., base config in one file and a deployment-specific config in other files.  
 
 #### Docker compose database setup  
+Note: Add ```data``` to .gitignore file  
 ```
 version: '3'
 
