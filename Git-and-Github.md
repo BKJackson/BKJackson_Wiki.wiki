@@ -19,6 +19,13 @@ Find version ID with git log and checkout old version:
     git log index.html  
     git checkout <version ID> index.html  
 
+#### Set up git in a new project directory  
+```  
+git init
+git add .
+git commit -m "initial git setup in <my-project>"   
+```  
+
 #### Cloning 
 
 Clone an existing git repository:
