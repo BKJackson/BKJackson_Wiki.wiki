@@ -1,5 +1,6 @@
 ## Testing articles   
 [Don't let other people break your toys](https://github.com/drivendata/data-science-is-software/blob/master/notebooks/lectures/4.0-testing.ipynb) - from Data Science is Software   
+[How to use Test Driven Development in a Data Science Workflow](https://towardsdatascience.com/tdd-datascience-689c98492fcc) - Timo Bohm, March 18, 2019    
 
 ## Where to put tests  
 [Where to put tests](http://pythonchb.github.io/PythonTopics/where_to_put_tests.html)  
