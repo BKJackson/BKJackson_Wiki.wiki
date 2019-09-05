@@ -13,7 +13,7 @@ make is a tool designed to manage dependencies in a build process. [Source](http
 [Why Use Make](https://bost.ocks.org/mike/make/) - Mike Bostock, Feb, 23, 2013   
 [Book: Managing Projects with GNU Make, 3rd Edition](https://www.oreilly.com/openbook/make3/book/index.csp) - O'Reilly Open Book  
 [Ch. 6: Managing Large Projects with Make](https://www.oreilly.com/openbook/make3/book/ch06.pdf) - Covers recursive make for a directory and subdirectories. Multidirectory projects can also be managed without recursive makes. (See p. 117)        
- 
+[Makefile is Step 5: Automation in 5 Easy Steps to Make Your Data Science Project Reproducible](https://medium.com/opex-analytics/5-easy-steps-to-make-your-data-science-project-reproducible-6254ab36c365)  
 
 Source: [Software Carpentry: Automation and Make](http://swcarpentry.github.io/make-novice/)  
 
