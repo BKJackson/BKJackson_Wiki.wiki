@@ -5,6 +5,11 @@ Subpages:
 * [Notebook Innovation at Netflix](https://github.com/BKJackson/BKJackson_Wiki/wiki/Jupyter-Notebook-Innovation-at-Netflix)  
 
 
+#### view a README.md file in a notebook
+```
+%load README.md  
+```  
+
 ## ipywidgets 
 [Interactive Controls in Jupyter Notebooks](https://towardsdatascience.com/interactive-controls-for-jupyter-notebooks-f5c94829aee6) - Covers ipywidgets     
 
