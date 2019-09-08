@@ -10,6 +10,15 @@ Subpages:
 %load README.md  
 ```  
 
+#### Cool trick for appending a notebook function to a .py file  
+```
+%%file -a ../src/utils.py
+
+def my_appended_function(x):
+    print(x)
+```  
+
+
 ## ipywidgets 
 [Interactive Controls in Jupyter Notebooks](https://towardsdatascience.com/interactive-controls-for-jupyter-notebooks-f5c94829aee6) - Covers ipywidgets     
 
