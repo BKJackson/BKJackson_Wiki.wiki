@@ -2,18 +2,6 @@ Make was developed to handle the building of complex pieces of software composed
 
 make is a tool designed to manage dependencies in a build process. [Source](http://matt.might.net/articles/intro-to-make/)  
 
-#### Articles  
-[GNU make Man pages](http://www.gnu.org/software/make/manual/make.html)  
-[A short introduction to make](http://matt.might.net/articles/intro-to-make/)  
-[The 3 Musketeers: How Make, Docker and Compose enable us to release many times a day](https://amaysim.engineering/the-3-musketeers-how-make-docker-and-compose-enable-us-to-release-many-times-a-day-e92ca816ef17)    
-[Using Make to Automate Machine Learning Workflows - Part 1](https://towardsdatascience.com/structure-and-automated-workflow-for-a-machine-learning-project-2fa30d661c1e)    
-[Using Make to Automate Machine Learning Workflows - Part 2](https://towardsdatascience.com/structure-and-automated-workflow-for-a-machine-learning-project-part-2-b5b420625102) - Includes Jupyter notebooks   
-[Make for Data Scientists](http://blog.kaggle.com/2012/10/15/make-for-data-scientists/) - Paul Butler, Oct. 15, 2012  
-[GNU Make for Reproducible Data Analysis](http://zmjones.com/make/)  
-[Why Use Make](https://bost.ocks.org/mike/make/) - Mike Bostock, Feb, 23, 2013   
-[Book: Managing Projects with GNU Make, 3rd Edition](https://www.oreilly.com/openbook/make3/book/index.csp) - O'Reilly Open Book  
-[Ch. 6: Managing Large Projects with Make](https://www.oreilly.com/openbook/make3/book/ch06.pdf) - Covers recursive make for a directory and subdirectories. Multidirectory projects can also be managed without recursive makes. (See p. 117)        
-[Makefile is Step 5: Automation in 5 Easy Steps to Make Your Data Science Project Reproducible](https://medium.com/opex-analytics/5-easy-steps-to-make-your-data-science-project-reproducible-6254ab36c365)  
 
 Source: [Software Carpentry: Automation and Make](http://swcarpentry.github.io/make-novice/)  
 
@@ -181,3 +169,16 @@ Lastly to convert to TopoJSON, a rule with one command and one prerequisite:
 With these three rules together in a makefile (which you can download), make counties.json will perform the necessary steps to produce a U.S. Counties TopoJSON file from scratch.  
 
 You can get a lot fancier with your makefiles; for example, pattern rules and automatic variables are useful for generic rules that generate multiple files. But even without these fancy features, hopefully you now have a sense of how Make can capture file-based workflows. [Source](https://bost.ocks.org/mike/make/)     
+
+#### Articles  
+[GNU make Man pages](http://www.gnu.org/software/make/manual/make.html)  
+[A short introduction to make](http://matt.might.net/articles/intro-to-make/)  
+[The 3 Musketeers: How Make, Docker and Compose enable us to release many times a day](https://amaysim.engineering/the-3-musketeers-how-make-docker-and-compose-enable-us-to-release-many-times-a-day-e92ca816ef17)    
+[Using Make to Automate Machine Learning Workflows - Part 1](https://towardsdatascience.com/structure-and-automated-workflow-for-a-machine-learning-project-2fa30d661c1e)    
+[Using Make to Automate Machine Learning Workflows - Part 2](https://towardsdatascience.com/structure-and-automated-workflow-for-a-machine-learning-project-part-2-b5b420625102) - Includes Jupyter notebooks   
+[Make for Data Scientists](http://blog.kaggle.com/2012/10/15/make-for-data-scientists/) - Paul Butler, Oct. 15, 2012  
+[GNU Make for Reproducible Data Analysis](http://zmjones.com/make/)  
+[Why Use Make](https://bost.ocks.org/mike/make/) - Mike Bostock, Feb, 23, 2013   
+[Book: Managing Projects with GNU Make, 3rd Edition](https://www.oreilly.com/openbook/make3/book/index.csp) - O'Reilly Open Book  
+[Ch. 6: Managing Large Projects with Make](https://www.oreilly.com/openbook/make3/book/ch06.pdf) - Covers recursive make for a directory and subdirectories. Multidirectory projects can also be managed without recursive makes. (See p. 117)        
+[Makefile is Step 5: Automation in 5 Easy Steps to Make Your Data Science Project Reproducible](https://medium.com/opex-analytics/5-easy-steps-to-make-your-data-science-project-reproducible-6254ab36c365)  
