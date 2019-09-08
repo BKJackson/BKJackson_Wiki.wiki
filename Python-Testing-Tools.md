@@ -2,6 +2,19 @@
 [Don't let other people break your toys](https://github.com/drivendata/data-science-is-software/blob/master/notebooks/lectures/4.0-testing.ipynb) - from Data Science is Software   
 [How to use Test Driven Development in a Data Science Workflow](https://towardsdatascience.com/tdd-datascience-689c98492fcc) - Timo Bohm, March 18, 2019    
 
+## Testing tools from cookiecutter and bus_number   
+Python has built in testing frameworks via:  
+* doctests:https://docs.python.org/3/library/doctest.html#module-doctest
+* unittest: https://docs.python.org/3/library/unittest.html
+  
+Additionally, you'll want to make regular use of:   
+* pytest: https://docs.pytest.org/en/latest/
+* pytest-cov: https://pypi.org/project/pytest-cov/
+* hypothesis: https://hypothesis.readthedocs.io/en/latest  
+  
+Cookiecutter (vanilla flavoured) comes witha setup for the `tox` testing framework built in.  
+* https://tox.readthedocs.io/en/latest/  
+
 ## Where to put tests  
 [Where to put tests](http://pythonchb.github.io/PythonTopics/where_to_put_tests.html)  
 If your package and test code are small and self contained, put the tests in with the package.  
