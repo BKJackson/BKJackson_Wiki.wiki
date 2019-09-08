@@ -6,7 +6,6 @@
 * Seriously, don't do work on master if you are collaborating with **anyone**.
 * If you pushed it anywhere, or shared it with anyone, don't `git rebase`. In fact, if you're reading this, don't `git rebase`. Save that for when you are comfortable solving git merge nightmares on your own.
 
-
 ## Some useful references if `gitflow` isn't second nature to you yet
 * Introduction to GitHub tutorial: https://lab.github.com/githubtraining/introduction-to-github
 * Git Handbook: https://guides.github.com/introduction/git-handbook/
