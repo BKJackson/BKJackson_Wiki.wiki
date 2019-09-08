@@ -13,7 +13,6 @@ Subpages:
 #### Cool trick for appending a notebook function to a .py file  
 ```
 %%file -a ../src/utils.py
-
 def my_appended_function(x):
     print(x)
 ```  
