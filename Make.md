@@ -28,7 +28,7 @@ It consists of:
 3. System commands or recipes (the terminal commands used to carry out the task)  
 
 
-
+## Sample Makefiles 
 #### Sample Makefile, called Makefile, that calls a Python script  
 
     # The lines below constitute a single rule.  
@@ -49,6 +49,31 @@ then we have used a space instead of a TAB character to indent one of our action
 Check output with  
 
     $ head -5 isles.dat  
+
+#### Format of a Makefile  
+```
+## Comment to appear in the auto-generated documentation
+thing_to_build: space separated list of dependencies
+    command_to_run            # there is a tab before this command.
+    another_command_to_run    # every line gets run in a *new shell*  
+```  
+
+#### Makefile for data science  
+```
+%%file Makefile.test
+
+data: raw
+	@echo "Build Datasets"
+train_test_split:
+	@echo "do train/test split"
+train: data transform_data train_test_split
+	@echo "Train Models"
+transform_data:
+	@echo "do a data transformation"
+raw:
+	@echo "Fetch raw data"
+```  
+
 
 #### To build a Makefile with a different name (.mk suffix is optional), use -f flag:    
 
