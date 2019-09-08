@@ -7,13 +7,13 @@
 * If you pushed it anywhere, or shared it with anyone, don't `git rebase`. In fact, if you're reading this, don't `git rebase`. Save that for when you are comfortable solving git merge nightmares on your own.
 
 
-#### Some useful references if `gitflow` isn't second nature to you yet
+## Some useful references if `gitflow` isn't second nature to you yet
 * Introduction to GitHub tutorial: https://lab.github.com/githubtraining/introduction-to-github
 * Git Handbook: https://guides.github.com/introduction/git-handbook/
 * GitHub workflow cheatsheet: https://github.com/hackalog/bus_number/wiki/Github-Workflow-Cheat-Sheet  
 
 
-#### Gitflow Explainers     
+## More Gitflow Explainers     
 [Gitflow Workflow Explained by Atlassian](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)  
 [Managing your Git branches with Git Flow](https://zellwk.com/blog/git-flow/)    
 [Gitflow is a Poor Branching Model Hack](https://hackernoon.com/gitflow-is-a-poor-branching-model-hack-d46567a156e7)  
