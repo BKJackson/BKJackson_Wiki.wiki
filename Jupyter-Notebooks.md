@@ -16,6 +16,7 @@ Subpages:
 def my_appended_function(x):
     print(x)
 ```  
+Note: ```%%file ../src/utils.py``` will create a new file or overwrite an existing file.  
 
 
 ## ipywidgets 
