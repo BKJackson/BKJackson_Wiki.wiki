@@ -8,6 +8,8 @@
 * [How to prune unwanted git branches](https://gist.github.com/zkiraly/c378a1a43d8be9c9a8f9)  
 * [Archiving Old Branches](http://www.aaronwest.net/blog/index.cfm/2011/6/7/Git-Workflows-Archiving-Old-Branches)  
 
+# Git Workflow Cheatsheet  
+https://github.com/hackalog/bus_number/wiki/Github-Workflow-Cheat-Sheet  
 ## Starting the day. Where was I? What was I doing?
 ```
 git branch         # What branch am I currently on? e.g. {my_branch}
@@ -15,14 +17,14 @@ git status         # anything I forgot to commit? If so...
 git commit ...     # Commit work in progress
 ```  
 
-##Didn't I do some work at home last night?
+## Didn't I do some work at home last night?
 ```
 git checkout master       # leave whatever branch I was on
 git fetch origin --prune  # Check for something new
 git merge origin/master   # If updates available, update!
 ```
 
-##Anything fun happening upstream?  
+## Anything fun happening upstream?  
 ```
 git checkout master
 git fetch upstream --prune  # grab latest changes from upstream repo
@@ -32,7 +34,7 @@ git branch --merged master # check for any merged branches that can be safely de
 git branch -d {name_of_merged_branch} # delete any fully merged branches
 ```
 
-##Now that master is up to date, you should merge whatever happened in master into your development branch:
+## Now that master is up to date, you should merge whatever happened in master into your development branch:
 ```
 git checkout {my_branch}
 git merge master               # merges master->{my_branch}
