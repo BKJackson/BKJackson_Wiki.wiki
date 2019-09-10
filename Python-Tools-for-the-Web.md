@@ -4,7 +4,7 @@
 
 ### General Web Tools   
 * [How to Set Up a Local Web Server on Windows, Mac, and Linux](https://www.maketecheasier.com/setup-local-web-server-all-platforms/)   
-
+* [Requests Advanced Usage](https://2.python-requests.org/en/master/user/advanced/) - covers proxies  
 
 ### Python Web Tools   
 [message_flow](https://github.com/cesium-ml/message_flow) - Experiment using messaging for real-time connection between JS frontend and Python backend. Uses Flask.       
