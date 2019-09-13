@@ -208,6 +208,9 @@ Tell Git to use osxkeychain helper using the global credential.helper config:
     git submodule update --init --recursive  
 ```
 
+#### Git on Azure  
+[Git Credential Manager for Mac and Linux on Azure](https://github.com/microsoft/Git-Credential-Manager-for-Mac-and-Linux/blob/master/Install.md)  
+
 #### Git Hooks  
 What are Git hooks?   
 Git hooks are scripts that Git executes before or after events such as: commit, push, and receive. Git hooks are a built-in feature - no need to download anything. Git hooks are run locally.  
