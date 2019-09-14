@@ -12,6 +12,10 @@
 * GitHub workflow cheatsheet: https://github.com/hackalog/bus_number/wiki/Github-Workflow-Cheat-Sheet  
 
 
+## Git and teams  
+[The Git workflow you need: How to deal with multiple teams in a single repository](https://blog.logrocket.com/the-git-workflow-you-need-how-to-deal-with-multiple-teams-in-a-single-repository-faf5bb17a6e4/)     
+
+
 ## More Gitflow Explainers     
 [Gitflow Workflow Explained by Atlassian](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)  
 [Managing your Git branches with Git Flow](https://zellwk.com/blog/git-flow/)    
