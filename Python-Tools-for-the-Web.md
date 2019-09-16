@@ -40,6 +40,7 @@ Nginx also functions well as a reverse proxy to handle requests and pass back re
 ### Python HTTP/HTTPS Requests and Proxies    
 [Python Requests And Proxies](https://lukasa.co.uk/2013/07/Python_Requests_And_Proxies/) - blog from 2013  
 [How to download files from the web with Python](https://code.tutsplus.com/tutorials/how-to-download-files-in-python--cms-30099) - Jan. 2018, requests, urllib 
+[How to use proxies with Python requests module](https://blog.scrapinghub.com/python-requests-proxy) - Aug 22, 2019  
 
 ---
 [Python main page](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python)
