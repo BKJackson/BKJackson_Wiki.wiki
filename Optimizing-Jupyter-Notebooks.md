@@ -1,4 +1,20 @@
 
+#### Create high res retina plots in your notebook  
+From https://gist.github.com/minrk/3301035  
+```
+# 1. magic for inline plot
+# 2. magic to enable retina (high resolution) plots
+# https://gist.github.com/minrk/3301035
+%matplotlib inline
+%config InlineBackend.figure_format = 'retina'  
+```  
+Or set it up permanently in your config
+add the following line to your ```ipython_kernel_config.py```, which for me is in ```~/.ipython/profile_default/```  
+```
+c.InlineBackend.figure_format = 'retina'  
+```
+If the file does not already exist, you can generate it with all settings commented out by entering ```ipython profile create``` at the command line.
+
 #### Force jupyter to reload modules   
 
     %load_ext autoreload  
