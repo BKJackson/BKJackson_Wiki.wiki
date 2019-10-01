@@ -2,6 +2,7 @@
 * See also [ML Pipelines & Stacks](https://github.com/BKJackson/BKJackson_Wiki/wiki/Machine-Learning-Pipelines-And-Stacks) page.  
 
 
+[Everything a Data Scientist Should Know About Data Management](https://towardsdatascience.com/everything-a-data-scientist-should-know-about-data-management-6877788c6a42)  
 
 #### Apache Spark
 [Apache Spark Home](https://spark.apache.org) A fast and general engine for large-scale data processing   
