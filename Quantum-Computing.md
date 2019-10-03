@@ -1,6 +1,6 @@
 #### Python Quantum physics code  
 [QuTiP: Quantum Toolbox in Python](https://github.com/qutip/qutip)    
-
+[Cirq:A python framework for creating, editing, and invoking Noisy Intermediate Scale Quantum (NISQ) circuits.](https://github.com/quantumlib/Cirq)    
 
 #### News & Articles
 [Google’s Quantum Dream Machine](https://www.technologyreview.com/s/544421/googles-quantum-dream-machine/) About John Martinis. MIT Tech Review, Dec. 18,2015.  
