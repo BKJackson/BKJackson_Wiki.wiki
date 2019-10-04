@@ -1,4 +1,9 @@
 
+#### Calculate number of nans in each column  
+```
+df.isna().sum()  
+```
+
 
 #### Flatten json file into a Pandas dataframe  
 From [Flatten Nested JSON in Pandas](https://www.kaggle.com/jboysen/quick-tutorial-flatten-nested-json-in-pandas/data)  
