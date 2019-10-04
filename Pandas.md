@@ -4,6 +4,10 @@
 df.isna().sum()  
 ```
 
+#### View data types of each column  
+```
+df.dtypes  
+```
 
 #### Flatten json file into a Pandas dataframe  
 From [Flatten Nested JSON in Pandas](https://www.kaggle.com/jboysen/quick-tutorial-flatten-nested-json-in-pandas/data)  
