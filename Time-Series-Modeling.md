@@ -5,6 +5,9 @@
 #### PyFlux  
 [PyFlux docs](https://pyflux.readthedocs.io/en/latest/index.html) - a library for time series analysis and prediction.  
 
+#### Cross-validation for time series  
+[Cross-validation for time series](https://robjhyndman.com/hyndsight/tscv/)  
+
 #### StatsModels - statistics in Python
 [StatsModels Module Index](https://www.statsmodels.org/stable/py-modindex.html)  
 
