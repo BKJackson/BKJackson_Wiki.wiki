@@ -55,8 +55,8 @@ RMI a container image (delete image)
 #### The difference between RUN, CMD and ENTRYPOINT  
 In a nutshell  
 * RUN executes command(s) in a new layer and creates a new image. E.g., it is often used for installing software packages.  
-* CMD sets default command and/or parameters, which can be overwritten from command line when docker container runs.  
-* ENTRYPOINT configures a container that will run as an executable.  
+* CMD sets default command and/or parameters, which will be executed only when you run a container without specifying a command. It can be overwritten (or ignored) if a command is supplied from command line when docker container runs. If Dockerfile has more than one CMD instruction, all but last CMD instructions are ignored.   
+* ENTRYPOINT configures a container that will run as an executable.  The difference between CMD and ENTRYPOINT is that the ENTRYPOINT command and parameters are not ignored when Docker container runs with command line parameters.
 [Docker RUN vs CMD vs ENTRYPOINT](https://goinbigdata.com/docker-run-vs-cmd-vs-entrypoint/)  
 
 #### Basic Docker commands  
