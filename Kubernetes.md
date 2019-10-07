@@ -5,6 +5,9 @@
 [Kubeflow pipelines](https://github.com/kubeflow/pipelines) - Kubeflow is a machine learning (ML) toolkit that is dedicated to making deployments of ML workflows on Kubernetes simple, portable, and scalable.    
 [How to create and deploy a Kubeflow Machine Learning Pipeline (Part 1)](https://towardsdatascience.com/how-to-create-and-deploy-a-kubeflow-machine-learning-pipeline-part-1-efea7a4b650f)   
 
+#### Kubernetes Patterns  
+[The Cron Job Pattern](https://www.magalix.com/blog/kubernetes-patterns-the-cron-job-pattern)  
+  
 #### Kubernetes horror stories  
 [Kubernetes fails: 3 ways to kill your clusters](https://techbeacon.com/enterprise-it/kubernetes-fails-3-ways-kill-your-clusters) - 5/6/2019     
 [Kubernetes Failure Stories](https://srcco.de/posts/kubernetes-failure-stories.html) - 1/20/2019  
