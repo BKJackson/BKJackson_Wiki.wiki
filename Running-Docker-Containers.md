@@ -41,7 +41,6 @@ if [ "$RESULT" = "$ARGUMENT" ]; then
    exit;
 fi
 
-
 echo "container failed. Expected:"
 echo "$ARGUMENT"
 echo "but got:"
