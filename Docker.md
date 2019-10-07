@@ -45,13 +45,19 @@ RMI a container image (delete image)
 **Immortality:**   
 [Docker Tutorial 4: Exporting Container and Saving Image](https://medium.com/@sh.tsang/docker-tutorial-4-exporting-container-and-saving-image-c3a7d792cfb6)  
 
-
 ![Docker flow](https://github.com/BKJackson/BKJackson_Wiki/blob/master/dockerflow.png)  
 [Docker flow](https://medium.com/@sh.tsang/docker-tutorial-4-exporting-container-and-saving-image-c3a7d792cfb6)  
 
 #### Docker cheatsheet  
 [Docker Cheat Sheet](https://www.docker.com/sites/default/files/Docker_CheatSheet_08.09.2016_0.pdf) - Aug 9, 2016    
 [Docker Commands — The Ultimate Cheat Sheet](https://hackernoon.com/docker-commands-the-ultimate-cheat-sheet-994ac78e2888) - Aug 21, 2018  
+
+#### The difference between RUN, CMD and ENTRYPOINT  
+In a nutshell  
+* RUN executes command(s) in a new layer and creates a new image. E.g., it is often used for installing software packages.  
+* CMD sets default command and/or parameters, which can be overwritten from command line when docker container runs.  
+* ENTRYPOINT configures a container that will run as an executable.  
+[Docker RUN vs CMD vs ENTRYPOINT](https://goinbigdata.com/docker-run-vs-cmd-vs-entrypoint/)  
 
 #### Basic Docker commands  
 Get help for a docker command: ```docker <COMMAND> --help```  
