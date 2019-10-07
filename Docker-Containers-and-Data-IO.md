@@ -97,6 +97,35 @@ ENTRYPOINT ["/docker-entrypoint.sh"]
 CMD ["postgres"]  
 ```
 
+#### Simple entrypoint example that returns a value  
+Simple Dockerfile:  
+```
+FROM mcr.microsoft.com/dotnet/core/runtime:3.0-alpine
+
+ENTRYPOINT ["echo"] 
+```
+
+Small bash script that builds the container, runs it with argument 42 and verifies that the output is the same as the input: 
+```
+#!/usr/bin/env bash
+docker build -t hjerpbakk/example .
+
+ARGUMENT="42"
+RESULT=$(docker run --rm hjerpbakk/example "$ARGUMENT")
+
+if [ "$RESULT" = "$ARGUMENT" ]; then
+   echo "container ran successfully";
+   exit;
+fi
+
+echo "container failed. Expected:"
+echo "$ARGUMENT"
+echo "but got:"
+echo "$RESULT"
+exit 1;
+```
+
+
 ### Docker Compose entrypoint (docker-compose.yml)    
 Note: Use lowercase letters.  
 ```
