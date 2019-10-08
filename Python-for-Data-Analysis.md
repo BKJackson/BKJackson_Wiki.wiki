@@ -4,6 +4,9 @@
 [Python's Data Science Stack](https://speakerdeck.com/jakevdp/pythons-data-science-stack-jsm-2016)  
 [PyData SF 2016 Videos](https://www.youtube.com/playlist?list=PLGVZCDnMOq0q9qZsHfueAJsMiCbtvlvWr) YouTube.      
 
+#### Working with time and date data
+[dateinfer](https://github.com/wdm0006/dateinfer) - Python library to infer date format from examples datetime strings.  
+
 #### Pandas, NumPy
 [Combining DataFrames with Pandas](http://www.datacarpentry.org/python-ecology-lesson/04-merging-data) Tutorial includes writing joins, saving new DataFrames.  By Data Carpentry.   
 [Cheat Sheet for Exploratory Data Analysis in Python](https://www.analyticsvidhya.com/blog/2015/06/infographic-cheat-sheet-data-exploration-python/) Mainly about NumPy, Pandas, and Matplotlib. By Manish Saraswat, June 8, 2015.      
