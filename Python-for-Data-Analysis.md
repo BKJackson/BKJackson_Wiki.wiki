@@ -15,4 +15,5 @@
 [Spark Programming Guide](https://spark.apache.org/docs/0.9.0/scala-programming-guide.html)  
 
 #### Python and categorical data  
+[Categorical encoding functions](https://github.com/scikit-learn-contrib/categorical-encoding) - scikit-learn compatible  
 [Handling Categorical Data in Python](https://www.datacamp.com/community/tutorials/categorical-data) - includes Spark     
