@@ -76,6 +76,8 @@ Note: PySAL ships with Anaconda and Enthought Canopy.
 [Basemap tutorial](https://basemaptutorial.readthedocs.org/en/latest/index.html) Basemap is a great tool for creating maps using python in a simple way. It’s a matplotlib extension, so it has got all its features to create data visualizations, and adds the geographical projections and some datasets to be able to plot coast lines, countries, and so on directly from the library.    
 [Basemap documentation](http://matplotlib.org/basemap/index.html)  Official docs.    
 [Shaded Relief Map in Python](http://www.geophysique.be/2014/02/25/shaded-relief-map-in-python/) One of many good Python mapping tutorials on Thomas Lecocq's blog.  See his [gallery](http://www.geophysique.be/gallery/).  
+[Basemap plot of Dunkin Donuts and Starbucks locations in the US](https://nbviewer.jupyter.org/format/slides/github/twiecki/pydata_ninja/blob/master/PyData%20Ninja.ipynb#/65)  
+
 
 ## High Performance Visualization  
 [ParaView home (VTK)](http://www.paraview.org) ParaView is an open-source, multi-platform data analysis and visualization application developed to analyze extremely large datasets using distributed memory computing resources.   
