@@ -33,6 +33,7 @@ is_pub = with_amenity.amenity.str.contains(r'\bpub\b')
 pubs = with_amenity[is_pub]
 pubs.amenity.count().compute()  
 ```
+To avoid words like "public". 
 
 #### Easy way to get capitalized and uncapitalized words from a Pandas dataframe  
 ```
