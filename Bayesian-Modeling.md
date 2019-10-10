@@ -40,6 +40,7 @@ For all the usual reasons related to uncertainty, we need to move beyond logic, 
 [Probabilistic Models](https://github.com/wiseodd/probabilistic-models) - Collection of examples of various probabilistic models and inference algorithms. Written from scratch with only python 3, numpy, and matplotlib. (by wiseodd)   
 [Implementation of Markov Chain Monte Carlo in Python from scratch](https://github.com/Joseph94m/MCMC) - Written in a Jupyter notebook.   
 [Explaining MCMC sampling with code](https://twiecki.io/blog/2015/11/10/mcmc-sampling/) - Good explanation by Thomas Wiecki.     
+[Markov Chain Monte Carlo Methods for Bayesian Data Analysis in Astronomy](https://arxiv.org/pdf/1706.01629.pdf) - S. Sharma, 2006  
 
 #### Bayesian Decision Making applications  
 [Using Bayesian Decision Making to Optimize Supply Chains](https://twiecki.io/blog/2019/01/14/supply_chain/) - T. Wiecki. Jan 14, 2019. "In brief, by defining a loss function we can use an optimizer to find the best decision(s) not only under the most likely scenario, but under all possible scenarios."    
