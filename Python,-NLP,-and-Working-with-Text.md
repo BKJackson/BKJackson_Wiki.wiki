@@ -37,6 +37,7 @@ is_dunkin = with_name.name.str.contains('[Dd]unkin')
 starbucks = with_name[is_starbucks]
 dunkin = with_name[is_dunkin]
 ```
+From [Out-of-Core Dataframes in Python: Dask and OpenStreetMap](https://jakevdp.github.io/blog/2015/08/14/out-of-core-dataframes-in-python/)  
 
 
 #### Unicode, & Character Sets
