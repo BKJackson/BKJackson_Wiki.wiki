@@ -77,3 +77,6 @@ Not positive definite problem:
 #### Books
 [Gaussian Processes for Machine Learning](http://www.gaussianprocess.org/gpml/chapters/) Carl Rasmussen and Christopher Williams. (2006)  
 [Gaussian Markov Processes](http://www.gaussianprocess.org/gpml/chapters/RWB.pdf) Carl Rasmussen and Christopher Williams. (2006)   
+
+#### Books with code or notebooks  
+[Probabilistic Programming & Bayesian Methods for Hackers](https://camdavidsonpilon.github.io/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers/) - Notebooks  
