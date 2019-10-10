@@ -1,4 +1,8 @@
 
+#### For Mode prediction  
+[PyData Ninja slides](https://nbviewer.jupyter.org/format/slides/github/twiecki/pydata_ninja/blob/master/PyData%20Ninja.ipynb)
+
+#### Decision Optimization  
 [Using Bayesian Decision Making to Optimize Supply Chains](https://twiecki.io/blog/2019/01/14/supply_chain/) - 
 Thomas Wiecki 2019   
 
