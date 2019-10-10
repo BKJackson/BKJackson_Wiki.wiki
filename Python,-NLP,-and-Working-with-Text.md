@@ -26,6 +26,13 @@ Using re.compile(), search(), findall(), and group():
     print('Phone number found: ' + mo.group())
     phoneNumRegex.findall('Cell: 415-555-9999 Work: 212-555-0000') # Returns a list of strings  
 
+#### Match word boundaries  
+```
+is_pub = with_amenity.amenity.str.contains(r'\bpub\b')
+pubs = with_amenity[is_pub]
+pubs.amenity.count().compute()  
+```
+
 #### Easy way to get capitalized and uncapitalized words from a Pandas dataframe  
 ```
 with_name = data[data.name.notnull()]
