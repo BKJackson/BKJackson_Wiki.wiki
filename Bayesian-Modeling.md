@@ -34,6 +34,17 @@ For all the usual reasons related to uncertainty, we need to move beyond logic, 
 #### Visualization  
 [Visualization in Bayesian workflow](https://arxiv.org/pdf/1709.01449.pdf)   
 
+#### Baysian MCMC modeling with code  
+[Study-V003-MCMC-Python-R](https://github.com/mainkoon81/oo-Study-MCMC-R-I) - Written in R. Long README.md.  
+[MCMC Algorithms](https://github.com/wiseodd/MCMC) - Collection of Monte Carlo (MC) and Markov Chain Monte Carlo (MCMC) algorithms applied on simple examples. Written from scratch with numpy. (by wiseodd)  
+[Probabilistic Models](https://github.com/wiseodd/probabilistic-models) - Collection of examples of various probabilistic models and inference algorithms. Written from scratch with only python 3, numpy, and matplotlib. (by wiseodd)   
+[Implementation of Markov Chain Monte Carlo in Python from scratch](https://github.com/Joseph94m/MCMC) - Written in a Jupyter notebook.   
+[Explaining MCMC sampling with code](https://twiecki.io/blog/2015/11/10/mcmc-sampling/) - Good explanation by Thomas Wiecki.     
+
+#### Bayesian Decision Making applications  
+[Using Bayesian Decision Making to Optimize Supply Chains](https://twiecki.io/blog/2019/01/14/supply_chain/) - T. Wiecki. Jan 14, 2019. "In brief, by defining a loss function we can use an optimizer to find the best decision(s) not only under the most likely scenario, but under all possible scenarios."    
+
+
 #### Articles or Tutorials
 [Bayesian Modeling in Python](https://github.com/markdregan/Bayesian-Modelling-in-Python) A collection of examples focusing on the [PyMC3](https://github.com/pymc-devs/pymc3) module using Markov Chain Monte Carlo fitting algorithms.  
 [Bayesian machine learning](http://fastml.com/bayesian-machine-learning) An introduction.  Also good discussion on Latent Dirichlet Allocation.  
