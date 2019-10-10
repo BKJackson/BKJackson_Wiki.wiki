@@ -6,6 +6,9 @@ result = t2m_range.load()
 ```  
 
 
+## Dask and Geographic Maps   
+[Out-of-Core Dataframes in Python: Dask and OpenStreetMap](https://jakevdp.github.io/blog/2015/08/14/out-of-core-dataframes-in-python/) - Jake VDP  
+
   
 ## Manifold AI Series on Dask  
 [Using Dask in Machine Learning: Best Practices](https://www.manifold.ai/blog/dask-for-machine-learning) - Jason Carpenter, 1/31/2019, ManifoldAI       
