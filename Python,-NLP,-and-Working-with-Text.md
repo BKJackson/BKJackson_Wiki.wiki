@@ -26,6 +26,19 @@ Using re.compile(), search(), findall(), and group():
     print('Phone number found: ' + mo.group())
     phoneNumRegex.findall('Cell: 415-555-9999 Work: 212-555-0000') # Returns a list of strings  
 
+#### Easy way to get capitalized and uncaptalized words from a Pandas dataframe  
+```
+with_name = data[data.name.notnull()]
+with_amenity = data[data.amenity.notnull()]
+
+is_starbucks = with_name.name.str.contains('[Ss]tarbucks')
+is_dunkin = with_name.name.str.contains('[Dd]unkin')
+
+starbucks = with_name[is_starbucks]
+dunkin = with_name[is_dunkin]
+```
+
+
 #### Unicode, & Character Sets
 [Python 3.5.2 Unicode HOWTO](https://docs.python.org/3.5/howto/unicode.html) Python Docs  
 [The Absolute Minimum Every Software Developer Absolutely, Positively Must Know About Unicode and Character Sets](http://joelonsoftware.com/articles/Unicode.html) Joel Spolsky (2003) Might be a bit out of date.  
