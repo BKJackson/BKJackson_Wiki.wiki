@@ -1,3 +1,9 @@
+#### ipyparallel - IPython Parallel  
+[Ipython Parallel Docs](https://ipyparallel.readthedocs.io/en/latest/index.html)  
+[IPython's Task Database](https://ipyparallel.readthedocs.io/en/latest/db.html#ipython-s-task-database)    
+
+
+
 #### GPUs can be programmed
 * CUDA (NVIDIA only)
   - Write C code that runs directly on the GPU
