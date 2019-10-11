@@ -1,7 +1,7 @@
 #### ipyparallel - IPython Parallel  
 [Ipython Parallel Docs](https://ipyparallel.readthedocs.io/en/latest/index.html)  
 [IPython's Task Database](https://ipyparallel.readthedocs.io/en/latest/db.html#ipython-s-task-database)    
-
+[Ipyparallel Examples](https://ipyparallel.readthedocs.io/en/latest/demos.html)  
 
 
 #### GPUs can be programmed
