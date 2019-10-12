@@ -5,4 +5,4 @@
 ```
 $ papermill fractal.ipynb output.ipynb -p c 1.2 -p d -1.2 -p e 0.4 -p f -0.4    
 ```
-
+See their [notebook](https://github.com/nicolasholland/VariousProjects/blob/master/notebooks/fractal.ipynb) on github.   
