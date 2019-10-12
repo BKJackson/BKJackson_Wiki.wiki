@@ -16,3 +16,6 @@ result = t2m_range.load()
 
 ## Dask articles  
 [How to handle large datasets in Python with Pandas and Dask](https://towardsdatascience.com/how-to-handle-large-datasets-in-python-with-pandas-and-dask-34f43a897d55)   
+
+## Dask examples with code  
+[Math with Numpy & Dask](https://github.com/nicolasholland/VariousProjects/blob/master/notebooks/Math%20with%20Numpy%20%26%20Dask.ipynb) - In this notebook we use numpy and dask to implement a linear function, numerical integration and an ordinary differential equation and we look at the corresponding dask graphs.    
