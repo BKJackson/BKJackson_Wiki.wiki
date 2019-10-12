@@ -13,7 +13,8 @@
 * [Python and Fortran](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-and-Fortran)  
 * [Python Testing & Profiling Tools](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-Testing-Tools)  
 * [Python Application Layouts and Packaging](https://github.com/BKJackson/BKJackson_Wiki/wiki/Python-Application-Layouts-and-Packaging)  
-* [Pandas](https://github.com/BKJackson/BKJackson_Wiki/wiki/Pandas)
+* [Pandas](https://github.com/BKJackson/BKJackson_Wiki/wiki/Pandas)  
+* [OOP in Python](https://github.com/BKJackson/BKJackson_Wiki/wiki/Object-Oriented-Programming-in-Python)
 
 
 #### Setting and getting environment variables  
