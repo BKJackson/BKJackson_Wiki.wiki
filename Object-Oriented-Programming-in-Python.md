@@ -19,7 +19,9 @@ class Line(object):
         return s
 
 class Parabola(Line):
-    """Adding only the code that we need for a parabola that is not already written for class Line."""
+    """Adding only the code that we need for a parabola that is not 
+    already written for class Line.
+    """
     def __init__(self, c0, c1, c2):
         Line.__init__(self, c0, c1)  # let Line store c0 and c1
         self.c2 = c2
