@@ -30,6 +30,7 @@ class Parabola(Line):
     def __call__(self, x):
         return Line.__call__(self, x) + self.c2*x**2
 ```
+[Source](http://hplgit.github.io/primer.html/doc/pub/oo/._oo-readable001.html#sec:oo:inheritance)  
 
 #### Calling a method in the superclass 
 ```
