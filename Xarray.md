@@ -73,3 +73,7 @@ series.to_xarray()
 #### When to use Pandas instead of xarray   
 From [xarray docs](http://xarray.pydata.org/en/stable/faq.html):  
 That said, you should only bother with xarray if some aspect of data is fundamentally multi-dimensional. If your data is unstructured or one-dimensional, pandas is usually the right choice: it has better performance for common operations such as groupby and you’ll find far more usage examples online.  
+
+
+#### Xarray usage with image data and netCDF    
+[Storing JPEG compressed images with xarray and netCDF](https://github.com/nicolasholland/VariousProjects/blob/master/notebooks/Storing%20JPEG%20compressed%20images%20in%20netCDF.ipynb) - In order to interact with the netCDF library we use the open source package xarray. NetCDF allows us to store n-dim arrays with labeled coordinates. But for this example we wont use any labels. We simply store the image as numpy array. In order to reduce memory we use xarrays zlib compression.   
