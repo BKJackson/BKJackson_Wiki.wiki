@@ -1,3 +1,6 @@
+#### Some good algorithms and notebooks
+[Nicolas Holland's Various projects](https://github.com/BKJackson/VariousProjects/tree/master/notebooks) - some cool stuff  
+
 
 #### For Mode prediction  
 [PyData Ninja slides](https://nbviewer.jupyter.org/format/slides/github/twiecki/pydata_ninja/blob/master/PyData%20Ninja.ipynb)
