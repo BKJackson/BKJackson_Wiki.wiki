@@ -13,7 +13,7 @@
 * [Quantum Computing](https://github.com/BKJackson/BKJackson_Wiki/wiki/Quantum-Computing)    
 * [Reinforcement Learning](https://github.com/BKJackson/BKJackson_Wiki/wiki/Reinforcement-Learning)  
 * [Classification Methods](https://github.com/BKJackson/BKJackson_Wiki/wiki/Classification-Methods)  
-* [Evolutionary Algorithms]()  
+* [Evolutionary Algorithms](https://github.com/BKJackson/BKJackson_Wiki/wiki/Evolutionary-Algorithms)  
 
 #### Misc Machine Learning Links
 [Classifier calibration](http://fastml.com/classifier-calibration-with-platts-scaling-and-isotonic-regression/)  Useful when a classifier outputs probabilities.  
