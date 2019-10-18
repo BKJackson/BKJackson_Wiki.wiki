@@ -15,6 +15,7 @@ If only data is passed to DataArray(), coordinates and dimensions will be filled
 ```
 foo_default = xr.DataArray(data)
 ```  
+[Good code example of loading tiff map grid files into an xarray dataset](https://github.com/fatiando/rockhound/blob/master/rockhound/bedmap2.py)  
 
 #### Selecting data by time  
 ```
