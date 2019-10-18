@@ -27,6 +27,9 @@ Python tutorials by Thomas Lecocq (see more on his blog):
 - [Seismicity Rate using Obspy and Pandas](http://www.geophysique.be/2013/09/25/seismicity-rate-using-obspy-and-pandas/)   
 - [Plot waveforms of events on a dates axis](http://www.geophysique.be/2013/02/13/plot-waveforms-of-events-on-a-dates-axis/)  
 
+### Atmopheric Calculation Libraries  
+[Clear Sky](https://pvlib-python.readthedocs.io/en/stable/clearsky.html) - pvlib-python supports two ways to generate clear sky irradiance  
+
 ### Python
 [A Primer on Scientific Programming with Python](http://hplgit.github.io/primer.html/doc/pub/half/book.pdf) (PDF)  
 [Python Basics for Geosciences](https://github.com/BKJackson/python_for_geosciences)  
