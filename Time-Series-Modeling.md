@@ -5,6 +5,9 @@
 #### PyFlux  
 [PyFlux docs](https://pyflux.readthedocs.io/en/latest/index.html) - a library for time series analysis and prediction.  
 
+#### PyTZ  
+[PyTZ docs](http://pytz.sourceforge.net) - World timezone definitions for python   
+
 #### Cross-validation for time series  
 [Cross-validation for time series](https://robjhyndman.com/hyndsight/tscv/)  
 [R code for the time series plots ](https://gist.github.com/robjhyndman/9fa152c585442bb076eb42a30a020091) - Gist  
