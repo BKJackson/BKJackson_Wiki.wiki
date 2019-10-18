@@ -31,6 +31,7 @@ Python tutorials by Thomas Lecocq (see more on his blog):
 [Clear Sky](https://pvlib-python.readthedocs.io/en/stable/clearsky.html) - pvlib-python supports two ways to generate clear sky irradiance  
 [Forecasting clear skies](https://pvlib-python.readthedocs.io/en/stable/forecasts.html)   
 [Forecast Photovoltaic Power tutorial](https://nbviewer.jupyter.org/github/pvlib/pvlib-python/blob/master/docs/tutorials/forecast_to_power.ipynb)  
+[Simulating a photovoltaic power plant](https://somefunwithdata.blogspot.com/2019/09/simulating-pv-power-plant.html?_sm_au_=i6Vssf716nVHD61P) - based on sunlight, trees, and shade   
 
 ### Python
 [A Primer on Scientific Programming with Python](http://hplgit.github.io/primer.html/doc/pub/half/book.pdf) (PDF)  
