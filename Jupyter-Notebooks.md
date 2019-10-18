@@ -9,6 +9,15 @@ Subpages:
 ```
 %load README.md  
 ```  
+Also
+```
+from IPython.display import display, Markdown
+
+with open('README.md', 'r') as fh:
+    content = fh.read()
+
+display(Markdown(content))
+```
 
 #### Cool trick for appending a notebook function to a .py file  
 ```
