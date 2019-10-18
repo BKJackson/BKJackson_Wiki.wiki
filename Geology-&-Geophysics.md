@@ -29,6 +29,7 @@ Python tutorials by Thomas Lecocq (see more on his blog):
 
 ### Atmopheric Calculation Libraries  
 [Clear Sky](https://pvlib-python.readthedocs.io/en/stable/clearsky.html) - pvlib-python supports two ways to generate clear sky irradiance  
+[Forecasting clear skies](https://pvlib-python.readthedocs.io/en/stable/forecasts.html)   
 
 ### Python
 [A Primer on Scientific Programming with Python](http://hplgit.github.io/primer.html/doc/pub/half/book.pdf) (PDF)  
