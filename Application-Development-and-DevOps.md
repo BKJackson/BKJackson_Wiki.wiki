@@ -12,6 +12,10 @@
 * [Microservices and APIs](https://github.com/BKJackson/BKJackson_Wiki/wiki/Microservices)  
 
 
+### Python apps  
+[Awesome Python Applications](https://github.com/mahmoud/awesome-python-applications)  
+
+
 ### Tutorials  
 [Enabling CI/CD for Machine Learning project with Azure Pipelines](https://www.azuredevopslabs.com/labs/vstsextend/aml/) - Great lab with exercises on how to create a CI/CD pipeline for ML/AI projects in Azure, Last updated Aug 21, 2019    
 [How to CI and CD a Node.JS Application Using GitHub Actions](https://blog.bitsrc.io/https-medium-com-adhasmana-how-to-do-ci-and-cd-of-node-js-application-using-github-actions-860007bebae6) - Learn how to CI/CD with GitHub Actions and Docker, Sept. 2, 2019   
