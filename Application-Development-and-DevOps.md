@@ -13,7 +13,7 @@
 
 
 ### Python apps  
-[Awesome Python Applications](https://github.com/mahmoud/awesome-python-applications)  
+[Awesome Python Applications](https://github.com/mahmoud/awesome-python-applications) - Free software that works great, and also happens to be open-source Python.    
 
 
 ### Tutorials  
