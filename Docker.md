@@ -264,6 +264,9 @@ Chisel is a fast TCP tunnel, transported over HTTP, secured via SSH. Single exec
 [How Docker Can Help You Become A More Effective Data Scientist](https://towardsdatascience.com/how-docker-can-help-you-become-a-more-effective-data-scientist-7fc048ef91d5)  
 [Building Python Data Science Container using Docker](https://hackernoon.com/building-python-data-science-container-using-docker-c8e346295669)-The ssh is used to forward X11 and provide you encrypted data communication between the docker container and your local machine.    
 
+### Docker Security  
+[10 Docker Image Security Best Practices](https://snyk.io/blog/10-docker-image-security-best-practices/)   
+
 ### Articles  
 #### Cool things to do with docker  
 [Five cool (and impractical) things to do with Docker](https://blog.ssdnodes.com/blog/5-cool-things-docker/)  
