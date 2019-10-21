@@ -112,6 +112,7 @@ Touch [Math Functions](https://github.com/torch/torch7/blob/master/doc/maths.md)
 [Deep Learning](http://www.deeplearningbook.org) Ian Goodfellow, Yoshua Bengio and Aaron Courville (2016)    
 
 #### Courses
+[Spring 2019 Full Stack Deep Learning Bootcamp](https://fullstackdeeplearning.com/march2019) - Hands-on program for developers familiar with the basics of deep learning     
 [Stanford CS224d: Deep Learning for Natural Language Processing](http://cs224d.stanford.edu/syllabus.html)  
 [Stanford CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu/syllabus.html)  
 [Oxford: Machine Learning & Neural Networks](https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/) Course with  [Github practicals](https://github.com/oxford-cs-ml-2015) 
