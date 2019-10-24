@@ -48,7 +48,7 @@
 ![bokeh_shadedtimeseries](https://github.com/BKJackson/BKJackson_Wiki/blob/master/bokeh_shadedtimeseries.png)  
 
 ### Other Bokeh articles and tutorials  
-[Interactive Data Visualization in Python With Bokeh](https://realpython.com/python-data-visualization-bokeh/)  
+[Interactive Data Visualization in Python With Bokeh](https://realpython.com/python-data-visualization-bokeh/) - Nov 19, 2018    
 
 
 ## HoloViz  
