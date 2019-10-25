@@ -84,7 +84,10 @@ The command to be running by default when the container is launched:
 CMD ["ruby", "app.rb"]
 ```
 
-
+#### Build an image from a specific docker file other than Dockerfile  
+```
+docker build -f Dockerfile_viz .
+```
 
 #### Save a docker image  
 ```
