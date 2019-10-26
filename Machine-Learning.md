@@ -56,7 +56,8 @@
 [Compilation: The AI Programmer's Bookshelf](http://alumni.media.mit.edu/~jorkin/aibooks.html)   
 [Introduction to Information Retrieval](https://nlp.stanford.edu/IR-book/html/htmledition/irbook.html)  
 
-#### Courses 
+#### Courses  
+[Cornell CS4780/CS5780 Machine Learning for Intelligent Systems](http://www.cs.cornell.edu/courses/cs4780/2018fa/index.html) - Fall 2018  
 [Berkeley CS188x_1 Artificial Intelligence](https://courses.edx.org/courses/BerkeleyX/CS188x_1/1T2013/info) Semester-long course with materials hosted on edX.   
 [Andrew Ng's Coursera Machine Learning Course Video Lectures & Materials](https://class.coursera.org/ml-003/lecture)   
 [All of Andrew Ng's Machine Learning Course in Python](http://www.johnwittenauer.net/machine-learning-exercises-in-python-part-1/) John Wittenauer   
