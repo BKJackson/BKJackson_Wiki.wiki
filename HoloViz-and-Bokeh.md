@@ -1,3 +1,9 @@
+
+
+## HoloViz  
+[Data Visualization with the HoloViews Suite](https://github.com/ernestk-git/holoviz_extended)  
+
+
 ## Official Bokeh Pages  
 [Bokeh Home](http://bokeh.pydata.org/)  
 [Bokeh User Guide](http://bokeh.pydata.org/en/latest/docs/user_guide.html#userguide)  
