@@ -41,6 +41,13 @@ git merge master               # merges master->{my_branch}
 git push origin {my_branch}    # Let Github know about the merge  
 ```
 
+## Dealing with proxies  
+[Configure Git to use a proxy](https://gist.github.com/evantoli/f8c23a37eb3558ab8765)  
+For error ```unable to access '...' Couldn't resolve host '...'```
+```
+git config --global http.proxy http://proxyUsername:proxyPassword@proxy.server.com:port  
+```
+
 
 #### Git logs
 Formatting Git logs with simple output:  
