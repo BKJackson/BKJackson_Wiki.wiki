@@ -2,7 +2,8 @@
 
 ## HoloViz  
 [Data Visualization with Python HoloViz: Interactive Plots and Widgets in Jupyter](https://towardsdatascience.com/data-visualization-with-python-holoviz-plotting-4848e905f2c0) - Blog by Ernest Kim, Aug 25, 2019 
-[Data Visualization with the HoloViews Suite: holoviz_extended](https://github.com/ernestk-git/holoviz_extended) - related repo, useful machine learning examples and examples of writing visualization class and methods with HoloViz    
+[Data Visualization with the HoloViews Suite: holoviz_extended](https://github.com/ernestk-git/holoviz_extended) - related repo, useful machine learning examples and examples of writing visualization class and methods with HoloViz. Also, numba optimized functions with @nb.njit.  
+    
 
 
 ## Official Bokeh Pages  
