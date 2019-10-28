@@ -5,7 +5,7 @@ Subpages:
 * [Notebook Innovation at Netflix](https://github.com/BKJackson/BKJackson_Wiki/wiki/Jupyter-Notebook-Innovation-at-Netflix)  
 
 
-#### view a README.md file in a notebook
+## view a README.md file in a notebook
 ```
 %load README.md  
 ```  
@@ -19,7 +19,7 @@ with open('README.md', 'r') as fh:
 display(Markdown(content))
 ```
 
-#### Cool trick for appending a notebook function to a .py file  
+## Cool trick for appending a notebook function to a .py file  
 ```
 %%file -a ../src/utils.py
 def my_appended_function(x):
@@ -27,7 +27,13 @@ def my_appended_function(x):
 ```  
 Note: ```%%file ../src/utils.py``` will create a new file or overwrite an existing file.  
 
-
+## NBextensions  
+#### View installed nbextensions
+At the command line:  
+```
+$ jupyter nbextension list  
+```
+  
 ## ipywidgets 
 [Interactive Controls in Jupyter Notebooks](https://towardsdatascience.com/interactive-controls-for-jupyter-notebooks-f5c94829aee6) - Covers ipywidgets     
 
@@ -52,7 +58,7 @@ import ipywidgets as widgets
 from ipywidgets import interact, interact_manual  
 ```  
 
-## Applying the interact widget  
+#### Applying the interact widget  
 #### Create drop-down menu for columns and a slider for variable x  
 ```
 @interact
