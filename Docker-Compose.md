@@ -38,6 +38,13 @@ Create a database:
 docker-compose config  
 ```
 
+#### Grant sudo access to jovyan  
+```
+environment:
+  GRANT_SUDO: "yes"
+user: root  
+```
+
 #### Override original docker-compose.yml with a second one  
 ```
 docker-compose -f docker-compose.yml -f docker-compose.second.yml up  
