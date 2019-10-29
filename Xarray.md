@@ -77,7 +77,10 @@ That said, you should only bother with xarray if some aspect of data is fundamen
 
 
 ## XClim
-xclim is built on very powerful multiprocessing and distributed computation libraries, notably xarray and dask.
+xclim is a library of functions to compute climate indices. It is built using xarray and can benefit from the parallelization handling provided by dask. Its objective is to make it as simple as possible for users to compute indices from large climate datasets and for scientists to write new indices with very little boilerplate.  
+
+xclim is built on very powerful multiprocessing and distributed computation libraries, notably xarray and dask.  
+
 [xclim and xarray Workflow Examples](https://xclim.readthedocs.io/en/latest/notebooks/example.html)  
 
 #### Xarray usage with image data and netCDF    
