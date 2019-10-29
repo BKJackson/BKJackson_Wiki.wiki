@@ -70,6 +70,7 @@ Inspect a docker container: ```docker inspect <CONTAINER>```
 SSH into a docker container: ```docker exec -it <CONTAINER> /bin/bash```  
 Create a new image from a container's changes: ```docker commit [OPTIONS] <CONTAINER> [NEW_IMAGE_NAME[:TAG]]```  
 Get info about existing Docker installation: ```docker info```  
+Log in to a container as root: ```docker exec -it -u root <CONTAINER> /bin/bash```  
 
 #### Copy source code to the Docker image in the Dockerfile   
 ```
