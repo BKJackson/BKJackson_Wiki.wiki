@@ -76,6 +76,10 @@ From [xarray docs](http://xarray.pydata.org/en/stable/faq.html):
 That said, you should only bother with xarray if some aspect of data is fundamentally multi-dimensional. If your data is unstructured or one-dimensional, pandas is usually the right choice: it has better performance for common operations such as groupby and you’ll find far more usage examples online.  
 
 
+## XClim
+xclim is built on very powerful multiprocessing and distributed computation libraries, notably xarray and dask.
+[xclim and xarray Workflow Examples](https://xclim.readthedocs.io/en/latest/notebooks/example.html)  
+
 #### Xarray usage with image data and netCDF    
 [Storing JPEG compressed images with xarray and netCDF](https://github.com/nicolasholland/VariousProjects/blob/master/notebooks/Storing%20JPEG%20compressed%20images%20in%20netCDF.ipynb) - In order to interact with the netCDF library we use the open source package xarray. NetCDF allows us to store n-dim arrays with labeled coordinates. But for this example we wont use any labels. We simply store the image as numpy array. In order to reduce memory we use xarrays zlib compression.   
 *The one cool trick*: Since xarray does not yet support JPEG compression we had to come up with an alternative. Instead of storing the image as a n-dim array we apply JPEG compression as if we were to store a jpeg file. But instead of storing the resulting byte string on a disk we put it in an numpy array and create a xarray dataset with it. This dataset can be stored in a netCDF file with as much meta data and labels as you need.   
