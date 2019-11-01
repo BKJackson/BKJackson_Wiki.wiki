@@ -87,8 +87,8 @@ CMD ["ruby", "app.rb"]
 
 #### Build an image from a specific docker file other than Dockerfile  
 ```
-docker build -f Dockerfile_viz .
-```
+docker build -f Dockerfile_viz -t myamazingdockerimage .
+```  
 
 #### Save a docker image  
 ```
