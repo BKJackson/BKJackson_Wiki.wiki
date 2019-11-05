@@ -21,10 +21,11 @@
 Using re.compile(), search(), findall(), and group():  
 
     import re
-    phoneNumRegex = re.compile(r'\d\d\d-\d\d\d-\d\d\d\d')   # Remember to use a raw (r'...') string
+    phoneNumRegex = re.compile(r'\d\d\d-\d\d\d-\d\d\d\d')  # Remember to use a raw (r'...') string
     mo = phoneNumRegex.search('My number is 415-555-4242.')   # Returns first instance
     print('Phone number found: ' + mo.group())
     phoneNumRegex.findall('Cell: 415-555-9999 Work: 212-555-0000') # Returns a list of strings  
+  
 
 
 ### Match word boundaries  
@@ -35,6 +36,7 @@ pubs.amenity.count().compute()
 ```
 To avoid words like "public". 
 
+   
 ### Easy way to get capitalized and uncapitalized words from a Pandas dataframe  
 ```
 with_name = data[data.name.notnull()]
