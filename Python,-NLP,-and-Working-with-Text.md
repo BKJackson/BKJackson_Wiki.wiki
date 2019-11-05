@@ -49,6 +49,25 @@ dunkin = with_name[is_dunkin]
 From [Out-of-Core Dataframes in Python: Dask and OpenStreetMap](https://jakevdp.github.io/blog/2015/08/14/out-of-core-dataframes-in-python/)  
 
 
+#### Counter
+A Counter is a container that keeps track of how many times equivalent values are added. It can be used to implement the same algorithms for which bag or multiset data structures are commonly used in other languages.  
+```
+import collections  
+
+print collections.Counter(['a', 'b', 'c', 'a', 'b', 'b'])  
+
+c = collections.Counter()
+print 'Initial :', c
+ 
+c.update('abcdaab')
+print 'Sequence:', c
+
+c.update({'a':1, 'd':5})
+print 'Dict    :', c  
+```
+[PyMOTW: Counter](https://pymotw.com/2/collections/counter.html)  
+
+
 #### Unicode, & Character Sets
 [Python 3.5.2 Unicode HOWTO](https://docs.python.org/3.5/howto/unicode.html) Python Docs  
 [The Absolute Minimum Every Software Developer Absolutely, Positively Must Know About Unicode and Character Sets](http://joelonsoftware.com/articles/Unicode.html) Joel Spolsky (2003) Might be a bit out of date.  
