@@ -1,11 +1,11 @@
-#### Python & NLP
+### Python & NLP
 [Introduction to Natural Language Processing with Python](https://www.youtube.com/watch?v=IMKweOTFjXw) Jess Bowden, May 31, 2016  
 [PDFMiner](http://euske.github.io/pdfminer/index.html) Python PDF parser and analyzer.  
 [PyPDF2](https://pythonhosted.org/PyPDF2/) A utility to read and write PDFs with Python.   
 [Digital Writing With Python](http://www.decontextualize.com/teaching/dwwp/) 11 session course by Allison Parrish.     
 [Text Programming from A-Z](http://www.decontextualize.com/teaching/a2z/) Earlier version of other course by Allison Parrish.  
 
-#### Python Regular Expression Matching
+### Python Regular Expression Matching
 \* : match zero or more  
 \+ : match one or more  
 ? : match none or one  
@@ -27,7 +27,7 @@ Using re.compile(), search(), findall(), and group():
     phoneNumRegex.findall('Cell: 415-555-9999 Work: 212-555-0000') # Returns a list of strings  
 
 
-#### Match word boundaries  
+### Match word boundaries  
 ```
 is_pub = with_amenity.amenity.str.contains(r'\bpub\b')
 pubs = with_amenity[is_pub]
@@ -35,7 +35,7 @@ pubs.amenity.count().compute()
 ```
 To avoid words like "public". 
 
-#### Easy way to get capitalized and uncapitalized words from a Pandas dataframe  
+### Easy way to get capitalized and uncapitalized words from a Pandas dataframe  
 ```
 with_name = data[data.name.notnull()]
 with_amenity = data[data.amenity.notnull()]
@@ -49,7 +49,7 @@ dunkin = with_name[is_dunkin]
 From [Out-of-Core Dataframes in Python: Dask and OpenStreetMap](https://jakevdp.github.io/blog/2015/08/14/out-of-core-dataframes-in-python/)  
 
 
-#### Counter
+### Counter
 A Counter is a container that keeps track of how many times equivalent values are added. It can be used to implement the same algorithms for which bag or multiset data structures are commonly used in other languages.  
 ```
 import collections  
@@ -68,7 +68,7 @@ print 'Dict    :', c
 [PyMOTW: Counter](https://pymotw.com/2/collections/counter.html)  
 
 
-#### Unicode, & Character Sets
+### Unicode, & Character Sets
 [Python 3.5.2 Unicode HOWTO](https://docs.python.org/3.5/howto/unicode.html) Python Docs  
 [The Absolute Minimum Every Software Developer Absolutely, Positively Must Know About Unicode and Character Sets](http://joelonsoftware.com/articles/Unicode.html) Joel Spolsky (2003) Might be a bit out of date.  
 [Pragmatic Unicode, or, How do I stop the pain?](http://nedbatchelder.com/text/unipain.html)      
@@ -120,7 +120,7 @@ Facts of Life
 4: Can't infer encodings, so figure out how you're going to get that information.  
 5: Declared encodings can be wrong    
 
-#### Reading and working with text files  
+### Reading and working with text files  
 
     # Read lines of text into a python list, removing trailing characters and view text  
     messages = [line.rstrip() for line in open('./data/textfile')]  
@@ -147,7 +147,7 @@ Facts of Life
     # Create multiple histogram plots of sentence length by label  
     messages.hist(column='length', by='label', bins=50)  
 
-#### Tokenization and Part of speech tagging with TextBlob  
+### Tokenization and Part of speech tagging with TextBlob  
 
     # Tokenization  
     TextBlob("Hello world, how is it going?").words  
