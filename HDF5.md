@@ -3,9 +3,10 @@
 [Hierarchical Data Formats - What is HDF5?](https://www.neonscience.org/about-hdf5) - Great, short, easy to read explainer from Neon Science.  
 
   
-## HDF5 and Python  
+## h5py Project
 [How to use HDF5 files in Python](https://www.pythonforthelab.com/blog/how-to-use-hdf5-files-in-python/)  
 [HDF5 for Python](https://www.h5py.org) - The h5py package is a Pythonic interface to the HDF5 binary data format.    
+[h5py Quick Start Guide](http://docs.h5py.org/en/stable/quick.html)   
 
 #### [About the h5py project](https://www.h5py.org)    
 It lets you store huge amounts of numerical data, and easily manipulate that data from NumPy. For example, you can slice into multi-terabyte datasets stored on disk, as if they were real NumPy arrays. Thousands of datasets can be stored in a single file, categorized and tagged however you want.
