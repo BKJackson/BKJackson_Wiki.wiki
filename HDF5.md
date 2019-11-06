@@ -9,6 +9,7 @@
 [h5py Quick Start Guide](http://docs.h5py.org/en/stable/quick.html)   
 
 #### Creating an HDF5 file with h5py  
+The File object is your starting point. 
 ```
 import h5py
 import numpy as np
@@ -19,6 +20,19 @@ dset = f.create_dataset("mydataset", (100,), dtype='i')
 with h5py.File("mytestfile.hdf5", "w") as f:
     dset = f.create_dataset("mydataset", (100,), dtype='i')  
 ```  
+What is stored in this file? Remember h5py.File acts like a Python dictionary, thus we can check the keys.  
+```
+>>> list(f.keys())
+['mydataset']  
+```  
+Examine data set as a Dataset object  
+```
+>>> dset = f['mydataset']  
+>>> dset.shape
+(100,)
+>>> dset.dtype
+dtype('int32')  
+```
 
 
 #### [About the h5py project](https://www.h5py.org)    
