@@ -8,6 +8,19 @@
 [HDF5 for Python](https://www.h5py.org) - The h5py package is a Pythonic interface to the HDF5 binary data format.    
 [h5py Quick Start Guide](http://docs.h5py.org/en/stable/quick.html)   
 
+#### Creating an HDF5 file with h5py  
+```
+import h5py
+import numpy as np
+
+f = h5py.File("mytestfile.hdf5", "w")
+dset = f.create_dataset("mydataset", (100,), dtype='i')  
+
+with h5py.File("mytestfile.hdf5", "w") as f:
+    dset = f.create_dataset("mydataset", (100,), dtype='i')  
+```  
+
+
 #### [About the h5py project](https://www.h5py.org)    
 It lets you store huge amounts of numerical data, and easily manipulate that data from NumPy. For example, you can slice into multi-terabyte datasets stored on disk, as if they were real NumPy arrays. Thousands of datasets can be stored in a single file, categorized and tagged however you want.
 
