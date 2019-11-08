@@ -154,6 +154,10 @@ files = os.listdir()
 [Python Decorators: Syntactic Artificial Sweetener](https://nullprogram.com/blog/2019/03/08/) - From Chris Wellons, Null Program, 3/8/2019  
 
 
+#### Lambda, map, and filter  
+[Lambda, Map, and Filter in Python](https://medium.com/better-programming/lambda-map-and-filter-in-python-4935f248593)  
+
+
 #### Learning Programming with Python
 [A primer on *args, **kwargs, decorators for Data Scientists](https://towardsdatascience.com/a-primer-on-args-kwargs-decorators-for-data-scientists-bb8129e756a7)    
 [The Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)  
