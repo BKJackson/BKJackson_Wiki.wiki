@@ -1,4 +1,11 @@
 
+#### Merge two dataframes  
+[Source](https://nbviewer.jupyter.org/github/csiro-hydrogeology/pyela-doc/blob/master/tutorials/getting_started.ipynb)  
+```
+df = pd.merge(df, geoloc, how='inner', on=HYDRO_CODE_COL, sort=False, copy=True, indicator=False, validate=None)  
+``` 
+
+
 #### Calculate number of nans in each column  
 ```
 df.isna().sum()  
