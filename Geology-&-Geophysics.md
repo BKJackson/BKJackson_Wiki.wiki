@@ -7,7 +7,12 @@
 A problem which may have more than one solution, or in which the solutions depend discontinuously upon the initial data. Also known as improperly posed problem. Many geophysics problems are ill-posed.    
 
 ### Rock related libraries  
-[rockhound](https://github.com/fatiando/rockhound) - Download geophysical models/datasets and load them in Python    
+#### Fatiando  
+[Fatiando a Terra](https://github.com/fatiando) - A friend to fetch your sample data files.   
+[Fatiando - rockhound](https://github.com/fatiando/rockhound) - Download geophysical models/datasets and load them in Python    
+[Fatiando - pooch](https://github.com/fatiando/pooch) - A friend to fetch your sample data files.   
+
+  
 
 ### Open Source Seismic Software
 [Madagascar](http://www.ahay.org/wiki/Main_Page) Open source seismic processing.  
