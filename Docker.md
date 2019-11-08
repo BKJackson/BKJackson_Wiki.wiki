@@ -13,6 +13,7 @@ Docker Subpages:
 #### Best guides  
 [Official Docker Getting Started Guide](https://docs.docker.com/get-started/) - Covers 6 steps for scaling your app and deploying your app to production  
 [How Docker Can Help You Become A More Effective Data Scientist](https://towardsdatascience.com/how-docker-can-help-you-become-a-more-effective-data-scientist-7fc048ef91d5)  
+[A Step Towards Reproducible Data Science : Docker for Data Science Workflows](https://www.analyticsvidhya.com/blog/2017/11/reproducible-data-science-docker-for-data-science/)  
 
 #### Automation  
 [How to Set up Automated Docker image builds](https://docs.docker.com/docker-hub/builds/)  
