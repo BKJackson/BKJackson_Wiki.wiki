@@ -1,3 +1,8 @@
+
+## Markov Decision Processes  
+[CS 188 Lecture - Markov Decision Processes (MDPs)](https://inst.eecs.berkeley.edu/~cs188/sp12/slides/cs188%20lecture%208%20and%209%20--%20MDPs%202PP.pdf) - Pieter Abbeel, UC Berkeley, - Covers grid world example w/value iteration, policy evaluation, and policy iteration.       
+
+
 #### Video Lectures  
 [Deep RL Bootcamp](https://sites.google.com/view/deep-rl-bootcamp/lectures)  
 
