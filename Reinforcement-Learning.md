@@ -1,6 +1,7 @@
 
 ## Markov Decision Processes  
-[CS 188 Lecture - Markov Decision Processes (MDPs)](https://inst.eecs.berkeley.edu/~cs188/sp12/slides/cs188%20lecture%208%20and%209%20--%20MDPs%202PP.pdf) - Pieter Abbeel, UC Berkeley, - Covers grid world example w/value iteration, policy evaluation, and policy iteration.       
+[CS 188 Lecture - Markov Decision Processes (MDPs)](https://inst.eecs.berkeley.edu/~cs188/sp12/slides/cs188%20lecture%208%20and%209%20--%20MDPs%202PP.pdf) - Pieter Abbeel, UC Berkeley, - Covers grid world example w/value iteration, policy evaluation, and policy iteration.  
+[CS 287 Lecture - Markov Decision Processes and Exact Solution Methods](https://people.eecs.berkeley.edu/~pabbeel/cs287-fa12/slides/mdps-exact-methods.pdf) - Pieter Abbeel, - Covers value iteration, policy iteration, and linear programming       
 
 
 #### Video Lectures  
