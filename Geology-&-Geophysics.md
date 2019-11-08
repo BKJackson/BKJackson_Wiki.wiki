@@ -6,6 +6,9 @@
 ### Ill-posed problem
 A problem which may have more than one solution, or in which the solutions depend discontinuously upon the initial data. Also known as improperly posed problem. Many geophysics problems are ill-posed.    
 
+### Rock related libraries  
+[rockhound](https://github.com/fatiando/rockhound) - Download geophysical models/datasets and load them in Python    
+
 ### Open Source Seismic Software
 [Madagascar](http://www.ahay.org/wiki/Main_Page) Open source seismic processing.  
 [OpendTect](http://ftp.opendtect.org) Open source seismic interpretation.  
