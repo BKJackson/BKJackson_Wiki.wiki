@@ -9,8 +9,9 @@ A problem which may have more than one solution, or in which the solutions depen
 ### Rock related libraries  
 #### Fatiando  
 [Fatiando a Terra](https://github.com/fatiando) - A friend to fetch your sample data files.   
-[Fatiando - rockhound](https://github.com/fatiando/rockhound) - Download geophysical models/datasets and load them in Python    
-[Fatiando - pooch](https://github.com/fatiando/pooch) - A friend to fetch your sample data files.   
+[rockhound](https://github.com/fatiando/rockhound) - Download geophysical models/datasets and load them in Python    
+[pooch](https://github.com/fatiando/pooch) - A friend to fetch your sample data files.   
+[Verde](https://github.com/fatiando/verde) - Verde is a Python library for processing spatial data (bathymetry, geophysics surveys, etc) and interpolating it on regular grids (i.e., gridding).    
 
   
 
