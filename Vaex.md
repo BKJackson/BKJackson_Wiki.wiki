@@ -4,6 +4,7 @@ See notebook from [PyData London 2019 talk](https://www.youtube.com/watch?v=2Tt0
 ```
 import vaex.ml.sklearn
 from sklearn.linear_model import LinearRegression  
+frm sklearn.metrics import mean_absolute_error, mean_squared_error
 
 linear_model = vaex.ml.sklearn.SKLearnPredictor(model=LinearRegression, features = features_linear)
 
