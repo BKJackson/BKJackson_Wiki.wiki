@@ -25,6 +25,9 @@ df_train.head(5)
 # Calculate error  
 mae_train_score = mean_absolute_error(df_train_mini.trip_duration)
 mse_train_score = mean_squared_error(df_train_mini.trip_duration)
+
+# Save pipeline to disk with vaex state  
+state = df_train.state_write('./taxi_ml_state.json')  
 ```
 
 
