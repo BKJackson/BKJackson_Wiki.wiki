@@ -32,7 +32,21 @@ state = df_train.state_write('./taxi_ml_state.json')
 
 # Load state into memory  
 df_test.state_load('./taxi_ml_state.json')  
+
+# See state
+df_test.state_get()
+
+# Visualize final prediction  
+df_test.final_prediction._graphviz()  
+
 ```
+
+# See number of columns in vaex data frame  
+```
+df_test.column_count()  
+```
+
+
 
 
 [Vaex: Out of Core Dataframes for Python and Fast Visualization](https://towardsdatascience.com/vaex-out-of-core-dataframes-for-python-and-fast-visualization-12c102db044a) - Blog post, Dec. 13, 2018  
