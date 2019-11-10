@@ -1,9 +1,17 @@
+## Vaex links  
+[vaex.io](https://vaex.io)  
+[docs.vaex.io](http://docs.vaex.io)  
+[github.com/vaexio/vaex](http://github.com/vaexio/vaex)  
+[github.com/vaexio/vaex-talks/](http://github.com/vaexio/vaex-talks/)  
+
+
 ## What is vaex  
 - A very fast and memory efficient Dataframe library (e.g., 4 Gb for a 100 Gb file)  
 - e.g., 1 billion rows - 1 TB data on a laptop  
 - Concept of ata + state (virtual columns, filters)  
 - Expression system allows jitting (numba, pytran, CUDA)  
 - State 'remembers' the 'pipeline', it's an artifact you get for free. Easy deployment.  
+- S3 support and remote dataframes  
   
 
 ## Vaex remote dataframe  
