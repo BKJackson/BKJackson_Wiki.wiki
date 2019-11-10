@@ -1,4 +1,14 @@
 
+#### Map words to numbers in a dict using map  
+```
+# Inspect payment type
+df_train.payment_type.str.lower().value_counts(progress=True)  
+
+map_payment_type = {'crd':1, 'cash':2, '1':1, 'cas':2, '2':2, 'no charge':3, 'no':3, '3':3}  
+
+df['payment_type_num'] = df_train.payment_type.str.lower().map(map_payment_type, default_value=-1, allow_missing=True)
+```
+
 #### Merge two dataframes  
 [Source](https://nbviewer.jupyter.org/github/csiro-hydrogeology/pyela-doc/blob/master/tutorials/getting_started.ipynb)  
 ```
