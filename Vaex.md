@@ -27,8 +27,7 @@ df = vaex.open(f'ws://ec2-18-222-183-211.us-east-2.compute.amazonaws.com:9000/ga
 
 df.plot('ra', 'dec', f='log')
 ```
-- and can do computations remotely  
-Returns head and tail  
+- and can do computations remotely (returns head and tail)  
 ```
 np.deg2rad(df.ra)  
 ```
