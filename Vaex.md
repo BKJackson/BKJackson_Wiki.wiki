@@ -1,4 +1,11 @@
+## What is vaex  
+- A very fast and memory efficient Dataframe library (e.g., 4 Gb for a 100 Gb file)  
+- e.g., 1 billion rows - 1 TB data on a laptop  
+- Concept of ata + state (virtual columns, filters)  
+- Expression system allows jitting (numba, pytran, CUDA)  
+- State 'remembers' the 'pipeline', it's an artifact you get for free. Easy deployment.  
   
+
 ## Vaex remote dataframe  
 - sometimes we don't need the data, we only care about the state   
 - data at server  
@@ -60,7 +67,7 @@ df_test.final_prediction._graphviz()
 
 ```
 
-# See number of columns in vaex data frame  
+#### See number of columns in vaex data frame  
 ```
 df_test.column_count()  
 ```
