@@ -1,4 +1,23 @@
   
+## Vaex remote dataframe  
+- sometimes we don't need the data, we only care about the state   
+- data at server  
+- state changes at client  
+- server is stateless  
+  - but does some caching for optimization  
+- can ask remotely to give a plot  
+```
+token = open('token-STSci.txt').read().strip()  
+df = vaex.open(f'ws://ec2-18-222-183-211.us-east-2.compute.amazonaws.com:9000/gaia_ps1_nochunk?token_trusted={token})  
+
+df.plot('ra', 'dec', f='log')
+```
+- and can do computations remotely  
+Returns head and tail  
+```
+np.deg2rad(df.ra)  
+```
+
 #### Working with vaex and sklearn
 See notebook from [PyData London 2019 talk](https://www.youtube.com/watch?v=2Tt0i823-ec).    
 ```
