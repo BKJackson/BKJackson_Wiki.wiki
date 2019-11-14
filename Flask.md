@@ -1,16 +1,32 @@
 Subpages:  
 * [Flask Error Handling](https://github.com/BKJackson/BKJackson_Wiki/wiki/Flask-Error-Handling)  
 
-"Flask is an awesome Python web micro-framework" @konukoii  
+"Flask is an awesome Python web micro-framework" @konukoii 
 
+## Flask and machine learning  
+[As a template, the step by step flow is as follows:](https://www.kaggle.com/questions-and-answers/54044)  
+As a template, the step by step flow is as follows:  
+* Install Flask  
+* Serialise your model (this can be done using Pickle, or JobLib)  
+* [optional] Serialise your columns  
+* Create a separate [insert name here].py file in the same directory as your serialised model, which will build the web service using Flask  
+* Run [insert name here].py file from terminal/command line  
+* Go to http address to check if its working  
+* Make a http POST call with some data, and receive the prediction back.  
+
+[A Flask API for serving scikit-learn models](https://towardsdatascience.com/a-flask-api-for-serving-scikit-learn-models-c8bcdaa41daa), Mar 7, 2016  
+[Deploy a machine learning model with Flask](https://blog.hyperiondev.com/index.php/2018/02/01/deploy-machine-learning-model-flask-api/) - Feb 1, 2018     
+
+
+## Flask REST  
 * [Flask-RESTful Docs](https://flask-restful.readthedocs.io/en/latest/) - Flask-RESTful is an extension for Flask that adds support for quickly building REST APIs. It is a lightweight abstraction that works with your existing ORM/libraries.   
 [Quickstart: A minimal Flask-RESTful API ](https://flask-restful.readthedocs.io/en/latest/quickstart.html)  
 * [Dockerize Your Flask Application](https://medium.com/@tasnuva2606/dockerize-flask-app-4998a378a6aa) - Apr 8, 2019   
 
-## Related tools   
+## Postman     
 [Postman](https://www.getpostman.com) - complete API Development Environment for development testing   
 
-## Flask docs  
+## Flask docs - Pocoo   
 [Flask](http://flask.pocoo.org) - pocoo.org Flask docs main page  
   
 [Patterns for Flask](http://flask.pocoo.org/docs/1.0/patterns/) - Lots of patterns for common use cases    
