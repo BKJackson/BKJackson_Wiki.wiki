@@ -4,8 +4,7 @@ Subpages:
 "Flask is an awesome Python web micro-framework" @konukoii 
 
 ## Flask and machine learning  
-[As a template, the step by step flow is as follows:](https://www.kaggle.com/questions-and-answers/54044)  
-As a template, the step by step flow is as follows:  
+[As a template, the step by step flow is as follows:](https://www.kaggle.com/questions-and-answers/54044)   
 * Install Flask  
 * Serialise your model (this can be done using Pickle, or JobLib)  
 * [optional] Serialise your columns  
