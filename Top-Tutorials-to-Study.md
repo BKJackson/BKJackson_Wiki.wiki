@@ -1,3 +1,6 @@
+#### Metaflow  
+[Metaflow Intro & Tutorials](https://docs.metaflow.org)  
+
 #### Some good algorithms and notebooks
 [Nicolas Holland's Various projects](https://github.com/BKJackson/VariousProjects/tree/master/notebooks) - some cool stuff  
 
