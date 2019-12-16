@@ -42,6 +42,7 @@
 [bruges](https://bruges.readthedocs.io/index.html) - It’s just a load of functions that implement important equations in (mostly seismic) geophysics, from Aki-Richards to [Zoeppritz](https://bruges.readthedocs.io/_modules/bruges/reflection/reflection.html#zoeppritz).        
 [Sixty North Segpy](https://github.com/sixty-north/segpy) - A Python package for reading and writing SEG Y files.  
 [Pyrocko](https://pyrocko.org/docs/current/) - an open source toolbox and library for seismology  
+[PyLops](https://pylops.readthedocs.io/en/latest/) - Linear operators and inverse problems are at the core of many of the most used algorithms in signal processing, image processing, and remote sensing.  Maintained by Equinor.   
 
 ### Earthquake seismicity plots, maps, and data analysis  
 [Mapping Global Earthquake Activity](http://introtopython.org/visualization_earthquakes.html) Good examples with Python code.   
