@@ -20,6 +20,10 @@ A problem which may have more than one solution, or in which the solutions depen
 ### Heat flow 
 [heat](https://github.com/ondrolexa/heat) - Python and notebook materials for heat flow course  
 
+### Pore pressure prediction  
+[Pore pressure prediction - Eaton method with well log](https://pygeopressure.readthedocs.io/en/latest/tutorial/eaton_well.html) - notebook example  
+[Bowers method with well log](https://pygeopressure.readthedocs.io/en/latest/tutorial/bowers_well.html) -   
+
 ### Open Source Seismic Software
 [Madagascar](http://www.ahay.org/wiki/Main_Page) Open source seismic processing.  
 [OpendTect](http://ftp.opendtect.org) Open source seismic interpretation.  
