@@ -25,6 +25,7 @@ A problem which may have more than one solution, or in which the solutions depen
 [ObsPy](https://github.com/obspy/obspy/wiki) - A python framework for processing seismological data   
 [bruges](https://bruges.readthedocs.io/index.html) - It’s just a load of functions that implement important equations in (mostly seismic) geophysics, from Aki-Richards to [Zoeppritz](https://bruges.readthedocs.io/_modules/bruges/reflection/reflection.html#zoeppritz).        
 [Sixty North Segpy](https://github.com/sixty-north/segpy) - A Python package for reading and writing SEG Y files.  
+[Pyrocko](https://pyrocko.org/docs/current/) - an open source toolbox and library for seismology  
 
 ### Earthquake seismicity plots, maps, and data analysis  
 [Mapping Global Earthquake Activity](http://introtopython.org/visualization_earthquakes.html) Good examples with Python code.   
