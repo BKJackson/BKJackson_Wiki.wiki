@@ -23,7 +23,7 @@ A problem which may have more than one solution, or in which the solutions depen
 [MAKING MANY SYNTHETIC SEISMIC MODELS IN PYTHON](https://mycarta.wordpress.com/2017/10/01/making-many-synthetic-seismic-models-in-python/) - Blog post and notebook for a simple model   
 [HyMaTZ: A Python Program for Modeling Seismic Velocities in Hydrous Regions of the Mantle Transition Zone](https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2018GC007464)  
 [ObsPy](https://github.com/obspy/obspy/wiki) - A python framework for processing seismological data   
-[bruges](https://bruges.readthedocs.io/index.html) - It’s just a load of functions that implement important equations in (mostly seismic) geophysics, from Aki-Richards to Zoeppritz.      
+[bruges](https://bruges.readthedocs.io/index.html) - It’s just a load of functions that implement important equations in (mostly seismic) geophysics, from Aki-Richards to [Zoeppritz](https://bruges.readthedocs.io/_modules/bruges/reflection/reflection.html#zoeppritz).        
 
 ### Earthquake seismicity plots, maps, and data analysis  
 [Mapping Global Earthquake Activity](http://introtopython.org/visualization_earthquakes.html) Good examples with Python code.   
