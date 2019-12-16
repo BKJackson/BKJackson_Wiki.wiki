@@ -19,6 +19,11 @@ A problem which may have more than one solution, or in which the solutions depen
 [Madagascar](http://www.ahay.org/wiki/Main_Page) Open source seismic processing.  
 [OpendTect](http://ftp.opendtect.org) Open source seismic interpretation.  
 [GPSeismic](http://www.gpseismic.com) GPSeismic is a suite of software applications that are geared towards the seismic survey industry and work hand in hand with the Trimble Access Land Seismic application. Windows support only.    
+[Devito: Symbolic Finite Difference Computation](https://www.devitoproject.org) - Devito is primarily designed to create wave propagation kernels for use in seismic inversion problems. A tutorial for the generation of a modelling operator using an acoustic wave equation can be found [here](https://nbviewer.jupyter.org/github/opesci/devito/blob/master/examples/seismic/tutorials/01_modelling.ipynb) and a paper outlining the verification procedures of the acoustic operator can be found here.    
+[MAKING MANY SYNTHETIC SEISMIC MODELS IN PYTHON](https://mycarta.wordpress.com/2017/10/01/making-many-synthetic-seismic-models-in-python/) - Blog post and notebook for a simple model   
+[HyMaTZ: A Python Program for Modeling Seismic Velocities in Hydrous Regions of the Mantle Transition Zone](https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2018GC007464)  
+[ObsPy](https://github.com/obspy/obspy/wiki) - A python framework for processing seismological data   
+  
 
 ### Earthquake seismicity plots, maps, and data analysis  
 [Mapping Global Earthquake Activity](http://introtopython.org/visualization_earthquakes.html) Good examples with Python code.   
