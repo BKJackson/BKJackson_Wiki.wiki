@@ -15,7 +15,7 @@ A problem which may have more than one solution, or in which the solutions depen
 [rockhound](https://github.com/fatiando/rockhound) - Download geophysical models/datasets and load them in Python    
 [pooch](https://github.com/fatiando/pooch) - A friend to fetch your sample data files.   
 [Verde](https://github.com/fatiando/verde) - Verde is a Python library for processing spatial data (bathymetry, geophysics surveys, etc) and interpolating it on regular grids (i.e., gridding).    
-
+[PolyLX](https://github.com/ondrolexa/polylx) - python package to visualize and analyze digitized 2D petrological microstructures. [Notebook](https://nbviewer.ipython.org/github/ondrolexa/polylx/blob/master/polylx_tutorial.ipynb)   
   
 
 ### Open Source Seismic Software
