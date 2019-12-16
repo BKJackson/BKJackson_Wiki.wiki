@@ -17,6 +17,8 @@ A problem which may have more than one solution, or in which the solutions depen
 [Verde](https://github.com/fatiando/verde) - Verde is a Python library for processing spatial data (bathymetry, geophysics surveys, etc) and interpolating it on regular grids (i.e., gridding).    
 [PolyLX](https://github.com/ondrolexa/polylx) - python package to visualize and analyze digitized 2D petrological microstructures. [Notebook](https://nbviewer.ipython.org/github/ondrolexa/polylx/blob/master/polylx_tutorial.ipynb)   
   
+### Heat flow 
+[heat](https://github.com/ondrolexa/heat) - Python and notebook materials for heat flow course  
 
 ### Open Source Seismic Software
 [Madagascar](http://www.ahay.org/wiki/Main_Page) Open source seismic processing.  
