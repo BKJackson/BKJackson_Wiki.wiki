@@ -46,6 +46,9 @@ Python tutorials by Thomas Lecocq (see more on his blog):
 - [Seismicity Rate using Obspy and Pandas](http://www.geophysique.be/2013/09/25/seismicity-rate-using-obspy-and-pandas/)   
 - [Plot waveforms of events on a dates axis](http://www.geophysique.be/2013/02/13/plot-waveforms-of-events-on-a-dates-axis/)  
 
+### Structural Geology Libraries  
+[APSG](https://nbviewer.jupyter.org/github/ondrolexa/apsg/blob/master/examples/apsg_tutorial.ipynb) - A python package for structural geologists  
+
 ### Atmopheric Calculation Libraries  
 [Clear Sky](https://pvlib-python.readthedocs.io/en/stable/clearsky.html) - pvlib-python supports two ways to generate clear sky irradiance  
 [Forecasting clear skies](https://pvlib-python.readthedocs.io/en/stable/forecasts.html)   
