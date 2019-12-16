@@ -6,8 +6,10 @@
 #### Software underground  
 [Awesome Open Geoscience](https://github.com/softwareunderground/awesome-open-geoscience)- Curated from repositories that make our lives as geoscientists, hackers and data wranglers easier or just more awesome     
 
-### MODFLOW - 
+### Hydrological models   
 [MODFLOW 6: USGS Modular Hydrologic Model](https://www.usgs.gov/software/modflow-6-usgs-modular-hydrologic-model) - A new object-oriented program and underlying framework called MODFLOW 6 was developed to provide a platform for supporting multiple models and multiple types of models within the same simulation.   
+[Landlab](https://github.com/landlab/landlab) - The Landlab project creates an environment in which scientists can build a numerical landscape model without having to code all of the individual components. Landscape models compute flows of mass, such as water, sediment, glacial ice, volcanic material, or landslide debris, across a gridded terrain surface.     
+
   
 
 ### Rock related libraries  
