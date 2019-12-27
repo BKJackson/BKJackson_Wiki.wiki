@@ -10,7 +10,7 @@
 [MODFLOW 6: USGS Modular Hydrologic Model](https://www.usgs.gov/software/modflow-6-usgs-modular-hydrologic-model) - A new object-oriented program and underlying framework called MODFLOW 6 was developed to provide a platform for supporting multiple models and multiple types of models within the same simulation.   
 [Landlab](https://github.com/landlab/landlab) - The Landlab project creates an environment in which scientists can build a numerical landscape model without having to code all of the individual components. Landscape models compute flows of mass, such as water, sediment, glacial ice, volcanic material, or landslide debris, across a gridded terrain surface.     
 [HyVR - Hydrological Virtual Reality](https://github.com/driftingtides/hyvr) - The Hydrogeological Virtual Reality simulation package (HyVR) is a Python module that helps researchers and practitioners generate subsurface models with multiple scales of heterogeneity that are based on geological concepts. The simulation outputs can then be used to explore groundwater flow and solute transport behaviour.  
-   
+[Exploring the diffusion equation with Python](https://hinderedsettling.com/2015/02/06/exploring-the-diffusion-equation-with-python/)  
 
 ### Rock related libraries  
 #### Fatiando  
