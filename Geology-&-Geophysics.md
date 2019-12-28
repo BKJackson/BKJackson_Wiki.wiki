@@ -25,7 +25,7 @@
 [heat](https://github.com/ondrolexa/heat) - Python and notebook materials for heat flow course  
 [Python CFD and Heat Transfer](http://sersol.weebly.com/courses/python-cfd-and-heat-transfer)  
 [Solving the Heat Equation in Python](https://www.youtube.com/watch?v=IA5-ng6Qvd4) - Video tutorial  
-[Finite Difference Heat Equation using NumPy](http://jkwiens.com/2010/01/02/finite-difference-heat-equation-using-numpy/)   
+[Finite Difference Heat Equation using NumPy](http://jkwiens.com/2010/01/02/finite-difference-heat-equation-using-numpy/) - Includes useful function for creating a movie with python using the CreateMovie function    
 
 
 ### pyGIMLi  
