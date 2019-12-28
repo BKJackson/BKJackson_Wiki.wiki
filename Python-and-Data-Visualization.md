@@ -35,6 +35,9 @@ A Jupyter / Leaflet bridge enabling interactive maps in the Jupyter notebook.
 [Colormap Normalization](https://matplotlib.org/users/colormapnorms.html)  
 [Defining the midpoint of a colormap in matplotlib](https://stackoverflow.com/questions/7404116/defining-the-midpoint-of-a-colormap-in-matplotlib)  
 
+### GlowScript VPython and VPython 7  
+[VPython Home](https://www.glowscript.org/docs/VPythonDocs/index.html) - VPython makes it unusually easy to write programs that generate navigable real-time 3D animations. It is based on the Python programming language which is widely used in introductory programming courses thanks to its clean design, and it is also widely used in science and business.  
+
 #### Articles   
 [(Way more than) 10 Plotting Libraries](http://www.xavierdupre.fr/app/jupytalk/helpsphinx/notebooks/10_plotting_libraries) Xavier Dupre. Includes python notebook, matplotlib, network maps/plots, ete3 for trees, reportlab for PDF, ggplot, missingno for missing values, bokeh for interactivity, plotly, mpdl3, Azure ML studio, how to wrap a javascript library.  
 [Creative tips and tricks for Matplotlib with examples] (http://www.labri.fr/perso/nrougier/teaching/matplotlib/matplotlib.html) By N. Rougier.  
