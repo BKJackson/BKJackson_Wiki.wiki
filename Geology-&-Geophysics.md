@@ -24,6 +24,7 @@
 ### Heat flow 
 [heat](https://github.com/ondrolexa/heat) - Python and notebook materials for heat flow course  
 [Python CFD and Heat Transfer](http://sersol.weebly.com/courses/python-cfd-and-heat-transfer)  
+[Solving the Heat Equation in Python](https://www.youtube.com/watch?v=IA5-ng6Qvd4) - Video tutorial  
 
 ### pyGIMLi  
 [python Geophysical Inversion and Modelling Library](https://www.pygimli.org) - pyGIMLi is an open-source multi-method library for modeling and inversion in geophysics.  
