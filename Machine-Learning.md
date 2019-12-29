@@ -29,7 +29,7 @@
 [Organizing an ML Project Portfolio](https://www.dataquest.io/blog/data-science-portfolio-machine-learning/) Covers git setup, python, etc.  
 [Time Series Prediction With Deep Learning in Keras](http://machinelearningmastery.com/time-series-prediction-with-deep-learning-in-python-with-keras/) Jason Brownlee      
 [How Beginners Get It Wrong In Machine Learning](http://machinelearningmastery.com/beginners-get-it-wrong/) J. Brownlee   
-
+[Business Machine Learning](https://github.com/firmai/business-machine-learning) - A curated list of practical business machine learning   
 
 #### Scikit-Learn  
 [Random Forests in Python](http://blog.yhat.com/posts/python-random-forest.html) Yhat   
