@@ -30,6 +30,7 @@
 [Time Series Prediction With Deep Learning in Keras](http://machinelearningmastery.com/time-series-prediction-with-deep-learning-in-python-with-keras/) Jason Brownlee      
 [How Beginners Get It Wrong In Machine Learning](http://machinelearningmastery.com/beginners-get-it-wrong/) J. Brownlee   
 [Business Machine Learning](https://github.com/firmai/business-machine-learning) - A curated list of practical business machine learning   
+[Adaptive Basis Functions](http://www.oranlooney.com/post/adaptive-basis-functions/) - Tutorial with python code examples  
 
 #### Scikit-Learn  
 [Random Forests in Python](http://blog.yhat.com/posts/python-random-forest.html) Yhat   
