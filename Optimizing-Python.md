@@ -25,6 +25,26 @@ The last four commands are not bundled with IPython–you'll need to get the ``l
 * [Profiling and reducing memory consumption in Python](https://vknight.org/unpeudemath/python/2016/09/26/Profiling-and-reducing-memory-consumption-in-python.html)  
 * [Faster Python Programs - Measure, don't Guess](https://www.python-academy.com/download/europython2017/profiling.pdf)  
 
+#### Trick for copying notebook cell functions to .py files for use with %mprun  
+Create module called mprun_demo.py in notebook cell:  
+```
+%%file mprun_demo.py
+def sum_of_lists(N):
+    total = 0
+    for i in range(5):
+        L = [j ^ (j >> i) for j in range(N)]
+        total += sum(L)
+        del L # remove reference to L
+    return total  
+```  
+Then import this function from the mprun_demo module:  
+```
+from mprun_demo import sum_of_lists
+%mprun -f sum_of_lists sum_of_lists(1000000)  
+```  
+
+
+
 #### Vectorization  
 * What it is: Reducing the number of explicit for-loops in your code  
 [Losing your Loops: Fast Numerical Computing with NumPy](https://www.youtube.com/watch?v=EEUXKG97YRw)    
