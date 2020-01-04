@@ -4,6 +4,19 @@
 * [memory_profiler Docs](https://pypi.org/project/memory-profiler/)  
 * [Pytorch vs numpy](https://medium.com/python-pandemonium/how-pytorch-will-replace-numpy-2df48427f56d) - how pytorch will replace numpy  
 
+
+### Profiling and Timing Code  
+
+#### IPython magic commands  
+- ``%time``: Time the execution of a single statement
+- ``%timeit``: Time repeated execution of a single statement for more accuracy
+- ``%prun``: Run code with the profiler
+- ``%lprun``: Run code with the line-by-line profiler
+- ``%memit``: Measure the memory use of a single statement
+- ``%mprun``: Run code with the line-by-line memory profiler
+
+
+
 ### Optimizing .py Files  
 * [Profiling and reducing memory consumption in Python](https://vknight.org/unpeudemath/python/2016/09/26/Profiling-and-reducing-memory-consumption-in-python.html)  
 * [Faster Python Programs - Measure, don't Guess](https://www.python-academy.com/download/europython2017/profiling.pdf)  
