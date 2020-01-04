@@ -1,4 +1,10 @@
 
+### Launch ipdb manually after an exception occurs  
+```
+%debug   
+```
+
+
 ### Launch ipdb automatically after an exception occurs  
 ```
 %xmode Plain|Context|Verbose
