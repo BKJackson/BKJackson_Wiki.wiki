@@ -43,6 +43,12 @@ from mprun_demo import sum_of_lists
 %mprun -f sum_of_lists sum_of_lists(1000000)  
 ```  
 
+### Numpy variable sizes  
+Itemsize is size of each element. Nbytes is the total size of the numpy array.  
+```
+print("itemsize:", x3.itemsize, "bytes")
+print("nbytes:", x3.nbytes, "bytes")
+```
 
 
 #### Vectorization  
