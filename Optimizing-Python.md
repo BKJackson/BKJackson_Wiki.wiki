@@ -15,7 +15,7 @@
 - ``%memit``: Measure the memory use of a single statement
 - ``%mprun``: Run code with the line-by-line memory profiler
 
-
+The last four commands are not bundled with IPython–you'll need to get the ``line_profiler`` and ``memory_profiler`` extensions.  
 
 ### Optimizing .py Files  
 * [Profiling and reducing memory consumption in Python](https://vknight.org/unpeudemath/python/2016/09/26/Profiling-and-reducing-memory-consumption-in-python.html)  
