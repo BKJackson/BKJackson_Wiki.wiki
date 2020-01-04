@@ -8,6 +8,7 @@
 ### Profiling and Timing Code  
 
 #### IPython magic commands  
+Note: Use double %% for multiline notebook cells.  
 - ``%time``: Time the execution of a single statement
 - ``%timeit``: Time repeated execution of a single statement for more accuracy
 - ``%prun``: Run code with the profiler
