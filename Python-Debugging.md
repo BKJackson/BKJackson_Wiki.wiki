@@ -1,11 +1,11 @@
 
-### Launch ipdb manually after an exception occurs  
+#### Launch ipdb manually after an exception occurs  
 ```
 %debug   
 ```
 
 
-### Launch ipdb automatically after an exception occurs  
+#### Launch ipdb automatically after an exception occurs  
 ```
 %xmode Plain|Context|Verbose
 %pdb on
