@@ -82,6 +82,14 @@ Broadcasting in NumPy follows a strict set of rules to determine the interaction
 - Rule 3: If in any dimension the sizes disagree and neither is equal to 1, an error is raised.
 
 ### Working with Boolean Arrays in Numpy   
-# how many non-zero values less than 6?  
+How many non-zero values less than 6?  
 ```np.count_nonzero(x < 6)```  
 
+Are there any values less than zero?  
+```np.any(x < 0)```  
+
+Are all values in each row less than 8?  
+```np.all(x < 8, axis=1)```  
+
+Are all values equal to 6?  
+```np.all(x == 6)```   
