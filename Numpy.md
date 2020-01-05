@@ -126,3 +126,8 @@ Median precip on rainy days in 2014 (inches):    0.19488188976377951
 Median precip on summer days in 2014 (inches):   0.0  
 Maximum precip on summer days in 2014 (inches):  0.8503937007874016  
 Median precip on non-summer rainy days (inches): 0.20078740157480315  
+
+#### When to use ``and`` and ``or``  versus ``&`` and ``|``  
+So remember this: ``and`` and ``or`` perform a single Boolean evaluation on an entire object, while ``&`` and ``|`` perform multiple Boolean evaluations on the content (the individual bits or bytes) of an object.
+For Boolean NumPy arrays, the latter is nearly always the desired operation.  
+
