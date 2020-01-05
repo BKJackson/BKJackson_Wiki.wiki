@@ -98,8 +98,8 @@ Are all values equal to 6?
 ### Boolean bitwise logical operators  
 The following table summarizes the bitwise Boolean operators and their equivalent ufuncs:  
   
-| Operator	| Equivalent ufunc    || Operator      | Equivalent ufunc    |
-|---------------|---------------------||---------------|---------------------|
-|``&``          |``np.bitwise_and``   ||&#124;         |``np.bitwise_or``    |
-|``^``          |``np.bitwise_xor``   ||``~``          |``np.bitwise_not``   |
+| Operator	| Equivalent ufunc    | Operator      | Equivalent ufunc    |
+|---------------|---------------------|---------------|---------------------|
+|``&``          |``np.bitwise_and``   |&#124;         |``np.bitwise_or``    |
+|``^``          |``np.bitwise_xor``   |``~``          |``np.bitwise_not``   |
   
