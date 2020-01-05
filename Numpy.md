@@ -22,6 +22,7 @@ plt.imshow(z, origin='lower', extent=[0, 5, 0, 5],
            cmap='viridis')
 plt.colorbar();  
 ```
+![](https://github.com/BKJackson/BKJackson_Wiki/blob/master/img.jpeg)  
 
 
 ### Numpy ufuncs  
