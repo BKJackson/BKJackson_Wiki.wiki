@@ -96,9 +96,8 @@ Are all values equal to 6?
 
 
 ### Boolean bitwise logical operators  
-```
+
 | Operator	    | Equivalent ufunc    || Operator	    | Equivalent ufunc    |
 |---------------|---------------------||---------------|---------------------|
 |``&``          |``np.bitwise_and``   ||&#124;         |``np.bitwise_or``    |
 |``^``          |``np.bitwise_xor``   ||``~``          |``np.bitwise_not``   |
-```
