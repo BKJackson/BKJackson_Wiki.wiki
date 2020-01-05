@@ -103,3 +103,26 @@ The following table summarizes the bitwise Boolean operators and their equivalen
 |``&``          |``np.bitwise_and``   |&#124;         |``np.bitwise_or``    |
 |``^``          |``np.bitwise_xor``   |``~``          |``np.bitwise_not``   |
   
+#### Example of constructing a Boolean mask  
+```
+# construct a mask of all rainy days
+rainy = (inches > 0)
+
+# construct a mask of all summer days (June 21st is the 172nd day)
+days = np.arange(365)
+summer = (days > 172) & (days < 262)
+
+print("Median precip on rainy days in 2014 (inches):   ",
+      np.median(inches[rainy]))
+print("Median precip on summer days in 2014 (inches):  ",
+      np.median(inches[summer]))
+print("Maximum precip on summer days in 2014 (inches): ",
+      np.max(inches[summer]))
+print("Median precip on non-summer rainy days (inches):",
+      np.median(inches[rainy & ~summer]))
+```  
+Output:  
+Median precip on rainy days in 2014 (inches):    0.19488188976377951  
+Median precip on summer days in 2014 (inches):   0.0  
+Maximum precip on summer days in 2014 (inches):  0.8503937007874016  
+Median precip on non-summer rainy days (inches): 0.20078740157480315  
