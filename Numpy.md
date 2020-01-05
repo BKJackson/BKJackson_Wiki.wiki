@@ -13,4 +13,5 @@ The following table lists the arithmetic operators implemented in NumPy:
 |``**``         |``np.power``         |Exponentiation (e.g., ``2 ** 3 = 8``)  |
 |``%``          |``np.mod``           |Modulus/remainder (e.g., ``9 % 4 = 1``)|
 
-
+For ``min``, ``max``, ``sum``, and several other NumPy aggregates, a shorter syntax is to use methods of the array object itself:  
+```print(big_array.min(), big_array.max(), big_array.sum())```   
