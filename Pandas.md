@@ -79,9 +79,9 @@ df_train.payment_type.str.lower().value_counts(progress=True)
 map_payment_type = {'crd':1, 'cash':2, '1':1, 'cas':2, '2':2, 'no charge':3, 'no':3, '3':3}  
 
 df['payment_type_num'] = df_train.payment_type.str.lower().map(map_payment_type, default_value=-1, allow_missing=True)
-```
+```   
 
-
+   
 
 ## Working with Time Series in Pandas    
 Pandas date and time data comes in a few flavors:  
