@@ -176,3 +176,41 @@ Median precip on non-summer rainy days (inches): 0.20078740157480315
 So remember this: ``and`` and ``or`` perform a single Boolean evaluation on an entire object, while ``&`` and ``|`` perform multiple Boolean evaluations on the content (the individual bits or bytes) of an object.
 For Boolean NumPy arrays, the latter is nearly always the desired operation.  
 
+
+### Numpy structured arrays  
+Create a structured numpy array with strings, integers, and floats:   
+```
+name = ['Alice', 'Bob', 'Cathy', 'Doug']
+age = [25, 45, 37, 19]
+weight = [55.0, 85.5, 68.0, 61.5]
+
+# Use a compound data type for structured arrays
+data = np.zeros(4, dtype={'names':('name', 'age', 'weight'),
+                          'formats':('U10', 'i4', 'f8')})
+print(data.dtype)
+```
+Output: [('name', '<U10'), ('age', '<i4'), ('weight', '<f8')]  
+```
+
+data['name'] = name
+data['age'] = age
+data['weight'] = weight
+print(data)  
+```
+Output: [('Alice', 25, 55.0) ('Bob', 45, 85.5) ('Cathy', 37, 68.0)
+ ('Doug', 19, 61.5)]  
+
+The handy thing with structured arrays is that you can now refer to values either by index or by name.  
+```
+# Get all names
+data['name']
+
+# Get first row of data
+data[0]  
+
+# Get the name from the last row
+data[-1]['name']  
+
+# Get names where age is under 30
+data[data['age'] < 30]['name']  
+```
