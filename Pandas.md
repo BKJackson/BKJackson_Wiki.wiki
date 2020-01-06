@@ -227,6 +227,9 @@ pd.timedelta_range(0, periods=9, freq="2H30T")
 TimedeltaIndex(['00:00:00', '02:30:00', '05:00:00', '07:30:00', '10:00:00',
                 '12:30:00', '15:00:00', '17:30:00', '20:00:00'],
                dtype='timedelta64[ns]', freq='150T')  
+
+All of these short codes refer to specific instances of Pandas time series offsets, which can be found in the pd.tseries.offsets module.  
+
 H = hours
 T = minutes  
 S = seconds  
