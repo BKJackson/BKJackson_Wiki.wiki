@@ -236,4 +236,19 @@ The last character or characters represents the size of the object in bytes.
 | ``'U'``          | Unicode string        | ``np.dtype('U') == np.str_``        |
 | ``'V'``          | Raw data (void)       | ``np.dtype('V') == np.void``        |
 
-
+### Numpy RecordArrays  
+NumPy also provides the ``np.recarray`` class, which is almost identical to the structured arrays just described, but with one additional feature: fields can be accessed as attributes rather than as dictionary keys.
+```
+data_rec = data.view(np.recarray)
+data_rec.age
+```  
+The downside is that for record arrays, there is some extra overhead involved in accessing the fields, even when using the same syntax.   
+```
+%timeit data['age']
+%timeit data_rec['age']
+%timeit data_rec.age
+```
+Output:  
+1000000 loops, best of 3: 241 ns per loop  
+100000 loops, best of 3: 4.61 µs per loop  
+100000 loops, best of 3: 7.27 µs per loop   
