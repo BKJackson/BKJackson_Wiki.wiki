@@ -114,6 +114,9 @@ date.strftime('%A')
 Output: 'Saturday'  
 Datetime docs for strftime() and strptime() Format codes: [Link](https://docs.python.org/3/library/datetime.html#strftime-and-strptime-behavior)
 
+### Working with time zones  
+[``pytz``](http://pytz.sourceforge.net/) - contains tools for working with the most migrane-inducing piece of time series data: time zones.  
+
 #### Setting time-based index  
 One way:   
 ```
