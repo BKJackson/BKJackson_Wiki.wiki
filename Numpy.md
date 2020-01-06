@@ -214,3 +214,10 @@ data[-1]['name']
 # Get names where age is under 30
 data[data['age'] < 30]['name']  
 ```
+A compound type can also be specified as a list of tuples:  
+```
+np.dtype([('name', 'S10'), ('age', 'i4'), ('weight', 'f8')])  
+```
+
+
+
