@@ -178,6 +178,27 @@ Output:
 dtype: int64  
 
 
+#### Create a regular date range sequence with pd.date_range()     
+pd.date_range() accepts a start date, an end date, and an optional frequency code to create a regular sequence of dates. By default, the frequency is one day.    
+```
+pd.date_range('2015-07-03', '2015-07-10')  
+```
+Output: DatetimeIndex(['2015-07-03', '2015-07-04', '2015-07-05', '2015-07-06',
+               '2015-07-07', '2015-07-08', '2015-07-09', '2015-07-10'],
+              dtype='datetime64[ns]', freq='D')  
+
+Here we will construct a range of hourly timestamps.  
+```
+pd.date_range('2015-07-03', periods=8, freq='H')  
+```
+Output:  
+DatetimeIndex(['2015-07-03 00:00:00', '2015-07-03 01:00:00',
+               '2015-07-03 02:00:00', '2015-07-03 03:00:00',
+               '2015-07-03 04:00:00', '2015-07-03 05:00:00',
+               '2015-07-03 06:00:00', '2015-07-03 07:00:00'],
+              dtype='datetime64[ns]', freq='H')  
+
+
 Another way:   
 ```
 data['date'] = data.date.astype('datetime64[ns]')
