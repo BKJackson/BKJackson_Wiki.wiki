@@ -80,6 +80,10 @@ From the recipes dataframe:
 recipes.name[np.argmax(recipes.ingredients.str.len())]
 ```
 
+#### Count how many of the recipes are for breakfast food  
+```
+recipes.description.str.contains('[Bb]reakfast').sum()
+```  
 
 ### Pandas Time & Date Indexing  
 #### Setting time-based index  
