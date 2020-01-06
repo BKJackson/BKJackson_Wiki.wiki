@@ -112,6 +112,22 @@ lib.categorify(df, 'species')
 df.plot.scatter('sepal_width', 'sepal_length', c='species', colormap='viridis')  
 ```
 
+### Index as an ordered set  
+Pandas objects are designed to facilitate operations such as joins across datasets, which depend on many aspects of set arithmetic.
+The ``Index`` object follows many of the conventions used by Python's built-in ``set`` data structure, so that unions, intersections, differences, and other combinations can be computed in a familiar way:  
+```
+indA = pd.Index([1, 3, 5, 7, 9])
+indB = pd.Index([2, 3, 5, 7, 11])  
+
+indA & indB  # intersection  
+output: Int64Index([3, 5, 7], dtype='int64')  
+
+indA | indB  # union
+output: Int64Index([1, 2, 3, 5, 7, 9, 11], dtype='int64')  
+
+indA ^ indB  # symmetric difference  
+Int64Index([1, 2, 9, 11], dtype='int64')  
+```
 
 
 #### Pandas tips    
