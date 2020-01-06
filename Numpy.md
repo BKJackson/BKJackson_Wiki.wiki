@@ -10,6 +10,25 @@ print(x)
 ```
 Output: [51 92 14 71 60 20 82 86 74 74]   
 
+#### Binning Data  
+np.random.seed(42)
+x = np.random.randn(100)
+
+# Compute a histogram by hand
+```
+bins = np.linspace(-5, 5, 20)
+counts = np.zeros_like(bins)
+
+# find the appropriate bin for each x
+i = np.searchsorted(bins, x)
+
+# add 1 to each of these bins
+np.add.at(counts, i, 1)
+
+# plot the results
+plt.plot(bins, counts, linestyle='steps');  
+```    
+
 #### Create a 2-D xy function with color values on the z axis  
 z = f(x, y)  
 ```
