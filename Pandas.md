@@ -86,9 +86,9 @@ df['payment_type_num'] = df_train.payment_type.str.lower().map(map_payment_type,
 ## Working with Time Series in Pandas    
 Pandas date and time data comes in a few flavors:  
 
-- *Time stamps* reference particular moments in time (e.g., July 4th, 2015 at 7:00am).  
-- *Time intervals* and *periods* reference a length of time between a particular beginning and end point; for example, the year 2015. Periods usually reference a special case of time intervals in which each interval is of uniform length and does not overlap (e.g., 24 hour-long periods comprising days).  
-- *Time deltas* or *durations* reference an exact length of time (e.g., a duration of 22.56 seconds).  
+- *Time stamps* reference particular moments in time (e.g., July 4th, 2015 at 7:00am). Pandas provides the Timestamp type. The associated Index structure is DatetimeIndex.   
+- *Time intervals* and *periods* reference a length of time between a particular beginning and end point; for example, the year 2015. Periods usually reference a special case of time intervals in which each interval is of uniform length and does not overlap (e.g., 24 hour-long periods comprising days).  Pandas provides the Period type. The associated index structure is PeriodIndex.       
+- *Time deltas* or *durations* reference an exact length of time (e.g., a duration of 22.56 seconds). Pandas provides the Timedelta type. The associated index structure is TimedeltaIndex.    
 
 
 ### Native Python datetime and dateutil  
