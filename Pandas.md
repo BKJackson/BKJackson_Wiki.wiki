@@ -38,7 +38,7 @@ values = ['count', 'min', 'max', 'mean', 'std']
 iris.groupby(by='species').agg(values)  
 ```
 
-### Pandas String Methods   
+## Pandas String Methods   
 ### Methods similar to Python string methods
 Nearly all Python's built-in string methods are mirrored by a Pandas vectorized string method. Here is a list of Pandas ``str`` methods that mirror Python string methods:
 
@@ -83,7 +83,15 @@ df['payment_type_num'] = df_train.payment_type.str.lower().map(map_payment_type,
 
 
 
-### Working with Time Series in Pandas    
+## Working with Time Series in Pandas    
+Pandas date and time data comes in a few flavors:  
+
+- *Time stamps* reference particular moments in time (e.g., July 4th, 2015 at 7:00am).  
+- *Time intervals* and *periods* reference a length of time between a particular beginning and end point; for example, the year 2015. Periods usually reference a special case of time intervals in which each interval is of uniform length and does not overlap (e.g., 24 hour-long periods comprising days).  
+- *Time deltas* or *durations* reference an exact length of time (e.g., a duration of 22.56 seconds).  
+
+
+
 #### Setting time-based index  
 One way:   
 ```
