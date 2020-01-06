@@ -112,7 +112,7 @@ Output: datetime.datetime(2015, 7, 4, 0, 0)
 date.strftime('%A') 
 ```
 Output: 'Saturday'  
-
+Datetime docs for strftime() and strptime() Format codes: [Link](https://docs.python.org/3/library/datetime.html#strftime-and-strptime-behavior)
 
 #### Setting time-based index  
 One way:   
