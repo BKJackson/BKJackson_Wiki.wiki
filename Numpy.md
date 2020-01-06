@@ -11,11 +11,11 @@ print(x)
 Output: [51 92 14 71 60 20 82 86 74 74]   
 
 #### Binning Data  
+```
 np.random.seed(42)
 x = np.random.randn(100)
 
 # Compute a histogram by hand
-```
 bins = np.linspace(-5, 5, 20)
 counts = np.zeros_like(bins)
 
