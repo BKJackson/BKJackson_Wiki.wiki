@@ -198,6 +198,28 @@ DatetimeIndex(['2015-07-03 00:00:00', '2015-07-03 01:00:00',
                '2015-07-03 06:00:00', '2015-07-03 07:00:00'],
               dtype='datetime64[ns]', freq='H')  
 
+### Regular sequences of Period or Timedelta values  
+To create regular sequences of Period or Timedelta values, the very similar pd.period_range() and pd.timedelta_range() functions are useful. 
+
+#### Monthly periods  
+```
+pd.period_range('2015-07', periods=8, freq='M')
+``` 
+Output:   
+PeriodIndex(['2015-07', '2015-08', '2015-09', '2015-10', '2015-11', '2015-12',
+             '2016-01', '2016-02'],
+            dtype='int64', freq='M')  
+
+#### A sequence of durations increasing by an hour  
+```
+pd.timedelta_range(0, periods=10, freq='H')
+```
+Output:   
+TimedeltaIndex(['00:00:00', '01:00:00', '02:00:00', '03:00:00', '04:00:00',
+                '05:00:00', '06:00:00', '07:00:00', '08:00:00', '09:00:00'],
+               dtype='timedelta64[ns]', freq='H')  
+
+
 
 Another way:   
 ```
