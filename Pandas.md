@@ -1,14 +1,4 @@
 
-#### Map words to numbers in a dict using map  
-```
-# Inspect payment type
-df_train.payment_type.str.lower().value_counts(progress=True)  
-
-map_payment_type = {'crd':1, 'cash':2, '1':1, 'cas':2, '2':2, 'no charge':3, 'no':3, '3':3}  
-
-df['payment_type_num'] = df_train.payment_type.str.lower().map(map_payment_type, default_value=-1, allow_missing=True)
-```
-
 #### Merge two dataframes  
 [Source](https://nbviewer.jupyter.org/github/csiro-hydrogeology/pyela-doc/blob/master/tutorials/getting_started.ipynb)  
 ```
@@ -39,10 +29,6 @@ with open('../input/raw_nyc_phil.json') as f:
 nycphil = json_normalize(d['programs'])  
 ```
 
-#### Reorganize a dataframe where time is the index, column names correspond to a categorical column, and mean values are a column of their own  
-```
-df = df.pivot(index='Date', columns='Source', values='Mean')  
-```  
 
 #### Set a dataframe column to categorical type and then get summary stats for other columns      
 ```
@@ -85,7 +71,19 @@ recipes.name[np.argmax(recipes.ingredients.str.len())]
 recipes.description.str.contains('[Bb]reakfast').sum()
 ```  
 
-### Pandas Time & Date Indexing  
+#### Map words to numbers in a dict using map  
+```
+# Inspect payment type
+df_train.payment_type.str.lower().value_counts(progress=True)  
+
+map_payment_type = {'crd':1, 'cash':2, '1':1, 'cas':2, '2':2, 'no charge':3, 'no':3, '3':3}  
+
+df['payment_type_num'] = df_train.payment_type.str.lower().map(map_payment_type, default_value=-1, allow_missing=True)
+```
+
+
+
+### Working with Time Series in Pandas    
 #### Setting time-based index  
 One way:   
 ```
@@ -103,10 +101,17 @@ Get index type
 type(df.index)  
 ```
 
+#### Reorganize a dataframe where time is the index, column names correspond to a categorical column, and mean values are a column of their own  
+```
+df = df.pivot(index='Date', columns='Source', values='Mean')  
+```  
+
+
 #### Scatter plot to see how to measurements correlate over time  
 ```
 plt.scatter(df['1880':'1900'][['GCAG']], df['1880':'1900'][['GISTEMP']])  
 ```
+
 
 ## Pandas data I/O  
 #### Reading multiple files in one line using Pandas and glob  
