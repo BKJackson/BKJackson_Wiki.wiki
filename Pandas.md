@@ -343,6 +343,21 @@ indA ^ indB  # symmetric difference
 Int64Index([1, 2, 9, 11], dtype='int64')  
 ```
 
+### Rolling windows  
+#### Rolling mean and standard deviation  
+```
+rolling = goog.rolling(365, center=True)
+
+data = pd.DataFrame({'input': goog,
+                     'one-year rolling_mean': rolling.mean(),
+                     'one-year rolling_std': rolling.std()})
+data['mean_plus'] = data['one-year rolling_mean'] + rolling.std()
+data['mean_minus'] = data['one-year rolling_mean'] - rolling.std()
+ax = data.plot(style=['-', '--', ':', ':', ':'])
+ax.lines[0].set_alpha(0.3)
+```
+
+   
 
 #### Pandas tips    
 [Useful Pandas Snippets](https://gist.github.com/bsweger/e5817488d161f37dcbd2)  
