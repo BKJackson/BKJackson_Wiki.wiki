@@ -114,6 +114,26 @@ date.strftime('%A')
 Output: 'Saturday'  
 Datetime docs for strftime() and strptime() Format codes: [Link](https://docs.python.org/3/library/datetime.html#strftime-and-strptime-behavior)
 
+### Typed arrays of times: NumPy's datetime64  
+The weaknesses of Python's datetime format inspired the NumPy team to add a set of native time series data type to NumPy.
+The ``datetime64`` dtype encodes dates as 64-bit integers, and thus allows arrays of dates to be represented very compactly.
+The ``datetime64`` requires a very specific input format:  
+```
+import numpy as np
+date = np.array('2015-07-04', dtype=np.datetime64)
+date
+```
+Output: array(datetime.date(2015, 7, 4), dtype='datetime64[D]')  
+
+Once we have this date formatted, however, we can quickly do vectorized operations on it:
+```
+date + np.arange(12)
+```
+Output: array(['2015-07-04', '2015-07-05', '2015-07-06', '2015-07-07',
+       '2015-07-08', '2015-07-09', '2015-07-10', '2015-07-11',
+       '2015-07-12', '2015-07-13', '2015-07-14', '2015-07-15'], dtype='datetime64[D]')    
+
+
 ### Working with time zones  
 [``pytz``](http://pytz.sourceforge.net/) - contains tools for working with the most migrane-inducing piece of time series data: time zones.  
 
