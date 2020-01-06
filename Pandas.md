@@ -74,6 +74,13 @@ names.str.capitalize()
 ```
 
 
+#### Get recipe name with the longest ingredient list using np.argmax()  
+From the recipes dataframe:  
+```
+recipes.name[np.argmax(recipes.ingredients.str.len())]
+```
+
+
 ### Pandas Time & Date Indexing  
 #### Setting time-based index  
 One way:   
