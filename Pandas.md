@@ -91,6 +91,28 @@ Pandas date and time data comes in a few flavors:
 - *Time deltas* or *durations* reference an exact length of time (e.g., a duration of 22.56 seconds).  
 
 
+### Native Python datetime and dateutil  
+#### Manually build a date using the datetime type  
+```
+from datetime import datetime
+datetime(year=2015, month=7, day=4)
+```  
+Output: datetime.datetime(2015, 7, 4, 0, 0)  
+
+#### Using the dateutil module, you can parse dates from a variety of string formats    
+```
+from dateutil import parser
+date = parser.parse("4th of July, 2015")
+date  
+```
+Output: datetime.datetime(2015, 7, 4, 0, 0)  
+
+#### Once you have a datetime object, you can do things like printing the day of the week  
+```
+date.strftime('%A') 
+```
+Output: 'Saturday'  
+
 
 #### Setting time-based index  
 One way:   
