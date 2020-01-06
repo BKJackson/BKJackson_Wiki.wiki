@@ -134,6 +134,30 @@ Output: array(['2015-07-04', '2015-07-05', '2015-07-06', '2015-07-07',
        '2015-07-12', '2015-07-13', '2015-07-14', '2015-07-15'], dtype='datetime64[D]')    
 
 
+You can force any desired fundamental unit using one of many format codes; for example, here we'll force a nanosecond-based time  
+```
+np.datetime64('2015-07-04 12:59:59.50', 'ns')  
+```
+Output: numpy.datetime64('2015-07-04T12:59:59.500000000')   
+
+
+The following table, drawn from the [NumPy datetime64 documentation](http://docs.scipy.org/doc/numpy/reference/arrays.datetime.html), lists the available format codes along with the relative and absolute timespans that they can encode:
+|Code    | Meaning     | Time span (relative) | Time span (absolute)   |
+|--------|-------------|----------------------|------------------------|
+| ``Y``  | Year	       | ± 9.2e18 years       | [9.2e18 BC, 9.2e18 AD] |
+| ``M``  | Month       | ± 7.6e17 years       | [7.6e17 BC, 7.6e17 AD] |
+| ``W``  | Week	       | ± 1.7e17 years       | [1.7e17 BC, 1.7e17 AD] |
+| ``D``  | Day         | ± 2.5e16 years       | [2.5e16 BC, 2.5e16 AD] |
+| ``h``  | Hour        | ± 1.0e15 years       | [1.0e15 BC, 1.0e15 AD] |
+| ``m``  | Minute      | ± 1.7e13 years       | [1.7e13 BC, 1.7e13 AD] |
+| ``s``  | Second      | ± 2.9e12 years       | [ 2.9e9 BC, 2.9e9 AD]  |
+| ``ms`` | Millisecond | ± 2.9e9 years        | [ 2.9e6 BC, 2.9e6 AD]  |
+| ``us`` | Microsecond | ± 2.9e6 years        | [290301 BC, 294241 AD] |
+| ``ns`` | Nanosecond  | ± 292 years          | [ 1678 AD, 2262 AD]    |
+| ``ps`` | Picosecond  | ± 106 days           | [ 1969 AD, 1970 AD]    |
+| ``fs`` | Femtosecond | ± 2.6 hours          | [ 1969 AD, 1970 AD]    |
+| ``as`` | Attosecond  | ± 9.2 seconds        | [ 1969 AD, 1970 AD]    |
+
 ### Working with time zones  
 [``pytz``](http://pytz.sourceforge.net/) - contains tools for working with the most migrane-inducing piece of time series data: time zones.  
 
