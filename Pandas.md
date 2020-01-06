@@ -192,6 +192,24 @@ Get index type
 type(df.index)  
 ```
 
+#### Convert any DatetimeIndex to a PeriodIndex with to_period()      
+```
+dates = pd.to_datetime([datetime(2015, 7, 3), '4th of July, 2015',
+                       '2015-Jul-6', '07-07-2015', '20150708'])
+
+dates.to_period('D')    
+```
+Output: PeriodIndex(['2015-07-03', '2015-07-04', '2015-07-06', '2015-07-07',
+             '2015-07-08'],
+            dtype='int64', freq='D')  
+
+#### Create a TimedeltaIndex when a date is subtracted from another  
+```
+dates - dates[0]  
+```
+Output: TimedeltaIndex(['0 days', '1 days', '3 days', '4 days', '5 days'], dtype='timedelta64[ns]', freq=None)  
+
+
 #### Reorganize a dataframe where time is the index, column names correspond to a categorical column, and mean values are a column of their own  
 ```
 df = df.pivot(index='Date', columns='Source', values='Mean')  
