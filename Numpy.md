@@ -28,6 +28,10 @@ np.add.at(counts, i, 1)
 # plot the results
 plt.plot(bins, counts, linestyle='steps');  
 ```    
+The matplotlib version:  
+```
+plt.hist(x, bins, histtype='step')  
+```
 
 #### Create a 2-D xy function with color values on the z axis  
 z = f(x, y)  
