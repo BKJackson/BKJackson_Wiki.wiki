@@ -1,5 +1,15 @@
 ### Initializing Numpy arrays and ndarrays  
 
+#### Create an array of 10 random integers under 100  
+```
+import numpy as np
+rand = np.random.RandomState(42)
+
+x = rand.randint(100, size=10)
+print(x)
+```
+Output: [51 92 14 71 60 20 82 86 74 74]   
+
 #### Create a 2-D xy function with color values on the z axis  
 z = f(x, y)  
 ```
@@ -23,6 +33,18 @@ plt.imshow(z, origin='lower', extent=[0, 5, 0, 5],
 plt.colorbar();  
 ```
 ![](https://github.com/BKJackson/BKJackson_Wiki/blob/master/img.jpeg)  
+
+### Indexing and sampling from arrays   
+Choosing 20 random indices with no repeats from array X    
+```
+mean = [0, 0]
+cov = [[1, 2],
+       [2, 5]]
+X = rand.multivariate_normal(mean, cov, 100)
+X.shape
+indices = np.random.choice(X.shape[0], 20, replace=False)
+selection = X[indices]
+```   
 
 
 ### Numpy ufuncs  
