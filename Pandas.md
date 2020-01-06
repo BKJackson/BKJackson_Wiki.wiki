@@ -162,7 +162,21 @@ The following table, drawn from the [NumPy datetime64 documentation](http://docs
 [``pytz``](http://pytz.sourceforge.net/) - contains tools for working with the most migrane-inducing piece of time series data: time zones.  
 
 #### Setting time-based index  
-One way:   
+```
+index = pd.DatetimeIndex(['2014-07-04', '2014-08-04',
+                          '2015-07-04', '2015-08-04'])
+data = pd.Series([0, 1, 2, 3], index=index)
+data
+```
+Output:   
+2014-07-04    0  
+2014-08-04    1  
+2015-07-04    2  
+2015-08-04    3  
+dtype: int64  
+
+
+Another way:   
 ```
 data['date'] = data.date.astype('datetime64[ns]')
 data = data.set_index('date')
