@@ -67,6 +67,11 @@ Nearly all Python's built-in string methods are mirrored by a Pandas vectorized 
 |``rstrip()`` | ``capitalize()`` | ``isspace()``    | ``partition()``  | 
 |``lstrip()`` |  ``swapcase()``  |  ``istitle()``   | ``rpartition()`` |
 
+Apply using str attribute:
+``` 
+names = pd.Series(data)  
+names.str.capitalize()
+```
 
 
 ### Pandas Time & Date Indexing  
