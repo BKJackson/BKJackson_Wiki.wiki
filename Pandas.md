@@ -141,7 +141,9 @@ np.datetime64('2015-07-04 12:59:59.50', 'ns')
 Output: numpy.datetime64('2015-07-04T12:59:59.500000000')   
 
 
-The following table, drawn from the [NumPy datetime64 documentation](http://docs.scipy.org/doc/numpy/reference/arrays.datetime.html), lists the available format codes along with the relative and absolute timespans that they can encode:
+The following table, drawn from the [NumPy datetime64 documentation](http://docs.scipy.org/doc/numpy/reference/arrays.datetime.html), lists the available format codes along with the relative and absolute timespans that they can encode:  
+
+
 |Code    | Meaning     | Time span (relative) | Time span (absolute)   |
 |--------|-------------|----------------------|------------------------|
 | ``Y``  | Year	       | ± 9.2e18 years       | [9.2e18 BC, 9.2e18 AD] |
