@@ -220,6 +220,16 @@ TimedeltaIndex(['00:00:00', '01:00:00', '02:00:00', '03:00:00', '04:00:00',
                dtype='timedelta64[ns]', freq='H')  
 
 
+for a frequency of 2 hours 30 minutes, we can combine the hour (H) and minute (T) codes as follows  
+```
+pd.timedelta_range(0, periods=9, freq="2H30T")  
+```
+TimedeltaIndex(['00:00:00', '02:30:00', '05:00:00', '07:30:00', '10:00:00',
+                '12:30:00', '15:00:00', '17:30:00', '20:00:00'],
+               dtype='timedelta64[ns]', freq='150T')  
+H = hours
+T = minutes  
+S = seconds  
 
 Another way:   
 ```
