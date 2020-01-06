@@ -52,6 +52,24 @@ values = ['count', 'min', 'max', 'mean', 'std']
 iris.groupby(by='species').agg(values)  
 ```
 
+### Pandas String Methods   
+### Methods similar to Python string methods
+Nearly all Python's built-in string methods are mirrored by a Pandas vectorized string method. Here is a list of Pandas ``str`` methods that mirror Python string methods:
+
+|             |                  |                  |                  |
+|-------------|------------------|------------------|------------------|
+|``len()``    | ``lower()``      | ``translate()``  | ``islower()``    | 
+|``ljust()``  | ``upper()``      | ``startswith()`` | ``isupper()``    | 
+|``rjust()``  | ``find()``       | ``endswith()``   | ``isnumeric()``  | 
+|``center()`` | ``rfind()``      | ``isalnum()``    | ``isdecimal()``  | 
+|``zfill()``  | ``index()``      | ``isalpha()``    | ``split()``      | 
+|``strip()``  | ``rindex()``     | ``isdigit()``    | ``rsplit()``     | 
+|``rstrip()`` | ``capitalize()`` | ``isspace()``    | ``partition()``  | 
+|``lstrip()`` |  ``swapcase()``  |  ``istitle()``   | ``rpartition()`` |
+
+
+
+### Pandas Time & Date Indexing  
 #### Setting time-based index  
 One way:   
 ```
@@ -74,7 +92,8 @@ type(df.index)
 plt.scatter(df['1880':'1900'][['GCAG']], df['1880':'1900'][['GISTEMP']])  
 ```
 
-#### Reading multiple files in one line using Pandas 
+## Pandas data I/O  
+#### Reading multiple files in one line using Pandas and glob  
 ```
 import glob
 import pandas as pd
@@ -92,6 +111,7 @@ df.Mean[:100].plot()
 ```
 plt.plot(df['1880':'1950'][['GCAG', 'GISTEMP']])  
 ```  
+
 
 #### Plotting categories with pandas Categorical  
 ```
@@ -111,6 +131,12 @@ df = pd.read_csv('../data/iris.csv')
 lib.categorify(df, 'species')
 df.plot.scatter('sepal_width', 'sepal_length', c='species', colormap='viridis')  
 ```
+
+#### Pandas plot with mask, groupby, sum, and sum 
+```
+nba[nba["fran_id"] == "Knicks"].groupby("year_id")["pts"].sum().plot()
+```
+
 
 ### Index as an ordered set  
 Pandas objects are designed to facilitate operations such as joins across datasets, which depend on many aspects of set arithmetic.
