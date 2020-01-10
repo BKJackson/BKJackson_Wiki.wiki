@@ -17,7 +17,10 @@
 * [OOP in Python](https://github.com/BKJackson/BKJackson_Wiki/wiki/Object-Oriented-Programming-in-Python)  
 
 
-#### Make command line interfaces (CLIs) from any Python object with Python Fire  
+### Python Automation  
+[pyautomate](https://github.com/timdiels/pyautomate) - CLI tool to automate any set of tasks. You describe a state machine in a config file and use the CLI to go to a certain state. pyautomate will automatically find out how to get there using the config file you provided.  
+
+### Python Fire - Make command line interfaces (CLIs) from any Python object  
 [Python Fire](https://github.com/google/python-fire) - github  
 [Fire Getting Started Guide](https://github.com/google/python-fire/blob/master/docs/guide.md)  
 Example of calling Fire on a function:  
