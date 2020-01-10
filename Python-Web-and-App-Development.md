@@ -1,6 +1,8 @@
 ## wxPython cross-platform GUI toolkit for Python  
 [wxPython](https://wxpython.org) - Project homepage   
 
+## Pygame  
+[Pygame Getting Started](https://www.pygame.org/wiki/GettingStarted) - a wrapper module for Python. It is a set of python functions and classes dedicated to writing video games mainly.  
 
 #### General Articles, Tutorials
 [Codementor Python Tutorials](https://www.codementor.io/python/tutorial)  
