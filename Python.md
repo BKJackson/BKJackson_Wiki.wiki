@@ -19,6 +19,7 @@
 
 #### Make command line interfaces (CLIs) from any Python object with Python Fire  
 [Python Fire](https://github.com/google/python-fire) - github  
+[Fire Getting Started Guide](https://github.com/google/python-fire/blob/master/docs/guide.md)  
 Example of calling Fire on a function:  
 ```
 import fire
