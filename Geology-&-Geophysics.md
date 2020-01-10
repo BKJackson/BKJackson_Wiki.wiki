@@ -9,6 +9,14 @@
 #### Software underground  
 [Awesome Open Geoscience](https://github.com/softwareunderground/awesome-open-geoscience)- Curated from repositories that make our lives as geoscientists, hackers and data wranglers easier or just more awesome     
 
+### PyCFD - Pythonic introduction to numerical techniques used in computational fluid dynamics  
+[PyCFD Course](http://ohllab.org/CFD_course/index.html) - Course homepage. Students can complete the CFD Python lessons in 4 to 5 weeks. As an intensive tutorial, the module can be completed in two or three full days, depending on the learner's prior experience.    
+[CFDPython](https://github.com/barbagroup/CFDPython) - A sequence of Jupyter notebooks featuring the "12 Steps to Navier-Stokes"  
+[Finite difference method](http://cav2012.sg/cdohl/CFD_course/fd.html) - In this part of the course the main focus is on the two formulations of the Navier-Stokes equations: the pressure-velocity formulation and the vorticity-streamfunction formulation.  
+[Finite Volume Method](http://cav2012.sg/cdohl/CFD_course/vof.html) - Finite volume methods extend on finite difference methods by imposing volume conservation. The computation domain is divided into many finite cells; conservation is imposed since the flux leaving each face of the cell must equal to the flux entering.   
+[Boundary Element Method](http://cav2012.sg/cdohl/CFD_course/bem.html) - The boundary element method is one of the most computationally efficient methods of solving boundary value partial differential equations.  
+
+
 ### Hydrological models   
 [MODFLOW 6: USGS Modular Hydrologic Model](https://www.usgs.gov/software/modflow-6-usgs-modular-hydrologic-model) - A new object-oriented program and underlying framework called MODFLOW 6 was developed to provide a platform for supporting multiple models and multiple types of models within the same simulation.   
 [Landlab](https://github.com/landlab/landlab) - The Landlab project creates an environment in which scientists can build a numerical landscape model without having to code all of the individual components. Landscape models compute flows of mass, such as water, sediment, glacial ice, volcanic material, or landslide debris, across a gridded terrain surface.     
