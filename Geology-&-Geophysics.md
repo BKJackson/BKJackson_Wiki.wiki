@@ -3,6 +3,9 @@
 * [G&G Data](https://github.com/BKJackson/BKJackson_Wiki/wiki/Geology-&-Geophysics-Data)  
 * [Oil & Gas Resources](https://github.com/BKJackson/BKJackson_Wiki/wiki/Oil-and-Gas-Resources)    
 
+### Articles  
+[15 Earth Science and Geoscience Software Packages for Linux](https://www.ubuntupit.com/earth-science-or-geoscience-software-for-linux/)  
+
 #### Software underground  
 [Awesome Open Geoscience](https://github.com/softwareunderground/awesome-open-geoscience)- Curated from repositories that make our lives as geoscientists, hackers and data wranglers easier or just more awesome     
 
