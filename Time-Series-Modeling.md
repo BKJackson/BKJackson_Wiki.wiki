@@ -1,13 +1,23 @@
 #### Neural Network Approaches  
 [Signal denoising using RNNs in PyTorch](https://nipunbatra.github.io/blog/2018/denoising.html)  
 
-#### Arrow  
+### Delorean  
+[Delorean](https://github.com/myusuf3/delorean) - a python library for enhancing DateTime. Delorean stands on the shoulders of giants pytz and dateutil. 
+```
+from delorean import Delorean
+
+d = Delorean()
+d = d.shift('US/Eastern')
+return d  
+```      
+
+### Arrow  
 [Arrow](https://arrow.readthedocs.io/en/latest/) - Better dates and times for Python. Python library that offers a sensible and human-friendly approach to creating, manipulating, formatting and converting dates, times and timestamps. 
 
-#### PyFlux  
+### PyFlux  
 [PyFlux docs](https://pyflux.readthedocs.io/en/latest/index.html) - a library for time series analysis and prediction.  
 
-#### PyTZ  
+### PyTZ  
 [PyTZ docs](http://pytz.sourceforge.net) - World timezone definitions for python   
 
 #### Cross-validation for time series  
