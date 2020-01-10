@@ -17,6 +17,26 @@
 * [OOP in Python](https://github.com/BKJackson/BKJackson_Wiki/wiki/Object-Oriented-Programming-in-Python)  
 
 
+#### Make command line interfaces (CLIs) from any Python object with Python Fire  
+[Python Fire](https://github.com/google/python-fire) - github  
+Example of calling Fire on a function:  
+```
+import fire
+
+def hello(name="World"):
+  return "Hello %s!" % name
+
+if __name__ == '__main__':
+  fire.Fire(hello)
+``` 
+Then, from the command line, you can run:  
+```
+python hello.py  # Hello World!
+python hello.py --name=David  # Hello David!
+python hello.py --help  # Shows usage information.  
+```  
+
+
 #### Setting and getting environment variables  
 Use the dotenv package, which allows you to easily store these variables in a file that is not in source control (as long as you keep the line .env in your .gitignore file!). You can then reference these variables as environment variables in your application with   
 ```os.environ.get('VARIABLE_NAME')```.  
