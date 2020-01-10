@@ -363,7 +363,7 @@ ax.lines[0].set_alpha(0.3)
 [Useful Pandas Snippets](https://gist.github.com/bsweger/e5817488d161f37dcbd2)  
 [Elegantly Reading Multiple CSVs Into Pandas](https://medium.com/@kadek/elegantly-reading-multiple-csvs-into-pandas-e1a76843b688)  
 [Automate Boring (ETL) Tasks With Your Own Functions](https://towardsdatascience.com/automate-boring-tasks-with-your-own-functions-a32785437179)   
-[Build pipelines with Pandas using “pdpipe”](https://towardsdatascience.com/https-medium-com-tirthajyoti-build-pipelines-with-pandas-using-pdpipe-cade6128cd31) -  We show how to build intuitive and useful pipelines with Pandas DataFrame using a wonderful little library called pdpipe.   
+[Build pipelines with Pandas using “pdpipe”](https://towardsdatascience.com/https-medium-com-tirthajyoti-build-pipelines-with-pandas-using-pdpipe-cade6128cd31) -  We show how to build intuitive and useful pipelines with Pandas DataFrame using a wonderful little library called pdpipe. [Notebook link](https://github.com/tirthajyoti/Machine-Learning-with-Python/blob/master/Pandas%20and%20Numpy/pdpipe-example.ipynb)     
   
 
 #### Pandas memory usage  
