@@ -1,6 +1,8 @@
 #### Neural Network Approaches  
 [Signal denoising using RNNs in PyTorch](https://nipunbatra.github.io/blog/2018/denoising.html)  
 
+#### Arrow  
+[Arrow](https://arrow.readthedocs.io/en/latest/) - Better dates and times for Python. Python library that offers a sensible and human-friendly approach to creating, manipulating, formatting and converting dates, times and timestamps. 
 
 #### PyFlux  
 [PyFlux docs](https://pyflux.readthedocs.io/en/latest/index.html) - a library for time series analysis and prediction.  
