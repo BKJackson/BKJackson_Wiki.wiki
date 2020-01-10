@@ -3,6 +3,7 @@
 
 ### Delorean  
 [Delorean](https://github.com/myusuf3/delorean) - a python library for enhancing DateTime. Delorean stands on the shoulders of giants pytz and dateutil. 
+[Delorean docs](http://delorean.readthedocs.org/en/latest/)
 ```
 from delorean import Delorean
 
