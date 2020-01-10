@@ -153,6 +153,9 @@ Facts of Life
     messages.hist(column='length', by='label', bins=50)  
 
 ### Tokenization and Part of speech tagging with TextBlob  
+[TextBlob](https://github.com/sloria/TextBlob)  
+
+    from textblob import TextBlob  
 
     # Tokenization  
     TextBlob("Hello world, how is it going?").words  
