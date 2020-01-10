@@ -1,6 +1,12 @@
 ![](https://github.com/BKJackson/BKJackson_Wiki/blob/master/python-package-life-cycle.png)  
 [Python Package Lifecycle](https://python-packaging-tutorial.readthedocs.io/en/latest/uploading_pypi.html)  
 
+
+### Poetry Python packaging and dependency management made easy
+[Poetry](https://python-poetry.org) -  Poetry comes with all the tools you might need to manage your projects in a deterministic way. A single tool to manage Python projects from start to finish.     
+[Integrating Python Poetry with Docker](https://stackoverflow.com/questions/53835198/integrating-python-poetry-with-docker)  
+
+
 ### Python Applications  
 [Python Application Layouts: A Reference](https://realpython.com/python-application-layouts/) - Includes simple Python CLI app, as well as Django and Flask apps      
 
