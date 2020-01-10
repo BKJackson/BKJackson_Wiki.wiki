@@ -5,6 +5,9 @@
 [Digital Writing With Python](http://www.decontextualize.com/teaching/dwwp/) 11 session course by Allison Parrish.     
 [Text Programming from A-Z](http://www.decontextualize.com/teaching/a2z/) Earlier version of other course by Allison Parrish.  
 
+### FlashText  
+[FlashText](http://github.com/vi3k6i5/flashtext) - Quickly extract Keywords from sentence or Replace keywords in sentences. Good for large numbers of words or texts.    
+
 ### Python Regular Expression Matching
 \* : match zero or more  
 \+ : match one or more  
