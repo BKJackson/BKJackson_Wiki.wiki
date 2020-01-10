@@ -5,6 +5,9 @@
 [Digital Writing With Python](http://www.decontextualize.com/teaching/dwwp/) 11 session course by Allison Parrish.     
 [Text Programming from A-Z](http://www.decontextualize.com/teaching/a2z/) Earlier version of other course by Allison Parrish.  
 
+### Word2Vec  
+[Word2Vec to Transformers](https://towardsdatascience.com/word2vec-to-transformers-caf5a3daa08a) - The evolution of word embeddings, notes from CS224n.   
+
 ### FlashText  
 [FlashText](http://github.com/vi3k6i5/flashtext) - Quickly extract Keywords from sentence or Replace keywords in sentences. Good for large numbers of words or texts.    
 
