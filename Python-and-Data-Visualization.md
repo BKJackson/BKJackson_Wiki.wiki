@@ -12,6 +12,7 @@ A Jupyter / Leaflet bridge enabling interactive maps in the Jupyter notebook.
 [ipyleaflet github](https://github.com/jupyter-widgets/ipyleaflet)
 
 ### Matplotlib
+[yourplotlib - Best practices for domain-specific matplotlib libraries](https://colcarroll.github.io/yourplotlib/)  
 
     import matplotlib.pyplot as plt  
 
