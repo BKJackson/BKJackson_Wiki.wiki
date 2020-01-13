@@ -1,3 +1,11 @@
+### Python and PDFs
+[How to Extract Words from PDFs with Python](https://medium.com/@rqaiserr/how-to-convert-pdfs-into-searchable-key-words-with-python-85aab86c544f)   
+[PyPDF2](http://mstamy2.github.io/PyPDF2/) - To convert simple, text-based PDF files into text readable by Python.  
+[PyPDF docs](http://pybrary.net/pyPdf/pythondoc-pyPdf.pdf.html) - applies to PyPDF2  
+[textract github](https://github.com/deanmalmgren/textract) - Extract text from any document. No muss. No fuss.    
+[textract docs](https://textract.readthedocs.io/en/stable/) - This package provides a single interface for extracting content from any type of file, without any irrelevant markup. To convert non-trivial, scanned PDF files into text readable by Python.  
+
+
 ### Python & NLP
 [Introduction to Natural Language Processing with Python](https://www.youtube.com/watch?v=IMKweOTFjXw) Jess Bowden, May 31, 2016  
 [PDFMiner](http://euske.github.io/pdfminer/index.html) Python PDF parser and analyzer.  
