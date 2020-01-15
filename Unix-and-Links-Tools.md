@@ -2,6 +2,11 @@ Subpages:
 * [Bash](https://github.com/BKJackson/BKJackson_Wiki/wiki/Bash)  
 * [ssh]()
 
+### Searching for files from the command line  
+```
+find . -name *SDTK*.csv
+```
+
 #### Symbolic links   
 ```
 ln -s <target_file> <symlinkname>  
