@@ -2,7 +2,8 @@
 [Pydata London 2019](https://www.youtube.com/playlist?list=PLGVZCDnMOq0ocea1dd0it7jX7HgvZCjSW) - Full playlist     
 [The frustration of diversity efforts in STEM](https://www.youtube.com/watch?list=PLGVZCDnMOq0ocea1dd0it7jX7HgvZCjSW&time_continue=6&v=THf8_A-RK38&feature=emb_logo) - Lorena A. Barba, July 18, 2019  
 [Embeddings! Embeddings everywhere!](https://www.youtube.com/watch?v=muXTMnfPU0k&list=PLGVZCDnMOq0ocea1dd0it7jX7HgvZCjSW&index=19) - Maciej Arciuch, Karol Grzegorczyk, July 18, 2019      
-
+[Productionising Data Science at Scale](https://www.youtube.com/watch?v=gHTJ9PAnLQ0&list=PLGVZCDnMOq0ocea1dd0it7jX7HgvZCjSW&index=30) - Trevor Sidery, Guillermo Barquero  
+[Understanding of distributed processing in Python](https://www.youtube.com/watch?v=_Hojp_fMOjI&list=PLGVZCDnMOq0ocea1dd0it7jX7HgvZCjSW&index=38) - Imran Rashid        
 
 #### Metaflow  
 [Metaflow Intro & Tutorials](https://docs.metaflow.org)  
