@@ -4,6 +4,8 @@
 [Embeddings! Embeddings everywhere!](https://www.youtube.com/watch?v=muXTMnfPU0k&list=PLGVZCDnMOq0ocea1dd0it7jX7HgvZCjSW&index=19) - Maciej Arciuch, Karol Grzegorczyk, July 18, 2019      
 [Productionising Data Science at Scale](https://www.youtube.com/watch?v=gHTJ9PAnLQ0&list=PLGVZCDnMOq0ocea1dd0it7jX7HgvZCjSW&index=30) - Trevor Sidery, Guillermo Barquero  
 [Understanding of distributed processing in Python](https://www.youtube.com/watch?v=_Hojp_fMOjI&list=PLGVZCDnMOq0ocea1dd0it7jX7HgvZCjSW&index=38) - Imran Rashid        
+[Deep Learning and Time Series Forecasting for Smarter Energy](https://www.youtube.com/watch?v=p6mKFs6HVlg&list=PLGVZCDnMOq0ocea1dd0it7jX7HgvZCjSW&index=50) - Igor Gotlibovych    
+
 
 #### Metaflow  
 [Metaflow Intro & Tutorials](https://docs.metaflow.org)  
