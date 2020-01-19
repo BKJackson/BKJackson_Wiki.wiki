@@ -23,6 +23,24 @@ A Jupyter / Leaflet bridge enabling interactive maps in the Jupyter notebook.
     plt.imshow(image, cmap=plt.cm.gray_r)  
     
 
+#### Remove outer axis 'spines' and set x-y spines to x,y = (0,0)  
+```
+fig, ax = plt.subplots()
+ax.spines['right'].set_color('none')
+ax.spines['top'].set_color('none')
+
+ax.xaxis.set_ticks_position('bottom')
+ax.spines['bottom'].set_position(('data',0)) # set position of x spine to x=0
+
+ax.yaxis.set_ticks_position('left')
+ax.spines['left'].set_position(('data',0))   # set position of y spine to y=0
+
+ax.plot(x_vec, y_vec);
+ax.plot(x_tan_vec, y_tan_vec);
+ax.grid(alpha=0.5, linestyle="dashed")
+```  
+  
+
 #### Matplotlib plus Pandas scatterplot  
 
     import pandas  
