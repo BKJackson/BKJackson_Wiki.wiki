@@ -32,6 +32,28 @@
 [Business Machine Learning](https://github.com/firmai/business-machine-learning) - A curated list of practical business machine learning   
 [Adaptive Basis Functions](http://www.oranlooney.com/post/adaptive-basis-functions/) - Tutorial with python code examples  
 
+
+#### Least squares fitting with scipy.optimize   
+
+```
+def model(theta, x):
+    b, m = theta
+    return m * x + b
+
+def least_abs_deviation(theta, x, y):
+    return np.sum(abs(model(theta, x) - y))
+
+def least_squares(theta, x, y):
+    return np.sum((model(theta, x) - y) ** 2)
+
+from scipy.optimize import fmin
+theta_guess = [0, 1]
+
+theta_LAD = fmin(least_abs_deviation, theta_guess, args=(x, y))
+theta_LS = fmin(least_squares, theta_guess, args=(x, y))
+```
+
+
 #### Scikit-Learn  
 [Random Forests in Python](http://blog.yhat.com/posts/python-random-forest.html) Yhat   
 [Python/Sklearn Framework for Approaching (Almost) Any Machine Learning Problem](http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/) A. Thakur, 7/21/2016     
