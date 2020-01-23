@@ -1,3 +1,5 @@
+### Kubernetes for Machine Learning   
+[Bringing Machine Learning models into production without effort at Dailymotion](https://medium.com/dailymotion/bring-machine-learning-models-faster-to-production-with-airflow-and-kubernetes-e9d47ca3bee5) - How we manage to schedule Machine Learning pipelines seamlessly with Airflow and Kubernetes using KubernetesPodOperator, Nov. 21, 2019  
 
 
 #### Tutorials Articles  
