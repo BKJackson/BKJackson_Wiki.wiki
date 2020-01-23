@@ -1,5 +1,5 @@
 ### Python Machine Learning  
-[ESAC stats 2014 with Jake Van Der Plas](https://nbviewer.jupyter.org/github/jakevdp/ESAC-stats-2014/blob/master/notebooks/Index.ipynb) - Good basic frequentist vs Bayesian intro and GMM overview, among others    
+[ESAC stats 2014 with Jake Van Der Plas](https://nbviewer.jupyter.org/github/jakevdp/ESAC-stats-2014/blob/master/notebooks/Index.ipynb) - Good basic [frequentist](https://nbviewer.jupyter.org/github/jakevdp/ESAC-stats-2014/blob/master/notebooks/01.1-Frequentist-Model-Fitting.ipynb) vs Bayesian intro and GMM overview, among others    
 
 
 ### Pydata talks on Youtube  
