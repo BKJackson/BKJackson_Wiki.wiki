@@ -1,3 +1,7 @@
+### Python Machine Learning  
+[ESAC stats 2014 with Jake Van Der Plas](https://nbviewer.jupyter.org/github/jakevdp/ESAC-stats-2014/blob/master/notebooks/Index.ipynb) - Good basic frequentist vs Bayesian intro and GMM overview, among others    
+
+
 ### Pydata talks on Youtube  
 [Pydata London 2019](https://www.youtube.com/playlist?list=PLGVZCDnMOq0ocea1dd0it7jX7HgvZCjSW) - Full playlist     
 [The frustration of diversity efforts in STEM](https://www.youtube.com/watch?list=PLGVZCDnMOq0ocea1dd0it7jX7HgvZCjSW&time_continue=6&v=THf8_A-RK38&feature=emb_logo) - Lorena A. Barba, July 18, 2019  
