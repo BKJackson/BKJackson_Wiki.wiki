@@ -12,6 +12,7 @@
 [PyPDF2](https://pythonhosted.org/PyPDF2/) A utility to read and write PDFs with Python.   
 [Digital Writing With Python](http://www.decontextualize.com/teaching/dwwp/) 11 session course by Allison Parrish.     
 [Text Programming from A-Z](http://www.decontextualize.com/teaching/a2z/) Earlier version of other course by Allison Parrish.  
+[A (Really) Gentle Introduction to NLP in Python](https://towardsdatascience.com/a-really-gentle-introduction-to-nlp-in-python-part-1-4712fe18ff3) - Jan 15, 2020  
 
 ### Word2Vec  
 [Word2Vec to Transformers](https://towardsdatascience.com/word2vec-to-transformers-caf5a3daa08a) - The evolution of word embeddings, notes from CS224n.   
