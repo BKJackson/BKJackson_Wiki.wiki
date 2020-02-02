@@ -1,4 +1,21 @@
 
+### Fast looping through Pandas  
+
+#### Use df.itertuples() not df.iterrows()   
+```
+%%time
+
+df = pd.DataFrame(data={'Values': range(1,100000)}  
+sum = 0
+for row in df.itertuples(index=False):
+    sum += row.Values
+
+print(sum)   
+```
+Wall time: 99.8 ms  
+
+
+
 #### Merge two dataframes  
 [Source](https://nbviewer.jupyter.org/github/csiro-hydrogeology/pyela-doc/blob/master/tutorials/getting_started.ipynb)  
 ```
