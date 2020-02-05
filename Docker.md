@@ -1,10 +1,10 @@
 Docker Subpages:  
 
 * [Docker Best Practices](https://github.com/BKJackson/BKJackson_Wiki/wiki/Docker-Best-Practices)  
+* [Docker Workflows for Data Science](https://github.com/BKJackson/BKJackson_Wiki/wiki/Docker-Workflows-for-Data-Science)  
 * [Docker Compose](https://github.com/BKJackson/BKJackson_Wiki/wiki/Docker-Compose)  
 * [Docker Swarm](https://github.com/BKJackson/BKJackson_Wiki/wiki/Docker-Swarm)  
 * [Docker and Kubernetes]()  
-* [Docker Workflows for Data Science](https://github.com/BKJackson/BKJackson_Wiki/wiki/Docker-Workflows-for-Data-Science)  
 * [Docker Containers and Data IO](https://github.com/BKJackson/BKJackson_Wiki/wiki/Docker-Containers-and-Data-IO)    
 * [Docker Port Forwarding](https://github.com/BKJackson/BKJackson_Wiki/wiki/Docker-Port-Forwarding)    
 * [Dockerfiles and Images](https://github.com/BKJackson/BKJackson_Wiki/wiki/Docker-Images)   
