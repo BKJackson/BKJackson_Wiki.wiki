@@ -6,3 +6,9 @@
 ### Data Science Workflows Using Docker Containers  
 [Data Science Workflows Using Docker Containers](https://www.youtube.com/watch?v=oO8n3y23b6M) - Talk by Aly Sivji [Github](https://github.com/alysivji/talks/tree/master/data-science-workflows-using-docker-containers)  
 Related: [Interactive, Web-Based Dashboards in Python](https://alysivji.github.io/reactive-dashboards-with-dash.html)   
+
+
+### Orbyter Docker ML Cookiecutter  
+[Orbyter ML Cookiecutter](https://github.com/manifoldai/orbyter-cookiecutter)  
+[CircleCI Home](https://circleci.com)   
+[Continuous Delivery](https://martinfowler.com/bliki/ContinuousDelivery.html)  
