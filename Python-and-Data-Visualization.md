@@ -35,7 +35,7 @@ From PythonDataScienceHandbook:
     estimator.fit(X, y)
     xx, yy = np.meshgrid(np.linspace(*xlim, num=200),
                          np.linspace(*ylim, num=200))
-    Z = estimator.predict(np.c_[xx.ravel(), yy.ravel()])
+    Z = estimator.predict(np.c_[xx.ravel(), yy.ravel()]) # <--- trick!
 
     # Put the result into a color plot
     n_classes = len(np.unique(y))
