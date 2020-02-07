@@ -16,6 +16,39 @@ A Jupyter / Leaflet bridge enabling interactive maps in the Jupyter notebook.
 
     import matplotlib.pyplot as plt  
 
+#### 2D gridded and contoured solution space for sklearn model output  
+From PythonDataScienceHandbook:
+```
+    ax = ax or plt.gca()
+    
+    # Plot the training points
+    ax.scatter(X[:, 0], X[:, 1], c=y, s=30, cmap='viridis',
+               clim=(y.min(), y.max()), zorder=3)
+    ax.axis('tight')
+    ax.axis('off')
+    if xlim is None:
+        xlim = ax.get_xlim()
+    if ylim is None:
+        ylim = ax.get_ylim()
+    
+    # fit the estimator
+    estimator.fit(X, y)
+    xx, yy = np.meshgrid(np.linspace(*xlim, num=200),
+                         np.linspace(*ylim, num=200))
+    Z = estimator.predict(np.c_[xx.ravel(), yy.ravel()])
+
+    # Put the result into a color plot
+    n_classes = len(np.unique(y))
+    Z = Z.reshape(xx.shape)
+    contours = ax.contourf(xx, yy, Z, alpha=0.3,
+                           levels=np.arange(n_classes + 1) - 0.5,
+                           cmap='viridis', clim=(y.min(), y.max()),
+                           zorder=1)
+
+    ax.set(xlim=xlim, ylim=ylim)
+```
+
+
 
 #### Matplotlib for viewing raster images  
 
