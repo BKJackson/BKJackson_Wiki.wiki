@@ -45,6 +45,7 @@ From PythonDataScienceHandbook:
                            cmap='viridis', clim=(y.min(), y.max()),
                            zorder=1)
 
+    ax.contour(contours, cmap='viridis')
     ax.set(xlim=xlim, ylim=ylim)
 ```
 
