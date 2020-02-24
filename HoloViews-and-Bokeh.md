@@ -1,6 +1,11 @@
 
 ## Panel
 
+#### Serve Panel dashboard in Jupyter notebook  
+```
+dashboard.servable()  
+```
+
 #### Save Panel Dashboard to HTML with or without Python kernel  
 Without Python kernel
 ```
