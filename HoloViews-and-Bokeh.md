@@ -1,6 +1,19 @@
 
+## Panel
 
-## HoloViz  
+#### Save Panel Dashboard to HTML with or without Python kernel  
+Without Python kernel
+```
+dashboard.save('heat_and_trees.html')
+```
+
+Python kernel OR embedded output (e.g., for geopandas tile selector)  
+```
+dashboard.save('heat_and_trees_embedded.html', title='Heat and Trees', embed=True)  
+```
+
+
+## HoloViews  
 [Data Visualization with Python HoloViz: Interactive Plots and Widgets in Jupyter](https://towardsdatascience.com/data-visualization-with-python-holoviz-plotting-4848e905f2c0) - Blog by Ernest Kim, Aug 25, 2019   
 [Data Visualization with the HoloViews Suite: holoviz_extended](https://github.com/ernestk-git/holoviz_extended) - related repo, useful machine learning examples and examples of writing visualization class and methods with HoloViz. Also, numba optimized functions with @nb.njit.  
     
