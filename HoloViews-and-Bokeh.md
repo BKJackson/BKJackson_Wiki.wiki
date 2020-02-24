@@ -1,6 +1,12 @@
 
 ## Panel
 
+#### JavaScript command ```jslink``` to link widgets and plots in Panel  
+```
+temp_alpha_slider = pn.widgets.FloatSlider(start=0, end=1, value=.5, name='Temperature alpha')
+temp_alpha_slider.jslink(temp_p, value='glyph.global_alpha')
+```
+
 #### Serve Panel dashboard in Jupyter notebook  
 ```
 dashboard.servable()  
