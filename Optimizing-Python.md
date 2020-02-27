@@ -18,6 +18,13 @@ Note: Use double %% for multiline notebook cells.
 
 The last four commands are not bundled with IPython–you'll need to get the ``line_profiler`` and ``memory_profiler`` extensions.  
 
+#### Using line_profiler in a notebook  
+```
+%load_ext line_profiler  
+
+%lprun -f cavity_flow rn_cavity()  
+```  
+
 #### Difference between %time and %timeit  
 %timeit does some clever things under the hood to prevent system calls from interfering with the timing. For example, it prevents cleanup of unused Python objects (known as garbage collection) which might otherwise affect the timing. For this reason, %timeit results are usually noticeably faster than %time results.  
 
