@@ -80,6 +80,7 @@ dashboard.save('heat_and_trees_embedded.html', title='Heat and Trees', embed=Tru
 ![bokeh_shadedtimeseries](https://github.com/BKJackson/BKJackson_Wiki/blob/master/bokeh_shadedtimeseries.png)  
 
 ### Other Bokeh articles and tutorials  
+[Heat & Trees Example of Using Panel, HoloViz, Dask, and more (Github)](https://github.com/jsignell/heat_and_trees/blob/master/README.md) - Visualizing and Analyzing Earth Science Data Using HoloViz and PyData, Earth Science presents interesting issues of large, multi-dimensional datasets stored in a variety of idiosyncratic file formats. In this talk, we'll work through some specific workflows and explore how various tools - such as intake, dask, xarray, and datashader - can be used to effectively analyze and visualize these data. Working from within the notebook, we'll iteratively build a product that is interactive, scalable and deployable. Nov 1, 2019   
 [Interactive Data Visualization in Python With Bokeh](https://realpython.com/python-data-visualization-bokeh/) - Nov 19, 2018    
 
 
