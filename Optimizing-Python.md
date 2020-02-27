@@ -22,7 +22,7 @@ The last four commands are not bundled with IPython–you'll need to get the ``l
 ```
 %load_ext line_profiler  
 
-%lprun -f cavity_flow rn_cavity()  
+%lprun -f cavity_flow run_cavity()  
 ```  
 
 #### Difference between %time and %timeit  
