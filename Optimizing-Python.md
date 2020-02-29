@@ -25,6 +25,11 @@ The last four commands are not bundled with IPython–you'll need to get the ``l
 %lprun -f cavity_flow run_cavity()  
 ```  
 
+#### Save line_profiler results to a text file  
+```
+%lprun -T timings.txt -f sumulate sumulate(12)  
+```
+
 #### Difference between %time and %timeit  
 %timeit does some clever things under the hood to prevent system calls from interfering with the timing. For example, it prevents cleanup of unused Python objects (known as garbage collection) which might otherwise affect the timing. For this reason, %timeit results are usually noticeably faster than %time results.  
 
