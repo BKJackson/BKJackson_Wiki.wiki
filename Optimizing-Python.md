@@ -29,6 +29,11 @@ The last four commands are not bundled with IPython–you'll need to get the ``l
 ```
 %lprun -T timings.txt -f sumulate sumulate(12)  
 ```
+Look at timings.txt in a notebook  
+```
+%load timings.txt   
+```
+
 
 #### Difference between %time and %timeit  
 %timeit does some clever things under the hood to prevent system calls from interfering with the timing. For example, it prevents cleanup of unused Python objects (known as garbage collection) which might otherwise affect the timing. For this reason, %timeit results are usually noticeably faster than %time results.  
