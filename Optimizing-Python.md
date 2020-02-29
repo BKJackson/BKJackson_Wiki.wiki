@@ -34,6 +34,19 @@ Look at timings.txt in a notebook
 %load timings.txt   
 ```
 
+#### Profiling on the command line  
+Open file, add `@profile` decorator to any function you want to profile, then run
+
+```console
+kernprof -l script_to_profile.py
+```
+
+which will generate `script_to_profile.py.lprof` (pickled result).  To view the results, run
+
+```console
+python -m line_profiler script_to_profile.py.lprof
+```  
+
 
 #### Difference between %time and %timeit  
 %timeit does some clever things under the hood to prevent system calls from interfering with the timing. For example, it prevents cleanup of unused Python objects (known as garbage collection) which might otherwise affect the timing. For this reason, %timeit results are usually noticeably faster than %time results.  
