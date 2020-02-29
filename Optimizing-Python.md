@@ -51,6 +51,23 @@ python -m line_profiler script_to_profile.py.lprof
 #### Difference between %time and %timeit  
 %timeit does some clever things under the hood to prevent system calls from interfering with the timing. For example, it prevents cleanup of unused Python objects (known as garbage collection) which might otherwise affect the timing. For this reason, %timeit results are usually noticeably faster than %time results.  
 
+#### `timeit` is not perfect, but it is helpful.   
+Potential concerns re: `timeit`
+
+* Only runs benchmark 3 times
+* It disables garbage collection
+
+```python
+python -m timeit -r 25 "print(42)"
+```
+
+```python
+python -m timeit -s "gc.enable()" "print(42)"
+```
+
+Victor Stinner has a module, `perf`, which is more robust and addresses these concerns. You can check it out at: https://perf.readthedocs.io/en/latest/user_guide.html  
+
+
 ### Optimizing .py Files  
 * [Profiling and reducing memory consumption in Python](https://vknight.org/unpeudemath/python/2016/09/26/Profiling-and-reducing-memory-consumption-in-python.html)  
 * [Faster Python Programs - Measure, don't Guess](https://www.python-academy.com/download/europython2017/profiling.pdf)  
