@@ -6,6 +6,7 @@
 [Integrating Fortran with PyNE](https://pyne.io/devsguide/fortran.html) - a Spatial Solver, uses the CMAKE build system to create the f2py interface (specifies CMAKELISTS.TXT files). PyNE is The Nuclear Engineering Toolkit, a suite of tools to aid in computational nuclear science & engineering.     
 [Compiling multiple modules with f2py](https://notmatthancock.github.io/2017/03/07/multiple-modules-with-f2py.html)  
 [Calling Fortran routines from Python](https://www.numfys.net/howto/F2PY/) - This tutorial gives a quick introduction to the F2PY package.    
+[Using fortran from python](http://arogozhnikov.github.io/2015/11/29/using-fortran-from-python.html) - The most convenient way to experiment with python + fortran is fortran-magic for ipython.  
 
 ## Downloading Fortran   
 [Binaries available for gfortran - GCC Wiki](https://gcc.gnu.org/wiki/GFortranBinaries)  
