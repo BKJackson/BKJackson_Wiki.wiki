@@ -4,6 +4,7 @@
 * [memory_profiler Docs](https://pypi.org/project/memory-profiler/)  
 * [Pytorch vs numpy](https://medium.com/python-pandemonium/how-pytorch-will-replace-numpy-2df48427f56d) - how pytorch will replace numpy  
 * [Data Analysis in Parallel](https://www.youtube.com/watch?v=KpJdKd-l2Kg&list=PLGVZCDnMOq0ocea1dd0it7jX7HgvZCjSW&index=7) - with ipyparallel  (video)  
+* [5 Minute Guide to Numba](https://numba.pydata.org/numba-doc/dev/user/5minguide.html)  
 
 ### Profiling and Timing Code  
 
