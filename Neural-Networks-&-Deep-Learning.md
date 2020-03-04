@@ -107,9 +107,11 @@ Touch [Math Functions](https://github.com/torch/torch7/blob/master/doc/maths.md)
 [NeuralForecast](https://github.com/maxpumperla/neuralforecast) The purpose of this library is using neural networks to replicate classical forecast models from the financial industry.   
 [Calculus on Computational Graphs: Backpropagation](http://colah.github.io/posts/2015-08-Backprop/) August 31, 2015   
 [An Intro to Deep Learning & Various Deep Learning Libraries](http://blog.algorithmia.com/introduction-to-deep-learning-2016/) By Algorithmia, Nov. 4, 2016    
+[Advanced Deep Learning with Python](https://github.com/ivan-vasilev/advanced-deep-learning-with-python) - Github with notebooks 
 
 #### Books
 [Deep Learning](http://www.deeplearningbook.org) Ian Goodfellow, Yoshua Bengio and Aaron Courville (2016)    
+[Advanced Deep Learning with Python](https://www.amazon.com/dp/B082DHGVT5/)
 
 #### Courses
 [Spring 2019 Full Stack Deep Learning Bootcamp](https://fullstackdeeplearning.com/march2019) - Hands-on program for developers familiar with the basics of deep learning     
