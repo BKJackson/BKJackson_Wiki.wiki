@@ -11,6 +11,7 @@
 
 #### Docker workflows   
 [Automate Your Dev Workflow with Docker](https://blog.codeship.com/automate-your-dev-workflow-with-docker/) - Covers importance of consistent environments.    
+[Automate Your Docker Deployments](https://maximorlov.com/automate-your-docker-deployments/)  
 
 #### Notes from [Best practices for building containers](https://cloud.google.com/solutions/best-practices-for-building-containers) - Article from Google Cloud site  
 
