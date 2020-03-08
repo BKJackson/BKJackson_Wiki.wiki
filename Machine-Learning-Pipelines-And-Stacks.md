@@ -9,6 +9,9 @@
 ### PyTorch pipelines   
 [The 4 steps necessary before fitting a machine learning model](https://towardsdatascience.com/the-4-steps-necessary-before-fitting-a-machine-learning-model-574bf8f1cd48) - Mar. 6, 2020      
 
+### Easy data labeling with Snorkel  
+[No labels? No problem! Machine learning without labels using Snorkel](https://towardsdatascience.com/no-labels-no-problem-30024984681d) - Mar. 4, 2020  
+[Snorkel](https://www.snorkel.org)  
 
 ### Putting it all Together
 [Advanced Spark PANCAKE STACK](http://advancedspark.com)   
