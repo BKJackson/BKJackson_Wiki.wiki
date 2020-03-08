@@ -1,3 +1,15 @@
+### Sklearn pipelines  
+[Managing Machine Learning Workflows with Scikit-learn Pipelines Part 1: A Gentle Introduction](https://www.kdnuggets.com/2017/12/managing-machine-learning-workflows-scikit-learn-pipelines-part-1.html) - KDnuggets  
+
+   
+### Pandas pipelines  
+[Build pipelines with Pandas using “pdpipe”](https://towardsdatascience.com/https-medium-com-tirthajyoti-build-pipelines-with-pandas-using-pdpipe-cade6128cd31) -  Nov. 30, 2019  
+
+
+### PyTorch pipelines   
+[The 4 steps necessary before fitting a machine learning model](https://towardsdatascience.com/the-4-steps-necessary-before-fitting-a-machine-learning-model-574bf8f1cd48) - Mar. 6, 2020      
+
+
 ### Putting it all Together
 [Advanced Spark PANCAKE STACK](http://advancedspark.com)   
 [Grappa](http://grappa.io) Grappa makes an entire cluster look like a single, powerful, shared-memory machine.   
