@@ -13,6 +13,7 @@
 
 ### Easy data labeling with Snorkel  
 [No labels? No problem! Machine learning without labels using Snorkel](https://towardsdatascience.com/no-labels-no-problem-30024984681d) - Mar. 4, 2020  
+[Introducing Snorkel](https://towardsdatascience.com/introducing-snorkel-27e4b0e6ecff)  
 [Snorkel](https://www.snorkel.org)  
 [Snorkel Intro Tutorial: Data Slicing](https://www.snorkel.org/use-cases/03-spam-data-slicing-tutorial)  
 [Data Augmentation with Snorkel](https://www.snorkel.org/blog/tanda)  
