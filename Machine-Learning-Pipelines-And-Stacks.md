@@ -1,8 +1,8 @@
 ### Sklearn pipelines  
 [Managing Machine Learning Workflows with Scikit-learn Pipelines Part 1: A Gentle Introduction](https://www.kdnuggets.com/2017/12/managing-machine-learning-workflows-scikit-learn-pipelines-part-1.html) - KDnuggets  
 [A Deep Dive Into Sklearn Pipelines](https://www.kaggle.com/baghern/a-deep-dive-into-sklearn-pipelines) - Kaggle  
-  
 [A Simple Guide to Scikit-learn Pipelines](https://medium.com/vickdata/a-simple-guide-to-scikit-learn-pipelines-4ac0d974bdcf) 
+[6.1. Pipelines and composite estimators](https://scikit-learn.org/stable/modules/compose.html) - Sklearn docs  
 
 ### Pandas pipelines  
 [Build pipelines with Pandas using “pdpipe”](https://towardsdatascience.com/https-medium-com-tirthajyoti-build-pipelines-with-pandas-using-pdpipe-cade6128cd31) -  Nov. 30, 2019  
