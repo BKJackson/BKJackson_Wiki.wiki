@@ -5,6 +5,7 @@
 
 ### Articles  
 [Docker for Data Science Without the Hassle](https://towardsdatascience.com/docker-without-the-hassle-b98447caedd8) - How to use repo2docker to automatically build Docker images     
+[The Full Stack Data Scientist Part 1: Productionise Your Models with Django APIs](https://medium.com/applied-data-science/the-full-stack-data-scientist-part-1-productionise-your-models-with-django-apis-7799b893ce7c) - Apr 26, 2019    
 [The Full Stack Data Scientist Part 2: A Practical Introduction to Docker](https://medium.com/applied-data-science/the-full-stack-data-scientist-part-2-a-practical-introduction-to-docker-1ea932c89b57) - Learn how to use containerised applications for smooth collaboration and deployment, May 13, 2019      
 [Docker for DataScience — Part 1: As a Data Scientist or Data Engineer, do you need to start using Docker?](https://dev.to/pratos/docker-for-datasciencepart-1-as-a-data-scientist-or-data-engineer-do-you-need-to-start-using-docker-m8f) - Apr 27, 2018   
 
