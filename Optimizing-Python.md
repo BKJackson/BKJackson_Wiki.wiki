@@ -21,10 +21,13 @@ The last four commands are not bundled with IPython–you'll need to get the ``l
 
 #### Using line_profiler in a notebook  
 ```
+import line_profiler
+
 %load_ext line_profiler  
 
 %lprun -f cavity_flow run_cavity()  
 ```  
+[Profiling your code line-by-line with line_profiler](https://ipython-books.github.io/43-profiling-your-code-line-by-line-with-line_profiler/)  
 
 #### Save line_profiler results to a text file  
 ```
