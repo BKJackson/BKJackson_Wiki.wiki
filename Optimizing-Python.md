@@ -31,7 +31,7 @@ import line_profiler
 
 #### Save line_profiler results to a text file  
 ```
-%lprun -T timings.txt -f sumulate sumulate(12)  
+%lprun -T timings.txt -f simulate simulate(12)  
 ```
 Look at timings.txt in a notebook  
 ```
