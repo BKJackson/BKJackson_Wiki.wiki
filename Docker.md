@@ -17,6 +17,7 @@ Docker Subpages:
 
 #### Automation  
 [How to Set up Automated Docker image builds](https://docs.docker.com/docker-hub/builds/)  
+[Build Docker Images with Github Actions](https://github.com/groovy-sky/azure/tree/master/iac-02#infrastructure-as-code-part-3)  
 
 #### Docker Container Lifecycle  
 **Conception:**  
