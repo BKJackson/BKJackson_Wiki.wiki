@@ -74,6 +74,11 @@ ax.plot(x_tan_vec, y_tan_vec);
 ax.grid(alpha=0.5, linestyle="dashed")
 ```  
   
+#### Colored horizontal lines from pandas df  
+```
+ax.hlines(AT.df_wlc['TVD'], 0, 1,  colors=rgba[AT.df_wlc['mode']])
+```  
+
 
 #### Matplotlib plus Pandas scatterplot  
 
