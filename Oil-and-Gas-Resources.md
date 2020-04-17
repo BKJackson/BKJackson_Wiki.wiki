@@ -14,3 +14,4 @@
 
 ## Cementing  
 [Key Well Design Parameters for Successful Cementing](https://www.linkedin.com/pulse/key-well-design-parameters-successful-cementing-godwin-nwafor-p-eng)  
+[Cement and Cementing: An Old Technique With a Future?](https://www.spe.org/dl/docs/2009/Piot.pdf)  
