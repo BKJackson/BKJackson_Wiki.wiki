@@ -14,6 +14,7 @@
 * [Reinforcement Learning](https://github.com/BKJackson/BKJackson_Wiki/wiki/Reinforcement-Learning)  
 * [Classification Methods](https://github.com/BKJackson/BKJackson_Wiki/wiki/Classification-Methods)  
 * [Evolutionary Algorithms](https://github.com/BKJackson/BKJackson_Wiki/wiki/Evolutionary-Algorithms)  
+* [Physics Informed Machine Learning](https://github.com/BKJackson/BKJackson_Wiki/wiki/Physics-Informed-Machine-Learning)  
 
 
 ## AutoML  
