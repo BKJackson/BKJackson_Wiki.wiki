@@ -97,5 +97,6 @@ ax.hlines(AT.df_wlc['TVD'], 0, 1,  colors=rgba[AT.df_wlc['mode']])
 [VPython Home](https://www.glowscript.org/docs/VPythonDocs/index.html) - VPython makes it unusually easy to write programs that generate navigable real-time 3D animations. It is based on the Python programming language which is widely used in introductory programming courses thanks to its clean design, and it is also widely used in science and business.  
 
 #### Articles   
+[Coloring a Visualization](https://medium.com/nightingale/colorizing-a-visualization-a02cbc5f91fc) -  Using Harmony and the Albers App to achieve color harmony in your data visualizations, Apr 2, 2020  
 [(Way more than) 10 Plotting Libraries](http://www.xavierdupre.fr/app/jupytalk/helpsphinx/notebooks/10_plotting_libraries) Xavier Dupre. Includes python notebook, matplotlib, network maps/plots, ete3 for trees, reportlab for PDF, ggplot, missingno for missing values, bokeh for interactivity, plotly, mpdl3, Azure ML studio, how to wrap a javascript library.  
 [Creative tips and tricks for Matplotlib with examples] (http://www.labri.fr/perso/nrougier/teaching/matplotlib/matplotlib.html) By N. Rougier.  
