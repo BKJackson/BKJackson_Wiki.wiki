@@ -17,9 +17,9 @@
 * [Physics Informed Machine Learning](https://github.com/BKJackson/BKJackson_Wiki/wiki/Physics-Informed-Machine-Learning)  
 
 
-## AutoML  
+## AutoML and Pipelines    
 [Introduction to Automated Machine Learning](http://donsoft.io/intro-to-ml/automated#/) - Slides by Donald Whyte (Dec. 2016), [Github](https://github.com/DonaldWhyte/intro-to-ml)  
-
+[Simple Machine Learning Pipeline](https://towardsdatascience.com/simple-machine-learning-pipeline-770eb3f08a2d) - Bringing together all essential parts to build a simple, but powerful Machine Learning pipeline. This will cover Keras/TensorFlow model training, testing, auto re-training, and REST API   
 
 #### Misc Machine Learning Links
 [Classifier calibration](http://fastml.com/classifier-calibration-with-platts-scaling-and-isotonic-regression/)  Useful when a classifier outputs probabilities.  
