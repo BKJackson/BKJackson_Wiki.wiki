@@ -8,6 +8,7 @@
 [C++ Tutorial](http://www.cprogramming.com/tutorial/c++-tutorial.html)  
 [C++ and Java Syntax Cheatsheet](http://www.cprogramming.com/tutorial/java/syntax-differences-java-c++.html)
 [Learn C++ in Y Minutes](https://learnxinyminutes.com/docs/c++/) - where x = C++   
+[C++ Quick Guide](https://www.tutorialspoint.com/cplusplus/cpp_quick_guide.htm) - Tutorials Point  
 
 #### IDEs
 [Apple XCode for C and C++](http://www.cprogramming.com/xcode.html)  
