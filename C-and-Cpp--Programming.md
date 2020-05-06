@@ -10,8 +10,11 @@
 [Learn C++ in Y Minutes](https://learnxinyminutes.com/docs/c++/) - where x = C++   
 [C++ Quick Guide](https://www.tutorialspoint.com/cplusplus/cpp_quick_guide.htm) - Tutorials Point  
 
-#### IDEs
-[Apple XCode for C and C++](http://www.cprogramming.com/xcode.html)  
+#### C/C++ on Mac OSX with XCode  
+[Mac Xcode and C++ — Beginning](https://medium.com/@VIRAL/mac-xcode-and-c-beginning-1a52f43830c0) - Xcode works great for c and c++, July 27, 2017    
+[Apple XCode for C and C++](http://www.cprogramming.com/xcode.html) 
+
+#### IDEs  
 [Sublime Text](https://www.sublimetext.com) Has an indefinite trial mode.  
 
 #### MIT Two-part Course
