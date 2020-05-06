@@ -5,7 +5,7 @@
 
 #### C++ Tutorials
 [C++ Primer](https://github.com/pezy/CppPrimer) On Github.  
-[C++ Tutorial](http://www.cprogramming.com/tutorial/c++-tutorial.html)  
+[C++ Tutorial](http://www.cprogramming.com/tutorial/c++-tutorial.html) - CProgramming.com     
 [C++ and Java Syntax Cheatsheet](http://www.cprogramming.com/tutorial/java/syntax-differences-java-c++.html)
 [Learn C++ in Y Minutes](https://learnxinyminutes.com/docs/c++/) - where x = C++   
 [C++ Quick Guide](https://www.tutorialspoint.com/cplusplus/cpp_quick_guide.htm) - Tutorials Point  
