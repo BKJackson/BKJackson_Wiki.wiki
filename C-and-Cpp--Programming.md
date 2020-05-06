@@ -11,7 +11,7 @@
 [C++ Quick Guide](https://www.tutorialspoint.com/cplusplus/cpp_quick_guide.htm) - Tutorials Point  
 
 #### C/C++ on Mac OSX with XCode  
-[Mac Xcode and C++ — Beginning](https://medium.com/@VIRAL/mac-xcode-and-c-beginning-1a52f43830c0) - Xcode works great for c and c++, July 27, 2017    
+[Mac Xcode and C++ — Beginning](https://medium.com/@VIRAL/mac-xcode-and-c-beginning-1a52f43830c0) - XCode works great for C and C++, July 27, 2017    
 [Apple XCode for C and C++](http://www.cprogramming.com/xcode.html) 
 
 #### IDEs  
