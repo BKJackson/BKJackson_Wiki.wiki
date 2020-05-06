@@ -1,3 +1,11 @@
+
+### ML Pipeline Orchestration  
+What does Orchestration mean?   
+- Managing dependencies among tasks  
+- Scheduling workflows  
+- Monitoring their execution  
+[Airflow](https://towardsdatascience.com/scale-your-data-pipelines-with-airflow-and-kubernetes-4d34b0af045) - Your new ML pipeline orchestration workflow management platform  
+
 ### Sklearn pipelines  
 [Managing Machine Learning Workflows with Scikit-learn Pipelines Part 1: A Gentle Introduction](https://www.kdnuggets.com/2017/12/managing-machine-learning-workflows-scikit-learn-pipelines-part-1.html) - KDnuggets  
 [A Deep Dive Into Sklearn Pipelines](https://www.kaggle.com/baghern/a-deep-dive-into-sklearn-pipelines) - Kaggle  
