@@ -1,6 +1,6 @@
 ### Kubernetes for Machine Learning   
 [Bringing Machine Learning models into production without effort at Dailymotion](https://medium.com/dailymotion/bring-machine-learning-models-faster-to-production-with-airflow-and-kubernetes-e9d47ca3bee5) - How we manage to schedule Machine Learning pipelines seamlessly with Airflow and Kubernetes using KubernetesPodOperator, Nov. 21, 2019  
-
+[Scale Your Data Pipelines with Airflow and Kubernetes](https://towardsdatascience.com/scale-your-data-pipelines-with-airflow-and-kubernetes-4d34b0af045) - The perfect Kubernetes and Airflow setup, Mar 16, 2020      
 
 #### Tutorials Articles  
 [What is Kubernetes? Container orchestration explained](https://www.infoworld.com/article/3268073/kubernetes/what-is-kubernetes-container-orchestration-explained.html) - How the Kubernetes open source project from Google makes containerized applications astonishingly easy to deploy, scale, and manage (Apr. 4, 2018)   
