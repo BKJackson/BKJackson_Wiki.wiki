@@ -6,3 +6,4 @@
 
 [Pipenv: Python Dev Workflow for Humans](https://pipenv-fork.readthedocs.io/en/latest/)    
 
+[Pipenv & Virtual Environments](https://docs.python-guide.org/dev/virtualenvs/) - The Hitchhiker's Guide to Python  
