@@ -22,7 +22,7 @@ heroku open
 ```  
 Your app will open in a new browser, or you can click on the URL provided. That is it, you can share this URL with anyone, and they will access your application from anywhere.  
 
-[Deploying Panel (Holoviz) dashboards using Heroku Container Registry](https://towardsdatascience.com/deploying-panel-holoviz-dashboards-using-heroku-container-registry-5221eb0538ba) - This post aims to provide a brief guide for deploying Panel apps using Heroku.    
+[Deploying Panel (Holoviz) dashboards using Heroku Container Registry](https://towardsdatascience.com/deploying-panel-holoviz-dashboards-using-heroku-container-registry-5221eb0538ba) - This post aims to provide a brief guide for deploying Panel apps using Heroku. Apr 29, 2020      
 
 ### wxPython cross-platform GUI toolkit for Python  
 [wxPython](https://wxpython.org) - Project homepage   
