@@ -2,6 +2,10 @@
 * See also [ML Pipelines & Stacks](https://github.com/BKJackson/BKJackson_Wiki/wiki/Machine-Learning-Pipelines-And-Stacks) page.  
 
 
+#### Postgres  
+[Postgress default settings for Mac OSX](https://postgresapp.com)  
+
+
 [Everything a Data Scientist Should Know About Data Management](https://towardsdatascience.com/everything-a-data-scientist-should-know-about-data-management-6877788c6a42)  
 
 #### Apache Spark
