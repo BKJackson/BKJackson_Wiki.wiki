@@ -1,5 +1,5 @@
 
-## Heroku  
+### Heroku  
 [Heroku Getting Started with Python](https://devcenter.heroku.com/articles/getting-started-with-python#set-up)      
 
 [How to Deploy your data science Projects as web apps easily with Python](https://towardsdatascience.com/how-to-deploy-your-data-science-as-web-apps-easily-with-python-955dd462a9b5) - Tutorial + deploying in Heroku — Streamlit revolutionizes and makes deploying web apps more accessible, Dec 15, 2019   
@@ -22,13 +22,13 @@ Your app will open in a new browser, or you can click on the URL provided. That 
 
 
 
-## wxPython cross-platform GUI toolkit for Python  
+### wxPython cross-platform GUI toolkit for Python  
 [wxPython](https://wxpython.org) - Project homepage   
 
-## Pygame  
+### Pygame  
 [Pygame Getting Started](https://www.pygame.org/wiki/GettingStarted) - a wrapper module for Python. It is a set of python functions and classes dedicated to writing video games mainly.  
 
-#### General Articles, Tutorials
+### General Articles, Tutorials
 [Codementor Python Tutorials](https://www.codementor.io/python/tutorial)  
 [Google Github - Web Fundamentals](https://github.com/google/WebFundamentals) "Web Fundamentals is a technical documentation center for multi-device web development. Our goal is to build a resource for modern web developers that’s as curated and thorough as developer.android.com or iOS Dev Center."    
 [Options for Building Python Web Apps](http://www.opendatascience.com/blog/options-for-building-python-web-apps/) Django and Flask are the most popular options. (4/21/2016)   
@@ -37,23 +37,23 @@ Your app will open in a new browser, or you can click on the URL provided. That 
 [Building Data Products with Python: Using Machine Learning to Provide Recommendations](https://www.codementor.io/python/tutorial/build-data-products-django-machine-learning-clustering-user-preferences)     
 [Python Apps by Kat Matfield](http://www.katmatfield.com/making/) Gender Decoder, Shelvd, Pocket Accountant, Iteration Metadata, Cocktail Compendium.    
 
-#### Longer Resources, Books
+### Longer Resources, Books
 [Full Stack Python](http://www.fullstackpython.com/table-of-contents.html)  
 
 
-#### Python, Databases, & APIs
+### Python, Databases, & APIs
 [Marshmallow (Github)](https://github.com/marshmallow-code) Python object serialization and deserialization, lightweight and fluffy. Includes JSON API formatting, SQLAlchemy integration, API creation with Flask+marshmallow. 
 
 [Building a database driven RESTFUL JSON API in Python 3 with Flask Flask-Restful and SQLAlchemy](http://techarena51.com/index.php/buidling-a-database-driven-restful-json-api-in-python-3-with-flask-flask-restful-and-sqlalchemy/)    
 
 [Tutorial Series: How to use Elasticsearch with Python and Django](https://qbox.io/blog/series/elasticsearch-python-django-series)  
 
-#### Web Scraping
+### Web Scraping
 [PyQuery](https://pythonhosted.org/pyquery/api.html) Make jquery queries on xml documents with python.  
 [Selenium](http://selenium-python.readthedocs.io)  
 [Scraping Web Pages With jQuery, Node.js and Jsdom](http://liamkaufman.com/blog/2012/03/08/scraping-web-pages-with-jquery-nodejs-and-jsdom/)  
 
-#### Django Tutorials
+### Django Tutorials
 [Official Django Tutorial](https://docs.djangoproject.com/en/1.9/intro/tutorial01/)  
 [Hello Web App](https://hellowebapp.com)  
 [Django Carrots](https://github.com/ggcarrots/django-carrots) On github  
