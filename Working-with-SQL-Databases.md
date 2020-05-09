@@ -1,3 +1,7 @@
+### Postgres databases  
+[Becoming the Full Stack Data Scientist: Setting up and Connecting to a Postgres Database](https://towardsdatascience.com/becoming-the-full-stack-data-scientist-part-1-e0d933280b) - Dec. 3, 2019    
+
+
 #### pyodbc  
 [Connecting to SQL Server from Mac OSX](https://github.com/mkleehammer/pyodbc/wiki/Connecting-to-SQL-Server-from-Mac-OSX)  
 
