@@ -5,6 +5,21 @@
 ## Streamlit  
 [How to Deploy your data science Projects as web apps easily with Python](https://towardsdatascience.com/how-to-deploy-your-data-science-as-web-apps-easily-with-python-955dd462a9b5) - Tutorial + deploying in Heroku — Streamlit revolutionises and makes deploying web apps more accessible, Dec 15, 2019      
 
+First, make sure you sign up in Heroku. Then, we need to create four files to deploy our app in the cloud: Procfile, config file, requirements and runtime. Now we need to push these new files to our Github repository.
+```
+git add *
+git commit -m “deploying files”
+git push
+
+heroku login
+
+heroku create streamlit-medium
+
+git push heroku master
+
+heroku open
+```  
+Your app will open in a new browser, or you can click on the URL provided. That is it, you can share this URL with anyone, and they will access your application from anywhere.  
 
 ## wxPython cross-platform GUI toolkit for Python  
 [wxPython](https://wxpython.org) - Project homepage   
