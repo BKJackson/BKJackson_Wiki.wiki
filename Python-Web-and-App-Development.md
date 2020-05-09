@@ -1,4 +1,7 @@
 
+## Heroku  
+[Heroku Getting Started with Python](https://devcenter.heroku.com/articles/getting-started-with-python#set-up)     
+
 ## Streamlit  
 [How to Deploy your data science Projects as web apps easily with Python](https://towardsdatascience.com/how-to-deploy-your-data-science-as-web-apps-easily-with-python-955dd462a9b5) - Tutorial + deploying in Heroku — Streamlit revolutionises and makes deploying web apps more accessible, Dec 15, 2019      
 
