@@ -37,6 +37,8 @@
 
     pip install -r requirements.txt  
 
+### Pipenv  
+[Virtual Environments for Data Science: Running Python and Jupyter with Pipenv](https://towardsdatascience.com/virtual-environments-for-data-science-running-python-and-jupyter-with-pipenv-c6cb6c44a405#f91f-d040f09f69cf) - Setting up a virtual environment for Python, Feb 12, 2020   
 
 
 #### Doing stuff with conda
