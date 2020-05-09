@@ -6,4 +6,11 @@
 
 [Pipenv: Python Dev Workflow for Humans](https://pipenv-fork.readthedocs.io/en/latest/)    
 
-[Pipenv & Virtual Environments](https://docs.python-guide.org/dev/virtualenvs/) - The Hitchhiker's Guide to Python  
+[Pipenv & Virtual Environments](https://docs.python-guide.org/dev/virtualenvs/) - The Hitchhiker's Guide to Python    
+Pipenv then locates the Pipfiles, creates a new virtual environment, and installs the necessary packages.
+Pipenv is great because.  
+* Virtual environments can easily be reconstructed from a Pipfile  
+* Virtual environments easily deploy to a server  
+* Pipenv makes hygienic package and environment management easy  
+* Properly managed environments make it easy for collaborators to interact with and run your code  
+  
