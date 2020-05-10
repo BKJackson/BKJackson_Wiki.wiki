@@ -3,6 +3,7 @@
 [Heroku Getting Started with Python](https://devcenter.heroku.com/articles/getting-started-with-python#set-up)      
 [Pipenv to Heroku: Easy App Deployment](https://towardsdatascience.com/pipenv-to-heroku-easy-app-deployment-1c60b0e50996) - A guide to using Pipenv to deploy an application from GitHub to Heroku, Apr 13, 2020   
 Note: Heroku looks for a requirements.txt file first then installs dependencies from Pipenv’s Pipfile.lock.  
+[How to Deploy a Telegram Bot using Heroku for FREE](https://towardsdatascience.com/how-to-deploy-a-telegram-bot-using-heroku-for-free-9436f89575d2) - May 4, 2020       
 
 [How to Deploy your data science Projects as web apps easily with Python](https://towardsdatascience.com/how-to-deploy-your-data-science-as-web-apps-easily-with-python-955dd462a9b5) - Tutorial + deploying in Heroku — Streamlit revolutionizes and makes deploying web apps more accessible, Dec 15, 2019   
 
