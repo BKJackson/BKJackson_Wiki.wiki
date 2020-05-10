@@ -6,6 +6,7 @@ Note: Heroku looks for a requirements.txt file first then installs dependencies 
 [How to Deploy a Telegram Bot using Heroku for FREE](https://towardsdatascience.com/how-to-deploy-a-telegram-bot-using-heroku-for-free-9436f89575d2) - May 4, 2020   
 [Heroku Scheduler add-on](https://elements.heroku.com/addons/scheduler) - Run scheduled tasks every 10 minutes, every hour, or every day.   
 [Finding a grocery delivery slot, the smart way](https://towardsdatascience.com/finding-a-grocery-delivery-slot-the-smart-way-f4f0800c4afe) - Using Python, Heroku and Twilio to scrape data from a grocery website’s API and get a text notification when slots become available, Apr 28, 2020      
+[Set up a Postgres Database using Heroku](https://towardsdatascience.com/becoming-the-full-stack-data-scientist-part-1-e0d933280b) - Dec 3, 2019  
 
 [How to Deploy your data science Projects as web apps easily with Python](https://towardsdatascience.com/how-to-deploy-your-data-science-as-web-apps-easily-with-python-955dd462a9b5) - Tutorial + deploying in Heroku — Streamlit revolutionizes and makes deploying web apps more accessible, Dec 15, 2019   
 
