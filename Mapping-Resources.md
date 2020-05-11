@@ -2,6 +2,7 @@
 From [this](http://www.slideshare.net/rajrsingh/geo-no-sql-42484582) talk.   
 
 ### Folium 
+[Spatial Visualizations and Analysis in Python with Folium](https://towardsdatascience.com/data-101s-spatial-visualizations-and-analysis-in-python-with-folium-39730da2adf) - Nov 19, 2018  
 [Visualizing Geospatial Data in Python Using Folium](https://alysivji.github.io/getting-started-with-folium.html) - March 1, 2017  
 
 ### JavaScript & JSON Mapping Tools
