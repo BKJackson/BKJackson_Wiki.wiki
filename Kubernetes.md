@@ -7,6 +7,11 @@
 [What is Kubernetes? Container orchestration explained](https://www.infoworld.com/article/3268073/kubernetes/what-is-kubernetes-container-orchestration-explained.html) - How the Kubernetes open source project from Google makes containerized applications astonishingly easy to deploy, scale, and manage (Apr. 4, 2018)   
 [Kubeflow pipelines](https://github.com/kubeflow/pipelines) - Kubeflow is a machine learning (ML) toolkit that is dedicated to making deployments of ML workflows on Kubernetes simple, portable, and scalable.    
 [How to create and deploy a Kubeflow Machine Learning Pipeline (Part 1)](https://towardsdatascience.com/how-to-create-and-deploy-a-kubeflow-machine-learning-pipeline-part-1-efea7a4b650f)   
+[Cloud Foundry and Kubernetes](http://tutorials.cloudfoundry.org/cf-and-k8s/?utm_source=twitter&utm_medium=paid-social) -  In this guide we’ll explore how Cloud Foundry and Kubernetes work together, how they relate to each other, help you decide which workloads to run on which technology, and answer the following questions:  
+* How are Cloud Foundry and Kubernetes different?  
+* What features do Cloud Foundry and Kubernetes have in common?  
+* How are Cloud Foundry and Kubernetes used together?  
+* In which scenarios would I use Cloud Foundry and Kubernetes?  
 
 #### Kubernetes Patterns  
 [The Cron Job Pattern](https://www.magalix.com/blog/kubernetes-patterns-the-cron-job-pattern)  
