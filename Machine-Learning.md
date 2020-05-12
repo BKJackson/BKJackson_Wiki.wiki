@@ -61,6 +61,7 @@ theta_LS = fmin(least_squares, theta_guess, args=(x, y))
 
 
 #### Scikit-Learn  
+[5-Minute Rundown of Model Development with Scikit-learn](https://towardsdatascience.com/5-minute-rundown-of-scikit-learn-for-complete-beginners-c7dc06a5ca17) - Apr 19, 2020  
 [Random Forests in Python](http://blog.yhat.com/posts/python-random-forest.html) Yhat   
 [Python/Sklearn Framework for Approaching (Almost) Any Machine Learning Problem](http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/) A. Thakur, 7/21/2016     
 [Scikit-learn Probability Calibration](http://scikit-learn.org/stable/modules/calibration.html)  
