@@ -23,5 +23,6 @@
 [Reinforcement Learning: An Introduction](http://incompleteideas.net/book/bookdraft2017nov5.pdf - Sutton and Barto, 2017 draft  
 [Gaussian Processes for Machine Learning](http://www.gaussianprocess.org/gpml/chapters/RW.pdf) - Rasmussen and Williams, 2006    
 [Convex Optimization](https://web.stanford.edu/~boyd/cvxbook/) - Boyd and Vandenberghe  
-
+[Pattern Recognition and Machine Learning](http://users.isr.ist.utl.pt/~wurmd/Livros/school/Bishop%20-%20Pattern%20Recognition%20And%20Machine%20Learning%20-%20Springer%20%202006.pdf) - C. Bishop, pdf  
+[Fundamentals of Control Theory](https://engineeringmedia.com) - get pdf  
 
