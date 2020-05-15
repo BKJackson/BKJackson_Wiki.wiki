@@ -17,3 +17,8 @@
 
 ## Basins  
 [Fundamentals of Basin and Petroleum Systems Modeling](www.fanarco.net) - Hantschel and Kauerauf, 2009    
+
+## Machine Learning  
+[Reinforcement Learning: An Introduction](http://incompleteideas.net/book/bookdraft2017nov5.pdf - Sutton and Barto, 2017 draft  
+[Gaussian Processes for Machine Learning](http://www.gaussianprocess.org/gpml/chapters/RW.pdf) - Rasmussen and Williams, 2006    
+
