@@ -7,5 +7,13 @@
 [Python for Computational Science and Engineering](https://github.com/fangohr/introduction-to-python-for-computational-science-and-engineering/blob/master/Readme.md) - Hans Fangohr, 2003-2020        
   
 
+## Signal Processing   
+[Think DSP: Digital Signal Processing in Python](https://github.com/AllenDowney/ThinkDSP) - Downey book and github  
+[Scientist and Engineer's Guide to Digital Signal Processing](https://doc.lagout.org/science/0_Computer%20Science/9_Others/1_Digital%20Signal%20Processing/The%20Scientist%20and%20Engineer%27s%20Guide%20to%20DSP.pdf) - Steven W. Smith, 1999   
+[Discrete-Time Signal Processing]() - Oppenheim et al., 1998  
+[Signal Processing for Communications]() - Prandoni and Vetterli, 2008  
+
+
+
 ## Basins  
 [Fundamentals of Basin and Petroleum Systems Modeling](www.fanarco.net) - Hantschel and Kauerauf, 2009    
