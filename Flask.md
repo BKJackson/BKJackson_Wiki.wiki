@@ -17,7 +17,7 @@ Subpages:
 [Deploy a machine learning model with Flask](https://blog.hyperiondev.com/index.php/2018/02/01/deploy-machine-learning-model-flask-api/) - Feb 1, 2018     
 
 
-## Flask HTTPS and Certificates  
+## Flask HTTPS and SSL Certificates  
 [Running Your Flask Application Over HTTPS](https://blog.miguelgrinberg.com/post/running-your-flask-application-over-https) - In this article I'm going to present several options for adding encryption to a Flask application, going from an extremely simple one that you can implement in just five seconds, to a robust solution that should give you an A+ rating like my site gets from this exhaustive SSL analysis service.  
 
 ## Flask REST  
