@@ -33,3 +33,5 @@
 17. [Unix and Linux](https://github.com/BKJackson/BKJackson_Wiki/wiki/Unix-and-Links-Tools)   
 
 18. [Dask]()    
+
+19. [Management]()  
