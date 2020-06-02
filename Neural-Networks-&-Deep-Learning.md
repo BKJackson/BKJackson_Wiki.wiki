@@ -84,6 +84,7 @@ Touch [Math Functions](https://github.com/torch/torch7/blob/master/doc/maths.md)
 [Keras docs](http://keras.io) Official docs.   
 [Deep Learning and Keras with François Chollet](http://softwareengineeringdaily.com/2016/01/29/deep-learning-and-keras-with-francois-chollet/) Article and podcast.   
 [Deep Learning with Keras EuroScipy 2016](https://github.com/BKJackson/deep-learning-keras-euroscipy2016) From Lerio Maggio.     
+[Introduction to Deep Learning with Keras](https://towardsdatascience.com/introduction-to-deep-learning-with-keras-17c09e4f0eb2) - How to use the Keras Deep Learning library, Jan 9, 2019  
 
 #### Theano: Python library for fast multidimensional array math     
 [Theano docs](http://deeplearning.net/software/theano/index.html)  
