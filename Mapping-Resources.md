@@ -87,6 +87,9 @@ Note: PySAL ships with Anaconda and Enthought Canopy.
 [ParaView home (VTK)](http://www.paraview.org) ParaView is an open-source, multi-platform data analysis and visualization application developed to analyze extremely large datasets using distributed memory computing resources.   
 [Volume Rendering with Python and VTK](https://pyscience.wordpress.com/2014/11/16/volume-rendering-with-python-and-vtk/)  Tutorial.  
 
+## Geostatspy  
+[Geostaspy Github](https://github.com/GeostatsGuy/GeostatsPy) - Reimplementation of GSLIB, Spatial Data Analytics and Geostatistics in a Python package.    
+
 ## Geospatial Data Sources  
 [Natural Earth](http://www.naturalearthdata.com) Natural Earth is a public domain map dataset available at 1:10m, 1:50m, and 1:110 million scales.   
 [GeoServer](http://geoserver.org) A community driven, open source server for sharing geospatial data. Designed for interoperability, it publishes data from any major spatial data source using open standards.  
