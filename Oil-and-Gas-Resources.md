@@ -1,4 +1,7 @@
 
+## DLIS Reader for python  
+[DLISio](https://dlisio.readthedocs.io/en/stable/)   
+
 ## Welly  
 [welly](https://github.com/agile-geoscience/welly) - Manage subsurface well data  
 
