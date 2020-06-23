@@ -8,6 +8,7 @@
 
 ### Earth Data Science Courses & Tutorials  
 [EarthDataScience.org](https://www.earthdatascience.org) - Learn to use earth science and other data in R & Python  
+[EarthLab Github repo](https://github.com/earthlab)  
 
 
 #### Software underground  
