@@ -6,6 +6,10 @@
 ### Articles  
 [15 Earth Science and Geoscience Software Packages for Linux](https://www.ubuntupit.com/earth-science-or-geoscience-software-for-linux/)  
 
+### Earth Data Science Courses & Tutorials  
+[EarthDataScience.org](https://www.earthdatascience.org) - Learn to use earth science and other data in R & Python  
+
+
 #### Software underground  
 [Awesome Open Geoscience](https://github.com/softwareunderground/awesome-open-geoscience)- Curated from repositories that make our lives as geoscientists, hackers and data wranglers easier or just more awesome     
 
