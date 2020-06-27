@@ -1,6 +1,6 @@
 ### Kubernetes for Machine Learning   
-[Bringing Machine Learning models into production without effort at Dailymotion](https://medium.com/dailymotion/bring-machine-learning-models-faster-to-production-with-airflow-and-kubernetes-e9d47ca3bee5) - How we manage to schedule Machine Learning pipelines seamlessly with Airflow and Kubernetes using KubernetesPodOperator, Nov. 21, 2019  
-[Scale Your Data Pipelines with Airflow and Kubernetes](https://towardsdatascience.com/scale-your-data-pipelines-with-airflow-and-kubernetes-4d34b0af045) - The perfect Kubernetes and Airflow setup, Mar 16, 2020      
+[Scale Your Data Pipelines with Airflow and Kubernetes](https://towardsdatascience.com/scale-your-data-pipelines-with-airflow-and-kubernetes-4d34b0af045) - The perfect Kubernetes and Airflow setup, Mar 16, 2020   
+[Bringing Machine Learning models into production without effort at Dailymotion](https://medium.com/dailymotion/bring-machine-learning-models-faster-to-production-with-airflow-and-kubernetes-e9d47ca3bee5) - How we manage to schedule Machine Learning pipelines seamlessly with Airflow and Kubernetes using KubernetesPodOperator, Nov. 21, 2019   
 [We’re All Using Airflow Wrong and How to Fix It](https://medium.com/bluecore-engineering/were-all-using-airflow-wrong-and-how-to-fix-it-a56f14cb0753) - Tl;dr: only use Kubernetes Operators, Aug. 3, 2018 
 
 #### Tutorials Articles  
