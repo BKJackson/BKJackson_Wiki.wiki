@@ -108,6 +108,7 @@ df_sql = spark.sql("SELECT * FROM utilization LIMIT 10")
 
 # Select two columns  
 df_sql = spark.sql("SELECT server_id, session_count FROM utilization LIMIT 10"  
+  
 # Select two columns and give them alias names  
 df_sql = spark.sql("SELECT server_id as sid, session_count as sc FROM utilization")
   
