@@ -115,6 +115,11 @@ df_sql = spark.sql("SELECT server_id as sid, session_count as sc FROM utilizatio
 # Select all where server_id = 120  
 df_sql = spark.sql("SELECT * FROM utilization WHERE server_id = 120")
 
+# Writing longer SQL statements 
+df_sql = spark.sql("SELECT server_id, session_count \
+                   FROM utilization \
+                   WHERE session_count > 70 AND server_id = 120 \
+                   ORDER BY session_count DESC"
 df_sql.show()
 ```  
 
