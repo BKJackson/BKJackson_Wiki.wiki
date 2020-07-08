@@ -127,6 +127,12 @@ df_count = spark.sql("SELECT DISTINCT server_id FROM utilization ORDER BY server
 # Get count of number of rows in the table    
 df_count = spark.sql("SELECT count(*) FROM utilization")   
 
+# Get count of rows where session_count > 70 and group by server_id  
+df_sql = spark.sql("SELECT server_id, count(*) \
+                    FROM utilization \
+                    WHERE session_count > 70 \
+                    GROUP BY server_id")  
+
 df_sql.show()
 ```  
 
