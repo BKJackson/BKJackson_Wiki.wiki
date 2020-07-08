@@ -41,3 +41,10 @@ Output:
 +---------------+-------------------+-----------+---------+-------------+
 only showing top 3 rows  
 ```
+
+#### Sort dataframe by column  
+```
+df2_sort = df2_sample.sort('event_datetime')  
+```
+  
+
