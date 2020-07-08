@@ -10,8 +10,31 @@ data_path = '/MyPath/data'
 file_path = os.path.join(data_path, 'location_temp.csv')
 df1 = spark.read.format("csv").option("header", "true").load(file_path)
 ```
+
 #### Reading JSON files  
 ```
 json_df2_path = data_path + "/utilization.json"
 df2 = spark.read.format("json").load(json_df2_path)  
 ```
+
+#### Display dataframe data  
+```
+df2.head(3)   
+```
+[Row(cpu_utilization=0.57, event_datetime='03/05/2019 08:06:14', free_memory=0.51, server_id=100, session_count=47),
+ Row(cpu_utilization=0.47, event_datetime='03/05/2019 08:11:14', free_memory=0.62, server_id=100, session_count=43),
+ Row(cpu_utilization=0.56, event_datetime='03/05/2019 08:16:14', free_memory=0.57, server_id=100, session_count=62)]
+
+#### Display dataframe data as a table  
+````
+df2.show(3)
+````
++---------------+-------------------+-----------+---------+-------------+
+|cpu_utilization|     event_datetime|free_memory|server_id|session_count|
++---------------+-------------------+-----------+---------+-------------+
+|           0.57|03/05/2019 08:06:14|       0.51|      100|           47|
+|           0.47|03/05/2019 08:11:14|       0.62|      100|           43|
+|           0.56|03/05/2019 08:16:14|       0.57|      100|           62|
++---------------+-------------------+-----------+---------+-------------+
+only showing top 3 rows  
+
