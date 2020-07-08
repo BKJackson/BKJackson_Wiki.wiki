@@ -97,3 +97,13 @@ df1.write.csv('df1.csv')
 ```
 df1.write.json('df1.json')  
 ```
+
+#### Run SQL queries on dataframe  
+Start by giving the table a name "utilization":  
+```
+df.createOrReplaceTempView("utilization")
+
+df_sql = spark.sql("SELECT * FROM utilization LIMIT 10")
+df_sql.show()
+```
+
