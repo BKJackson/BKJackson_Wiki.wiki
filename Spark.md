@@ -66,3 +66,7 @@ Output:
 
 ```  
 
+#### Get number of rows  
+```
+df2.count()  
+```
