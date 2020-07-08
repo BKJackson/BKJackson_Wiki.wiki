@@ -42,11 +42,23 @@ Output:
 only showing top 3 rows  
 ```  
 
+#### Print schema  
+```
+df.printSchema()
+
+Output:
+root
+ |-- cpu_utilization: double (nullable = true)
+ |-- event_datetime: string (nullable = true)
+ |-- free_memory: double (nullable = true)
+ |-- server_id: long (nullable = true)
+ |-- session_count: long (nullable = true)  
+```
+
 #### Sort dataframe by column  
 ```
 df2_sort = df2_sample.sort('event_datetime')  
 ```  
-  
 
 #### Show summary statistics  
 ```
