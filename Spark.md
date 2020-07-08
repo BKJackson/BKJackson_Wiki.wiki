@@ -75,3 +75,8 @@ df2.count()
 ```
 df1.groupby('location_id').agg({'temp_celcius': 'mean'}).show()  
 ```  
+
+#### Save dataframe to csv  
+```
+df1.write.csv('df1.csv')  
+```
