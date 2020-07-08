@@ -134,6 +134,13 @@ df_sql = spark.sql("SELECT server_id, count(*) \
                     GROUP BY server_id" \
                     ORDER BY count(*) DESC"))  
 
+# Create some summary statistics and round the output to 2 decimal places  
+df_sql = spark.sql("SELECT server_id, min(session_count), round(avg(session_count),2), max(session_count) \
+                    FROM utilization \
+                    WHERE session_count > 70 \
+                    GROUP BY server_id \
+                    ORDER BY count(*) DESC")  
+
 df_sql.show()
 ```  
 
