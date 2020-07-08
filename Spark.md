@@ -69,4 +69,9 @@ Output:
 #### Get number of rows  
 ```
 df2.count()  
+```  
+
+#### Group by one column and calculate mean of another column  
 ```
+df1.groupby('location_id').agg({'temp_celcius': 'mean'}).show()  
+```  
