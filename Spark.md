@@ -80,3 +80,8 @@ df1.groupby('location_id').agg({'temp_celcius': 'mean'}).show()
 ```
 df1.write.csv('df1.csv')  
 ```
+
+#### Save dataframe to json  
+```
+df1.write.json('df1.json')  
+```
