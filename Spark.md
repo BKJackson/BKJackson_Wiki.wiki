@@ -120,6 +120,10 @@ df_sql = spark.sql("SELECT server_id, session_count \
                    FROM utilization \
                    WHERE session_count > 70 AND server_id = 120 \
                    ORDER BY session_count DESC"
+
+# Select unique server_id values with DISTINCT  
+df_count = spark.sql("SELECT DISTINCT server_id FROM utilization ORDER BY server_id"  
+
 df_sql.show()
 ```  
 
