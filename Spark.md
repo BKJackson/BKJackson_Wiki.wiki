@@ -124,6 +124,9 @@ df_sql = spark.sql("SELECT server_id, session_count \
 # Select unique server_id values with DISTINCT  
 df_count = spark.sql("SELECT DISTINCT server_id FROM utilization ORDER BY server_id"  
 
+# Get count of number of rows in the table    
+df_count = spark.sql("SELECT count(*) FROM utilization")   
+
 df_sql.show()
 ```  
 
