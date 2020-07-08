@@ -104,15 +104,16 @@ Start by giving the table a name "utilization":
 df.createOrReplaceTempView("utilization")
 
 # Select all columns
-df_sql = spark.sql("SELECT * FROM utilization LIMIT 10")
-df_sql.show()
+df_sql = spark.sql("SELECT * FROM utilization LIMIT 10")  
 
 # Select two columns  
-df_sql = spark.sql("SELECT server_id, session_count FROM utilization LIMIT 10")
-df_sql.show()
-
+df_sql = spark.sql("SELECT server_id, session_count FROM utilization LIMIT 10"  
 # Select two columns and give them alias names  
 df_sql = spark.sql("SELECT server_id as sid, session_count as sc FROM utilization")
+  
+# Select all where server_id = 120  
+df_sql = spark.sql("SELECT * FROM utilization WHERE server_id = 120")
+
 df_sql.show()
 ```  
 
