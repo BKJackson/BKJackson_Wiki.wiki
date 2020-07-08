@@ -25,10 +25,10 @@ Output:
 [Row(cpu_utilization=0.57, event_datetime='03/05/2019 08:06:14', free_memory=0.51, server_id=100, session_count=47),
  Row(cpu_utilization=0.47, event_datetime='03/05/2019 08:11:14', free_memory=0.62, server_id=100, session_count=43),
  Row(cpu_utilization=0.56, event_datetime='03/05/2019 08:16:14', free_memory=0.57, server_id=100, session_count=62)]
-```
+```  
 
 #### Display dataframe data as a table  
-````
+```  
 df2.show(3)
 
 Output:
@@ -40,11 +40,11 @@ Output:
 |           0.56|03/05/2019 08:16:14|       0.57|      100|           62|
 +---------------+-------------------+-----------+---------+-------------+
 only showing top 3 rows  
-```
+```  
 
 #### Sort dataframe by column  
 ```
 df2_sort = df2_sample.sort('event_datetime')  
-```
+```  
   
 
