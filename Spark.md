@@ -86,6 +86,16 @@ Output:
 
 ```  
 
+#### Calculate correlation between columns  
+```
+df_util.stat.corr('free_memory', 'cpu_utilization')  
+```
+
+#### Calculate item frequency  
+```
+df_util.stat.freqItems(('server_id','session_count')).show()  
+```
+
 #### Get number of rows  
 ```
 df2.count()  
