@@ -141,6 +141,12 @@ df_sql = spark.sql("SELECT server_id, min(session_count), round(avg(session_coun
                     GROUP BY server_id \
                     ORDER BY count(*) DESC")  
 
+# Join two tables by server_id   
+df_join = spark.sql("SELECT u.server_id, sn.server_name, u.session_count \
+                     FROM utilization u \
+                     INNER JOIN server_name sn \
+                     ON sn.server_id = u.server_id")  
+
 df_sql.show()
 ```  
 
