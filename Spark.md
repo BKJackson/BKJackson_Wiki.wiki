@@ -106,11 +106,16 @@ df1.write.csv('df1.csv')
 df1.write.json('df1.json')  
 ```
 
+### Working with null values  
 #### Add an empty column full of "null" strings  
 ```
 df_na = df.withColumn('na_col', lit(None).cast(StringType()))  
 ```
 
+#### Drop rows with null values  
+```
+df2.na.drop()  
+```
 
 #### Run SQL queries on dataframe  
 Start by giving the table a name "utilization":  
