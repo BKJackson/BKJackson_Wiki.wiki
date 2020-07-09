@@ -55,6 +55,14 @@ root
  |-- session_count: long (nullable = true)  
 ```
 
+#### Create dataframe manually 
+```
+df_dup = sc.parallelize([Row(server_name='101 Server', cpu_utilization=85, session_count=80), \
+                             Row(server_name='101 Server', cpu_utilization=80, session_count=90),
+                             Row(server_name='102 Server', cpu_utilization=85, session_count=80),
+                             Row(server_name='102 Server', cpu_utilization=85, session_count=80)]).toDF()  
+```
+
 #### Sort dataframe by column  
 ```
 df2_sort = df2_sample.sort('event_datetime')  
