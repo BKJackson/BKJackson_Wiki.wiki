@@ -179,3 +179,12 @@ df_join = spark.sql("SELECT u.server_id, sn.server_name, u.session_count \
 df_sql.show()
 ```  
 
+#### Alternative way to query and view data  
+```
+sql_window2 = "SELECT event_datetime, server_id, cpu_utilization,  \
+         avg(cpu_utilization) OVER (PARTITION BY server_id) avg_server_util, \
+         cpu_utilization - avg(cpu_utilization) OVER (PARTITION BY server_id) delta_server_util \
+         FROM utilization"  
+
+spark.sql(sql_window2).show()
+```
