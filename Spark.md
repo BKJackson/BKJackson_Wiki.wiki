@@ -188,3 +188,11 @@ sql_window2 = "SELECT event_datetime, server_id, cpu_utilization,  \
 
 spark.sql(sql_window2).show()
 ```
+
+# Spark for Machine Learning and AI  
+
+#### Driver host parameter setting for pyspark.ml  
+```
+spark = SparkSession.builder.config("spark.driver.host","127.0.0.1").config("spark.driver.bindAddress","127.0.0.1").getOrCreate()
+```  
+
