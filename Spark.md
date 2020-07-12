@@ -1,6 +1,7 @@
 ## What is Spark?  
 Spark is a general-purpose distributed data processing engine  
 
+RDD = Resilient Distributed Datasets  
 
 ## Spark SQL   
 
