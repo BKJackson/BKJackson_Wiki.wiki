@@ -1,3 +1,5 @@
+![Spark api](https://github.com/BKJackson/BKJackson_Wiki/blob/master/sparkclusterarch.png)
+
 ## What is Spark?  
 Spark is a general-purpose distributed data processing engine  
 
