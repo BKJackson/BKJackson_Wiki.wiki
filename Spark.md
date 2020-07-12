@@ -1,3 +1,5 @@
+# What is Spark?  
+Spark is a general-purpose distributed data processing engine  
 
 
 # Spark SQL   
@@ -196,3 +198,5 @@ spark.sql(sql_window2).show()
 spark = SparkSession.builder.config("spark.driver.host","127.0.0.1").config("spark.driver.bindAddress","127.0.0.1").getOrCreate()
 ```  
 
+## Articles  
+[A Neanderthal’s Guide to Apache Spark in Python](https://towardsdatascience.com/a-neanderthals-guide-to-apache-spark-in-python-9ef1f156d427) - Tutorial on Getting Started with PySpark for Complete Beginners     
