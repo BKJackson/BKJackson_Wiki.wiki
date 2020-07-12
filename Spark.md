@@ -1,8 +1,8 @@
-# What is Spark?  
+## What is Spark?  
 Spark is a general-purpose distributed data processing engine  
 
 
-# Spark SQL   
+## Spark SQL   
 
 #### Reading CSV files into a Spark dataframe
 ```
