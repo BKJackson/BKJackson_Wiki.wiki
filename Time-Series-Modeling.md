@@ -39,3 +39,7 @@ return d
 [CommPy - Digital Communication with Python](https://github.com/veeresht/CommPy) - Includes turbo decoder      
 [Plotting Trellis Diagrams with CommPy in Python](http://veeresht.info/blog/plotting-trellis-diagrams-commpy.html)  
 [The Viterbi Algorithm - Illustrated!](http://veeresht.info/blog/viterbi-algorithm-illustrated.html)      
+
+
+## Books with code  
+[Forecasting: Principles and Practice](https://otexts.com/fpp2/) - By Rob J Hyndman and George Athanasopoulos, online text with R code  
