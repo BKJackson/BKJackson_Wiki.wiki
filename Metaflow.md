@@ -9,7 +9,10 @@ python 00-helloworld/helloworld.py run
 ```
 
 ### Helloworld example code and run output     
-Notice that each step calls the next step in the flow with self.next().  
+Note: 
+* create a class that calls FlowSpec  
+* each step calls the next step in the flow with self.next() 
+* start and end steps are required    
 
 
 ```
