@@ -13,7 +13,7 @@ Notice that each step calls the next step in the flow with self.next().
 
 
 ```
-# helloworld.py  
+## Code in helloworld.py  
 
 from metaflow import FlowSpec, step
 
@@ -59,7 +59,7 @@ if __name__ == '__main__':
 
 
 
-Output:  
+## Output from $ python 00-helloworld/helloworld.py show:  
 (py37) JSFs-MBP:metaflow-tutorials jacquelinefloyd$ python 00-helloworld/helloworld.py show
 Metaflow 2.0.5 executing HelloFlow for user:jacquelinefloyd
 
@@ -79,4 +79,26 @@ Step hello
 Step end
     This is the 'end' step. All flows must have an 'end' step, which is the
     last step in the flow.
+
+
+## Output from $ python 00-helloworld/helloworld.py run:  
+
+Metaflow 2.0.5 executing HelloFlow for user:jacquelinefloyd
+Validating your flow...
+    The graph looks good!
+Running pylint...
+    Pylint is happy!
+2020-07-20 16:11:30.457 Workflow starting (run-id 1595279490449536):
+2020-07-20 16:11:30.462 [1595279490449536/start/1 (pid 52152)] Task is starting.
+2020-07-20 16:11:30.922 [1595279490449536/start/1 (pid 52152)] HelloFlow is starting.
+2020-07-20 16:11:30.964 [1595279490449536/start/1 (pid 52152)] Task finished successfully.
+2020-07-20 16:11:30.970 [1595279490449536/hello/2 (pid 52158)] Task is starting.
+2020-07-20 16:11:31.424 [1595279490449536/hello/2 (pid 52158)] Metaflow says: Hi!
+2020-07-20 16:11:31.463 [1595279490449536/hello/2 (pid 52158)] Task finished successfully.
+2020-07-20 16:11:31.468 [1595279490449536/end/3 (pid 52163)] Task is starting.
+2020-07-20 16:11:31.929 [1595279490449536/end/3 (pid 52163)] HelloFlow is all done.
+2020-07-20 16:11:31.972 [1595279490449536/end/3 (pid 52163)] Task finished successfully.
+2020-07-20 16:11:31.973 Done!
+
+
 ```
