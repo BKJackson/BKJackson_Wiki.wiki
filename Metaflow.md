@@ -100,3 +100,20 @@ Running pylint...
 2020-07-20 16:11:31.972 [1595279490449536/end/3 (pid 52163)] Task finished successfully.
 2020-07-20 16:11:31.973 Done!  
 ```
+
+### Read in a CSV file with IncludeFile function  
+```
+movie_data = IncludeFile("movie_data",
+                         help="The path to a movie metadata file.",
+                         default=script_path('movies.csv'))
+```
+
+### Function to read in command line parameters at run time  
+```
+genre = Parameter('genre',
+                 help="Filter movies for a particular genre.",
+                 default='Sci-Fi')
+
+```  
+
+
