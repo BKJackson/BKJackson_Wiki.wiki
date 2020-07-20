@@ -1,9 +1,9 @@
-### How to show an app.py file's documentation  
+### Show an app.py file's documentation  
 ```
 python 00-helloworld/helloworld.py show
 ```
 
-### How to run an app       
+### Run an app       
 ```
 python 00-helloworld/helloworld.py run  
 ```
@@ -98,7 +98,5 @@ Running pylint...
 2020-07-20 16:11:31.468 [1595279490449536/end/3 (pid 52163)] Task is starting.
 2020-07-20 16:11:31.929 [1595279490449536/end/3 (pid 52163)] HelloFlow is all done.
 2020-07-20 16:11:31.972 [1595279490449536/end/3 (pid 52163)] Task finished successfully.
-2020-07-20 16:11:31.973 Done!
-
-
+2020-07-20 16:11:31.973 Done!  
 ```
