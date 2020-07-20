@@ -47,6 +47,21 @@ Use the dotenv package, which allows you to easily store these variables in a fi
 View .env with  
 ```print(open(os.path.join(PROJ_ROOT, '.env')).read())```  
 
+#### Convenience function to get the absolute path to a file in a directory from that same file   
+```
+def script_path(filename):
+    """
+    A convenience function to get the absolute path to a file in this
+    tutorial's directory. This allows the tutorial to be launched from any
+    directory.
+
+    """
+    import os
+
+    filepath = os.path.join(os.path.dirname(__file__))
+    return os.path.join(filepath, filename)
+```
+  
 
 #### Accessing Documentation for Python Functions  
 ```
