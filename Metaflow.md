@@ -1,4 +1,12 @@
+### How to show an app.py file's documentation  
+```
+python 00-helloworld/helloworld.py show
+```
 
+### How to run an app       
+```
+python 00-helloworld/helloworld.py run  
+```
 
 #### Helloworld example run   
 ```
