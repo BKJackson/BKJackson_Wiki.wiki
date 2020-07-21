@@ -92,6 +92,14 @@ id = lambda nmodes, t: int((nmodes * t[0]) + t[1])
 $id(nmodes, t)  
 ```
 
+#### Create a sorted list of tuples with sorted() and a lambda function   
+The returned data value is 2nd in a list. That is data[1] = pair[1].   
+```
+genrelist = [(genre, median)\
+              for genre, median\
+              in sorted(data, key=lambda pair: pair[1])])
+```
+
 #### Broadcasting  
 ```
 a = np.random.rand(10000, 1000)
