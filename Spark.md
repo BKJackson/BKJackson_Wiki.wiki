@@ -9,6 +9,12 @@ RDD = Resilient Distributed Datasets. RDDs hide all the complexity of transformi
 ## PySpark  
 In a Python context, think of PySpark as a way to handle parallel processing without the need for the threading or multiprocessing modules. All of the complicated communication and synchronization between threads, processes, and even different CPUs is handled by Spark. [PySpark Intro](https://realpython.com/pyspark-intro/)  
 
+#### SparkContext for a local machine  
+The entry-point of any PySpark program is a SparkContext object. This object allows you to connect to a Spark cluster and create RDDs. The local[*] string is a special string denoting that you’re using a local cluster, which is another way of saying you’re running in single-machine mode. The * tells Spark to create as many worker threads as logical cores on your machine.  
+```
+import pyspark
+sc = pyspark.SparkContext('local[*]')  
+```
 
 ## filter(), map(), and reduce()  
 filter() - filters items out of an iterable based on a condition, typically expressed as a lambda function. filter() takes an iterable, calls the lambda function on each item, and returns the items in an iterable where the lambda returned True.  
