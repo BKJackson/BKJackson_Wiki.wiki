@@ -4,7 +4,7 @@ Visualization of Spark Architecture (from [Spark API](https://spark.apache.org/d
 ## What is Spark?  
 Spark is a general-purpose distributed data processing engine  
 
-RDD = Resilient Distributed Datasets  
+RDD = Resilient Distributed Datasets. RDDs hide all the complexity of transforming and distributing your data automatically across multiple nodes by a scheduler if you’re running on a cluster.    
 
 ## PySpark  
 In a Python context, think of PySpark has a way to handle parallel processing without the need for the threading or multiprocessing modules. All of the complicated communication and synchronization between threads, processes, and even different CPUs is handled by Spark. [PySpark Intro](https://realpython.com/pyspark-intro/)  
