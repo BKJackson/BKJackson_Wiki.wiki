@@ -6,6 +6,31 @@ Spark is a general-purpose distributed data processing engine
 
 RDD = Resilient Distributed Datasets  
 
+## filter(), map(), and reduce()  
+filter() - filters items out of an iterable based on a condition, typically expressed as a lambda function. filter() takes an iterable, calls the lambda function on each item, and returns the items in an iterable where the lambda returned True.  
+```
+>>> x = ['Python', 'programming', 'is', 'awesome!']
+>>> print(list(filter(lambda arg: len(arg) < 8, x)))
+['Python', 'is']  
+```
+
+map() is similar to filter() in that it applies a function to each item in an iterable, but it always produces a 1-to-1 mapping of the original items. The new iterable that map() returns will always have the same number of elements as the original iterable, which was not the case with filter(). map() automatically calls the lambda function on all the items, effectively replacing a for loop.  
+```
+>>> x = ['Python', 'programming', 'is', 'awesome!']
+>>> print(list(map(lambda arg: arg.upper(), x)))
+['PYTHON', 'PROGRAMMING', 'IS', 'AWESOME!']  
+```
+
+reduce()applies a function to elements in an iterable. However, reduce() doesn’t return a new iterable. Instead, reduce() uses the function called to reduce the iterable to a single value. There is no call to list() here because reduce() already returns a single item. Note: Python 3.x moved the built-in reduce() function into the functools package.  
+```
+>>> from functools import reduce
+>>> x = ['Python', 'programming', 'is', 'awesome!']
+>>> print(reduce(lambda val1, val2: val1 + val2, x))
+Pythonprogrammingisawesome!  
+```
+  
+
+
 ## Spark SQL   
 
 #### Reading CSV files into a Spark dataframe
