@@ -16,6 +16,16 @@ import pyspark
 sc = pyspark.SparkContext('local[*]')  
 ```
 
+#### SparkContext for a cluster  
+Creating a SparkContext can be more involved when you’re using a cluster. To connect to a Spark cluster, you might need to handle authentication and a few other pieces of information specific to your cluster. You can set up those details similarly to the following:  
+```
+conf = pyspark.SparkConf()
+conf.setMaster('spark://head_node:56887')
+conf.set('spark.authenticate', True)
+conf.set('spark.authenticate.secret', 'secret-key')
+sc = SparkContext(conf=conf)  
+```
+
 ## filter(), map(), and reduce()  
 filter() - filters items out of an iterable based on a condition, typically expressed as a lambda function. filter() takes an iterable, calls the lambda function on each item, and returns the items in an iterable where the lambda returned True.  
 ```
