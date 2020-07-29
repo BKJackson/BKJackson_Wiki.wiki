@@ -6,6 +6,10 @@ Spark is a general-purpose distributed data processing engine
 
 RDD = Resilient Distributed Datasets  
 
+## PySpark  
+In a Python context, think of PySpark has a way to handle parallel processing without the need for the threading or multiprocessing modules. All of the complicated communication and synchronization between threads, processes, and even different CPUs is handled by Spark. [PySpark Intro](https://realpython.com/pyspark-intro/)  
+
+
 ## filter(), map(), and reduce()  
 filter() - filters items out of an iterable based on a condition, typically expressed as a lambda function. filter() takes an iterable, calls the lambda function on each item, and returns the items in an iterable where the lambda returned True.  
 ```
