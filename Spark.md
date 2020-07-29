@@ -204,3 +204,4 @@ spark = SparkSession.builder.config("spark.driver.host","127.0.0.1").config("spa
 
 ## Articles  
 [A Neanderthal’s Guide to Apache Spark in Python](https://towardsdatascience.com/a-neanderthals-guide-to-apache-spark-in-python-9ef1f156d427) - Tutorial on Getting Started with PySpark for Complete Beginners, June 14, 2019       
+[First Steps With PySpark and Big Data Processing](https://realpython.com/pyspark-intro/) - Real Python, July 31 2019   
