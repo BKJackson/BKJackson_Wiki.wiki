@@ -22,6 +22,9 @@
 [Boundary Element Method](http://cav2012.sg/cdohl/CFD_course/bem.html) - The boundary element method is one of the most computationally efficient methods of solving boundary value partial differential equations.  
 [Reproducible workflow on a public cloud for computational fluid dynamics](https://arxiv.org/abs/1904.07981) - Olivier Mesnard, Lorena A. Barba. Computing in Science and Engineering, 22(1):102-116 (2020).  
 
+### OpenGeoSys  
+[OpenGeoSys Home](https://www.opengeosys.org) - OpenGeoSys (OGS) is a scientific open source project for the development of numerical methods for the simulation of thermo-hydro-mechanical-chemical (THMC) processes in porous and fractured media.      
+
 ### Hydrological models   
 [MODFLOW 6: USGS Modular Hydrologic Model](https://www.usgs.gov/software/modflow-6-usgs-modular-hydrologic-model) - A new object-oriented program and underlying framework called MODFLOW 6 was developed to provide a platform for supporting multiple models and multiple types of models within the same simulation.   
 [Landlab](https://github.com/landlab/landlab) - The Landlab project creates an environment in which scientists can build a numerical landscape model without having to code all of the individual components. Landscape models compute flows of mass, such as water, sediment, glacial ice, volcanic material, or landslide debris, across a gridded terrain surface.     
