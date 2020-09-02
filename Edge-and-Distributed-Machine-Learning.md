@@ -1,4 +1,6 @@
 
+[An Overview of Model Compression Techniques for Deep Learning in Space](https://towardsdatascience.com/an-overview-of-model-compression-techniques-for-deep-learning-in-space-3fd8d4ce84e5) - Leveraging data science to optimize at the extreme edge, Aug 31, 2020  
+
 [Machine Learning at the Network Edge: A Survey](https://arxiv.org/pdf/1908.00080.pdf) - This survey describes major research efforts where machine learning has been deployed at the edge of computer networks. July 31, 2019     
 
 [MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications](https://arxiv.org/pdf/1704.04861.pdf) - We present a class of efficient models called MobileNets for mobile and embedded vision applications. MobileNets are based on a streamlined architecture that uses depth- wise separable convolutions to build light weight deep neural networks. Apr 17, 2017     
