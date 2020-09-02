@@ -1,5 +1,5 @@
 #### Python Libraries  
-[Python Control Systems Library](https://python-control.readthedocs.io/en/0.8.0/index.html) - a Python package that implements basic operations for analysis and design of feedback control systems     
+[Python Control Systems Library](https://python-control.readthedocs.io) - a Python package that implements basic operations for analysis and design of feedback control systems     
 [python-control github](https://github.com/python-control/python-control)  
 
 
