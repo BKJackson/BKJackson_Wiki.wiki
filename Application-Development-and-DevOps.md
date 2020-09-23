@@ -17,6 +17,7 @@
 
 
 ### Tutorials  
+[How To Integrate Unit Testing, Linting, and Continuous Integration Into Your Python Projects](https://www.earthdatascience.org/blog/unit-testing-linting-ci-python/) - Earth Lab  
 [Enabling CI/CD for Machine Learning project with Azure Pipelines](https://www.azuredevopslabs.com/labs/vstsextend/aml/) - Great lab with exercises on how to create a CI/CD pipeline for ML/AI projects in Azure, Last updated Aug 21, 2019    
 [How to CI and CD a Node.JS Application Using GitHub Actions](https://blog.bitsrc.io/https-medium-com-adhasmana-how-to-do-ci-and-cd-of-node-js-application-using-github-actions-860007bebae6) - Learn how to CI/CD with GitHub Actions and Docker, Sept. 2, 2019   
 [Deploying Machine Learning Models](https://towardsdatascience.com/september-edition-deploying-machine-learning-models-1c79185e88b5)  
