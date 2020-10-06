@@ -55,6 +55,32 @@ By date range
 ```
 ds.sel(time=slice("2019-05", "2020-07"))  
 ```
+#### Group by season or day of the week   
+```
+# seasonal groups
+ds.groupby("time.season")
+
+Out:
+DatasetGroupBy, grouped over 'season' 
+4 groups with labels 'DJF', 'JJA', 'MAM', 'SON'.  
+
+# day of the week groups
+ds.groupby("time.dayofweek")
+
+Out: 
+DatasetGroupBy, grouped over 'dayofweek' 
+7 groups with labels 0, 1, 2, 3, 4, 5, 6.  
+
+# The seasons are out of order (they are alphabetically sorted). This is a common annoyance. The solution is to use .reindex
+seasonal_mean = seasonal_mean.reindex(season=["DJF", "MAM", "JJA", "SON"])
+seasonal_mean
+```
+
+#### Make a facetgrid plot by season in one line of code     
+```
+seasonal_mean.sst.plot(col="season", robust=True, cmap="turbo")
+```
+
 
 #### Nearest neighbor lookup  
 ```
