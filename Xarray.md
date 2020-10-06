@@ -67,9 +67,16 @@ This will return a time series plot at lat 60, lon 40.
 da.isel(lat=60, lon=40).plot()
 ```  
 
-### Replace nans with where()  
+#### Replace nans with where()  
 ```
 ds.sst.where(ds.sst.notnull(), -99)  
+```
+
+### Working with xarray attributes  
+
+#### Return a specific attribute  
+```
+ds.attrs["citation"]  
 ```
 
 ### Doing math easily with xarray  
