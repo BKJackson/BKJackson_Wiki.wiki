@@ -16,7 +16,7 @@ cluster = distributed.LocalCluster()
 # demonstrate dask dataset
 dasky = xr.tutorial.open_dataset(
     "air_temperature",
-    chunks={"time": 10},  # 10 time steps in each block
+    chunks={"time": 10},  # 10 time steps in each block; chunks tells xarray to return a dask dataset
 )
 
 dasky.air  
