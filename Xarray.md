@@ -73,10 +73,21 @@ ds.sst.where(ds.sst.notnull(), -99)
 ```
 
 ### Working with xarray attributes  
+Datasets can have attributes and DataArrays within Datasets can have their own attributes, such as units and long_name.  
 
-#### Return a specific attribute  
+#### View all attributes for a dataset  
+```
+ds.attrs  
+```
+
+#### Return a specific attribute for a dataset  
 ```
 ds.attrs["citation"]  
+```
+
+#### Return attributes for a DataArray in dataset ds  
+```
+ds.sst.attrs  
 ```
 
 ### Doing math easily with xarray  
