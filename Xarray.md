@@ -122,6 +122,17 @@ ds.sst.attrs["my_custom_attribute"] = "Foo Bar"
 ```
 
 ### Doing math with xarray  
+- `groupby` :
+  [Bin data in to groups and reduce](https://xarray.pydata.org/en/stable/groupby.html)  
+- `resample` :
+  [Groupby specialized for time axes. Either downsample or upsample your data](https://xarray.pydata.org/en/stable/time-series.html#resampling-and-grouped-operations).  
+- `rolling` :
+  [Operate on rolling windows of your data e.g. running mean](https://xarray.pydata.org/en/stable/computation.html#rolling-window-operations)  
+- `coarsen` :
+  [Downsample your data](https://xarray.pydata.org/en/stable/computation.html#coarsen-large-arrays)  
+- `weighted` :
+  [Weight your data before applying reductions](https://xarray.pydata.org/en/stable/computation.html#weighted-array-reductions)   
+
 ```
 x - x.mean(dim='time)  
 ```  
