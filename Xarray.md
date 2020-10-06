@@ -51,7 +51,15 @@ By year
 ```
 da.sel(lat=50.0, lon=200.0, time="2020")  
 ```
+By date range  
+```
+ds.sel(time=slice("2019-05", "2020-07"))  
+```
 
+#### Nearest neighbor lookup  
+```
+da.sel(lat=52.25, lon=200.8998, method="nearest")
+```
 
 #### Positional indexing with isel   
 This will return a time series plot at lat 60, lon 40.  
@@ -59,6 +67,10 @@ This will return a time series plot at lat 60, lon 40.
 da.isel(lat=60, lon=40).plot()
 ```  
 
+### Replace nans with where()  
+```
+ds.sst.where(ds.sst.notnull(), -99)  
+```
 
 ### Doing math easily with xarray  
 ```
