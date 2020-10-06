@@ -121,10 +121,18 @@ ds.sst.attrs
 ds.sst.attrs["my_custom_attribute"] = "Foo Bar"  
 ```
 
-### Doing math easily with xarray  
+### Doing math with xarray  
 ```
 x - x.mean(dim='time)  
 ```  
+
+#### Rolling mean operation over time with a window size of 7  
+```
+ds.sst.rolling(time=7).mean()
+```  
+
+
+
 
 ## Xarray Datasets   
 xarray.Dataset is xarray’s multi-dimensional equivalent of a DataFrame. It is a dict-like container of labeled arrays (DataArray objects) with aligned dimensions. It is designed as an **in-memory** representation of the data model from the netCDF file format.  
