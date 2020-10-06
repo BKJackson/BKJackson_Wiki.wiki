@@ -40,7 +40,7 @@ This preserves labels and metadata.
 da[:, 20, 150]
 ```
 
-#### Selecting data by time  
+#### Label-based indexing with .sel   
 By a single date  
 ```
 x.sel(time='2000-01-01')  
