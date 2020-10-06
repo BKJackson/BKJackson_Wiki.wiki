@@ -90,6 +90,11 @@ ds.attrs["citation"]
 ds.sst.attrs  
 ```
 
+#### Set an arbitrary attribute on a dataarray  
+```
+ds.sst.attrs["my_custom_attribute"] = "Foo Bar"  
+```
+
 ### Doing math easily with xarray  
 ```
 x - x.mean(dim='time)  
