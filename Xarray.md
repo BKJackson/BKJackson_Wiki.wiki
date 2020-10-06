@@ -17,6 +17,14 @@ foo_default = xr.DataArray(data)
 ```  
 [Good code example of loading tiff map grid files into an xarray dataset](https://github.com/fatiando/rockhound/blob/master/rockhound/bedmap2.py)  
 
+#### Return a numpy ndarray from a DataArray  
+```
+t = ds["sst"].data    
+type(t)  
+
+Out: numpy.ndarray  
+```
+
 #### Selecting data by time  
 ```
 x.sel(time='2000-01-01')  
