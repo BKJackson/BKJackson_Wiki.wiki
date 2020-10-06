@@ -1,11 +1,12 @@
 
-#### Creating a DataArray  
+### Creating a DataArray  
 ```
 data = np.random.rand(4, 3)  
 locs = ['IA', 'IL', 'IN']  
 times = pd.date_range('2000-01-01', periods=4)  
 foo = xr.DataArray(data, coords=[times, locs], dims=['time', 'space'])   
 ```
+
 Specifying coordinates and dimensions as tuples:  
 ```
 xr.DataArray(data, coords=[('time', times), ('space', locs)])
@@ -25,14 +26,41 @@ type(t)
 Out: numpy.ndarray  
 ```
 
+### Indexing and selecting xarray data  
+
+#### Extract an xarray data array from a dataset by label
+This keeps the attribute information.  
+```
+da = ds["sst"]  
+```
+
+#### Numpy-style indexing of a data array
+This preserves labels and metadata.  
+```
+da[:, 20, 150]
+```
+
 #### Selecting data by time  
+By a single date  
 ```
 x.sel(time='2000-01-01')  
 or
 x.mean(dim='time')  
 ```  
+By year  
+```
+da.sel(lat=50.0, lon=200.0, time="2020")  
+```
 
-#### Doing math easily with xarray  
+
+#### Positional indexing with isel   
+This will return a time series plot at lat 60, lon 40.  
+```
+da.isel(lat=60, lon=40).plot()
+```  
+
+
+### Doing math easily with xarray  
 ```
 x - x.mean(dim='time)  
 ```  
