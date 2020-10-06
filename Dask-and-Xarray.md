@@ -5,6 +5,29 @@
 
 Nearly all existing xarray methods (including those for indexing, computation, concatenating and grouped operations) have been extended to work automatically with Dask arrays. When you load data as a Dask array in an xarray data structure, almost all xarray operations will keep it as a Dask array; when this is not possible, they will raise an exception rather than unexpectedly loading data into memory. Converting a Dask array into memory generally requires an explicit conversion step. One notable exception is indexing operations: to enable label based indexing, xarray will automatically load coordinate labels into memory.  
 
+
+### Make a dask cluster and load a dataset  
+```
+import dask
+import distributed
+
+cluster = distributed.LocalCluster()  
+
+# demonstrate dask dataset
+dasky = xr.tutorial.open_dataset(
+    "air_temperature",
+    chunks={"time": 10},  # 10 time steps in each block
+)
+
+dasky.air  
+
+# demonstrate lazy mean
+dasky.air.mean("lat")  
+
+# "compute" the mean
+dasky.air.mean("lat").compute()  
+``` 
+
 #### Data selection with xarray  
 ```
 ds.sel(time='2014-12-11').max(['latitude', 'longitude'])  
