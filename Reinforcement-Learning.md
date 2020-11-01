@@ -12,7 +12,8 @@
 [The very basics of Reinforcement Learning](https://becominghuman.ai/the-very-basics-of-reinforcement-learning-154f28a79071) Aneek Das    
 [Introduction to Q-Learning](https://towardsdatascience.com/introduction-to-q-learning-88d1c4f2b49c) Aneek Das - Simple Python code example       
 
-#### Articles
+#### Articles  
+[World Models](https://worldmodels.github.io) - Can agents learn inside of their own dreams?, March 27, 2018  
 [The Paths Perspective on Value Learning](https://distill.pub/2019/paths-perspective-on-value-learning/) - Comparison of Monte Carlo, Temporal Difference, and Q Learning. Sept. 30, 2019.     
 [Bayesian Neural Networks with Random Inputs for Model Based Reinforcement Learning](https://towardsdatascience.com/bayesian-neural-networks-with-random-inputs-for-model-based-reinforcement-learning-36606a9399b4)  
 [Reinforcement Learning for Profit](http://korymathewson.com/rl-for-profit/) Kory W. Mathewson  
