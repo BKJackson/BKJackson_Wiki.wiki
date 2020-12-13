@@ -69,6 +69,7 @@
 [BluSky](https://github.com/enthought/blusky) - BluSky is a Python library for that implements the Mallat wavelet scattering transform using Keras/Tensorflow.     
 
 ### Earthquake seismicity plots, maps, and data analysis  
+[Seismo-Live Jupyter Notebooks for Earthquake Seismology](http://seismo-live.org)  
 [Mapping Global Earthquake Activity](http://introtopython.org/visualization_earthquakes.html) Good examples with Python code.   
 [Using pyearthquake to plot Japan USGS earthquake data into the near real-time MODIS satellite imagery](http://blog.christianperone.com/2011/03/using-pyearthquake-to-plot-japan-usgs-earthquake-into-the-near-real-time-modis-satellite-imagery/) Christian S. Perone   
 [Exploring real-time Haiti USGS Earthquake data with near real-time MODIS Aqua+Terra satellite imagery using Python](http://blog.christianperone.com/2010/01/exploring-real-time-haiti-usgs-earthquake-data-with-near-real-time-modis-aquaterra-satellite-imagery-using-python/) Christian S. Perone   
