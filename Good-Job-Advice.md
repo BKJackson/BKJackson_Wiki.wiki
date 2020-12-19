@@ -1,0 +1,1 @@
+[How to get the most out of a bad job experience: 5 mistakes to avoid](https://shiftworkplace.com/get-bad-job-experience-5-mistakes-avoid/)  
