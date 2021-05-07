@@ -15,7 +15,8 @@
 
 #### Kubernetes Patterns  
 [The Cron Job Pattern](https://www.magalix.com/blog/kubernetes-patterns-the-cron-job-pattern)  
-  
+[Detailed tutorial on Kubernetes cron job scheduler](https://www.golinuxcloud.com/kubernetes-cron-job-scheduler/)  
+
 #### Kubernetes horror stories  
 [Kubernetes fails: 3 ways to kill your clusters](https://techbeacon.com/enterprise-it/kubernetes-fails-3-ways-kill-your-clusters) - 5/6/2019     
 [Kubernetes Failure Stories](https://srcco.de/posts/kubernetes-failure-stories.html) - 1/20/2019  
