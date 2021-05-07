@@ -4,6 +4,9 @@
 [github docker-cron](https://github.com/cheyer/docker-cron) - docker cron example on github   
 [Running a Cron Job in Docker Container](https://blog.knoldus.com/running-a-cron-job-in-docker-container/) - Knoldus blog  
 
+### Running python from a shell script 
+[Excusting a python program from a shell script](https://stackoverflow.com/questions/4377109/shell-script-execute-a-python-program-from-within-a-shell-script)  
+
 ### cron command format  
 ```
 minute hour day month weekday  <command-to-execute>
