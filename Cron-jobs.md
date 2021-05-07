@@ -1,3 +1,27 @@
+### cron command format  
+```
+minute hour day month weekday  <command-to-execute>
+```
+
+### Schedule a job to run every minute  
+```
+* * * * * command  
+```
+
+### Schedule a job to run every hour while you're working (9am-5 pm, Mon-Fri)  
+```
+0 9-17 * * 1-5 command  
+```
+
+### Run a job every two hours  
+```
+0 */2 * * * command  
+```
+
+### Make sure cron is working with log files  
+```
+* * * * * echo "test" >> logfile 2>&1
+```
 
 
 ### Schedule a job to clear temporary files every midnight  
