@@ -39,6 +39,9 @@ KILL a running container
 **Wake:**   
 START a stopped container  
 
+**Stop:**   
+STOP a running container
+
 **Death:**   
 RM (delete) a stopped container  
 
@@ -67,6 +70,7 @@ In a nutshell
 Get help for a docker command: ```docker <COMMAND> --help```  
 List available images: ```docker images```  
 Run a container: ```docker run <IMAGE>```  
+Stop a container: ```docker stop <CONTAINER>```
 Restart a container: ```docker restart <CONTAINER>```  
 List Docker containers: ```docker ps```  
 View container logs: ```docker logs <CONTAINER>```  
