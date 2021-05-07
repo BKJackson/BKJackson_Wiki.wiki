@@ -11,7 +11,7 @@ Use -u to define the username for which you wish to perform the cron action
 crontab -u deepak -l
 ```
 
-# Bash shell script to create cron job that removes files every night at midnight   
+### Bash shell script to create cron job that removes files every night at midnight   
 ```
 #!/bin/bash
    if [ `id -u` -ne 0 ]; then
@@ -57,3 +57,5 @@ case "$1" in
 esac  
 ```
 
+## Articles  
+[What is a Cron Job, and How Do You Use Them?](https://www.cloudsavvyit.com/599/what-is-a-cron-job-and-how-do-you-use-them/)  
