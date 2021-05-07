@@ -23,6 +23,11 @@ minute hour day month weekday  <command-to-execute>
 * * * * * echo "test" >> logfile 2>&1
 ```
 
+### Configure to send emails with the output of cron jobs  
+Cron can be configured to send emails with the output of jobs. It actually does this by default with your user account’s default email address, but it likely isn’t configured properly. To get email working, you’ll need a mail agent set up and configured on your server, which will allow you to use the mail command to send emails. Then, place this line above your cron jobs in your cron job:  
+```
+MAILTO="yourname@gmail.com"
+```
 
 ### Schedule a job to clear temporary files every midnight  
 ```
