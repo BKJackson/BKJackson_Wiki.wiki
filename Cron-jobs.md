@@ -29,6 +29,14 @@ Cron can be configured to send emails with the output of jobs. It actually does 
 MAILTO="yourname@gmail.com"
 ```
 
+### Disable a cron job quickly in crontab  
+```
+0 0 1 * * this_job_i_want.sh
+
+# uncomment below to enable
+# 0 0 2 * * this_job_i_dont_want.sh
+```
+
 ### Schedule a job to clear temporary files every midnight  
 ```
 echo "0 0 * * * rm -f /tmp/deepak/*" >> /var/spool/cron/deepak
