@@ -1,3 +1,11 @@
+#### Autoencoders for dynamical physical models    
+[Model reduction of dynamical systems on nonlinear manifolds using deep convolutional autoencoders
+](https://arxiv.org/pdf/1812.08373.pdf) - Lee and Carlberg, 2019  
+[Time-series machine-learning error models for approximate solutions to parameterized dynamical systems
+](https://arxiv.org/pdf/1907.11822.pdf) - Parish and Carlberg, 2019  
+
+
+
 #### Articles, Blogs, etc
 [A Recipe for Training Neural Networks](http://karpathy.github.io/2019/04/25/recipe/) - Andrej Karpathy, 4/25/2019.  "Once you make it here you’ll have all the ingredients for success: You have a deep understanding of the technology, the dataset and the problem, you’ve set up the entire training/evaluation infrastructure and achieved high confidence in its accuracy, and you’ve explored increasingly more complex models, gaining performance improvements in ways you’ve predicted each step of the way. You’re now ready to read a lot of papers, try a large number of experiments, and get your SOTA results. Good luck!"    
 [How to build a simple Neural Network from scratch with Python](https://towardsdatascience.com/how-to-build-a-simple-neural-network-from-scratch-with-python-9f011896d2f3) - without using a framework    
