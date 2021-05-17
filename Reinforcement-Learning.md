@@ -13,6 +13,7 @@
 [Introduction to Q-Learning](https://towardsdatascience.com/introduction-to-q-learning-88d1c4f2b49c) Aneek Das - Simple Python code example       
 
 #### Articles  
+[How do machines plan? - An Introduction](https://towardsdatascience.com/how-do-machines-plan-an-overview-a96a1aaa6dfa)n - A gentle introduction to graph search algorithms and Markov Decision Processes  
 [World Models](https://worldmodels.github.io) - Can agents learn inside of their own dreams?, March 27, 2018  
 [The Paths Perspective on Value Learning](https://distill.pub/2019/paths-perspective-on-value-learning/) - Comparison of Monte Carlo, Temporal Difference, and Q Learning. Sept. 30, 2019.     
 [Bayesian Neural Networks with Random Inputs for Model Based Reinforcement Learning](https://towardsdatascience.com/bayesian-neural-networks-with-random-inputs-for-model-based-reinforcement-learning-36606a9399b4)  
