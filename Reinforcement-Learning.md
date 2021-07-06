@@ -12,6 +12,10 @@
 [The very basics of Reinforcement Learning](https://becominghuman.ai/the-very-basics-of-reinforcement-learning-154f28a79071) Aneek Das    
 [Introduction to Q-Learning](https://towardsdatascience.com/introduction-to-q-learning-88d1c4f2b49c) Aneek Das - Simple Python code example       
 
+#### Sequential decision problems (a version of RL)  
+[From the jungle of stochastic optimization to… Sequential Decision Analytics](https://castlelab.princeton.edu/jungle/)  
+
+
 #### Articles  
 [How do machines plan? - An Introduction](https://towardsdatascience.com/how-do-machines-plan-an-overview-a96a1aaa6dfa) - A gentle introduction to graph search algorithms and Markov Decision Processes  
 [World Models](https://worldmodels.github.io) - Can agents learn inside of their own dreams?, March 27, 2018  
