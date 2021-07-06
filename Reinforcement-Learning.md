@@ -14,7 +14,7 @@
 
 #### Sequential decision problems (a version of RL)  
 [From the jungle of stochastic optimization to… Sequential Decision Analytics](https://castlelab.princeton.edu/jungle/)  
-
+[https://arxiv.org/abs/1912.03513](From Reinforcement Learning to Optimal Control: A unified framework for sequential decisions)  
 
 #### Articles  
 [How do machines plan? - An Introduction](https://towardsdatascience.com/how-do-machines-plan-an-overview-a96a1aaa6dfa) - A gentle introduction to graph search algorithms and Markov Decision Processes  
