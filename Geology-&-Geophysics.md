@@ -33,10 +33,6 @@
 ### pyGIMLi  
 [python Geophysical Inversion and Modelling Library](https://www.pygimli.org) - pyGIMLi is an open-source multi-method library for modeling and inversion in geophysics.  
  
-### Pore pressure prediction  
-[pyGeoPressure - Pore pressure prediction with Eaton method with well log](https://pygeopressure.readthedocs.io/en/latest/tutorial/eaton_well.html) - notebook example  
-[pyGeoPressure - Bowers method with well log](https://pygeopressure.readthedocs.io/en/latest/tutorial/bowers_well.html) - notebook example      
-
 ### Open Source Seismic Software
 [Madagascar](http://www.ahay.org/wiki/Main_Page) Open source seismic processing.  
 [OpendTect](http://ftp.opendtect.org) Open source seismic interpretation.  
