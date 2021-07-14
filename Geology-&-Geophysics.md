@@ -2,6 +2,7 @@
 * [Mapping Resources](https://github.com/BKJackson/BKJackson_Wiki/wiki/Mapping-Resources)    
 * [G&G Data](https://github.com/BKJackson/BKJackson_Wiki/wiki/Geology-&-Geophysics-Data)  
 * [Oil & Gas Resources](https://github.com/BKJackson/BKJackson_Wiki/wiki/Oil-and-Gas-Resources)    
+* [Geothermal]()  
 
 ### Articles  
 [15 Earth Science and Geoscience Software Packages for Linux](https://www.ubuntupit.com/earth-science-or-geoscience-software-for-linux/)  
