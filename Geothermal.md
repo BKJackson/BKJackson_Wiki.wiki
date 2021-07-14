@@ -4,6 +4,7 @@
 [Geothermal Library](https://www.geothermal-library.org)  
 [Geothermal Data Repository - OpenEI](https://gdr.openei.org)  
 [BEG Geothermal research page](https://www.beg.utexas.edu/research/areas/geothermal) - Includes temperature map at 6.5 km (~21,000 ft) below the surface of the US.        
+[BEG Geothermal Presentations](https://www.beg.utexas.edu/research/areas/geothermal/presentations)  
 
 
 ### COSO Field  
