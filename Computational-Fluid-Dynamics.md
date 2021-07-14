@@ -18,6 +18,10 @@
 [Solving the Heat Equation in Python](https://www.youtube.com/watch?v=IA5-ng6Qvd4) - Video tutorial  
 [Finite Difference Heat Equation using NumPy](http://jkwiens.com/2010/01/02/finite-difference-heat-equation-using-numpy/) - Includes useful function for creating a movie with python using the CreateMovie function    
 
+### Pore pressure prediction  
+[pyGeoPressure - Pore pressure prediction with Eaton method with well log](https://pygeopressure.readthedocs.io/en/latest/tutorial/eaton_well.html) - notebook example  
+[pyGeoPressure - Bowers method with well log](https://pygeopressure.readthedocs.io/en/latest/tutorial/bowers_well.html) - notebook example      
+
 
 
 
