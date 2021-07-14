@@ -38,7 +38,9 @@
 [pooch](https://github.com/fatiando/pooch) - A friend to fetch your sample data files.   
 [Verde](https://github.com/fatiando/verde) - Verde is a Python library for processing spatial data (bathymetry, geophysics surveys, etc) and interpolating it on regular grids (i.e., gridding).    
 [PolyLX](https://github.com/ondrolexa/polylx) - python package to visualize and analyze digitized 2D petrological microstructures. [Notebook](https://nbviewer.ipython.org/github/ondrolexa/polylx/blob/master/polylx_tutorial.ipynb)   
-[GemPy](https://github.com/cgre-aachen/gempy) - GemPy is an open-source, Python-based 3-D structural geological modeling software, which allows the implicit (i.e. automatic) creation of complex geological models from interface and orientation data. It also offers support for stochastic modeling to adress parameter and model uncertainties.      
+[GemPy](https://github.com/cgre-aachen/gempy) - GemPy is an open-source, Python-based 3-D structural geological modeling software, which allows the implicit (i.e. automatic) creation of complex geological models from interface and orientation data. It also offers support for stochastic modeling to adress parameter and model uncertainties.  
+#### CorePy: Visualization and NN Facies Models for Mudrock Systems  
+[CorePy Home](https://www.beg.utexas.edu/articles/2020/09/corepy-visualization-and-neural-network-facies-models-for-mudrock-systems) - Intro 2020         
 
 ### Heat flow 
 [heat](https://github.com/ondrolexa/heat) - Python and notebook materials for heat flow course  
