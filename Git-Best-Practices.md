@@ -12,7 +12,7 @@ For new customers, use Fork
 
 
 #### Git Best Practices   
-[How To Manage A Shared Codebase](https://towardsdatascience.com/how-the-best-development-teams-manage-shared-codebases-2613b5b87185)  
+[How To Manage A Shared Codebase](https://towardsdatascience.com/how-the-best-development-teams-manage-shared-codebases-2613b5b87185) - 2020    
 [5 Git Workflow Best Practices You've Got To Use [2018]](https://raygun.com/blog/git-workflow/)  
 [How Git best practices saved me hours of rework](https://medium.freecodecamp.org/how-git-best-practices-saved-me-hours-of-rework-cf227bad9a50)  
 [Commit Often, Perfect Later, Publish Once: Git Best Practices](https://sethrobertson.github.io/GitBestPractices/)  
