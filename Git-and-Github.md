@@ -3,6 +3,7 @@
 #### Git Subpages
 * [Git Best Practices](https://github.com/BKJackson/BKJackson_Wiki/wiki/Git-Best-Practices)  
 * [The Gitflow Workflow](https://github.com/BKJackson/BKJackson_Wiki/wiki/Gitflow-Workflow)    
+* [Managing Merge Conflicts](https://github.com/BKJackson/BKJackson_Wiki/wiki/Managing-Merge-Conflicts)
 * [Version Control for Designers - Notes](https://github.com/BKJackson/BKJackson_Wiki/wiki/Version-Control-for-Designers-%7C-Notes)
 * [Git Hooks](https://github.com/BKJackson/BKJackson_Wiki/wiki/Git-Hooks)  
 * [How to prune unwanted git branches](https://gist.github.com/zkiraly/c378a1a43d8be9c9a8f9)  
