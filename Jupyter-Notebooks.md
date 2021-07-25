@@ -5,6 +5,10 @@ Subpages:
 * [Notebook Innovation at Netflix](https://github.com/BKJackson/BKJackson_Wiki/wiki/Jupyter-Notebook-Innovation-at-Netflix)  
 
 
+## Articles  
+[Writing Clean Jupyter Notebooks](https://towardsdatascience.com/on-writing-clean-jupyter-notebooks-abdf6c708c75)   
+
+
 ## view a README.md file in a notebook
 ```
 %load README.md  
