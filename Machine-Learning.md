@@ -38,6 +38,8 @@
 [Business Machine Learning](https://github.com/firmai/business-machine-learning) - A curated list of practical business machine learning   
 [Adaptive Basis Functions](http://www.oranlooney.com/post/adaptive-basis-functions/) - Tutorial with python code examples  
 
+### Basic curve fitting
+[Basic curve fitting with python](https://towardsdatascience.com/basic-curve-fitting-of-scientific-data-with-python-9592244a2509)  
 
 #### Least squares fitting with scipy.optimize   
 
