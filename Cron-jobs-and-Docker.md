@@ -9,6 +9,7 @@
 
 ### helpful cron sites  
 [crontab guru](https://crontab.guru/every-1-hour) - cron schedule expressions  
+[cronitor](https://cronitor.io/cron-job-monitoring?utm_source=crontabguru&utm_campaign=cron_failures) - cron job monitoring service  
 
 ### cron command format  
 ```
