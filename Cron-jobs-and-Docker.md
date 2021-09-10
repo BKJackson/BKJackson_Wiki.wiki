@@ -8,7 +8,7 @@
 [Excusting a python program from a shell script](https://stackoverflow.com/questions/4377109/shell-script-execute-a-python-program-from-within-a-shell-script)  
 
 ### helpful cron sites  
-[crontab guru](https://crontab.guru/every-1-hour) - cron schedule expressions  
+[crontab guru](https://crontab.guru/every-1-hour) - easy way to test cron schedule expressions  
 [cronitor](https://cronitor.io/cron-job-monitoring?utm_source=crontabguru&utm_campaign=cron_failures) - cron job monitoring service  
 
 ### cron command format  
