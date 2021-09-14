@@ -5,7 +5,7 @@
 ### PyCFD - Pythonic introduction to numerical techniques used in computational fluid dynamics  
 [PyCFD Course](http://ohllab.org/CFD_course/index.html) - Course homepage. Students can complete the CFD Python lessons in 4 to 5 weeks. As an intensive tutorial, the module can be completed in two or three full days, depending on the learner's prior experience.    
 [CFDPython Github](https://github.com/barbagroup/CFDPython) - A sequence of Jupyter notebooks featuring the "12 Steps to Navier-Stokes"  
-[Finite difference method](http://cav2012.sg/cdohl/CFD_course/fd.html) - In this part of the course the main focus is on the two formulations of the Navier-Stokes equations: the pressure-velocity formulation and the vorticity-streamfunction formulation.  
+[Finite difference method](http://cav2012.sg/cdohl/CFD_course/fd.html) - In this part of the course the main focus is on the two formulations of the Navier-Stokes equations: the pressure-velocity formulation and the vorticity-stream function formulation.  
 [Finite Volume Method](http://cav2012.sg/cdohl/CFD_course/vof.html) - Finite volume methods extend on finite difference methods by imposing volume conservation. The computation domain is divided into many finite cells; conservation is imposed since the flux leaving each face of the cell must equal to the flux entering.   
 [Boundary Element Method](http://cav2012.sg/cdohl/CFD_course/bem.html) - The boundary element method is one of the most computationally efficient methods of solving boundary value partial differential equations.  
 [Reproducible workflow on a public cloud for computational fluid dynamics](https://arxiv.org/abs/1904.07981) - Olivier Mesnard, Lorena A. Barba. Computing in Science and Engineering, 22(1):102-116 (2020).  
