@@ -1,6 +1,7 @@
 
 ### AI and Machine learning for fluid flow monitoring  
 [Machine Learning Based Two-Phase Flow Monitoring Using Distributed Acoustic Monitoring (DAS)](https://www.mines.edu/undergraduate-research/machine-learning-based-two-phase-flow-monitoring-using-das/) - By Ana Garcia-Ceballos, 2021, Geophysics      
+[AI for Computational Physics (Video)](https://www.youtube.com/watch?v=hT2yW9csVCY) - Kevin Carlberg, U. Washington, April 9, 2021   
 
 ### PyCFD - Pythonic introduction to numerical techniques used in computational fluid dynamics  
 [PyCFD Course](http://ohllab.org/CFD_course/index.html) - Course homepage. Students can complete the CFD Python lessons in 4 to 5 weeks. As an intensive tutorial, the module can be completed in two or three full days, depending on the learner's prior experience.    
