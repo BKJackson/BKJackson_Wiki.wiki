@@ -8,4 +8,4 @@ Combine Python with realtime stock data and trading with up to 200 requests per 
 
 
 ## References  
-[An Introduction to Python for Trading: Benefits, Strategies, and More](https://blog.quantinsti.com/python-trading/)  
+[An Introduction to Python for Trading: Benefits, Strategies, and More](https://blog.quantinsti.com/python-trading/) - QuantInsti blog, 2021   
