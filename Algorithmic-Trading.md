@@ -1,6 +1,11 @@
 
 
 
+## Monte Carlo Simulation  
+[How to Use Monte Carlo Simulation With geometric Brownian motion (GBM)](https://www.investopedia.com/articles/07/montecarlo.asp) - One of the most common ways to estimate risk is the use of a [Monte Carlo simulation](https://www.investopedia.com/terms/m/montecarlosimulation.asp) (MCS). For example, to calculate the [value at risk](https://www.investopedia.com/terms/v/var.asp) (VaR) of a portfolio, we can run a Monte Carlo simulation that attempts to predict the worst likely loss for a portfolio given a [confidence interval](https://www.investopedia.com/terms/c/confidenceinterval.asp) over a specified time horizon (we always need to specify two conditions for VaR: confidence and horizon). 
+
+In this article, we will review a basic MCS applied to a stock price using one of the most common models in finance: geometric Brownian motion (GBM). Therefore, while Monte Carlo simulation can refer to a universe of different approaches to simulation, we will start here with the most basic.  
+
 
 
 ## Python Packages  
