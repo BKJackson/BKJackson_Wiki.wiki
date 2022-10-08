@@ -13,6 +13,8 @@ In this article, we will review a basic MCS applied to a stock price using one o
 
 Combine Python with realtime stock data and trading with up to 200 requests per every minute per API key. This is a very powerful tool which didn't exist two or three years ago. Alpaca also allows us to buy and sell stocks in the live market in a paper trading account. This paper trading feature lets you test your strategies without ever risking real money on your trades.  
 
+[TA Lib](https://ta-lib.org) - Technical Analysis Library  
+
 
 ## References  
 [An Introduction to Python for Trading: Benefits, Strategies, and More](https://blog.quantinsti.com/python-trading/) - QuantInsti blog, 2021   
