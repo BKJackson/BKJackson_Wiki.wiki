@@ -7,6 +7,9 @@
 In this article, we will review a basic MCS applied to a stock price using one of the most common models in finance: geometric Brownian motion (GBM). Therefore, while Monte Carlo simulation can refer to a universe of different approaches to simulation, we will start here with the most basic.  
 
 
+## Data Sources
+[Nasdaq Data Link](https://data.nasdaq.com)  
+
 
 ## Python Packages  
 [Alpaca](https://alpaca.markets) - API for stock trading. Trade with algorithms, connect with apps, build services — all with commission-free stock trading API.   
