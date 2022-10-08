@@ -1,6 +1,8 @@
 
 
 
+
+
 ## Python Packages  
 [Alpaca](https://alpaca.markets) - API for stock trading. Trade with algorithms, connect with apps, build services — all with commission-free stock trading API.   
 
@@ -9,3 +11,4 @@ Combine Python with realtime stock data and trading with up to 200 requests per 
 
 ## References  
 [An Introduction to Python for Trading: Benefits, Strategies, and More](https://blog.quantinsti.com/python-trading/) - QuantInsti blog, 2021   
+[Investopedia](https://www.investopedia.com)  
