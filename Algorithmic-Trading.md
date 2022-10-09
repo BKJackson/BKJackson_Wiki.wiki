@@ -10,6 +10,7 @@ In this article, we will review a basic MCS applied to a stock price using one o
 ## Data Sources
 [Nasdaq Data Link](https://data.nasdaq.com)  
 
+[A comprehensive guide to downloading stock prices in Python](https://towardsdatascience.com/a-comprehensive-guide-to-downloading-stock-prices-in-python-2cd93ff821d4)  
 
 ## Python Packages  
 [Alpaca](https://alpaca.markets) - API for stock trading. Trade with algorithms, connect with apps, build services — all with commission-free stock trading API.   
