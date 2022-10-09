@@ -1,5 +1,9 @@
 
 
+## Intro Videos
+[What is Algorithmic Trading & How to Get Started](https://www.youtube.com/watch?v=f911dDCELX4) - n this video, you will learn everything you need to know about how to learn algorithmic trading. After watching this video, you should have a clear idea about what algorithmic trading is and how YOU can become an algorithmic trader.    
+
+
 
 ## Monte Carlo Simulation  
 [How to Use Monte Carlo Simulation With geometric Brownian motion (GBM)](https://www.investopedia.com/articles/07/montecarlo.asp) - One of the most common ways to estimate risk is the use of a [Monte Carlo simulation](https://www.investopedia.com/terms/m/montecarlosimulation.asp) (MCS). For example, to calculate the [value at risk](https://www.investopedia.com/terms/v/var.asp) (VaR) of a portfolio, we can run a Monte Carlo simulation that attempts to predict the worst likely loss for a portfolio given a [confidence interval](https://www.investopedia.com/terms/c/confidenceinterval.asp) over a specified time horizon (we always need to specify two conditions for VaR: confidence and horizon). 
