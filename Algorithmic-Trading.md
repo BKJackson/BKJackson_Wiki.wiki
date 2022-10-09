@@ -8,7 +8,9 @@ In this article, we will review a basic MCS applied to a stock price using one o
 
 
 ## Data Sources
-[Nasdaq Data Link](https://data.nasdaq.com)  
+[yfinance](https://python-yahoofinance.readthedocs.io/en/latest/) - Yahoo Finance, lots of free and up-to-date data  
+
+[Nasdaq Data Link](https://data.nasdaq.com) - not much free data  
 
 [A comprehensive guide to downloading stock prices in Python](https://towardsdatascience.com/a-comprehensive-guide-to-downloading-stock-prices-in-python-2cd93ff821d4)  
 
