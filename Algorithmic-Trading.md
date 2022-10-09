@@ -1,5 +1,4 @@
-![howdta](https://github.com/BKJackson/BKJackson_Wiki/blob/master/howdta.png)
-
+![howdta](https://github.com/BKJackson/BKJackson_Wiki/blob/master/howtodeveloptradingalgos.jpeg)
 
 ## Intro Videos
 [What is Algorithmic Trading & How to Get Started](https://www.youtube.com/watch?v=f911dDCELX4) - n this video, you will learn everything you need to know about how to learn algorithmic trading. After watching this video, you should have a clear idea about what algorithmic trading is and how YOU can become an algorithmic trader.    
