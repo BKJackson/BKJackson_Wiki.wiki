@@ -2,6 +2,8 @@
 [An End-to-End Project on Time Series Analysis and Forecasting with Python](https://towardsdatascience.com/an-end-to-end-project-on-time-series-analysis-and-forecasting-with-python-4835e6bf050b) - July 8, 2018  
 [11 Classical Time Series Forecasting Methods in Python (Cheat Sheet)](https://machinelearningmastery.com/time-series-forecasting-methods-in-python-cheat-sheet/) - Jason Brownlee, July 1, 2020   
 [How to Convert a Time Series to a Supervised Learning Problem in Python](https://machinelearningmastery.com/convert-time-series-supervised-learning-problem-python/) - Jason Brownlee, Aug 21, 2019  
+[A Step-by-Step Guide to Calculating Autocorrelation and Partial Autocorrelation](https://towardsdatascience.com/a-step-by-step-guide-to-calculating-autocorrelation-and-partial-autocorrelation-8c4342b784e8) - How to calculate the ACF and PACF values from scratch in Python
+  
 
 ### Facebook Prophet  
 [Prophet Quick Start](https://facebook.github.io/prophet/docs/quick_start.html)  
