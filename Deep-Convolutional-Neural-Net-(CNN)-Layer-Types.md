@@ -43,6 +43,8 @@ Flatten Layer
 Dense Layer   
 - take vectors as input and output a 3D tensor  
 
+[CNN: Flatten and Dense Layers](https://www.youtube.com/watch?v=UPljwpNKMOM)   
+
 
 Max Pooling   
 - addresses location invariance  
