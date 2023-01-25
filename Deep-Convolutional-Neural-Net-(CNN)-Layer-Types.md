@@ -41,6 +41,7 @@ Flatten Layer
 
 
 Dense Layer   
+- a fully-connected layer  
 - take vectors as input and output a 3D tensor  
 
 [CNN: Flatten and Dense Layers](https://www.youtube.com/watch?v=UPljwpNKMOM) - Implemented in TensorFlow    
