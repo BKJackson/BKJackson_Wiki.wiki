@@ -28,6 +28,8 @@ Batch Normalization
 - can also help network train more quickly  
 - epochs take longer due to increased number of computations but convergence will be faster  
 - no need to have a standardization layer after the input layer  
+- apply before activation function (e.g., relu)  
+
 
 
 Resources:  
