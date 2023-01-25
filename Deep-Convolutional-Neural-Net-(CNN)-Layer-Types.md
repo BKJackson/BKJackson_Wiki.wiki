@@ -44,7 +44,7 @@ Dense Layer
 - a fully-connected layer  
 - take vectors as input and output a 3D tensor  
 - add after flatten layer  
-- can add 1 or more dense layers to create a shallow neural network to perform classification  
+- can add 1 or more dense layers to create a shallow neural network at the end of a deep network to perform classification  
 
 
 [CNN: Flatten and Dense Layers](https://www.youtube.com/watch?v=UPljwpNKMOM) - Implemented in TensorFlow    
