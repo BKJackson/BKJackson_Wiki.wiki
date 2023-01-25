@@ -37,10 +37,11 @@ Resources:
 
 
 Flatten Layer  
-
+- used to convert data from a nxn image layer (where n > 1) to a 1-D vector for input into the next (dense) layer   
 
 
 Dense Layer   
+- take vectors as input and output a 3D tensor  
 
 
 Max Pooling   
