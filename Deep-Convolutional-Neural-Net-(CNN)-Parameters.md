@@ -1,4 +1,4 @@
-Drop Out    
+Dropout    
 - A type of regularization used to avoid overfitting    
 - Each time we present a training example, we randomly omit each hidden unit with a probability of 0.5. So we are randomly sampling from 2^H different architectures. (All architectures share weights.)   
 - Can be considered an extreme form of bagging.  
@@ -20,10 +20,18 @@ Resources
 * [Dropout: an efficient way to combine neural nets](https://www.youtube.com/watch?v=kAwF--GJ-ek) - Video lecture by Geoffrey Hinton  
   
 
-
-
-
 Batch Normalization  
+- standardizes values to mean of 0 and variance of 1  
+- tool to help with unstable or exploding gradients problem   
+- normalize outputs of individual layers  
+- insert a batch normalization layer between hidden layers  
+- can also help network train more quickly  
+- epochs take longer due to increased number of computations but convergence will be faster  
+- no need to have a standardization layer after the input layer  
+
+
+Resources:  
+- [Batch normalization | What it is and how to implement it](https://www.youtube.com/watch?v=yXOMHOpbon8) - Implemented in Keras  
 
 
 Flatten Layer  
