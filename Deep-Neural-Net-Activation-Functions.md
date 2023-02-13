@@ -14,7 +14,7 @@
 - the model can use this output to make its prediction based on which option has the highest probability  
 
 $$
-softmax(x_i) = \frac {e^{x_i}} {\Sum^{K}_{k=1} e^{x_k}} 
+softmax(x_i) = \frac {e^{x_i}} {\sum^{K}_{k=1} e^{x_k}} 
 $$
 
 
