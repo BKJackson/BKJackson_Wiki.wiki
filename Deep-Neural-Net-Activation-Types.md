@@ -1,0 +1,10 @@
+## Relu  
+
+
+
+## Sigmoid  
+
+
+
+## Softmax  
+
