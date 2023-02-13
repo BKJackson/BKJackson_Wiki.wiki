@@ -12,7 +12,9 @@
 ## Softmax  
 - makes the output sum to 1 so that the output can be interpreted as probabilities  
 - the model can use this output to make its prediction based on which option has the highest probability  
-```
-$softmax(x_i)$
-```
+
+$$
+softmax(x_i)
+$$
+
 
