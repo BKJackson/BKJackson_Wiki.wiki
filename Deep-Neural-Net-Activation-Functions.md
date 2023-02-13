@@ -1,5 +1,5 @@
+![activation functions](https://github.com/BKJackson/BKJackson_Wiki/blob/master/activation_functions.png)
 
-<image>
 
 ## Relu  
 
