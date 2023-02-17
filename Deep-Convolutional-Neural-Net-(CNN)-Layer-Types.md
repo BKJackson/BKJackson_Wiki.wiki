@@ -1,4 +1,5 @@
-![Convolutional Neural Net Common Layer Settings](https://github.com/BKJackson/BKJackson_Wiki/blob/master/ConvNet_commonsettings.png)
+![Convolutional Neural Net Common Layer Settings](https://github.com/BKJackson/BKJackson_Wiki/blob/master/ConvNet_commonsettings.png)  
+Source: [Lecture](https://www.youtube.com/watch?v=bNb2fEVKeEo&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=5)  
 
 Dropout    
 - A type of regularization used to avoid overfitting    
