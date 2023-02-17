@@ -1,3 +1,5 @@
+![Convolutional Neural Net Common Layer Settings](https://github.com/BKJackson/BKJackson_Wiki/blob/master/ConvNet_commonsettings.png)
+
 Dropout    
 - A type of regularization used to avoid overfitting    
 - Each time we present a training example, we randomly omit each hidden unit with a probability of 0.5. So we are randomly sampling from 2^H different architectures. (All architectures share weights.)   
