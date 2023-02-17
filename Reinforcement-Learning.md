@@ -27,6 +27,7 @@
 
 #### Sample Code, Python Notebooks    
 [garage RL toolkit](https://github.com/rlworkgroup/garage) - toolkit for developing and evaluating reinforcement learning algorithms    
+[garage docs & examples](https://garage.readthedocs.io/en/latest/user/get_started.html#running-examples)  
 [K-Armed Bandit Problem](https://github.com/CloneMindTechnology/RL/blob/master/K-Armed%20Bandit%20Problem.ipynb) From Vitali Mueller tutorial above.  
 
 #### Courses   
