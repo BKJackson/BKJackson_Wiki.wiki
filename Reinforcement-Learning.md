@@ -26,6 +26,7 @@
 [Deep Deterministic Policy Gradients in TensorFlow](http://pemami4911.github.io/blog_posts/2016/08/21/ddpg-rl.html#References) Patrick Emami   
 
 #### Sample Code, Python Notebooks    
+[garage RL toolkit](https://github.com/rlworkgroup/garage) - toolkit for developing and evaluating reinforcement learning algorithms    
 [K-Armed Bandit Problem](https://github.com/CloneMindTechnology/RL/blob/master/K-Armed%20Bandit%20Problem.ipynb) From Vitali Mueller tutorial above.  
 
 #### Courses   
