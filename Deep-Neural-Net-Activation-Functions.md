@@ -1,5 +1,8 @@
-![activation functions](https://github.com/BKJackson/BKJackson_Wiki/blob/master/activation_functions.png)
+![activation functions](https://github.com/BKJackson/BKJackson_Wiki/blob/master/activation_functions.png)  
 
+
+![More activation functions](https://github.com/BKJackson/BKJackson_Wiki/blob/master/moreact_fxns.png)  
+[Source](https://www.youtube.com/watch?v=_JB0AO7QxSA&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=7)   
 
 ## Relu  
 
