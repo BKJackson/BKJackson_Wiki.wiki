@@ -11,7 +11,7 @@
 
 
 
-#### Articles, Blogs, etc
+#### Articles, Blogs, etc  
 [A Recipe for Training Neural Networks](http://karpathy.github.io/2019/04/25/recipe/) - Andrej Karpathy, 4/25/2019.  "Once you make it here you’ll have all the ingredients for success: You have a deep understanding of the technology, the dataset and the problem, you’ve set up the entire training/evaluation infrastructure and achieved high confidence in its accuracy, and you’ve explored increasingly more complex models, gaining performance improvements in ways you’ve predicted each step of the way. You’re now ready to read a lot of papers, try a large number of experiments, and get your SOTA results. Good luck!"    
 [How to build a simple Neural Network from scratch with Python](https://towardsdatascience.com/how-to-build-a-simple-neural-network-from-scratch-with-python-9f011896d2f3) - without using a framework    
 [MIT Technology Review of Deep Learning (2013)](https://www.technologyreview.com/s/513696/deep-learning/) One of Ten Breakthrough Technologies.    
@@ -127,7 +127,8 @@ Touch [Math Functions](https://github.com/torch/torch7/blob/master/doc/maths.md)
 [Deep Learning](http://www.deeplearningbook.org) Ian Goodfellow, Yoshua Bengio and Aaron Courville (2016)    
 [Advanced Deep Learning with Python](https://www.amazon.com/dp/B082DHGVT5/)
 
-#### Courses
+#### Courses  
+[Dive Into Deep Learning](https://d2l.ai)  
 [Spring 2019 Full Stack Deep Learning Bootcamp](https://fullstackdeeplearning.com/march2019) - Hands-on program for developers familiar with the basics of deep learning     
 [Introduction to Deep Learning](https://niessner.github.io/I2DL/) - Prof. Matthias Nießner, TUM, 2019/2020  
 [Stanford CS224d: Deep Learning for Natural Language Processing](http://cs224d.stanford.edu/syllabus.html)  
