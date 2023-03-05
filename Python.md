@@ -217,7 +217,7 @@ files = os.listdir()
 [Python Generator comprehensions](http://nedbatchelder.com//blog/201605/generator_comprehensions.html)  
 [Awesome Python](https://github.com/vinta/awesome-python) A curated list of awesome Python frameworks, libraries, software and resources.  
 [Python Decorators](http://www.scipy-lectures.org/advanced/advanced_python/#decorators)  
-
+[16 Python Tricks To Learn Before You Write Your Next Code](https://medium.com/codex/16-python-tricks-to-learn-before-you-write-your-next-code-bb91dd955f1b)  
 
 #### Click  
 [Writing Python Command-Line Tools With Click](https://dbader.org/blog/python-commandline-tools-with-click) - Part 1   
