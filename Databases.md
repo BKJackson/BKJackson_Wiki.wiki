@@ -1,6 +1,17 @@
 ![8 structures that power modern databases](https://github.com/BKJackson/BKJackson_Wiki/blob/master/modern_database_structures_2023.png)  
 [Source](https://www.youtube.com/watch?v=W_v05d_2RTo)  
 
+Skiplist: probabilistic data structure used to implement a sorted set, ex. Redis    
+B-tree: balanced tree, where each node can have multiple children, data is stored in leaf nodes, used in MySQL, PostgreSQL, and Oracle  
+Hash index: hash table, key-value pairs, allow for fast lookup, used in redis, MySQL, PostreSQL    
+Inverted index: used to efficiently store and search documents, maps words to documents, used in elasticsearch   
+SSTable: sorted string table, file-based data structure, highly compressed and efficient format   
+Suffix tree: finds all instances of a search term in a large collection of documents   
+LSM tree: secret sauce behind nosql, used in Cassandra, RocksDB, and levelDB  
+R-tree: for spatial data, examples: PostGIS, mongoDB, elasticsearch  
+
+
+
 #### Big Data Machine Learning Tools  
 * See also [ML Pipelines & Stacks](https://github.com/BKJackson/BKJackson_Wiki/wiki/Machine-Learning-Pipelines-And-Stacks) page.  
 
