@@ -1,3 +1,6 @@
+![8 structures that power modern databases](https://github.com/BKJackson/BKJackson_Wiki/blob/master/modern_database_structures_2023.png)  
+[Source](https://www.youtube.com/watch?v=W_v05d_2RTo)  
+
 #### Big Data Machine Learning Tools  
 * See also [ML Pipelines & Stacks](https://github.com/BKJackson/BKJackson_Wiki/wiki/Machine-Learning-Pipelines-And-Stacks) page.  
 
