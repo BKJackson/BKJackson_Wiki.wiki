@@ -4,4 +4,4 @@ Cuda Indexing
 
 
 Articles  
-[https://developer.nvidia.com/blog/even-easier-introduction-cuda/](https://developer.nvidia.com/blog/even-easier-introduction-cuda/) 2017  
+[An Even Easier Introduction to CUDA](https://developer.nvidia.com/blog/even-easier-introduction-cuda/) 2017  
