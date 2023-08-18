@@ -19,6 +19,26 @@ nvcc -arch=sm_70 -o out some-CUDA.cu -run
 [Docs on the -arch flag](https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html#options-for-steering-gpu-code-generation)  
 [GPU feature list for the -arch flag](https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html#gpu-feature-list)  
 
+## Parallelizing a loop in CUDA  
+```
+#include <stdio.h>
+
+__global__ void loop()
+{
+    printf("This is iteration number %d %d\n", blockIdx.x, threadIdx.x);
+}
+
+int main()
+{
+  /* Loop over 2 blocks with 10 threads each */
+
+  loop<<<2, 10>>>();
+  cudaDeviceSynchronize();
+}
+
+```
+
+
 ## Allocating Memory to be accessed on the GPU and the CPU  
 ```
 // CPU-only
