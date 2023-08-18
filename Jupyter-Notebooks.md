@@ -9,6 +9,14 @@ Subpages:
 [Writing Clean Jupyter Notebooks](https://towardsdatascience.com/on-writing-clean-jupyter-notebooks-abdf6c708c75)   
 
 
+## view a powerpoint file in a notebook
+```
+%%HTML
+
+<div align="center"><iframe src="https://view.officeapps.live.com/op/view.aspx?src=https://developer.download.nvidia.com/training/courses/C-AC-01-V1/embedded/task1/AC_CUDA_C_1.pptx" width="800px" height="500px" frameborder="0"></iframe></div>
+```
+
+
 ## view a README.md file in a notebook
 ```
 %load README.md  
