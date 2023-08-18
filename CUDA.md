@@ -2,6 +2,13 @@ Cuda Indexing
 
 ![cuda indexing illustration](https://github.com/BKJackson/BKJackson_Wiki/blob/master/cuda_indexing.png)
 
+
+## Launching parallel kernels on a GPU with CUDA  
+```
+GPUkernelfunction<<<blocknum, threadnum>>>()
+```
+
+
 <iframe src="https://view.officeapps.live.com/op/view.aspx?src=https://github.com/BKJackson/BKJackson_Wiki/blob/master/AC_CUDA_C_2.pptx" width="800px" height="500px" frameborder="0"></iframe>
 
 
