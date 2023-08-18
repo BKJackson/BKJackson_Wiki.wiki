@@ -8,7 +8,7 @@ Cuda Indexing
 nvcc -arch=sm_70 -o out some-CUDA.cu -run  
 ```  
 [Docs on the -arch flag](https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html#options-for-steering-gpu-code-generation)  
-
+[GPU feature list for the -arch flag](https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html#gpu-feature-list)  
 
 
 
