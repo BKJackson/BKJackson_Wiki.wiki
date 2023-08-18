@@ -19,6 +19,33 @@ nvcc -arch=sm_70 -o out some-CUDA.cu -run
 [Docs on the -arch flag](https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html#options-for-steering-gpu-code-generation)  
 [GPU feature list for the -arch flag](https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html#gpu-feature-list)  
 
+## Allocating Memory to be accessed on the GPU and the CPU  
+```
+/ CPU-only
+
+int N = 2<<20;
+size_t size = N * sizeof(int);
+
+int *a;
+a = (int *)malloc(size);
+
+// Use `a` in CPU-only program.
+
+free(a);
+// Accelerated
+
+int N = 2<<20;
+size_t size = N * sizeof(int);
+
+int *a;
+// Note the address of `a` is passed as first argument.
+cudaMallocManaged(&a, size);
+
+// Use `a` on the CPU and/or on any GPU in the accelerated system.
+
+cudaFree(a);
+```  
+
 
 
 Articles  
