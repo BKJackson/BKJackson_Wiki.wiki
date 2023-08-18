@@ -66,6 +66,22 @@ cudaMallocManaged(&a, size);
 cudaFree(a);
 ```  
 
+## Using a grid-stride loop for datasets Larger than the GPU Grid  
+```
+__global__ void kernel(int *a, int N)
+{
+  int indexWithinTheGrid = threadIdx.x + blockIdx.x * blockDim.x;
+  int gridStride = gridDim.x * blockDim.x;
+
+  for (int i = indexWithinTheGrid; i < N; i += gridStride)
+  {
+    // do work on a[i];
+  }
+}  
+```    
+
+
+
 
 
 Articles  
