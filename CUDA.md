@@ -21,7 +21,7 @@ nvcc -arch=sm_70 -o out some-CUDA.cu -run
 
 ## Allocating Memory to be accessed on the GPU and the CPU  
 ```
-/ CPU-only
+// CPU-only
 
 int N = 2<<20;
 size_t size = N * sizeof(int);
