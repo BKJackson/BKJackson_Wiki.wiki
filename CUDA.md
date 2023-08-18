@@ -2,7 +2,7 @@ Cuda Indexing
 
 ![cuda indexing illustration](https://github.com/BKJackson/BKJackson_Wiki/blob/master/cuda_indexing.png)
 
-<div align="center"><iframe src="https://view.officeapps.live.com/op/view.aspx?src=https://github.com/BKJackson/BKJackson_Wiki/blob/master/AC_CUDA_C_2.pptx" width="800px" height="500px" frameborder="0"></iframe></div>
+<iframe src="https://view.officeapps.live.com/op/view.aspx?src=https://github.com/BKJackson/BKJackson_Wiki/blob/master/AC_CUDA_C_2.pptx" width="800px" height="500px" frameborder="0"></iframe>
 
 
 ## Compiling CUDA code (some-CUDA.cu)  
