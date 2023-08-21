@@ -81,7 +81,8 @@ __global__ void kernel(int *a, int N)
 ```    
 
 
-
+References  
+[CUDA C++ Best Practices Guide](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html)  
 
 
 Articles  
