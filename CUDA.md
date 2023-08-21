@@ -83,7 +83,7 @@ __global__ void kernel(int *a, int N)
 
 # References  
 [CUDA C++ Best Practices Guide](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html)  
-
+[CUDA GPU Device Properties docs](https://docs.nvidia.com/cuda/cuda-runtime-api/structcudaDeviceProp.html) - for programmatically querying GPU device properties  
 
 # Articles  
 [An Even Easier Introduction to CUDA](https://developer.nvidia.com/blog/even-easier-introduction-cuda/) 2017  
