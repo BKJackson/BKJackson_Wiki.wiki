@@ -1,4 +1,4 @@
-![GANS](gans.jpeg)
+![GANS](https://github.com/BKJackson/BKJackson_Wiki/blob/master/gans.jpeg)
 
 
 ## Computer Vision GAN articles  
