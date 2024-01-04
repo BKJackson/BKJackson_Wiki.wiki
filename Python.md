@@ -17,7 +17,8 @@
 * [OOP in Python](https://github.com/BKJackson/BKJackson_Wiki/wiki/Object-Oriented-Programming-in-Python)  
 
 ### Effective Python for Data Science  
-[Class mixins over inheritance for enhanced modularity](https://khuyentran1401.github.io/Efficient_Python_tricks_and_tools_for_data_scientists/Chapter1/class.html#use-mixins-over-inheritance-for-enhanced-modularity) - basically a trick for adding data or model IO as a class that is inherited by your main model class  
+[Efficient Python Tricks and Tools for Data Scientists](https://khuyentran1401.github.io/Efficient_Python_tricks_and_tools_for_data_scientists/README.html)
+[Class mixins over inheritance for enhanced modularity]  (https://khuyentran1401.github.io/Efficient_Python_tricks_and_tools_for_data_scientists/Chapter1/class.html#use-mixins-over-inheritance-for-enhanced-modularity) - basically a trick for adding data or model IO as a class that is inherited by your main model class  
 
 
 ### Python Automation  
