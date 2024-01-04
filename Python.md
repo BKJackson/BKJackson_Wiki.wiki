@@ -16,6 +16,9 @@
 * [Pandas](https://github.com/BKJackson/BKJackson_Wiki/wiki/Pandas)  
 * [OOP in Python](https://github.com/BKJackson/BKJackson_Wiki/wiki/Object-Oriented-Programming-in-Python)  
 
+### Effective Python for Data Science  
+[Class mixins over inheritance for enhanced modularity](https://khuyentran1401.github.io/Efficient_Python_tricks_and_tools_for_data_scientists/Chapter1/class.html#use-mixins-over-inheritance-for-enhanced-modularity) - basically a trick for adding data or model IO as a class that is inherited by your main model class  
+
 
 ### Python Automation  
 [pyautomate](https://github.com/timdiels/pyautomate) - CLI tool to automate any set of tasks. You describe a state machine in a config file and use the CLI to go to a certain state. pyautomate will automatically find out how to get there using the config file you provided.  
