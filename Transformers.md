@@ -4,7 +4,7 @@
 Fast Autoregressive Transformers with Linear Attention](http://proceedings.mlr.press/v119/katharopoulos20a/katharopoulos20a.pdf) - published 2020     
 Abstract: Transformers achieve remarkable performance in several tasks but due to their quadratic complexity, with respect to the input’s length, they are prohibitively slow for very long sequences. To address this limitation, we express the self-attention as a linear dot-product of kernel feature maps and make use of the associativity property of matrix products to reduce the complexity from O(N^2) to O(N), where N is the sequence length. We show that this formulation permits an iterative implementation that dramatically accelerates autoregressive transformers and reveals their relationship to recurrent neural networks. Our linear transformers achieve similar performance to vanilla transformers and they are up to 4000x faster on autoregressive prediction of very long sequences.  
 
-
+[Transformer Engine](https://github.com/EleutherAI/TransformerEngine) - (Github) Transformer Engine (TE) is a library for accelerating Transformer models on NVIDIA GPUs, including using 8-bit floating point (FP8) precision on Hopper GPUs, to provide better performance with lower memory utilization in both training and inference.  
 
 # Articles  
 [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/)
