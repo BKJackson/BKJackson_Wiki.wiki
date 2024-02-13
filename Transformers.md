@@ -9,6 +9,8 @@ Abstract: Transformers achieve remarkable performance in several tasks but due t
 # Papers  
 [Escaping the Big Data Paradigm with
 Compact Transformers](https://arxiv.org/pdf/2104.05704.pdf) - Hassani et al., 2022  
+[Deep Residual Learning for Image Recognition](https://3dvar.com/He2016Deep.pdf) - He et al, 2015, Microsoft Research  
+
 
 
 
