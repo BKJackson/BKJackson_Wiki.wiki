@@ -1,0 +1,5 @@
+
+
+## References  
+[Machine Learning Engineering Open Book](https://github.com/stas00/ml-engineering/tree/master) - This is an open collection of methodologies, tools and step by step instructions to help with successful training of large language models and multi-modal models. This is a technical material suitable for LLM/VLM training engineers and operators. That is the content here contains lots of scripts and copy-n-paste commands to enable you to quickly address your needs.   
+
