@@ -15,8 +15,8 @@ Compact Transformers](https://arxiv.org/pdf/2104.05704.pdf) - Hassani et al., 20
 
 
 # Articles  
-[The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/)
-
+[The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/)  
+[The Annotated Transformer](https://nlp.seas.harvard.edu/annotated-transformer/)  
 
 # Courses  
 [Practical Deep Learning for Coders - Fast.ai](https://course.fast.ai)  
