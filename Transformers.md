@@ -1,3 +1,15 @@
+# Inductive Biases  
+"Transformers lack some of the inductive biases inherent to CNNs, such as translation equivariance and locality, and therefore do not generalize well when trained on insufficient amounts of data." Dosoviskiy et al, 2020   
+
+## Translation Equivariance  
+
+
+## Locality  
+
+
+
+
+
 
 # Making transformers faster, better 
 [Transformers are RNNs:
