@@ -18,6 +18,10 @@ Abstract: Transformers achieve remarkable performance in several tasks but due t
 
 [Transformer Engine](https://github.com/EleutherAI/TransformerEngine) - (Github) Transformer Engine (TE) is a library for accelerating Transformer models on NVIDIA GPUs, including using 8-bit floating point (FP8) precision on Hopper GPUs, to provide better performance with lower memory utilization in both training and inference.  
 
+# Notebook tutorials  
+[Compact Vision Transformer with CIFAR10 data](https://colab.research.google.com/drive/1tmx_yibMPEgtRqQhHBlwek8hL-TN7LKq#scrollTo=eUf56UTX7U1n)  
+
+
 # Papers  
 [Escaping the Big Data Paradigm with
 Compact Transformers](https://arxiv.org/pdf/2104.05704.pdf) - Hassani et al., 2022  
