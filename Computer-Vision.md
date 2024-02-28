@@ -5,6 +5,8 @@
 #### Image Cleaning and Filtering
 [Compressing and enhancing hand-written notes](https://mzucker.github.io/2016/09/20/noteshrink.html) A program to clean up scans of handwritten notes while simultaneously reducing file size.    
 
+[Albumentations](https://albumentations.ai/docs/getting_started/transforms_and_targets/)  
+
 #### Deep Learning and Computer Vision
 [A curated list of deep learning resources for computer vision](https://github.com/kjw0612/awesome-deep-vision) Jiwon Kim and others.    
 
