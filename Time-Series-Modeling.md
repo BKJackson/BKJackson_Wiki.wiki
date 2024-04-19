@@ -5,6 +5,13 @@
 [A Step-by-Step Guide to Calculating Autocorrelation and Partial Autocorrelation](https://towardsdatascience.com/a-step-by-step-guide-to-calculating-autocorrelation-and-partial-autocorrelation-8c4342b784e8) - How to calculate the ACF and PACF values from scratch in Python
   
 
+### TimeSeriesAI - tsai  
+[tsai github home](https://github.com/timeseriesAI/tsai)  
+[tsai documentation](https://timeseriesai.github.io/tsai/)  
+ 
+
+
+
 ### Facebook Prophet  
 [Prophet Quick Start](https://facebook.github.io/prophet/docs/quick_start.html)  
 
