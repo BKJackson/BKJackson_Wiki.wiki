@@ -11,3 +11,7 @@
 ## Videos  
 ![LLM Agents that don't suck](https://github.com/BKJackson/BKJackson_Wiki/blob/master/LLMagents_2024.jpeg)  
 [How to Create AI Agents That Don't Suck](https://www.youtube.com/watch?v=Gt4Z7YxW7Q8)  
+
+
+## Services  
+[Crew AI](https://www.crewai.com) - Platform for Multi Agent Systems  
