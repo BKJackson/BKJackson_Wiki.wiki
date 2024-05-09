@@ -20,3 +20,7 @@
 [Reworkd](https://reworkd.ai) - Web extraction at scale  
 [Browserbase](https://www.browserbase.com) - Headless web browser API  
 [Cognition Labs Devin](https://www.cognition.ai/introducing-devin) - the first AI software engineer  
+
+
+## People working on AI Agents  
+[Alex Reibman](https://alexreibman.com)  
