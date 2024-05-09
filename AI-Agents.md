@@ -13,14 +13,14 @@
 [How to Create AI Agents That Don't Suck](https://www.youtube.com/watch?v=Gt4Z7YxW7Q8)  
 
 
-## Services  
+## Companies & Services 
 ![Agent stack 2024](https://github.com/BKJackson/BKJackson_Wiki/blob/master/agent_stack.jpeg)  
 [Crew AI](https://www.crewai.com) - Platform for Multi Agent Systems  
 [Multion.ai](https://www.multion.ai) - AI agents that act on your behalf  
 [Reworkd](https://reworkd.ai) - Web extraction at scale  
 [Browserbase](https://www.browserbase.com) - Headless web browser API  
 [Cognition Labs Devin](https://www.cognition.ai/introducing-devin) - the first AI software engineer  
-
+[AgentOps](https://www.agentops.ai) - Build reliable AI agents with monitoring, testing, and replay analytics.  
 
 ## People working on AI Agents  
 [Alex Reibman](https://alexreibman.com)  
