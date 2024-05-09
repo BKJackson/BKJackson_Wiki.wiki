@@ -14,4 +14,5 @@
 
 
 ## Services  
+![Agent stack 2024](https://github.com/BKJackson/BKJackson_Wiki/blob/master/agent_stack.jpeg)  
 [Crew AI](https://www.crewai.com) - Platform for Multi Agent Systems  
