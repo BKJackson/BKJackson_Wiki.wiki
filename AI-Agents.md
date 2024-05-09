@@ -18,4 +18,5 @@
 [Crew AI](https://www.crewai.com) - Platform for Multi Agent Systems  
 [Multion.ai](https://www.multion.ai) - AI agents that act on your behalf  
 [Reworkd](https://reworkd.ai) - Web extraction at scale  
+[Browserbase](https://www.browserbase.com) - Headless web browser API  
 
