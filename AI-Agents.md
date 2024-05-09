@@ -5,7 +5,7 @@
 
 ## Repos
 [ChatDev](https://github.com/OpenBMB/ChatDev) - A virtual software company using LLM agents   
-
+[MetaGPT](https://github.com/geekan/MetaGPT) - The multi-agent framework  
 
 
 ## Videos  
