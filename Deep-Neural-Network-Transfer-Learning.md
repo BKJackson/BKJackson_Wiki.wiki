@@ -8,3 +8,4 @@
 
 ## Tutorials with code  
 [Pytorch Transfer Learning Tutorial](https://pytorch.org/tutorials/beginner/transfer_learning_tutorial.html)  
+[Pytorch - Quantized Transfer Learning for Computer Vision Tutorial](https://pytorch.org/tutorials/intermediate/quantized_transfer_learning_tutorial.html)  
