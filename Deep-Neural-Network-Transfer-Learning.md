@@ -2,5 +2,9 @@
 [Source](https://www.youtube.com/watch?v=_JB0AO7QxSA&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=7)
 
 
+## Transfer Learning Articles  
+[Stanford CS231 Computer Vision Notes on Transfer Learning](https://cs231n.github.io/transfer-learning/)  
+
+
 ## Tutorials with code  
 [Pytorch Transfer Learning Tutorial](https://pytorch.org/tutorials/beginner/transfer_learning_tutorial.html)  
