@@ -12,6 +12,7 @@
 [Zero to Mastery Learn PyTorch for Deep Learning](https://www.learnpytorch.io/06_pytorch_transfer_learning/)   
 [Transfer Learning with Tensorflow](https://www.tensorflow.org/tutorials/images/transfer_learning)  
 [Tensorflow & Keras Transfer Learning & Fine-Tuning Guide](https://www.tensorflow.org/guide/keras/transfer_learning)   
+[The typical transfer learning workflow](https://www.tensorflow.org/guide/keras/transfer_learning#the_typical_transfer-learning_workflow)
 
 ## Controlling Neural Network Training  
 [Pytorch - Autograd Mechanics](https://pytorch.org/docs/master/notes/autograd.html)  
