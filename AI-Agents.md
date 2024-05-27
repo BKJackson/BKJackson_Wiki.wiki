@@ -22,6 +22,8 @@
 [Browserbase](https://www.browserbase.com) - Headless web browser API  
 [Cognition Labs Devin](https://www.cognition.ai/introducing-devin) - the first AI software engineer  
 [AgentOps](https://www.agentops.ai) - Build reliable AI agents with monitoring, testing, and replay analytics.  
+[Microsoft AutoGen](https://www.microsoft.com/en-us/research/project/autogen/)  
 
 ## People working on AI Agents  
 [Alex Reibman](https://alexreibman.com)  
+[VRSEN](https://www.youtube.com/@vrsen) - YouTube channel  
