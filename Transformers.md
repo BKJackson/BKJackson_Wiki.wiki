@@ -36,7 +36,7 @@ Compact Transformers](https://arxiv.org/pdf/2104.05704.pdf) - Hassani et al., 20
 
 # Books with Code  
 [Transformers for NLP and Computer Vision](https://github.com/Denis2054/Transformers-for-NLP-and-Computer-Vision-3rd-Edition?tab=readme-ov-file)  
-
+[Fast.ai Book](https://github.com/fastai/fastbook) - Book published as Jupyter Notebooks  
 
 # Courses  
 [Practical Deep Learning for Coders - Fast.ai](https://course.fast.ai)  
