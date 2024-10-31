@@ -40,7 +40,7 @@ Compact Transformers](https://arxiv.org/pdf/2104.05704.pdf) - Hassani et al., 20
 
 # Courses  
 [Practical Deep Learning for Coders - Fast.ai](https://course.fast.ai)  
-
+[Fast.ai Course 2022 part 2](https://github.com/fastai/course22p2/tree/master) - autoencoders, diffusion, etc.  
 
 # Videos  
 [LLM Foundations](https://www.youtube.com/watch?v=MyFrMFab6bo&t=1s) - Sergey, May 11, 2023  
