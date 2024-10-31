@@ -34,6 +34,10 @@ Compact Transformers](https://arxiv.org/pdf/2104.05704.pdf) - Hassani et al., 20
 [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/)  
 [The Annotated Transformer](https://nlp.seas.harvard.edu/annotated-transformer/)  
 
+# Books with Code  
+[Transformers for NLP and Computer Vision](https://github.com/Denis2054/Transformers-for-NLP-and-Computer-Vision-3rd-Edition?tab=readme-ov-file)  
+
+
 # Courses  
 [Practical Deep Learning for Coders - Fast.ai](https://course.fast.ai)  
 
