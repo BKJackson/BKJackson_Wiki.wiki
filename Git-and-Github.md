@@ -215,6 +215,9 @@ Tell Git to use osxkeychain helper using the global credential.helper config:
     # Download contents of the submodule rock  
     git submodule update --init --recursive  
 ```
+#### Managing Line Endings in Git Across Windows and Linux/Unix/MacOSX    
+[Mind the end of your line](https://adaptivepatchwork.com/2012/03/01/mind-the-end-of-your-line/)  
+
 
 #### Git on Azure  
 [Git Credential Manager for Mac and Linux on Azure](https://github.com/microsoft/Git-Credential-Manager-for-Mac-and-Linux/blob/master/Install.md)  
