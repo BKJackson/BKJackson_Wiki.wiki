@@ -135,6 +135,10 @@ Clone a single branch from a remote git repository:
     git checkout development README.md  
     git commit -m 'Merging updated README.md file'  
 
+#### See last N commits and dates they were committed  
+
+    git log -5 --pretty=format:"%h - %an, %ad : %s" --date=local  
+
 #### Pull Requests from the command line with request-pull  
 * [How to Git PR From The Command Line](https://hackernoon.com/how-to-git-pr-from-the-command-line-a5b204a57ab1) - Tips from Hackernoon      
 This is a little tricky and necessary to learn. The basic syntax is:  
