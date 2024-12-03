@@ -1,4 +1,4 @@
-
+### Tutorials  
 [An End-to-End Project on Time Series Analysis and Forecasting with Python](https://towardsdatascience.com/an-end-to-end-project-on-time-series-analysis-and-forecasting-with-python-4835e6bf050b) - July 8, 2018  
 [11 Classical Time Series Forecasting Methods in Python (Cheat Sheet)](https://machinelearningmastery.com/time-series-forecasting-methods-in-python-cheat-sheet/) - Jason Brownlee, July 1, 2020   
 [How to Convert a Time Series to a Supervised Learning Problem in Python](https://machinelearningmastery.com/convert-time-series-supervised-learning-problem-python/) - Jason Brownlee, Aug 21, 2019  
@@ -8,18 +8,18 @@
 ### TimeSeriesAI - tsai  
 [tsai github home](https://github.com/timeseriesAI/tsai)  
 [tsai documentation](https://timeseriesai.github.io/tsai/)  
- 
 
-
-
-### Facebook Prophet  
-[Prophet Quick Start](https://facebook.github.io/prophet/docs/quick_start.html)  
 
 #### Neural Network Approaches  
 [Signal denoising using RNNs in PyTorch](https://nipunbatra.github.io/blog/2018/denoising.html)  
 [Neural Ordinary Differential Equations](https://proceedings.neurips.cc/paper_files/paper/2018/file/69386f6bb1dfed68692a24c8686939b9-Paper.pdf) PDF  
 [Liquid Time Constant Networks](https://github.com/raminmh/liquid_time_constant_networks?tab=readme-ov-file) - Github    
 [Neural Circuit Policies for PyTorch and TensorFlow](https://github.com/mlech26l/ncps) - Github  
+[Discrete-Event Continuous-Time Recurrent Nets](https://arxiv.org/pdf/1710.04110) PDF  
+
+### Facebook Prophet  
+[Prophet Quick Start](https://facebook.github.io/prophet/docs/quick_start.html)  
+
 
 ### Delorean  
 [Delorean](https://github.com/myusuf3/delorean) - a python library for enhancing DateTime. Delorean stands on the shoulders of giants pytz and dateutil. 
