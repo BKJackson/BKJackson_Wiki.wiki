@@ -16,6 +16,7 @@
 [Liquid Time Constant Networks](https://github.com/raminmh/liquid_time_constant_networks?tab=readme-ov-file) - Github    
 [Neural Circuit Policies for PyTorch and TensorFlow](https://github.com/mlech26l/ncps) - Github  
 [Discrete-Event Continuous-Time Recurrent Nets](https://arxiv.org/pdf/1710.04110) PDF  
+[Liquid Neural Network Foundation Models](https://www.liquid.ai/blog/liquid-neural-networks-research)  
 
 ### Facebook Prophet  
 [Prophet Quick Start](https://facebook.github.io/prophet/docs/quick_start.html)  
