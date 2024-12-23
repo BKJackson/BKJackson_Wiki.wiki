@@ -8,6 +8,14 @@ Subpages:
 ## Articles  
 [Writing Clean Jupyter Notebooks](https://towardsdatascience.com/on-writing-clean-jupyter-notebooks-abdf6c708c75)   
 
+## View a YouTube video in a notebook  
+```
+#@title
+from IPython.display import HTML
+
+HTML('<iframe width="560" height="315" src="https://www.youtube.com/embed/tiZFewofSLM?rel=0&amp;controls=0&amp;showinfo=0" frameborder="0" allowfullscreen></iframe>')  
+```
+
 
 ## view a powerpoint file in a notebook  
 ```
