@@ -5,6 +5,7 @@
 [Simple and effective coin segmentation using Python and OpenCV](http://blog.christianperone.com/2014/06/simple-and-effective-coin-segmentation-using-python-and-opencv/)    
 [Measuring size of objects in an image with OpenCV](http://www.pyimagesearch.com/2016/03/28/measuring-size-of-objects-in-an-image-with-opencv/) Adrian Rosebrock   
 
+
 #### Image Cleaning and Filtering
 [Compressing and enhancing hand-written notes](https://mzucker.github.io/2016/09/20/noteshrink.html) A program to clean up scans of handwritten notes while simultaneously reducing file size.    
 
@@ -19,8 +20,10 @@ Note: Part of GeoDa Center at Arizona State U.
 [PyStretch abstract](http://geoplan-ldev.asu.edu/geoda2012_Laura) Jay Laura  
 
 #### Journals, Blogs  
+[Fine-Tuning ViT for Image Classification with Hugging Face](https://medium.com/@diego.machado/fine-tuning-vit-for-image-classification-with-hugging-face-48c4be31e367)
 [Pyimagesearch](http://www.pyimagesearch.com) Blog dedicated to building image search engines.  Semi-commercial.
 [Deep Learning for Computer Vision with Caffe and cuDNN](https://devblogs.nvidia.com/parallelforall/deep-learning-computer-vision-caffe-cudnn/)  
+
 
 #### Courses
 [RIT Introduction to Digital Image Processing](https://www.cis.rit.edu/class/simg782) Taught by Harvey Rhody.    
