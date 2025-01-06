@@ -1,5 +1,7 @@
 #### Tutorials and Notebooks  
 [Fine-tuning for Image Classification with 🤗 Transformers](https://github.com/huggingface/notebooks/blob/main/examples/image_classification.ipynb)  
+[
+Fine-Tune ViT for Image Classification with 🤗 Transformers](https://huggingface.co/blog/fine-tune-vit) - Nate Raw, 2022  
 [Hugging Face SWIN Transformer](https://huggingface.co/docs/transformers/en/model_doc/swin)  
 [SWIN Transformer - Kaggle Notebook](https://www.kaggle.com/code/gohweizheng/swin-transformer-beginner-friendly-notebook)  
 [Analyzing SWIN Transformer - Youtube](https://www.youtube.com/watch?v=LspWysWparE)   
