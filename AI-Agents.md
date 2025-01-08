@@ -1,3 +1,7 @@
+## LangChain & LangGraph  
+[LangGraph Glossary](https://langchain-ai.github.io/langgraph/concepts/low_level/)  
+
+
 ## Articles  
 [Agentic Design Patterns Part 5, Multi-Agent Collaboration](https://www.deeplearning.ai/the-batch/agentic-design-patterns-part-5-multi-agent-collaboration/) - by Andrew Ng  
 
