@@ -1,15 +1,14 @@
-## Inductive Biases  
+## Notebook tutorials  
+[Building a Transformer with PyTorch](https://www.datacamp.com/tutorial/building-a-transformer-with-py-torch) - DataCamp offers a [comprehensive guide](https://www.datacamp.com/tutorial/building-a-transformer-with-py-torch) on building a transformer model with PyTorch, which includes detailed explanations and code examples4.  
+[Compact Vision Transformer with CIFAR10 data](https://colab.research.google.com/drive/1tmx_yibMPEgtRqQhHBlwek8hL-TN7LKq#scrollTo=eUf56UTX7U1n)   
+
+## Terms to know 
+### Inductive Biases  
 "Transformers lack some of the inductive biases inherent to CNNs, such as translation equivariance and locality, and therefore do not generalize well when trained on insufficient amounts of data." Dosoviskiy et al, 2020   
 
-## Translation Equivariance  
+### Translation Equivariance  
 
-
-## Locality  
-
-
-
-
-
+### Locality  
 
 ## Making transformers faster, better 
 [Transformers are RNNs:
@@ -18,22 +17,13 @@ Abstract: Transformers achieve remarkable performance in several tasks but due t
 
 [Transformer Engine](https://github.com/EleutherAI/TransformerEngine) - (Github) Transformer Engine (TE) is a library for accelerating Transformer models on NVIDIA GPUs, including using 8-bit floating point (FP8) precision on Hopper GPUs, to provide better performance with lower memory utilization in both training and inference.  
 
-## Notebook tutorials  
-[Building a Transformer with PyTorch](https://www.datacamp.com/tutorial/building-a-transformer-with-py-torch) - DataCamp offers a [comprehensive guide](https://www.datacamp.com/tutorial/building-a-transformer-with-py-torch) on building a transformer model with PyTorch, which includes detailed explanations and code examples4.  
-[Compact Vision Transformer with CIFAR10 data](https://colab.research.google.com/drive/1tmx_yibMPEgtRqQhHBlwek8hL-TN7LKq#scrollTo=eUf56UTX7U1n)   
-
-## Tutorials without code  
-[Steps for Training Your Own Transformer Models](https://www.run.ai/guides/generative-ai/transformer-model) - Steps for Training Your Own Transformer Models   
-
 ## Papers  
 [Escaping the Big Data Paradigm with
 Compact Transformers](https://arxiv.org/pdf/2104.05704.pdf) - Hassani et al., 2022  
 [Deep Residual Learning for Image Recognition](https://3dvar.com/He2016Deep.pdf) - He et al, 2015, Microsoft Research  
 
-
-
-
 ## Articles  
+[Steps for Training Your Own Transformer Models](https://www.run.ai/guides/generative-ai/transformer-model) - Steps for Training Your Own Transformer Models   
 [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/)  
 [The Annotated Transformer](https://nlp.seas.harvard.edu/annotated-transformer/)  
 
