@@ -2,13 +2,6 @@
 [Building a Transformer with PyTorch](https://www.datacamp.com/tutorial/building-a-transformer-with-py-torch) - DataCamp offers a [comprehensive guide](https://www.datacamp.com/tutorial/building-a-transformer-with-py-torch) on building a transformer model with PyTorch, which includes detailed explanations and code examples4.  
 [Compact Vision Transformer with CIFAR10 data](https://colab.research.google.com/drive/1tmx_yibMPEgtRqQhHBlwek8hL-TN7LKq#scrollTo=eUf56UTX7U1n)   
 
-## Terms to know 
-### Inductive Biases  
-"Transformers lack some of the inductive biases inherent to CNNs, such as translation equivariance and locality, and therefore do not generalize well when trained on insufficient amounts of data." Dosoviskiy et al, 2020   
-
-### Translation Equivariance  
-
-### Locality  
 
 ## Making transformers faster, better 
 [Transformers are RNNs:
@@ -38,3 +31,10 @@ Compact Transformers](https://arxiv.org/pdf/2104.05704.pdf) - Hassani et al., 20
 ## Videos  
 [LLM Foundations](https://www.youtube.com/watch?v=MyFrMFab6bo&t=1s) - Sergey, May 11, 2023  
 
+## Terms to know 
+### Inductive Biases  
+"Transformers lack some of the inductive biases inherent to CNNs, such as translation equivariance and locality, and therefore do not generalize well when trained on insufficient amounts of data." Dosoviskiy et al, 2020   
+
+### Translation Equivariance  
+
+### Locality  
