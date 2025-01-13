@@ -12,7 +12,7 @@
 [ChatDev](https://github.com/OpenBMB/ChatDev) - A virtual software company using LLM agents   
 [MetaGPT](https://github.com/geekan/MetaGPT) - The multi-agent framework  
 [AgentOps-AI/agentops](https://github.com/AgentOps-AI/agentops) - Python SDK for agent evals and observability  
-[GenAI Agents](https://github.com/NirDiamant/GenAI_Agents)   
+[GenAI Agents](https://github.com/NirDiamant/GenAI_Agents) - One of the most extensive and dynamic collections of Generative AI (GenAI) agent tutorials and implementations available today. This repository serves as a comprehensive resource for learning, building, and sharing GenAI agents, ranging from simple conversational bots to complex, multi-agent systems.    
 
 
 ## Videos  
