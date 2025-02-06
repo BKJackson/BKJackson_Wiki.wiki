@@ -13,4 +13,5 @@
 
 
 
-
+### Reasoning, Chain of Thought, and Reinforcement Learning  
+[Satori: Reinforcement Learning with Chain-of-Action-Thought Enhances LLM Reasoning via Autoregressive Search](https://arxiv.org/abs/2502.02508)  - Paper by Shen et al., 2025    
