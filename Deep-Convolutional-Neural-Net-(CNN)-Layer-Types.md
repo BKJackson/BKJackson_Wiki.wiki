@@ -57,3 +57,8 @@ Max Pooling
 - addresses location invariance  
 - reduce data dimensions by combining outputs of neuron clusters in one layer into a single neuron in the next layer
 - max pooling takes the max value, average pooling takes the average value  
+
+
+
+### Useful examples   
+[Visualizing what convnets learn](https://keras.io/examples/vision/visualizing_what_convnets_learn/)  
