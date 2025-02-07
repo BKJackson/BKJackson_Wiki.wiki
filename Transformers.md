@@ -3,7 +3,7 @@
 [Compact Vision Transformer with CIFAR10 data](https://colab.research.google.com/drive/1tmx_yibMPEgtRqQhHBlwek8hL-TN7LKq#scrollTo=eUf56UTX7U1n)   
 
 ## Transformers for time series  
-[Timeseries classification with a Transformer model](https://keras.io/examples/timeseries/timeseries_classification_transformer/)  
+[Timeseries classification with a Transformer model](https://keras.io/examples/timeseries/timeseries_classification_transformer/) - project idea: try tuning the hyperparameters to improve model classification performance    
 
 
 ## Making transformers faster, better 
