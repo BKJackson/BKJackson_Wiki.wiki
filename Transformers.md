@@ -2,6 +2,9 @@
 [Building a Transformer with PyTorch](https://www.datacamp.com/tutorial/building-a-transformer-with-py-torch) - DataCamp offers a [comprehensive guide](https://www.datacamp.com/tutorial/building-a-transformer-with-py-torch) on building a transformer model with PyTorch, which includes detailed explanations and code examples4.  
 [Compact Vision Transformer with CIFAR10 data](https://colab.research.google.com/drive/1tmx_yibMPEgtRqQhHBlwek8hL-TN7LKq#scrollTo=eUf56UTX7U1n)   
 
+## Transformers for time series  
+[Timeseries classification with a Transformer model](https://keras.io/examples/timeseries/timeseries_classification_transformer/)  
+
 
 ## Making transformers faster, better 
 [Transformers are RNNs:
