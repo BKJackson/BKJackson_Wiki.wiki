@@ -9,6 +9,7 @@
 
 
 ## Repos
+[AI Hedge Fund](https://github.com/virattt/ai-hedge-fund) - An All-Star AI Hedge Fund Team  
 [ChatDev](https://github.com/OpenBMB/ChatDev) - A virtual software company using LLM agents   
 [MetaGPT](https://github.com/geekan/MetaGPT) - The multi-agent framework  
 [AgentOps-AI/agentops](https://github.com/AgentOps-AI/agentops) - Python SDK for agent evals and observability  
