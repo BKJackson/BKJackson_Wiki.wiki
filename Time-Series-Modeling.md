@@ -4,6 +4,10 @@
 [How to Convert a Time Series to a Supervised Learning Problem in Python](https://machinelearningmastery.com/convert-time-series-supervised-learning-problem-python/) - Jason Brownlee, Aug 21, 2019  
 [A Step-by-Step Guide to Calculating Autocorrelation and Partial Autocorrelation](https://towardsdatascience.com/a-step-by-step-guide-to-calculating-autocorrelation-and-partial-autocorrelation-8c4342b784e8) - How to calculate the ACF and PACF values from scratch in Python
   
+### GluonTS - Time Series Modeling in Python  
+[GluonTS](https://ts.gluon.ai/stable/)    
+[GluonTS - Extended Forecasting Tutorial](https://ts.gluon.ai/stable/tutorials/forecasting/extended_tutorial.html#What-is-in-a-dataset?)  
+
 
 ### TimeSeriesAI - tsai  
 [tsai github home](https://github.com/timeseriesAI/tsai)  
