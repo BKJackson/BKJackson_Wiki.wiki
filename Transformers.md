@@ -5,7 +5,7 @@
 ## Transformers for time series  
 [Timeseries classification with a Transformer model](https://keras.io/examples/timeseries/timeseries_classification_transformer/) - project idea: try tuning the hyperparameters to improve model classification performance Keras Tune or Optuna   
 
-[Probabilistic Time Series Forecasting with 🤗 Transformers](https://huggingface.co/blog/time-series-transformers) - tutorial with code (Dec. 2022)  
+[Probabilistic Time Series Forecasting with 🤗 Transformers](https://huggingface.co/blog/time-series-transformers) - tutorial with code (Dec. 2022) Related: [GluonTS](https://ts.gluon.ai/stable/)  
 
 
 ## Making transformers faster, better 
