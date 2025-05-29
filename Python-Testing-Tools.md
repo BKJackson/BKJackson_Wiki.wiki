@@ -2,6 +2,10 @@
 [Don't let other people break your toys](https://github.com/drivendata/data-science-is-software/blob/master/notebooks/lectures/4.0-testing.ipynb) - from Data Science is Software   
 [How to use Test Driven Development in a Data Science Workflow](https://towardsdatascience.com/tdd-datascience-689c98492fcc) - Timo Bohm, March 18, 2019    
 
+## unittest.mock - mock object library  
+[unittest.mock home](https://docs.python.org/3/library/unittest.mock.html) 
+[Why unit testing is great for LLM coding](https://simonwillison.net/2025/May/28/automated-tests/) - Simon Willison's blog   
+
 ## Testing tools from cookiecutter and bus_number   
 Python has built in testing frameworks via:  
 * doctests:https://docs.python.org/3/library/doctest.html#module-doctest
