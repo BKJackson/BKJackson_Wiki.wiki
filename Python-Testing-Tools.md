@@ -3,7 +3,7 @@
 [How to use Test Driven Development in a Data Science Workflow](https://towardsdatascience.com/tdd-datascience-689c98492fcc) - Timo Bohm, March 18, 2019    
 
 ## unittest.mock - mock object library  
-[unittest.mock home](https://docs.python.org/3/library/unittest.mock.html)   
+[unittest.mock home](https://docs.python.org/3/library/unittest.mock.html)     
 [Why unit testing is great for LLM coding](https://simonwillison.net/2025/May/28/automated-tests/) - Simon Willison's blog   
 
 ## Testing tools from cookiecutter and bus_number   
