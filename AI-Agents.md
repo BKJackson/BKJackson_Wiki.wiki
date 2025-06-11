@@ -6,7 +6,8 @@
 ## Articles  
 [Agentic Design Patterns Part 5, Multi-Agent Collaboration](https://www.deeplearning.ai/the-batch/agentic-design-patterns-part-5-multi-agent-collaboration/) - by Andrew Ng  
 
-
+## SkyRL - Train Real-World Long-Horizon Agents via Reinforcement Learning (UC Berkeley)     
+[SkyRL](https://sky.cs.berkeley.edu/project/skyrl/) - We introduce SkyRL, our RL training pipeline for multi-turn tool use LLMs, optimized for long-horizon, real-environment tasks like SWE-Bench, built on top of [VeRL](https://github.com/volcengine/verl) and [OpenHands](https://github.com/All-Hands-AI/OpenHands).   
 
 ## Repos
 [AI Hedge Fund](https://github.com/virattt/ai-hedge-fund) - An All-Star AI Hedge Fund Team  
