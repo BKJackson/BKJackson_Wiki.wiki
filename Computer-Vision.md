@@ -12,6 +12,10 @@ Fine-Tune ViT for Image Classification with 🤗 Transformers](https://huggingfa
 [Simple and effective coin segmentation using Python and OpenCV](http://blog.christianperone.com/2014/06/simple-and-effective-coin-segmentation-using-python-and-opencv/)    
 [Measuring size of objects in an image with OpenCV](http://www.pyimagesearch.com/2016/03/28/measuring-size-of-objects-in-an-image-with-opencv/) Adrian Rosebrock   
 
+#### Image Datasets  
+[img2dataset](https://github.com/rom1504/img2dataset) - Easily turn large sets of image urls to an image dataset. Can download, resize and package 100M urls in 20h on one machine.  
+
+
 
 #### Image Cleaning and Filtering
 [Compressing and enhancing hand-written notes](https://mzucker.github.io/2016/09/20/noteshrink.html) A program to clean up scans of handwritten notes while simultaneously reducing file size.    
