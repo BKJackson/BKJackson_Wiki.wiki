@@ -1,3 +1,6 @@
+#### Real Time Object Detection   
+[RF-DETR: SOTA Real-Time Object Detection Model](https://github.com/roboflow/rf-detr?tab=readme-ov-file)  
+
 #### Tutorials and Notebooks  
 [Fine-tuning for Image Classification with 🤗 Transformers](https://github.com/huggingface/notebooks/blob/main/examples/image_classification.ipynb)  
 [
