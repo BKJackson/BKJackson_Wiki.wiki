@@ -1,6 +1,7 @@
 
 ## LeRobot Hackathon  
 #### Repos   
+[lerobot](https://github.com/huggingface/lerobot) - HuggingFace LeRobot: Making AI for Robotics more accessible with end-to-end learning  
 [awesome-lerobot](https://github.com/PathOn-AI/awesome-lerobot/tree/main?tab=readme-ov-file) - step-by-step tutorial     
 [Pikodata](https://github.com/villekuosmanen/pikodata) - Data studio for LeRobot Datasets   
 [partabot](https://train.partabot.com) - train your robotic AI in hours instead of days with our GPUs   
