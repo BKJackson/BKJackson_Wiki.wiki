@@ -34,7 +34,7 @@ Note: Part of GeoDa Center at Arizona State U.
 [Fine-Tuning ViT for Image Classification with Hugging Face](https://medium.com/@diego.machado/fine-tuning-vit-for-image-classification-with-hugging-face-48c4be31e367)
 [Pyimagesearch](http://www.pyimagesearch.com) Blog dedicated to building image search engines.  Semi-commercial.
 [Deep Learning for Computer Vision with Caffe and cuDNN](https://devblogs.nvidia.com/parallelforall/deep-learning-computer-vision-caffe-cudnn/)  
-
+[Lucas Beyer Home](https://lucasb.eyer.be)  
 
 #### Courses
 [RIT Introduction to Digital Image Processing](https://www.cis.rit.edu/class/simg782) Taught by Harvey Rhody.    
