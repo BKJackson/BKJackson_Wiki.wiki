@@ -2,6 +2,14 @@
 [RF-DETR: SOTA Real-Time Object Detection Model](https://github.com/roboflow/rf-detr?tab=readme-ov-file)  
 [inference](https://github.com/roboflow/inference) - Inference turns any computer or edge device into a command center for your computer vision projects.  
 
+
+#### Diffusion Models  
+[ControlNet](https://github.com/lllyasviel/ControlNet) - Let us control diffusion models!   
+
+
+#### Collecting image data   
+[Fondant](https://github.com/ml6team/fondant) - Production-ready data processing made easy and shareable   
+
 #### Tutorials and Notebooks  
 [Fine-tuning for Image Classification with 🤗 Transformers](https://github.com/huggingface/notebooks/blob/main/examples/image_classification.ipynb)  
 [
