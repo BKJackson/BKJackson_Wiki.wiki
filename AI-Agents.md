@@ -1,3 +1,7 @@
+## Training & Tutorials  
+[HuggingFace AI Agents Course](https://huggingface.co/agents-course)  
+
+
 ## LangChain & LangGraph  
 [LangGraph Glossary](https://langchain-ai.github.io/langgraph/concepts/low_level/) - useful with examples  
 [LangGraph Overview](https://langchain-ai.github.io/langgraph/)   
