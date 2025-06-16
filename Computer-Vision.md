@@ -6,6 +6,7 @@
 #### Diffusion Models  
 [HuggingFace Diffusers Home](https://huggingface.co/docs/diffusers/en/index)- 🤗 Diffusers is the go-to library for state-of-the-art pretrained diffusion models for generating images, audio, and even 3D structures of molecules.  
 [HuggingFace Diffusers pypi](https://pypi.org/project/diffusers/) - 🤗 Diffusers is the go-to library for state-of-the-art pretrained diffusion models for generating images, audio, and even 3D structures of molecules.  
+[HF Diffusers Tutorials](https://huggingface.co/docs/diffusers/en/tutorials/tutorial_overview) - Overview page  
 [ControlNet](https://github.com/lllyasviel/ControlNet) - Let us control diffusion models!   
 
 
