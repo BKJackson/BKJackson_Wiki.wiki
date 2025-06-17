@@ -2,10 +2,10 @@
 [HuggingFace AI Agents Course](https://huggingface.co/agents-course)  
 
 
-## LangChain & LangGraph  
+## Tools for Building Agents   
 [LangGraph Glossary](https://langchain-ai.github.io/langgraph/concepts/low_level/) - useful with examples  
 [LangGraph Overview](https://langchain-ai.github.io/langgraph/)   
-
+[HuggingFace Smolagents](https://github.com/huggingface/smolagents) - 🤗 smolagents: a barebones library for agents that think in code.  
 
 ## Articles  
 [Agentic Design Patterns Part 5, Multi-Agent Collaboration](https://www.deeplearning.ai/the-batch/agentic-design-patterns-part-5-multi-agent-collaboration/) - by Andrew Ng  
