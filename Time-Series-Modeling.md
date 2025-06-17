@@ -15,6 +15,7 @@
 
 
 #### Neural Network Approaches  
+[Nixtla Neural Forecast](https://github.com/Nixtla/neuralforecast) - Scalable and user friendly neural 🧠 forecasting algorithms.    
 [Signal denoising using RNNs in PyTorch](https://nipunbatra.github.io/blog/2018/denoising.html)  
 [Neural Ordinary Differential Equations](https://proceedings.neurips.cc/paper_files/paper/2018/file/69386f6bb1dfed68692a24c8686939b9-Paper.pdf) PDF  
 [Liquid Time Constant Networks](https://github.com/raminmh/liquid_time_constant_networks?tab=readme-ov-file) - Github    
