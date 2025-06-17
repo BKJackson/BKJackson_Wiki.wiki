@@ -3,6 +3,7 @@
 #### Repos   
 [lerobot](https://github.com/huggingface/lerobot) - HuggingFace LeRobot: Making AI for Robotics more accessible with end-to-end learning  
 [awesome-lerobot](https://github.com/PathOn-AI/awesome-lerobot/tree/main?tab=readme-ov-file) - step-by-step tutorial     
+[Learn Robotics - PathOn.AI](https://learn-robotics.pathon.ai) -  Learn Robotics at PathOn.AI is a platform for learning robotics and AI. We offer a range of courses and resources to help you learn robotics and AI.  
 [Pikodata](https://github.com/villekuosmanen/pikodata) - Data studio for LeRobot Datasets   
 [partabot](https://train.partabot.com) - train your robotic AI in hours instead of days with our GPUs   
 [Build Your Own Robot - Standard Open SO-100 & SO-101 Arms](https://github.com/TheRobotStudio/SO-ARM100/tree/main) - Designed by RobotStudio in collaboration with HuggingFace. These arms are designed to work with the LeRobot library       
