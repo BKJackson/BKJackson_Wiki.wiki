@@ -2,6 +2,10 @@
 * [Machine Learning Model Deployment](https://github.com/BKJackson/BKJackson_Wiki/wiki/Machine-Learning-Model-Deployment)    
 
 
+## TensorRT-LLM    
+[Accelerating Large Language Model Inference with TensorRT-LLM: A Comprehensive Guide](https://medium.com/@yunchaohe/accelerating-large-language-model-inference-with-tensorrt-llm-a-comprehensive-guide-fabb12bb4d24)  
+[Optimizing Inference on Large Language Models with NVIDIA TensorRT-LLM](https://developer.nvidia.com/blog/optimizing-inference-on-llms-with-tensorrt-llm-now-publicly-available/) - NVIDIA blog   
+
 ## Machine Learning Security  
 [Architectural Neural Backdoors from First Principles](https://arxiv.org/pdf/2402.06957.pdf) - Feb 10, 2024  
 
