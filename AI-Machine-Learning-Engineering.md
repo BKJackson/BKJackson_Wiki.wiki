@@ -12,6 +12,10 @@
 [vLLM Blog](https://blog.vllm.ai) - Latest news about vLLM & applications  
 [NYC vLLM Meetup Slides](https://docs.google.com/presentation/d/1_q_aW_ioMJWUImf1s1YM-ZhjXz8cUeL0IJvaquOYBeA/edit?usp=sharing) - May 7, 2025  
 [Efficient Memory Management for Large Language Model Serving with PagedAttention](https://arxiv.org/abs/2309.06180) - Kwon et al., 2023  
+[RedHat Optimized Model Hub](https://huggingface.co/RedHatAI)  
+
+## GuideLLM   
+[GuideLLM](https://github.com/neuralmagic/guidellm) - Evaluate and Enhance Your LLM Deployments for Real-World Inference Needs   
 
 ## HuggingFace Transformer (HFT) Format  
 [HuggingFace Transformers - Github](https://github.com/huggingface/transformers)  
