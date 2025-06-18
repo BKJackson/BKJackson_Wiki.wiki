@@ -6,6 +6,9 @@
 [Optimizing Inference on Large Language Models with NVIDIA TensorRT-LLM](https://developer.nvidia.com/blog/optimizing-inference-on-llms-with-tensorrt-llm-now-publicly-available/) - NVIDIA blog   
 [TensorRT-LLM Github](https://github.com/NVIDIA/TensorRT-LLM/tree/release/0.5.0) - TensorRT-LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and support state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT-LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in performant way.   
 
+## HuggingFace Transformer (HFT) Format  
+[HuggingFace Transformers - Github](https://github.com/huggingface/transformers)  
+
 ## MLC LLM  
 [MCL LLM](https://llm.mlc.ai) - Tailored for client-side use, it brings LLM capabilities directly to end-users   
 
