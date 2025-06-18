@@ -16,7 +16,7 @@
 [RedHat LLM Compressor Tools Github](https://github.com/vllm-project/llm-compressor) - Transformers-compatible library for applying various compression algorithms to LLMs for optimized deployment with vLLM   
 
 ## Torch.compile   
-[Introduction to torch.compile](https://docs.pytorch.org/tutorials/intermediate/torch_compile_tutorial.html) - docs  
+[Introduction to torch.compile](https://docs.pytorch.org/tutorials/intermediate/torch_compile_tutorial.html) - docs, vLLM uses torch.compile     
 
 ## GuideLLM   
 [GuideLLM](https://github.com/neuralmagic/guidellm) - Evaluate and Enhance Your LLM Deployments for Real-World Inference Needs   
