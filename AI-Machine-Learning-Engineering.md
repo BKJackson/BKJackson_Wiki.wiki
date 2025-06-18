@@ -18,6 +18,9 @@
 ## Torch.compile   
 [Introduction to torch.compile](https://docs.pytorch.org/tutorials/intermediate/torch_compile_tutorial.html) - docs, vLLM uses torch.compile     
 
+## FlexAttention in PyTorch   
+[FlexAttention: The Flexibility of PyTorch with the Performance of FlashAttention](https://pytorch.org/blog/flexattention/) - Aug 2024  
+
 ## GuideLLM   
 [GuideLLM](https://github.com/neuralmagic/guidellm) - Evaluate and Enhance Your LLM Deployments for Real-World Inference Needs   
 
