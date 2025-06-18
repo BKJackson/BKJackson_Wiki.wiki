@@ -4,7 +4,7 @@
 
 # vLLM   
 [vLLM - Sky Lab UC Berkeley](https://sky.cs.berkeley.edu/project/vllm/) - A High-Throughput and Memory-Efficient Inference and Serving Engine for LLMs   
-
+[vLLM Blog](https://blog.vllm.ai) - Latest news about vLLM & applications  
 
 ## TensorRT-LLM    
 [Accelerating Large Language Model Inference with TensorRT-LLM: A Comprehensive Guide](https://medium.com/@yunchaohe/accelerating-large-language-model-inference-with-tensorrt-llm-a-comprehensive-guide-fabb12bb4d24)  
