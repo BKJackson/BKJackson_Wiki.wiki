@@ -17,6 +17,7 @@
 [gRPC and AI: A Powerful Partnership](https://grpc.io/blog/grpc-and-ai/) - May 20, 2025  
 
 ## vLLM   
+[vLLM Github](https://github.com/vllm-project/vllm) - Easy, fast, and cheap LLM serving for everyone  
 [vLLM - Sky Lab UC Berkeley](https://sky.cs.berkeley.edu/project/vllm/) - A High-Throughput and Memory-Efficient Inference and Serving Engine for LLMs   
 [vLLM Blog](https://blog.vllm.ai) - Latest news about vLLM & applications  
 
