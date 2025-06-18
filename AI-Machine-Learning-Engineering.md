@@ -1,8 +1,12 @@
 ## Related Pages
 * [Machine Learning Model Deployment](https://github.com/BKJackson/BKJackson_Wiki/wiki/Machine-Learning-Model-Deployment)    
 
+## gRPC   
+[gRPC Home](https://grpc.io) - A high performance, open source universal RPC framework   
+[gRPC and AI: A Powerful Partnership](https://grpc.io/blog/grpc-and-ai/) - May 20, 2025  
 
-# vLLM   
+
+## vLLM   
 [vLLM - Sky Lab UC Berkeley](https://sky.cs.berkeley.edu/project/vllm/) - A High-Throughput and Memory-Efficient Inference and Serving Engine for LLMs   
 [vLLM Blog](https://blog.vllm.ai) - Latest news about vLLM & applications  
 
