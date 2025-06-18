@@ -1,6 +1,9 @@
 ## Related Pages
 * [Machine Learning Model Deployment](https://github.com/BKJackson/BKJackson_Wiki/wiki/Machine-Learning-Model-Deployment)    
 
+## MLC LLM  
+[MCL LLM](https://llm.mlc.ai) - Tailored for client-side use, it brings LLM capabilities directly to end-users   
+
 ## gRPC   
 [gRPC Home](https://grpc.io) - A high performance, open source universal RPC framework   
 [gRPC and AI: A Powerful Partnership](https://grpc.io/blog/grpc-and-ai/) - May 20, 2025  
