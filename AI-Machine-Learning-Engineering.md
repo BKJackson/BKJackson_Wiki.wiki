@@ -13,6 +13,7 @@
 [NYC vLLM Meetup Slides](https://docs.google.com/presentation/d/1_q_aW_ioMJWUImf1s1YM-ZhjXz8cUeL0IJvaquOYBeA/edit?usp=sharing) - May 7, 2025  
 [Efficient Memory Management for Large Language Model Serving with PagedAttention](https://arxiv.org/abs/2309.06180) - Kwon et al., 2023  
 [RedHat Optimized Model Hub](https://huggingface.co/RedHatAI)  
+[RedHat LLM Compressor Tools Github](https://github.com/vllm-project/llm-compressor) - Transformers-compatible library for applying various compression algorithms to LLMs for optimized deployment with vLLM   
 
 ## GuideLLM   
 [GuideLLM](https://github.com/neuralmagic/guidellm) - Evaluate and Enhance Your LLM Deployments for Real-World Inference Needs   
