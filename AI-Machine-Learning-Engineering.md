@@ -10,7 +10,8 @@
 [vLLM Github](https://github.com/vllm-project/vllm) - Easy, fast, and cheap LLM serving for everyone  
 [vLLM - Sky Lab UC Berkeley](https://sky.cs.berkeley.edu/project/vllm/) - A High-Throughput and Memory-Efficient Inference and Serving Engine for LLMs   
 [vLLM Blog](https://blog.vllm.ai) - Latest news about vLLM & applications  
-
+[NYC vLLM Meetup Slides](https://docs.google.com/presentation/d/1_q_aW_ioMJWUImf1s1YM-ZhjXz8cUeL0IJvaquOYBeA/edit?usp=sharing) - May 7, 2025  
+ 
 ## HuggingFace Transformer (HFT) Format  
 [HuggingFace Transformers - Github](https://github.com/huggingface/transformers)  
 
