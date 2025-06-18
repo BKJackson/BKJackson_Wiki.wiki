@@ -6,6 +6,11 @@
 [Optimizing Inference on Large Language Models with NVIDIA TensorRT-LLM](https://developer.nvidia.com/blog/optimizing-inference-on-llms-with-tensorrt-llm-now-publicly-available/) - NVIDIA blog   
 [TensorRT-LLM Github](https://github.com/NVIDIA/TensorRT-LLM/tree/release/0.5.0) - TensorRT-LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and support state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT-LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in performant way.   
 
+## vLLM   
+[vLLM Github](https://github.com/vllm-project/vllm) - Easy, fast, and cheap LLM serving for everyone  
+[vLLM - Sky Lab UC Berkeley](https://sky.cs.berkeley.edu/project/vllm/) - A High-Throughput and Memory-Efficient Inference and Serving Engine for LLMs   
+[vLLM Blog](https://blog.vllm.ai) - Latest news about vLLM & applications  
+
 ## HuggingFace Transformer (HFT) Format  
 [HuggingFace Transformers - Github](https://github.com/huggingface/transformers)  
 
@@ -16,14 +21,8 @@
 [gRPC Home](https://grpc.io) - A high performance, open source universal RPC framework   
 [gRPC and AI: A Powerful Partnership](https://grpc.io/blog/grpc-and-ai/) - May 20, 2025  
 
-## vLLM   
-[vLLM Github](https://github.com/vllm-project/vllm) - Easy, fast, and cheap LLM serving for everyone  
-[vLLM - Sky Lab UC Berkeley](https://sky.cs.berkeley.edu/project/vllm/) - A High-Throughput and Memory-Efficient Inference and Serving Engine for LLMs   
-[vLLM Blog](https://blog.vllm.ai) - Latest news about vLLM & applications  
-
 ## Machine Learning Security  
 [Architectural Neural Backdoors from First Principles](https://arxiv.org/pdf/2402.06957.pdf) - Feb 10, 2024  
-
 
 ## Books     
 [Machine Learning Engineering Open Book](https://github.com/stas00/ml-engineering/tree/master) - This is an open collection of methodologies, tools and step by step instructions to help with successful training of large language models and multi-modal models. This is a technical material suitable for LLM/VLM training engineers and operators. That is the content here contains lots of scripts and copy-n-paste commands to enable you to quickly address your needs.   
