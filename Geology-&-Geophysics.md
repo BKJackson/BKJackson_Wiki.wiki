@@ -6,6 +6,9 @@
 * [Computational Fluid Dynamics](https://github.com/BKJackson/BKJackson_Wiki/wiki/Computational-Fluid-Dynamics)     
 * [Seismology Software and Related Projects](https://github.com/BKJackson/BKJackson_Wiki/wiki/Seismology-Software-and-Related-Projects)  
 
+### AI & LLMs with Geoscience   
+[Geological Modelling with LLMs: Turning Geological Texts into Interactive Models with AI](https://gistoolkit.hashnode.dev/geological-modelling-with-llms) - Jason D'souza, June 22, 2025  
+
 ### Articles  
 [15 Earth Science and Geoscience Software Packages for Linux](https://www.ubuntupit.com/earth-science-or-geoscience-software-for-linux/)  
 
