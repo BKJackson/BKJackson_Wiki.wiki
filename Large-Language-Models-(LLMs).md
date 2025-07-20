@@ -20,3 +20,7 @@
 
 ### Reasoning, Chain of Thought, and Reinforcement Learning  
 [Satori: Reinforcement Learning with Chain-of-Action-Thought Enhances LLM Reasoning via Autoregressive Search](https://arxiv.org/abs/2502.02508)  - Paper by Shen et al., 2025    
+
+
+### DeepSeek   
+[[Group Relative Policy Optimization Explained] DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models](https://www.youtube.com/watch?v=bAWV_yrqx4w) - Yannic Kilcher video discussion of the paper   
