@@ -12,6 +12,10 @@
 [Hugging Face Transformers Getting Started Guide](https://huggingface.co/docs/transformers/en/index)  
 
 
+### Videos   
+[[Full Workshop] Reinforcement Learning, Kernels, Reasoning, Quantization & Agents — Daniel Han](https://www.youtube.com/watch?v=OkEGJ5G3foU) - July 19, 2025   
+[Slides for the above talk](https://docs.google.com/presentation/d/1Jh5p_JDXt4eLD0ireaHJjJNpzqSF8E1WTwIHeojyjNU/edit?slide=id.g360bad48564_0_445#slide=id.g360bad48564_0_445)   
+
 
 ### Introductory tutorials  
 [Building LLMs from the Ground Up: A 3-hour Coding Workshop](https://www.youtube.com/watch?v=quh7z1q7-uc)
