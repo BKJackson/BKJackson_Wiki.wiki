@@ -1,3 +1,8 @@
+
+### Stanford Course on Parallel Computing   
+[Stanford CS149 I Parallel Computing I 2023 I Lecture 18 - Hardware Specialization](https://www.youtube.com/watch?v=2tAb3EgyjNw)  
+
+
 #### ipyparallel - IPython Parallel  
 [Ipython Parallel Docs](https://ipyparallel.readthedocs.io/en/latest/index.html)  
 [IPython's Task Database](https://ipyparallel.readthedocs.io/en/latest/db.html#ipython-s-task-database)    
