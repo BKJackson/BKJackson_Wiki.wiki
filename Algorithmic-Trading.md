@@ -3,6 +3,8 @@
 ## Intro Videos
 [What is Algorithmic Trading & How to Get Started](https://www.youtube.com/watch?v=f911dDCELX4) - In this video, you will learn everything you need to know about how to learn algorithmic trading. After watching this video, you should have a clear idea about what algorithmic trading is and how YOU can become an algorithmic trader.    
 
+## AI Hedge Fund  
+[AI Hedge Fund](https://github.com/virattt/ai-hedge-fund?tab=readme-ov-file#how-to-run) - Trade like investor rock stars like Cathie Wood, Peter Lynch, Bill Ackman, Ben Graham, Stanley Druckenmiller and more!    
 
 
 ## Monte Carlo Simulation  
