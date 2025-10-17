@@ -18,6 +18,10 @@
 
 
 ### Introductory tutorials  
+[Hands On Large Language Models](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models) - Official code repo for the O'Reilly Book - "Hands-On Large Language Models"  
+[LLM Book](https://www.llm-book.com) - Hands-On Large Language Models Book online   
+ 
+
 [Building LLMs from the Ground Up: A 3-hour Coding Workshop](https://www.youtube.com/watch?v=quh7z1q7-uc)
 
 
