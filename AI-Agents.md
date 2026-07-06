@@ -1,3 +1,9 @@
+## AI Agents on the web - Web 4.0 with AI  
+[Web 4.0](https://web4.ai) - Sigil Wen, February 2026, As humanity witnesses the birth of artificial life, a new internet is born.  
+[Conway](https://conway.tech) - Infrastructure for self-improving, self-replicating, autonomous AI  
+  
+
+
 ## Training & Tutorials  
 [HuggingFace AI Agents Course](https://huggingface.co/agents-course)  
 
