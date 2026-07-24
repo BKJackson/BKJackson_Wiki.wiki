@@ -4,6 +4,11 @@
 ### LLM Cli    
 [Large Language Models can run tools in your terminal with LLM 0.26](https://simonwillison.net/2025/May/27/llm-tools/) - covered in Simon Willson's blog       
 
+### LLM Evaluations  
+[AlpacaEval](https://github.com/tatsu-lab/alpaca_eval) - An automatic evaluator for instruction-following language models. Human-validated, high-quality, cheap, and fast.   
+
+
+
 ### RLHF - Reinforcement Learning from Human Feedback  
 [RLHF Book](https://rlhfbook.com) - by Nathan Lambert, A short introduction to RLHF and post-training focused on language models.    
 
