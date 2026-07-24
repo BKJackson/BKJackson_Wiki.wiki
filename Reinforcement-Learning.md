@@ -37,3 +37,5 @@
 
 #### Books
 [Reinforcement Learning: An Introduction](https://webdocs.cs.ualberta.ca/~sutton/book/ebook/the-book.html) Sutton and Barto  
+[Reinforcement Learning from Human Feedback](https://rlhfbook.com) - Nathan Lambert  
+  
