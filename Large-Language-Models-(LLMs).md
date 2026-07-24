@@ -6,8 +6,7 @@
 
 ### LLM Evaluations  
 [AlpacaEval](https://github.com/tatsu-lab/alpaca_eval) - An automatic evaluator for instruction-following language models. Human-validated, high-quality, cheap, and fast.   
-
-
+[ChatBotArena](https://chatbotarena.com) - Find the best AI chatbot builder   
 
 ### RLHF - Reinforcement Learning from Human Feedback  
 [RLHF Book](https://rlhfbook.com) - by Nathan Lambert, A short introduction to RLHF and post-training focused on language models.    
