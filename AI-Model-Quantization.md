@@ -17,3 +17,9 @@ Quantization trades off model precision for smaller memory footprint, allowing l
 [Demystifying Quantizations: Guide to Quantization Methods for LLMs](https://cast.ai/blog/demystifying-quantizations-llms/) - Quantization is key to running large language models efficiently, balancing accuracy, memory, and cost. This guide explains quantization from its early use in neural networks to today’s LLM-specific techniques like GPTQ, SmoothQuant, AWQ, and GGUF. Igor Šušić, March 17, 2026   
 
 
+### Research Articles   
+[A Comprehensive Study on Quantization Techniques for Large Language Models](https://arxiv.org/html/2411.02530v1) - Oct 2024
+
+
+
+
