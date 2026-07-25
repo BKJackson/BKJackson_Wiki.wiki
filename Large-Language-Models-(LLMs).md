@@ -1,5 +1,6 @@
 ### Related Pages
-[Quantization](https://github.com/BKJackson/BKJackson_Wiki/wiki/AI-Model-Quantization)    
+* [Quantization](https://github.com/BKJackson/BKJackson_Wiki/wiki/AI-Model-Quantization)    
+
 
 
 ### Use VLLM!!   
