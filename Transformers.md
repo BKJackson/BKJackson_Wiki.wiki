@@ -21,6 +21,7 @@ Compact Transformers](https://arxiv.org/pdf/2104.05704.pdf) - Hassani et al., 20
 [Deep Residual Learning for Image Recognition](https://3dvar.com/He2016Deep.pdf) - He et al, 2015, Microsoft Research  
 
 ## Articles  
+[The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/) - Alammar, J (2018) 
 [Steps for Training Your Own Transformer Models](https://www.run.ai/guides/generative-ai/transformer-model) - Steps for Training Your Own Transformer Models   
 [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/)  
 [The Annotated Transformer](https://nlp.seas.harvard.edu/annotated-transformer/)  
