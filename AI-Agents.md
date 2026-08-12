@@ -3,15 +3,18 @@
 [Conway](https://conway.tech) - Infrastructure for self-improving, self-replicating, autonomous AI  
   
 
-
 ## Training & Tutorials  
 [HuggingFace AI Agents Course](https://huggingface.co/agents-course)  
 
+
+### Stanford Self Improving Agents Course 2025  
+[Stanford CS329A Self-Improving AI Agents](https://www.youtube.com/watch?v=6YnLB0XbTnI) - YouTube, Released Aug 2026  
+
+  
 ### CMU AI Agents Course 2026  
 [CMU Course on AI Agents](https://www.cmu-agents.com) - Fall 2026   
 [OpenHands](https://index.openhands.dev/alternative-agents) - Third-party agent harnesses running the OpenHands Index benchmarks.   
    
- 
 
 ## Tools for Building Agents   
 [LangGraph Glossary](https://langchain-ai.github.io/langgraph/concepts/low_level/) - useful with examples  
