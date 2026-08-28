@@ -32,6 +32,15 @@
 [OpenHands](https://github.com/OpenHands/OpenHands) - The self-hosted developer control center for coding agents and automations.  
 
 
+## Model Context Protocol (MCP)
+[FastMCP](https://gofastmcp.com/getting-started/welcome) - The framework for MCP  
+[MCP Getting Started](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)   
+
+
+
+## Google A2A  
+
+
 
 ## Articles  
 [Agentic Design Patterns Part 5, Multi-Agent Collaboration](https://www.deeplearning.ai/the-batch/agentic-design-patterns-part-5-multi-agent-collaboration/) - by Andrew Ng  
