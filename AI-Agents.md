@@ -23,6 +23,9 @@
 [Harbor Framework](https://www.harborframework.com) -  evaluate agents in sandboxed environments   
 [Open Thoughts](https://www.openthoughts.ai) - A community effort to curate the best open post-training datasets. We are currently working on [OpenThoughts-Agent](https://www.openthoughts.ai/blog/openthoughts-agent), a collaboration building the best open agent training datasets
 
+# Agent Tools   
+[Berkeley Function-Calling Leaderboard](https://gorilla.cs.berkeley.edu/leaderboard.html) - Evaluates the LLM's ability to call functions (aka tools) accurately.  
+
 
 ## Tools for Building Agents   
 [LangGraph Glossary](https://langchain-ai.github.io/langgraph/concepts/low_level/) - useful with examples  
