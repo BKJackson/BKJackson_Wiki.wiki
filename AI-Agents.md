@@ -37,9 +37,8 @@
 [MCP Getting Started](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)   
 
 
-
 ## Google A2A  
-
+[Google A2A Introduction](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/)   
 
 
 ## Articles  
