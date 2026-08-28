@@ -7,11 +7,11 @@
 [HuggingFace AI Agents Course](https://huggingface.co/agents-course)  
 
 
-### Stanford Self Improving Agents Course 2025  
+## Stanford Self Improving Agents Course 2025  
 [Stanford CS329A Self-Improving AI Agents](https://www.youtube.com/watch?v=6YnLB0XbTnI) - YouTube, Released Aug 2026  
 
   
-### CMU AI Agents Course 2026  
+## CMU AI Agents Course 2026  
 [CMU Course on AI Agents](https://www.cmu-agents.com) - Fall 2026   
 [OpenHands](https://index.openhands.dev/alternative-agents) - Third-party agent harnesses running the OpenHands Index benchmarks.   
    
@@ -23,7 +23,7 @@
 [Harbor Framework](https://www.harborframework.com) -  evaluate agents in sandboxed environments   
 [Open Thoughts](https://www.openthoughts.ai) - A community effort to curate the best open post-training datasets. We are currently working on [OpenThoughts-Agent](https://www.openthoughts.ai/blog/openthoughts-agent), a collaboration building the best open agent training datasets
 
-# Agent Tools   
+## Agent Tools   
 [Berkeley Function-Calling Leaderboard](https://gorilla.cs.berkeley.edu/leaderboard.html) - Evaluates the LLM's ability to call functions (aka tools) accurately.  
 
 
