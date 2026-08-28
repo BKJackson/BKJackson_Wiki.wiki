@@ -4,3 +4,9 @@
 
 [SkyRL](https://github.com/NovaSky-AI/SkyRL) - A Modular Full-stack RL Library for LLMs, includes a unified library for RL on your own hardware, with support for the [Tinker API](https://docs.skyrl.ai/docs/tinker/overview).
 
+
+
+### Synthetic data for post training   
+[Curator](https://github.com/bespokelabsai/curator) - Synthetic data curation for post-training and structured data extraction from BespokeLabs.ai   
+
+
