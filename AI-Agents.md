@@ -35,6 +35,8 @@
 
 ## Articles  
 [Agentic Design Patterns Part 5, Multi-Agent Collaboration](https://www.deeplearning.ai/the-batch/agentic-design-patterns-part-5-multi-agent-collaboration/) - by Andrew Ng  
+[Open Thoughts Agent](https://www.openthoughts.ai/blog/openthoughts-agent) - [OpenThoughts-](https://huggingface.co/open-thoughts/OpenThinkerAgent-32B)[Agent](https://huggingface.co/open-thoughts/OpenThinkerAgent-8B-RL) is a family of best-in-class open-data Qwen-3 family models.  
+
 
 ## Reinforcement learning for AI Agents     
 [SkyRL - Train Real-World Long-Horizon Agents via Reinforcement Learning](https://sky.cs.berkeley.edu/project/skyrl/) - (UC Berkeley) We introduce SkyRL, our RL training pipeline for multi-turn tool use LLMs, optimized for long-horizon, real-environment tasks like SWE-Bench, built on top of [VeRL](https://github.com/volcengine/verl) and [OpenHands](https://github.com/All-Hands-AI/OpenHands).   
