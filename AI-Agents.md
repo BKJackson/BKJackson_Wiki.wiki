@@ -19,7 +19,7 @@
 ## Training and Evaluating Agents  
 [SkyRL Agent](https://github.com/NovaSky-AI/SkyRL/tree/main/skyrl-agent) - Training and evaluating modern AI agents with modular tasks, tools, and backends.  
 [Terminal-Bench-Science](https://github.com/harbor-framework/terminal-bench-science) - Evaluating AI agents on research workflows across scientific domains  
-[Harbor Github](https://github.com/harbor-framework/harbor) - Framework for evaluating and improving agents 
+[Harbor Github](https://github.com/harbor-framework/harbor) - Framework for evaluating and improving agents   
 [Harbor Framework](https://www.harborframework.com) -  evaluate agents in sandboxed environments   
 
 
