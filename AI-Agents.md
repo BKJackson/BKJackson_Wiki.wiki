@@ -21,6 +21,7 @@
 [Terminal-Bench-Science](https://github.com/harbor-framework/terminal-bench-science) - Evaluating AI agents on research workflows across scientific domains  
 [Harbor Github](https://github.com/harbor-framework/harbor) - Framework for evaluating and improving agents   
 [Harbor Framework](https://www.harborframework.com) -  evaluate agents in sandboxed environments   
+[Open Thoughts](https://www.openthoughts.ai) - A community effort to curate the best open post-training datasets. We are currently working on [OpenThoughts-Agent](https://www.openthoughts.ai/blog/openthoughts-agent), a collaboration building the best open agent training datasets
 
 
 ## Tools for Building Agents   
