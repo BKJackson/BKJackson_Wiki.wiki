@@ -9,4 +9,6 @@
 ### Synthetic data for post training   
 [Curator](https://github.com/bespokelabsai/curator) - Synthetic data curation for post-training and structured data extraction from BespokeLabs.ai   
 
-
+### Papers, Blogs, Articles  
+[OpenThoughts3-1.5B - Reasoning with Smaller Models](https://www.openthoughts.ai/blog/ot3_small) - July 2025, We are releasing [OpenThinker3-1.5B](https://huggingface.co/open-thoughts/OpenThinker3-1.5B), a new lightweight model fine-tuned from [Qwen2.5-1.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct) using our [OpenThoughts3-1.2M](https://huggingface.co/datasets/open-thoughts/OpenThoughts3-1.2M) dataset. OpenThinker3-1.5B is the top-performing SFT-only model at its size, outperforming [R1-Distill-1.5B](http://deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B) by an average of 10.1 points across various math, code, and science datasets. Its compact size results in significantly lower memory requirements, enabling faster training and inference. This makes it ideal for quick experimentation in resource-constrained environments, deployment on edge devices, and RL for reasoning research.   
+   
