@@ -28,6 +28,9 @@
 [LangGraph Overview](https://langchain-ai.github.io/langgraph/)   
 [HuggingFace Smolagents](https://github.com/huggingface/smolagents) - 🤗 smolagents: a barebones library for agents that think in code.  
 [e2b](https://e2b.dev) - E2B is an open-source runtime for executing AI-generated code in secure cloud sandboxes. Made for agentic & AI use cases.  
+[OpenHands](https://github.com/OpenHands/OpenHands) - The self-hosted developer control center for coding agents and automations.  
+
+
 
 ## Articles  
 [Agentic Design Patterns Part 5, Multi-Agent Collaboration](https://www.deeplearning.ai/the-batch/agentic-design-patterns-part-5-multi-agent-collaboration/) - by Andrew Ng  
