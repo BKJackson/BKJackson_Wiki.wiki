@@ -16,6 +16,13 @@
 [OpenHands](https://index.openhands.dev/alternative-agents) - Third-party agent harnesses running the OpenHands Index benchmarks.   
    
 
+## Training and Evaluating Agents  
+[SkyRL Agent](https://github.com/NovaSky-AI/SkyRL/tree/main/skyrl-agent) - Training and evaluating modern AI agents with modular tasks, tools, and backends.  
+[Terminal-Bench-Science](https://github.com/harbor-framework/terminal-bench-science) - Evaluating AI agents on research workflows across scientific domains  
+[Harbor Github](https://github.com/harbor-framework/harbor) - Framework for evaluating and improving agents 
+[Harbor Framework](https://www.harborframework.com) -  evaluate agents in sandboxed environments   
+
+
 ## Tools for Building Agents   
 [LangGraph Glossary](https://langchain-ai.github.io/langgraph/concepts/low_level/) - useful with examples  
 [LangGraph Overview](https://langchain-ai.github.io/langgraph/)   
