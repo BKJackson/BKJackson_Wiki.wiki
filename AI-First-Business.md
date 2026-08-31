@@ -13,4 +13,6 @@ https://huggingface.co
 https://conway.tech  
    
 
+https://acceleratedunderstanding.com  
+
 
