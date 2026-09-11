@@ -15,6 +15,9 @@
 [CMU Course on AI Agents](https://www.cmu-agents.com) - Fall 2026   
 [OpenHands](https://index.openhands.dev/alternative-agents) - Third-party agent harnesses running the OpenHands Index benchmarks.   
    
+## ReAct Agents  
+[ReAct Prompting](https://github.com/ysymyth/ReAct) - from the paper [ICLR 2023] ReAct: Synergizing Reasoning and Acting in Language Models   
+
 
 ## Training and Evaluating Agents  
 [SkyRL Agent](https://github.com/NovaSky-AI/SkyRL/tree/main/skyrl-agent) - Training and evaluating modern AI agents with modular tasks, tools, and backends.  
