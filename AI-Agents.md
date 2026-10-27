@@ -20,6 +20,7 @@
 
 
 ## Training and Evaluating Agents  
+[AI Evals For Engineers, PMs & QAs: Complete Study Guide](https://github.com/ombharatiya/ai-system-design-guide/blob/main/ai_evals_comprehensive_study_guide.md#chapter-3) - Based on the Maven course by Hamel Husain & Shreya Shankar, enriched with hands-on examples, production-ready code, and platform-specific guides for Phoenix, Langfuse, and more   
 [SkyRL Agent](https://github.com/NovaSky-AI/SkyRL/tree/main/skyrl-agent) - Training and evaluating modern AI agents with modular tasks, tools, and backends.  
 [Terminal-Bench-Science](https://github.com/harbor-framework/terminal-bench-science) - Evaluating AI agents on research workflows across scientific domains  
 [Harbor Github](https://github.com/harbor-framework/harbor) - Framework for evaluating and improving agents   
