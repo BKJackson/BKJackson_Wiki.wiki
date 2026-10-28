@@ -17,6 +17,11 @@ in Large Language Models](https://arxiv.org/pdf/2201.11903) - Jan 10, 2023, Wei 
 - where an LLM agents is prompted to reflect on their mistakes and provide themselves with guidance to improve problem solving  
 [Self-Reflection in LLM Agents: Effects on Problem-Solving Performance](https://arxiv.org/pdf/2405.06682) - Renze and Guven, Oct 16, 2024  
 
+## Program of Thoughts  
+- uses language models to generate text and programming language statements and finally an answer
+- In PoT, the computation can be delegated to a program interpreter, which is used to execute the generated program, thus decoupling complex computation from reasoning and language understanding    
+[Program of Thoughts Prompting: Disentangling Com](https://arxiv.org/pdf/2211.12588) - Chen et al., Oct 23, 2023  
+
 
 ## Training & Tutorials  
 [HuggingFace AI Agents Course](https://huggingface.co/agents-course)  
