@@ -32,7 +32,7 @@ in Large Language Models](https://arxiv.org/pdf/2201.11903) - Jan 10, 2023, Wei 
 ## Self Improving Agents  
 [Stanford CS329A Self-Improving AI Agents Course 2025](https://www.youtube.com/watch?v=6YnLB0XbTnI) - YouTube, Released Aug 2026  
 [Nace Meta-Agent](https://www.nace.ai/research/nacemetaagent) - advanced meta-learning architectures designed to generate specialized, task-specific agents automatically, Jan 27, 2026  
-[Automated Design of Agentic Systems](https://arxiv.org/pdf/2408.08435) - Hu et al., Mar 2, 2025  
+[Automated Design of Agentic Systems](https://arxiv.org/pdf/2408.08435) - Hu et al., Mar 2, 2025  (Github: [https://github.com/ShengranHu/ADAS](https://github.com/ShengranHu/ADAS))   
 
 
 ## CMU AI Agents Course 2026  
