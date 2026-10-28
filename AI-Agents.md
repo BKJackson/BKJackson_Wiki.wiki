@@ -7,6 +7,17 @@
 [Conway](https://conway.tech) - Infrastructure for self-improving, self-replicating, autonomous AI  
   
 
+## Chain of Thought Prompting
+- where a few chain of thought demonstrations are provided as exemplars in prompting     
+[Chain-of-Thought Prompting Elicits Reasoning
+in Large Language Models](https://arxiv.org/pdf/2201.11903) - Jan 10, 2023, Wei et al.  
+
+
+## Self Reflection  
+- where an LLM agents is prompted to reflect on their mistakes and provide themselves with guidance to improve problem solving  
+[Self-Reflection in LLM Agents: Effects on Problem-Solving Performance](https://arxiv.org/pdf/2405.06682) - Renze and Guven, Oct 16, 2024  
+
+
 ## Training & Tutorials  
 [HuggingFace AI Agents Course](https://huggingface.co/agents-course)  
 
