@@ -7,15 +7,13 @@
 [Conway](https://conway.tech) - Infrastructure for self-improving, self-replicating, autonomous AI  
   
 
-
-
 ## Training & Tutorials  
 [HuggingFace AI Agents Course](https://huggingface.co/agents-course)  
 
 
-## Stanford Self Improving Agents Course 2025  
-[Stanford CS329A Self-Improving AI Agents](https://www.youtube.com/watch?v=6YnLB0XbTnI) - YouTube, Released Aug 2026  
-
+## Self Improving Agents  
+[Stanford CS329A Self-Improving AI Agents Course 2025](https://www.youtube.com/watch?v=6YnLB0XbTnI) - YouTube, Released Aug 2026  
+[Nace Meta-Agent](https://www.nace.ai/research/nacemetaagent) - advanced meta-learning architectures designed to generate specialized, task-specific agents automatically, Jan 27, 2026  
   
 ## CMU AI Agents Course 2026  
 [CMU Course on AI Agents](https://www.cmu-agents.com) - Fall 2026   
@@ -54,8 +52,7 @@
 [Google A2A Introduction](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/)   
 
 
-## Articles  
-[Nace Meta-Agent](https://www.nace.ai/research/nacemetaagent) - advanced meta-learning architectures designed to generate specialized, task-specific agents automatically, Jan 27, 2026    
+## Articles    
 [Agentic Design Patterns Part 5, Multi-Agent Collaboration](https://www.deeplearning.ai/the-batch/agentic-design-patterns-part-5-multi-agent-collaboration/) - by Andrew Ng  
 [Open Thoughts Agent](https://www.openthoughts.ai/blog/openthoughts-agent) - [OpenThoughts-](https://huggingface.co/open-thoughts/OpenThinkerAgent-32B)[Agent](https://huggingface.co/open-thoughts/OpenThinkerAgent-8B-RL) is a family of best-in-class open-data Qwen-3 family models.  
 
