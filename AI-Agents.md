@@ -1,3 +1,7 @@
+## Decision Models  
+[Drex Max](https://www.nace.ai/drex) - The decision model that sees.  Built for agents that use computers and browsers.   
+
+
 ## AI Agents on the web - Web 4.0 with AI  
 [Web 4.0](https://web4.ai) - Sigil Wen, February 2026, As humanity witnesses the birth of artificial life, a new internet is born.  
 [Conway](https://conway.tech) - Infrastructure for self-improving, self-replicating, autonomous AI  
