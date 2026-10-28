@@ -1,3 +1,5 @@
+"The history of machine learning teaches us that hand-designed solutions are eventually replaced by learned solutions." [Hu et al., 2025](https://arxiv.org/pdf/2408.08435)   
+
 ## Decision Models  
 [Drex Max](https://www.nace.ai/drex) - The decision model that sees.  Built for agents that use computers and browsers.   
 
