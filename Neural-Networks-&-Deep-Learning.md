@@ -1,10 +1,10 @@
-#### 2026 Stanford CS 312: Deep Learning Alchemy   
-[Course Homepage](https://deep-learning-alchemy.github.io)   
-
-
 ![Learning rate types](https://github.com/BKJackson/BKJackson_Wiki/blob/master/learningrate.png)  
 [Source](https://www.youtube.com/watch?v=_JB0AO7QxSA&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=7)  
 
+
+
+#### 2026 Stanford CS 312: Deep Learning Alchemy   
+[Course Homepage](https://deep-learning-alchemy.github.io)   
 
 
 #### Autoencoders for dynamical physical models    
