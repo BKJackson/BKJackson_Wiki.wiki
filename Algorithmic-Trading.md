@@ -6,6 +6,10 @@
 ## AI Hedge Fund  
 [AI Hedge Fund](https://github.com/virattt/ai-hedge-fund?tab=readme-ov-file#how-to-run) - Trade like investor rock stars like Cathie Wood, Peter Lynch, Bill Ackman, Ben Graham, Stanley Druckenmiller and more!    
 
+## Financial World Modeling   
+[Towards Financial World Modeling](https://arxiv.org/pdf/2610.09048) -  Merchant et al., 2026  
+[Towards Financial World Modeling (TFWM)](https://github.com/fin-ai-lab/tfwm) - Github, 8 encoders pretrained on 1 Hz US equity market data, compared by how well a linear probe on their frozen features ranks the cross-section of stocks on three 15-minute-ahead targets: return, change in realised volatility, and change in quoted spread.    
+
 
 ## Monte Carlo Simulation  
 [How to Use Monte Carlo Simulation With geometric Brownian motion (GBM)](https://www.investopedia.com/articles/07/montecarlo.asp) - One of the most common ways to estimate risk is the use of a [Monte Carlo simulation](https://www.investopedia.com/terms/m/montecarlosimulation.asp) (MCS). For example, to calculate the [value at risk](https://www.investopedia.com/terms/v/var.asp) (VaR) of a portfolio, we can run a Monte Carlo simulation that attempts to predict the worst likely loss for a portfolio given a [confidence interval](https://www.investopedia.com/terms/c/confidenceinterval.asp) over a specified time horizon (we always need to specify two conditions for VaR: confidence and horizon). 
