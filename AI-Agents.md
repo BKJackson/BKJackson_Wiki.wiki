@@ -56,6 +56,7 @@ in Large Language Models](https://arxiv.org/pdf/2201.11903) - Jan 10, 2023, Wei 
 [Open Thoughts](https://www.openthoughts.ai) - A community effort to curate the best open post-training datasets. We are currently working on [OpenThoughts-Agent](https://www.openthoughts.ai/blog/openthoughts-agent), a collaboration building the best open agent training datasets
 
 ## Agent Tools   
+[Agent Tool Use Design Pattern](https://github.com/microsoft/ai-agents-for-beginners/tree/main/04-tool-use) - Microsoft  
 [Berkeley Function-Calling Leaderboard](https://gorilla.cs.berkeley.edu/leaderboard.html) - Evaluates the LLM's ability to call functions (aka tools) accurately.  
 
 
