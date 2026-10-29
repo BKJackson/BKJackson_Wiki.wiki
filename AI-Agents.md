@@ -56,6 +56,7 @@ in Large Language Models](https://arxiv.org/pdf/2201.11903) - Jan 10, 2023, Wei 
 
 
 ## Tools for Building Agents   
+[DSPy](https://dspy.ai/3.2.0/) - Programming—not prompting—LMs, from StanfordNLP    
 [LangGraph Glossary](https://langchain-ai.github.io/langgraph/concepts/low_level/) - useful with examples  
 [LangGraph Overview](https://langchain-ai.github.io/langgraph/)   
 [HuggingFace Smolagents](https://github.com/huggingface/smolagents) - 🤗 smolagents: a barebones library for agents that think in code.  
