@@ -9,6 +9,7 @@
 ## Financial World Modeling   
 [Towards Financial World Modeling](https://arxiv.org/pdf/2610.09048) -  Merchant et al., 2026  
 [Towards Financial World Modeling (TFWM)](https://github.com/fin-ai-lab/tfwm) - Github, 8 encoders pretrained on 1 Hz US equity market data, compared by how well a linear probe on their frozen features ranks the cross-section of stocks on three 15-minute-ahead targets: return, change in realised volatility, and change in quoted spread.    
+[Towards Financial World Modeling](https://fin-ai-lab.github.io/tfwm_market1t/) - website, blog  
 
 
 ## Monte Carlo Simulation  
