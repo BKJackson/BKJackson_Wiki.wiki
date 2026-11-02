@@ -84,6 +84,7 @@ in Large Language Models](https://arxiv.org/pdf/2201.11903) - Jan 10, 2023, Wei 
 
 
 ## Reinforcement learning for AI Agents     
+[The ultimate guide to multi-harness RL](https://huggingface.co/spaces/FineEnvs/multi-harness-rl#introduction)  
 [SkyRL - Train Real-World Long-Horizon Agents via Reinforcement Learning](https://sky.cs.berkeley.edu/project/skyrl/) - (UC Berkeley) We introduce SkyRL, our RL training pipeline for multi-turn tool use LLMs, optimized for long-horizon, real-environment tasks like SWE-Bench, built on top of [VeRL](https://github.com/volcengine/verl) and [OpenHands](https://github.com/All-Hands-AI/OpenHands).   
 [Continual Learning via Real-Time RL for Agents](https://rllm-project.com/post.html?post=realtime_rl.md) - July 2026, rLLM Team   
 
