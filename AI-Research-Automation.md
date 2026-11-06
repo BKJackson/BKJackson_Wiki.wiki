@@ -9,6 +9,9 @@
 ### Recursive.com   
 [First Steps Toward Automated AI Research](https://recursive.com/updates/first-steps-toward-automated-ai-research) - Recursive.com  
  
-### 
+### OpenSDL  
 [OpenSDL](https://github.com/fl-sean03/OpenSDL/tree/main) - An open foundation for building computational and autonomous laboratories.  
+
+### Papers   
+[AUTOMATED DESIGN OF AGENTIC SYSTEMS](https://arxiv.org/pdf/2408.08435) - March 2025  
 
