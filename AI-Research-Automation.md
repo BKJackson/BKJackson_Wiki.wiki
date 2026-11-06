@@ -7,8 +7,8 @@
 
 
 ### Recursive.com   
-[First Steps Toward Automated AI Research](https://recursive.com/updates/first-steps-toward-automated-ai-research)  
-
+[First Steps Toward Automated AI Research](https://recursive.com/updates/first-steps-toward-automated-ai-research) - Recursive.com  
+ 
 ### 
 [OpenSDL](https://github.com/fl-sean03/OpenSDL/tree/main) - An open foundation for building computational and autonomous laboratories.  
 
