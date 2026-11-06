@@ -81,6 +81,9 @@ in Large Language Models](https://arxiv.org/pdf/2201.11903) - Jan 10, 2023, Wei 
 [MCP Getting Started](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)   
 
 
+### Domain Specific Agent Training  
+[Nace Meta Agent](https://www.nace.ai/research/nacemetaagent) - nace.ai,  Jan 2026  
+
 ## Google A2A  
 [Google A2A Introduction](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/)   
 
