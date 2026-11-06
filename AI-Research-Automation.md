@@ -6,6 +6,9 @@
 [How the AutoScientist API Works](https://adaptionlabs.ai/blog/autoscientist-api)  
 
 
+### Recursive.com   
+[First Steps Toward Automated AI Research](https://recursive.com/updates/first-steps-toward-automated-ai-research)  
+
 ### 
 [OpenSDL](https://github.com/fl-sean03/OpenSDL/tree/main) - An open foundation for building computational and autonomous laboratories.  
 
