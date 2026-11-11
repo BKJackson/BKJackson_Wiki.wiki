@@ -33,6 +33,7 @@ in Large Language Models](https://arxiv.org/pdf/2201.11903) - Jan 10, 2023, Wei 
 
 
 ## Training & Tutorials  
+[Build an Agent Improvement Loop with Traces, Evals, and Codex](https://developers.openai.com/cookbook/examples/agents_sdk/agent_improvement_loop) - OpenAI for Developers, May 12, 2026  
 [HuggingFace AI Agents Course](https://huggingface.co/agents-course)  
 [TRL Post-training](https://huggingface.co/docs/trl/en/quickstart) - Quickstart, TRL is a comprehensive library for post-training foundation models using techniques like Supervised Fine-Tuning (SFT), Group Relative Policy Optimization (GRPO), Direct Preference Optimization (DPO).  
 [AI Evals For Engineers, PMs & QAs: Complete Study Guide](https://github.com/ombharatiya/ai-system-design-guide/blob/main/ai_evals_comprehensive_study_guide.md#chapter-3)  
