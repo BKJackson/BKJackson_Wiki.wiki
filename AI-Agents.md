@@ -46,6 +46,8 @@ in Large Language Models](https://arxiv.org/pdf/2201.11903) - Jan 10, 2023, Wei 
 [Automated Design of Agentic Systems](https://arxiv.org/pdf/2408.08435) - Hu et al., Mar 2, 2025  (Github: [https://github.com/ShengranHu/ADAS](https://github.com/ShengranHu/ADAS))   
 [Local Autoresearch](https://github.com/conglu1997/local-autoresearch) - Flint autoresearch on a MacBook  
 [First Steps Toward Automated AI Research](https://recursive.com/updates/first-steps-toward-automated-ai-research) - Recursive AI     
+[The ultimate guide to multi-harness RL](https://huggingface.co/spaces/FineEnvs/multi-harness-rl#introduction) - HuggingFace, The same model performs differently in every agent harness. Now you can train it with RL inside the ones people actually use, like Claude Code and Codex, and improve it across all of them.   
+
 
 ## CMU AI Agents Course 2026  
 [CMU Course on AI Agents](https://www.cmu-agents.com) - Fall 2026   
