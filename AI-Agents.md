@@ -51,6 +51,10 @@ in Large Language Models](https://arxiv.org/pdf/2201.11903) - Jan 10, 2023, Wei 
 [CMU Course on AI Agents](https://www.cmu-agents.com) - Fall 2026   
 [OpenHands](https://index.openhands.dev/alternative-agents) - Third-party agent harnesses running the OpenHands Index benchmarks.   
    
+## Courses   
+[Applied Agentic Software Engineering](https://eecs498-aase.github.io/index.html) - Fall 2026, University of Michigan   
+ 
+
 ## ReAct Agents  
 [ReAct Prompting](https://github.com/ysymyth/ReAct) - from the paper [ICLR 2023] ReAct: Synergizing Reasoning and Acting in Language Models   
 
