@@ -40,6 +40,9 @@ in Large Language Models](https://arxiv.org/pdf/2201.11903) - Jan 10, 2023, Wei 
 [AI System Design Guide](https://github.com/ombharatiya/ai-system-design-guide/tree/main) - AI system design guide for engineers building production AI systems and evals.From [@ombharatiya](https://github.com/ombharatiya)   
 
 
+## AI System Evals   
+[Evals: how to know whether an AI system actually works](https://x.com/sermakarevich/status/2106453816757354947) - Sergii Makaryvych, Oct 3, 2026  
+
 ## Self Improving Agents  
 [optimize_anything: A Universal API for Optimizing any Text Parameter](https://gepa-ai.github.io/gepa/blog/2026/02/18/introducing-optimize-anything/)   
 [GEPA Quickstart](https://gepa-ai.github.io/gepa/guides/quickstart/)  
