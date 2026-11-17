@@ -4,6 +4,8 @@
 
 [SkyRL](https://github.com/NovaSky-AI/SkyRL) - A Modular Full-stack RL Library for LLMs, includes a unified library for RL on your own hardware, with support for the [Tinker API](https://docs.skyrl.ai/docs/tinker/overview).
 
+## Training Reasoning Models: RLVR and GRPO   
+[Training Reasoning Models: RLVR and GRPO](https://github.com/ombharatiya/ai-system-design-guide/blob/main/03-training-and-adaptation/08-rlvr-and-reasoning-models.md) - @ombharatiya       
 
 
 ### Synthetic data for post training   
