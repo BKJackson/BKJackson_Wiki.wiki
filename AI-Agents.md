@@ -1,6 +1,10 @@
 "The history of machine learning teaches us that hand-designed solutions are eventually replaced by learned solutions." [Hu et al., 2025](https://arxiv.org/pdf/2408.08435)   
 
 
+## Adaptive models  
+[Adaption Labs.ai](https://adaptionlabs.ai) - An Intelligence Platform That Adapts at Every Layer  
+
+
 ## Reinforcement learning for AI Agents     
 [The ultimate guide to multi-harness RL](https://huggingface.co/spaces/FineEnvs/multi-harness-rl#introduction)  
 [SkyRL - Train Real-World Long-Horizon Agents via Reinforcement Learning](https://sky.cs.berkeley.edu/project/skyrl/) - (UC Berkeley) We introduce SkyRL, our RL training pipeline for multi-turn tool use LLMs, optimized for long-horizon, real-environment tasks like SWE-Bench, built on top of [VeRL](https://github.com/volcengine/verl) and [OpenHands](https://github.com/All-Hands-AI/OpenHands).   
