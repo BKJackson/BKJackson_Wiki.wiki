@@ -3,7 +3,7 @@
 
 ## Adaptive models  
 [Adaption Labs.ai](https://adaptionlabs.ai) - An Intelligence Platform That Adapts at Every Layer  
-
+[AutoScientist from Adaption Labs](https://adaptionlabs.ai/auto-scientist) - Automating the Science of Model Training   
 
 ## Reinforcement learning for AI Agents     
 [The ultimate guide to multi-harness RL](https://huggingface.co/spaces/FineEnvs/multi-harness-rl#introduction)  
