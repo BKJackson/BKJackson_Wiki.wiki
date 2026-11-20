@@ -83,6 +83,7 @@ in Large Language Models](https://arxiv.org/pdf/2201.11903) - Jan 10, 2023, Wei 
 [DSPy](https://dspy.ai/3.2.0/) - Programming—not prompting—LMs, from StanfordNLP  
 [Cmpnd.ai - Building tools for AI systems made with DSPy.](https://www.cmpnd.ai) - Drew Breunig's company   
 [Weight Space Programming with DSPy](https://www.cmpnd.ai/blog/weight-space-programming-dspy.html) - Introducing dspy-wsp, a prototype optimizer that lets frontier models observe and edit the weights of another model. Nov 13, 2026  
+[Drew Breunig's Blog](https://www.dbreunig.com/bio.html)  
 [LangGraph Glossary](https://langchain-ai.github.io/langgraph/concepts/low_level/) - useful with examples  
 [LangGraph Overview](https://langchain-ai.github.io/langgraph/)   
 [HuggingFace Smolagents](https://github.com/huggingface/smolagents) - 🤗 smolagents: a barebones library for agents that think in code.  
