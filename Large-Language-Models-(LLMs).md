@@ -2,6 +2,8 @@
 * [Quantization](https://github.com/BKJackson/BKJackson_Wiki/wiki/AI-Model-Quantization)    
 
 
+[LLMs from scratch - Github](https://github.com/rasbt/LLMs-from-scratch) - Notebooks with code for the book by @rasbt. Study this.  
+
 
 ### Use VLLM!!   
 [VLLM](https://github.com/vllm-project/vllm) - vLLM is a fast and easy-to-use library for LLM inference and serving. Originally developed in the [Sky Computing Lab](https://sky.cs.berkeley.edu/) at UC Berkeley, vLLM has evolved into a community-driven project with contributions from both academia and industry.   
