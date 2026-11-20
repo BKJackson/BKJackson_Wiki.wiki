@@ -52,7 +52,7 @@ in Large Language Models](https://arxiv.org/pdf/2201.11903) - Jan 10, 2023, Wei 
 [Local Autoresearch](https://github.com/conglu1997/local-autoresearch) - Flint autoresearch on a MacBook  
 [First Steps Toward Automated AI Research](https://recursive.com/updates/first-steps-toward-automated-ai-research) - Recursive AI     
 [The ultimate guide to multi-harness RL](https://huggingface.co/spaces/FineEnvs/multi-harness-rl#introduction) - HuggingFace, The same model performs differently in every agent harness. Now you can train it with RL inside the ones people actually use, like Claude Code and Codex, and improve it across all of them.   
-
+[EnvHarness: Awakening Static Worlds for Agent Learning](https://github.com/google-research/envharness) - Google Research, EnvHarness applies the agent harness idea to the other side of the interaction: just as an agent harness makes a frozen LLM capable through plug-in components (skills, memory, tools) without changing its weights, EnvHarness wraps a frozen environment with its own plug-in components to make it dynamically controllable — without touching the environment's internal code.
 
 ## CMU AI Agents Course 2026  
 [CMU Course on AI Agents](https://www.cmu-agents.com) - Fall 2026   
