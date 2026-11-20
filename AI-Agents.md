@@ -5,6 +5,10 @@
 [Adaption Labs.ai](https://adaptionlabs.ai) - An Intelligence Platform That Adapts at Every Layer  
 [AutoScientist from Adaption Labs](https://adaptionlabs.ai/auto-scientist) - Automating the Science of Model Training   
 
+## AI Agent ready data sources  
+[Earthmover MCP for Data](https://www.earthmover.io/mcp) - ask your data a question
+The Arraylake MCP server lets AI assistants and agents discover, explore, and query your scientific data in natural language — no client library, no glue code.  
+
 ## Reinforcement learning for AI Agents     
 [The ultimate guide to multi-harness RL](https://huggingface.co/spaces/FineEnvs/multi-harness-rl#introduction)  
 [SkyRL - Train Real-World Long-Horizon Agents via Reinforcement Learning](https://sky.cs.berkeley.edu/project/skyrl/) - (UC Berkeley) We introduce SkyRL, our RL training pipeline for multi-turn tool use LLMs, optimized for long-horizon, real-environment tasks like SWE-Bench, built on top of [VeRL](https://github.com/volcengine/verl) and [OpenHands](https://github.com/All-Hands-AI/OpenHands).   
