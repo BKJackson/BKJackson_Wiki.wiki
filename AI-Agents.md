@@ -51,7 +51,10 @@ in Large Language Models](https://arxiv.org/pdf/2201.11903) - Jan 10, 2023, Wei 
 ## AI System Evals   
 [Evals: how to know whether an AI system actually works](https://x.com/sermakarevich/status/2106453816757354947) - Sergii Makaryvych, Oct 3, 2026  
 
+[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://academy.dair.ai/dashboard/paper-chat/freehand-the-bitter-lesson-comes-to-agent-harnesses-2612.02442)  
+
 ## Self Improving Agents  
+[AUTOMATED DESIGN OF AGENTIC SYSTEMS](https://arxiv.org/pdf/2408.08435) - Hu et al., March 2025  
 [optimize_anything: A Universal API for Optimizing any Text Parameter](https://gepa-ai.github.io/gepa/blog/2026/02/18/introducing-optimize-anything/)   
 [GEPA Quickstart](https://gepa-ai.github.io/gepa/guides/quickstart/)  
 [Stanford CS329A Self-Improving AI Agents Course 2025](https://www.youtube.com/watch?v=6YnLB0XbTnI) - YouTube, Released Aug 2026  
