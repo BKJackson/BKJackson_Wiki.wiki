@@ -4,9 +4,9 @@
 [Try Atlas Home](https://tryatlas.sh) - homepage for Atlas, Atlas is the record your agents write to, the library they search, and the harness they run on.  
 
 ## Physics related foundation models   
-[]()
-[]()
-  
+[LeHami: Symplectic Latent Dynamics for World Models](https://github.com/rominay/LeHami/tree/main) - Github, Joint-embedding predictive architectures (JEPAs) learn world models directly in latent space, but unconstrained autoregressive predictors may contract the latent distribution over long rollouts. We introduce Symplectic Hamiltonian JEPA (\textbf{LeHami}), which replaces the standard predictor with an action-conditioned Hamiltonian flow over a structured latent state integrated using an exactly symplectic leapfrog step.  
+[LeHami Website](https://rominay.github.io/lehami-website/)   
+    
   
 
 
