@@ -1,4 +1,8 @@
 
+## Learn Robotics   
+[Robotics Lab](https://robotics-lab-app.vercel.app/#uno) - learn robotics 
+
+
 ## LeRobot Hackathon  
 #### Repos   
 [lerobot](https://github.com/huggingface/lerobot) - HuggingFace LeRobot: Making AI for Robotics more accessible with end-to-end learning  
